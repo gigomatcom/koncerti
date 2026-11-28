@@ -218,6 +218,18 @@
  {
   "date": "2027-06-12",
   "time": "",
+  "title": "Europe",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.laa.hr/koncerti-buduci",
+  "city": "zagreb",
+  "venue_name": "Arena",
+  "source": "laa"
+ },
+ {
+  "date": "2027-06-12",
+  "time": "",
   "title": "Simple Plan",
   "venue": "",
   "genre": "",

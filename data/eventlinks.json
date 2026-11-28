@@ -1944,6 +1944,14 @@
    "instagram": "https://www.instagram.com/el_ej_ej/"
   }
  },
+ "https://core-event.co/events/kukus-u-tvornici-ebe1": {
+  "checked": "2026-11-28",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
+  }
+ },
  "https://core-event.co/events/kuzma-shaka-zulu-u-pogonu-0def/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -3623,6 +3631,17 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6b0afea35d34a3346fac6492/": {
+  "checked": "2026-11-28",
+  "clean": {
+   "facebook": "https://www.facebook.com/tricycletrauma"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/tricycletrauma",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://pulainfo.hr/events-type/concerts/": {
   "checked": "2026-11-11",
   "clean": {
@@ -3706,6 +3725,15 @@
  },
  "https://www.a38.hu/en/program/bed-by-10pm-uk": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
+ "https://www.a38.hu/en/program/bladerunnaz-mala-uk-cadik-grandover": {
+  "checked": "2026-11-28",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/a38.hajo",
@@ -3895,6 +3923,15 @@
  },
  "https://www.a38.hu/en/program/leo-middea-br": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
+ "https://www.a38.hu/en/program/lil-frakk-hu": {
+  "checked": "2026-11-28",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/a38.hajo",
@@ -5702,6 +5739,14 @@
  },
  "https://www.hnk.hr/hr/opera/predstave/gala-koncert-laureata-i-svečana-dodjela-38-nagrade-ivo-vuljević/#13.12.11.00": {
   "checked": "2026-11-26",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
+ "https://www.hnk.hr/hr/opera/predstave/gala-koncert-laureata-i-svečana-dodjela-39-nagrade-ivo-vuljević/#13.12.11.00": {
+  "checked": "2026-11-28",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/hnk.hr/",

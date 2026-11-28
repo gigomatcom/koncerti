@@ -37,7 +37,7 @@
  },
  {
   "date": "2026-12-03",
-  "time": "20:00",
+  "time": "",
   "title": "Tricky D",
   "venue": "pu-kastel",
   "genre": "",
@@ -72,6 +72,18 @@
   "source": "pu-tz"
  },
  {
+  "date": "2026-12-05",
+  "time": "22:00",
+  "title": "Sunny Sunn (Slo) w/ Damian",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
   "date": "2026-12-06",
   "time": "19:00",
   "title": "Bruno Krajcar and Zsa Zsa",
@@ -96,6 +108,30 @@
   "source": "pu-tz"
  },
  {
+  "date": "2026-12-09",
+  "time": "20:00",
+  "title": "Teddy Lee",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "20:00",
+  "title": "Plexy",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
   "date": "2026-12-11",
   "time": "20:30",
   "title": "4 Tenora",
@@ -104,6 +140,18 @@
   "price": "",
   "url": "https://pulainfo.hr/events-type/concerts/",
   "venue_name": "ispred Arene",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "20:00",
+  "title": "Lucy",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
   "city": "pula",
   "source": "pu-tz"
  },
@@ -120,6 +168,30 @@
   "source": "pu-tz"
  },
  {
+  "date": "2026-12-12",
+  "time": "22:00",
+  "title": "Dubstep is Dead W Proove,Dega,207 and JOKER (Uk)",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "20:00",
+  "title": "DJ Segy with The Liquid Formula",
+  "venue": "pu-kastel",
+  "genre": "dj",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
   "date": "2026-12-17",
   "time": "20:00",
   "title": "Magazin",
@@ -128,6 +200,18 @@
   "price": "",
   "url": "https://pulainfo.hr/events-type/concerts/",
   "venue_name": "Istarsko narodno kazalište",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "20:00",
+  "title": "DJ Stonef",
+  "venue": "pu-kastel",
+  "genre": "dj",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
   "city": "pula",
   "source": "pu-tz"
  },
@@ -144,6 +228,18 @@
   "source": "pu-tz"
  },
  {
+  "date": "2026-12-18",
+  "time": "22:00",
+  "title": "Krekman",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
   "date": "2026-12-19",
   "time": "20:30",
   "title": "Mišomanija – Mišo Real Tribute",
@@ -152,6 +248,18 @@
   "price": "",
   "url": "https://pulainfo.hr/events-type/concerts/",
   "venue_name": "ispred Arene",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "22:00",
+  "title": "Munchies Soundsystem – Inaa Dub Style",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
   "city": "pula",
   "source": "pu-tz"
  },
@@ -168,6 +276,18 @@
   "source": "pu-tz"
  },
  {
+  "date": "2026-12-23",
+  "time": "15:00",
+  "title": "Beats & Treats „4 Elements Of Style",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
   "date": "2026-12-24",
   "time": "11:00",
   "title": "Big Band",
@@ -180,6 +300,18 @@
   "source": "pu-tz"
  },
  {
+  "date": "2026-12-24",
+  "time": "22:00",
+  "title": "Filip Boškin Dj Set",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
   "date": "2026-12-25",
   "time": "20:30",
   "title": "Funky Town & Ivana Kindl",
@@ -188,6 +320,18 @@
   "price": "",
   "url": "https://pulainfo.hr/events-type/concerts/",
   "venue_name": "ispred Arene",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "22:00",
+  "title": "Fresh New Guy i Welldone",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
   "city": "pula",
   "source": "pu-tz"
  },
@@ -216,6 +360,18 @@
   "source": "pu-tz"
  },
  {
+  "date": "2026-12-29",
+  "time": "19:00",
+  "title": "Cumbia finest selection with Vedran Štimac",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
   "date": "2026-12-30",
   "time": "20:30",
   "title": "Atomsko sklonište",
@@ -224,6 +380,18 @@
   "price": "",
   "url": "https://pulainfo.hr/events-type/concerts/",
   "venue_name": "ispred Arene",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "22:00",
+  "title": "ATJE AUDIO Records with Sven Nalis and Andrea Ljekaj",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
   "city": "pula",
   "source": "pu-tz"
  },
@@ -276,6 +444,30 @@
   "source": "pu-tz"
  },
  {
+  "date": "2026-12-31",
+  "time": "10:00",
+  "title": "New Year’s celebration at noon w/ DJ Jericho 100 and Damian",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "22:00",
+  "title": "Beats & Treats w/ Prti Bee Gee LIVE (Serbia), support 207 i Kool S",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
   "date": "2027-01-01",
   "time": "01:00",
   "title": "Night Express",
@@ -300,6 +492,18 @@
   "source": "pu-tz"
  },
  {
+  "date": "2027-01-01",
+  "time": "20:00",
+  "title": "Figlio di Bruno Atomico",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
   "date": "2027-01-02",
   "time": "20:30",
   "title": "Griff & Zucchero Celebration Band",
@@ -312,6 +516,18 @@
   "source": "pu-tz"
  },
  {
+  "date": "2027-01-03",
+  "time": "",
+  "title": "Tricky D",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
   "date": "2027-01-05",
   "time": "20:30",
   "title": "Veja",
@@ -320,6 +536,42 @@
   "price": "",
   "url": "https://pulainfo.hr/events-type/concerts/",
   "venue_name": "In front of the Arena",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2027-01-07",
+  "time": "20:00",
+  "title": "DJ Pez",
+  "venue": "pu-kastel",
+  "genre": "dj",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2027-01-08",
+  "time": "22:00",
+  "title": "DJ Livak i DJ Coil",
+  "venue": "pu-kastel",
+  "genre": "dj",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2027-01-09",
+  "time": "22:00",
+  "title": "PulaP Reggae Station",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
   "city": "pula",
   "source": "pu-tz"
  },

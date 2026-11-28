@@ -1018,6 +1018,11 @@
   "query": "Artur Rambo",
   "v": 2
  },
+ "atje audio records with sven nalis and andrea ljekaj": {
+  "checked": "2026-11-28",
+  "query": "ATJE AUDIO Records with Sven Nalis and Andrea Ljekaj",
+  "v": 2
+ },
  "atomic rooster": {
   "checked": "2026-11-09",
   "country": "GB",
@@ -1272,6 +1277,11 @@
  "beatrice egli heute": {
   "checked": "2026-11-14",
   "query": "Beatrice Egli Heute",
+  "v": 2
+ },
+ "beats": {
+  "checked": "2026-11-28",
+  "query": "Beats",
   "v": 2
  },
  "bed by 10pm": {
@@ -2500,6 +2510,11 @@
   "checked": "2026-11-08",
   "query": "Čudnovata Dama Trema"
  },
+ "cumbia finest selection with vedran stimac": {
+  "checked": "2026-11-28",
+  "query": "Cumbia finest selection with Vedran Štimac",
+  "v": 2
+ },
  "cupiditas": {
   "checked": "2026-11-10",
   "query": "Cupiditas",
@@ -2975,14 +2990,34 @@
   "query": "DJ Kraak",
   "v": 2
  },
+ "dj livak i dj coil": {
+  "checked": "2026-11-28",
+  "query": "DJ Livak i DJ Coil",
+  "v": 2
+ },
  "dj marky": {
   "checked": "2026-11-09",
   "query": "DJ Marky",
   "v": 2
  },
+ "dj pez": {
+  "checked": "2026-11-28",
+  "query": "DJ Pez",
+  "v": 2
+ },
  "dj plexy": {
   "checked": "2026-11-11",
   "query": "DJ Plexy",
+  "v": 2
+ },
+ "dj segy with the liquid formula": {
+  "checked": "2026-11-28",
+  "query": "DJ Segy with The Liquid Formula",
+  "v": 2
+ },
+ "dj stonef": {
+  "checked": "2026-11-28",
+  "query": "DJ Stonef",
   "v": 2
  },
  "django drom super group": {
@@ -3166,6 +3201,11 @@
  "drugi plan": {
   "checked": "2026-11-08",
   "query": "Drugi Plan"
+ },
+ "dubstep is dead w proove": {
+  "checked": "2026-11-28",
+  "query": "Dubstep is Dead W Proove",
+  "v": 2
  },
  "duckshell": {
   "checked": "2026-11-09",
@@ -3641,6 +3681,23 @@
   "query": "Eugene Tooms",
   "v": 2
  },
+ "europe": {
+  "checked": "2026-11-28",
+  "country": "SE",
+  "genre": "rock",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/1903",
+   "facebook": "https://www.facebook.com/europetheband",
+   "instagram": "https://www.instagram.com/officialeuropetheband/",
+   "spotify": "https://open.spotify.com/artist/7Js6Lde8thlIHXggv2SCBz",
+   "web": "http://www.europetheband.com/",
+   "youtube": "https://www.youtube.com/channel/UCcVWnNUkJcqn2-7QUIk_wIQ"
+  },
+  "mbid": "ccfe7a3c-1a45-4984-a8d0-644549cefe61",
+  "name": "Europe",
+  "query": "Europe",
+  "v": 2
+ },
  "evergrey": {
   "checked": "2026-11-09",
   "country": "SE",
@@ -3778,6 +3835,16 @@
  "fiesta": {
   "checked": "2026-11-10",
   "query": "Fiesta",
+  "v": 2
+ },
+ "figlio di bruno atomico": {
+  "checked": "2026-11-28",
+  "query": "Figlio di Bruno Atomico",
+  "v": 2
+ },
+ "filip boskin dj set": {
+  "checked": "2026-11-28",
+  "query": "Filip Boškin Dj Set",
   "v": 2
  },
  "filo": {
@@ -3971,6 +4038,11 @@
   "mbid": "b663c9ae-998f-4770-bbfe-9d8f1fc74344",
   "name": "Frenk",
   "query": "Frenk",
+  "v": 2
+ },
+ "fresh new guy i welldone": {
+  "checked": "2026-11-28",
+  "query": "Fresh New Guy i Welldone",
   "v": 2
  },
  "frittenbude": {
@@ -6285,6 +6357,11 @@
   "query": "Kraak",
   "v": 2
  },
+ "krekman": {
+  "checked": "2026-11-28",
+  "query": "Krekman",
+  "v": 2
+ },
  "kries": {
   "checked": "2026-11-11",
   "query": "Kries",
@@ -6341,6 +6418,11 @@
  "kucno kino ribnjak": {
   "checked": "2026-11-08",
   "query": "KUĆNO KINO RIBNJAK"
+ },
+ "kukus u tvornici": {
+  "checked": "2026-11-28",
+  "query": "Kukus u Tvornici",
+  "v": 2
  },
  "kumovi": {
   "checked": "2026-11-17",
@@ -6674,6 +6756,22 @@
   "query": "Lika Kolordo",
   "v": 2
  },
+ "lil frakk": {
+  "checked": "2026-11-28",
+  "country": "HU",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/50762702",
+   "facebook": "https://www.facebook.com/kicsifrakk",
+   "instagram": "https://www.instagram.com/lilfrakk/",
+   "spotify": "https://open.spotify.com/artist/0CJxR2iBZb64SRwApcj2Ev",
+   "youtube": "https://www.youtube.com/channel/UCzPEyexB7J_VWaT18N4QRaw"
+  },
+  "mbid": "ffc929ca-b64c-4381-b1b0-c2c4f3b7dc91",
+  "name": "Lil Frakk",
+  "query": "Lil Frakk",
+  "v": 2
+ },
  "lima len": {
   "checked": "2026-11-11",
   "query": "Lima Len",
@@ -6975,6 +7073,11 @@
   "mbid": "0a44ed13-158c-427a-bb4d-25ad9bcf8b4d",
   "name": "Louis Philippson",
   "query": "Louis Philippson",
+  "v": 2
+ },
+ "lucy": {
+  "checked": "2026-11-28",
+  "query": "Lucy",
   "v": 2
  },
  "lucy dreams": {
@@ -8081,6 +8184,11 @@
   "query": "MUK.jazz.afternoon IV",
   "v": 2
  },
+ "munchies soundsystem": {
+  "checked": "2026-11-28",
+  "query": "Munchies Soundsystem",
+  "v": 2
+ },
  "munly": {
   "checked": "2026-11-08",
   "query": "Munly"
@@ -8329,6 +8437,11 @@
   "query": "New Frequency",
   "v": 2
  },
+ "new years celebration at noon w": {
+  "checked": "2026-11-28",
+  "query": "New Year’s celebration at noon w",
+  "v": 2
+ },
  "next level pres": {
   "checked": "2026-11-18",
   "query": "Next Level Pres.",
@@ -8540,6 +8653,11 @@
  "no jazz": {
   "checked": "2026-11-08",
   "query": "NO Jazz"
+ },
+ "noc mracnog cirkusa 10": {
+  "checked": "2026-11-28",
+  "query": "Noć mračnog cirkusa 10",
+  "v": 2
  },
  "nocturne gathering": {
   "checked": "2026-11-21",
@@ -9158,6 +9276,11 @@
   "checked": "2026-11-08",
   "query": "Plattenbau"
  },
+ "plexy": {
+  "checked": "2026-11-28",
+  "query": "Plexy",
+  "v": 2
+ },
  "podocnjaci": {
   "checked": "2026-11-09",
   "country": "HR",
@@ -9395,6 +9518,11 @@
   "mbid": "11d94660-1963-4020-8762-4c5907e2ea48",
   "name": "Psychedelic Porn Crumpets",
   "query": "Psychedelic Porn Crumpets",
+  "v": 2
+ },
+ "pulap reggae station": {
+  "checked": "2026-11-28",
+  "query": "PulaP Reggae Station",
   "v": 2
  },
  "purpendicular ian paice 20th anniversary tour 2027": {
@@ -11144,6 +11272,11 @@
   "query": "Suicide Silence",
   "v": 2
  },
+ "sunny sunn": {
+  "checked": "2026-11-28",
+  "query": "Sunny Sunn",
+  "v": 2
+ },
  "suparnice": {
   "checked": "2026-11-08",
   "query": "Suparnice"
@@ -11399,6 +11532,11 @@
   "query": "Technokunst pres. Acidmoon w",
   "v": 2
  },
+ "teddy lee": {
+  "checked": "2026-11-28",
+  "query": "Teddy Lee",
+  "v": 2
+ },
  "teddy swims": {
   "checked": "2026-11-13",
   "country": "US",
@@ -11475,6 +11613,11 @@
  "terror": {
   "checked": "2026-11-09",
   "query": "Terror",
+  "v": 2
+ },
+ "test pres mala": {
+  "checked": "2026-11-28",
+  "query": "TEST pres. MALA",
   "v": 2
  },
  "the 12 tenors": {

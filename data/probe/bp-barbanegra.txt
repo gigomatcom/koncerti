@@ -1,11 +1,11 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 28 NOV SZO Blue Stage THE OCEAN | Psychonaut | The Devil’s Trade Kapunyitás: 18:30 Csak online Részletek | /program/theocean-budapest_2026
-<div class=body> 28 NOV SZO Blue Stage THE OCEAN | Psychonaut | The Devil’s Trade Kapunyitás: 18:30 Csak online Részletek | /program/theocean-budapest_2026
+<article class=event-card> 28 NOV SZO Blue Stage THE OCEAN | Psychonaut | The Devil’s Trade Kapunyitás: 18:30 Lezárva Részletek | /program/theocean-budapest_2026
+<div class=body> 28 NOV SZO Blue Stage THE OCEAN | Psychonaut | The Devil’s Trade Kapunyitás: 18:30 Lezárva Részletek | /program/theocean-budapest_2026
 <div class=top-row> 28 NOV SZO Blue Stage | 
 <div class=date-stamp> 28 NOV SZO | 
-<article class=event-card> 28 NOV SZO Red Stage KÁRPÁTIA Kapunyitás: 18:00 Elérhető Részletek | /program/karpatia_20261128
-<div class=body> 28 NOV SZO Red Stage KÁRPÁTIA Kapunyitás: 18:00 Elérhető Részletek | /program/karpatia_20261128
+<article class=event-card> 28 NOV SZO Red Stage KÁRPÁTIA Kapunyitás: 18:00 Lezárva Részletek | /program/karpatia_20261128
+<div class=body> 28 NOV SZO Red Stage KÁRPÁTIA Kapunyitás: 18:00 Lezárva Részletek | /program/karpatia_20261128
 <div class=top-row> 28 NOV SZO Red Stage | 
 <div class=date-stamp> 28 NOV SZO | 
 <article class=event-card> 30 NOV HÉT Blue Stage MCND - Devil Youth Club 2026 Fan Tour Kapunyitás: 19:00 Csak online Részletek | /program/mcnd_20261130

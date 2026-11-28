@@ -1,18 +1,6 @@
 [
  {
   "date": "2026-11-28",
-  "time": "",
-  "title": "Božićno čudo",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/3012-bozicno-cudo-d9a2/",
-  "city": "zagreb",
-  "venue_name": "Velika dvorana",
-  "source": "coreevent"
- },
- {
-  "date": "2026-11-28",
   "time": "19:30",
   "title": "Metaklapa - 10 godina a cappella metala",
   "venue": "",
@@ -165,6 +153,18 @@
   "url": "https://core-event.co/events/petkom-prije-ponoci-scena-piano-adrian-valcic-d387/",
   "city": "zagreb",
   "venue_name": "Foaje, Scena Piano",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-05",
+  "time": "",
+  "title": "Božićno čudo",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/3012-bozicno-cudo-d9a2/",
+  "city": "zagreb",
+  "venue_name": "Velika dvorana",
   "source": "coreevent"
  },
  {
@@ -849,6 +849,18 @@
   "url": "https://core-event.co/events/tamikrest-u-rijeci-78ba/",
   "city": "rijeka",
   "venue_name": "Pogon",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-02-26",
+  "time": "",
+  "title": "Kukus u Tvornici",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/kukus-u-tvornici-ebe1/",
+  "city": "zagreb",
+  "venue_name": "Tvornica kulture",
   "source": "coreevent"
  },
  {

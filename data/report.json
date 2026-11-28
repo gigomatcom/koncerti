@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-28T14:14:41+00:00",
+ "run_at": "2026-11-28T22:49:22+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -7,11 +7,11 @@
   },
   "tvornica": {
    "ok": true,
-   "count": 31
+   "count": 32
   },
   "mocvara": {
    "ok": true,
-   "count": 13
+   "count": 14
   },
   "dvaosam": {
    "ok": true,
@@ -36,11 +36,11 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 35
+   "count": 34
   },
   "coreevent": {
    "ok": true,
-   "count": 98
+   "count": 99
   },
   "hnk-opera": {
    "ok": true,
@@ -72,7 +72,7 @@
   },
   "wi-stadthalle": {
    "ok": true,
-   "count": 142
+   "count": 141
   },
   "wi-wuk": {
    "ok": true,
@@ -96,7 +96,7 @@
   },
   "bp-a38": {
    "ok": true,
-   "count": 37
+   "count": 38
   },
   "lj-festival": {
    "ok": true,
@@ -112,7 +112,7 @@
   },
   "laa": {
    "ok": true,
-   "count": 23
+   "count": 24
   },
   "lauba": {
    "ok": true,
@@ -141,7 +141,7 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 13,
+   "count": 12,
    "note": "samo proba"
   },
   "mb-mkc": {
@@ -151,7 +151,7 @@
   },
   "pu-tz": {
    "ok": true,
-   "count": 33
+   "count": 54
   },
   "pu-ink": {
    "ok": true,
