@@ -3592,6 +3592,29 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6af300f2c919d00386ef0c32/": {
+  "checked": "2026-11-29",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6af5a8fb6f44c2a5708354d9/": {
+  "checked": "2026-11-29",
+  "clean": {
+   "soundcloud": "https://soundcloud.com/tim-reaper",
+   "spotify": "https://open.spotify.com/artist/03KZUWKQujlCcgEdcrkvWd"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "soundcloud": "https://soundcloud.com/tim-reaper",
+   "spotify": "https://open.spotify.com/artist/03KZUWKQujlCcgEdcrkvWd",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://mochvara.hr/event-detail/6af5acef6f44c2a5708a838d/": {
   "checked": "2026-11-12",
   "clean": {},
@@ -9350,6 +9373,14 @@
    "facebook": "https://www.facebook.com/wukvienna/",
    "instagram": "https://www.instagram.com/catu_diosis",
    "soundcloud": "https://soundcloud.com/fingersofgod"
+  }
+ },
+ "https://www.wuk.at/programm/hidden-gemz/": {
+  "checked": "2026-11-29",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/wukvienna/",
+   "instagram": "http://instagram.com/wukvienna"
   }
  },
  "https://www.wuk.at/programm/itchy/": {

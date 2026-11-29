@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-11-29",
-  "time": "12:00",
-  "title": "73. Močvarin sajam ploča i stripova",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6b01728bd339d69a335e3d2e/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
-  "date": "2026-11-29",
-  "time": "20:30",
-  "title": "Mika Male (promocija albuma), Iva Bobanović",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6ae094d81a65fb5fc59790e8/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-11-30",
   "time": "21:00",
   "title": "Noć mračnog cirkusa 10",
@@ -128,6 +106,28 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6a352d0cad796c9981d65fa6/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "12:00",
+  "title": "Čuvam ti leđa! – “Perkusije ljubavi (Ostajemo)” i “Prikrivene strukture nasilja: društveni obrasci koji oblikuju iskustva žena”",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6af300f2c919d00386ef0c32/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "22:00",
+  "title": "Tim Reaper",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6af5a8fb6f44c2a5708354d9/",
   "city": "zagreb",
   "source": "mocvara"
  },

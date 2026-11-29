@@ -4796,6 +4796,19 @@
   "query": "Hi-lo",
   "v": 2
  },
+ "hidden gemz": {
+  "checked": "2026-11-29",
+  "country": "",
+  "genre": "",
+  "links": {
+   "facebook": "https://www.facebook.com/profile.php?id=100070779641779",
+   "instagram": "https://www.instagram.com/hiddengemz_official/"
+  },
+  "mbid": "6c8ab261-a93c-4fbd-9887-50c8795230c9",
+  "name": "Hidden Gemz",
+  "query": "Hidden Gemz",
+  "v": 2
+ },
  "high voltage fairies in the pit": {
   "checked": "2026-11-10",
   "query": "High Voltage Fairies In The Pit",
@@ -12283,6 +12296,11 @@
   "mbid": "0c0ff6da-b4eb-4edb-ba38-1c76ae189650",
   "name": "Thomas D",
   "query": "Thomas D",
+  "v": 2
+ },
+ "thomas d the kbcs": {
+  "checked": "2026-11-29",
+  "query": "Thomas D The Kbcs",
   "v": 2
  },
  "thommy ten": {

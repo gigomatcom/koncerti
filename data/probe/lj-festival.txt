@@ -1,18 +1,10 @@
 title: Festival Ljubljana - Koledar dogodkov
 jsonld types: 
-<div class=hero.simple.screen-height> Domov Koledar dogodkov Black Friday na Festivalu Ljubljana Od 27. do 29. 11. 2026 si s kodo "BLACKFRIDAY20" zagotovite vstopnice po znižani ceni | /sl/
-<div class=content> Domov Koledar dogodkov Black Friday na Festivalu Ljubljana Od 27. do 29. 11. 2026 si s kodo "BLACKFRIDAY20" zagotovite vstopnice po znižani ceni | /sl/
-<div class=container> Black Friday na Festivalu Ljubljana Od 27. do 29. 11. 2026 si s kodo "BLACKFRIDAY20" zagotovite vstopnice po znižani ceni | 
-<div class=summary> Od 27. do 29. 11. 2026 si s kodo "BLACKFRIDAY20" zagotovite vstopnice po znižani ceni | 
-<div class=p-event-list-item.swiper-slide> Glasba 6. Božični koncert: Glasbena šola Ljubljana Moste-Polje 29. 11. 2026 Viteška dvorana, Križanke Brezplačna vstopnica | /sl/koledar-dogodkov/[…]
-<div class=row> Glasba 6. Božični koncert: Glasbena šola Ljubljana Moste-Polje 29. 11. 2026 Viteška dvorana, Križanke Brezplačna vstopnica | /sl/koledar-dogodkov/[…]
-<div class=col-12.col-lg-6.d-flex> Glasba 6. Božični koncert: Glasbena šola Ljubljana Moste-Polje 29. 11. 2026 Viteška dvorana, Križanke | /sl/koledar-dogodkov/[…]
-<div class=date-location> 29. 11. 2026 Viteška dvorana, Križanke | 
-<div class=date-location> 23. 11. 2026 18. 12. 2026 Preddverje Križank | 
 <div class=p-event-list-item.swiper-slide> Glasba 7. Božični koncert: Glasbena šola Ljubljana Moste-Polje 30. 11. 2026 Viteška dvorana, Križanke Brezplačna vstopnica | /sl/koledar-dogodkov/[…]
 <div class=row> Glasba 7. Božični koncert: Glasbena šola Ljubljana Moste-Polje 30. 11. 2026 Viteška dvorana, Križanke Brezplačna vstopnica | /sl/koledar-dogodkov/[…]
 <div class=col-12.col-lg-6.d-flex> Glasba 7. Božični koncert: Glasbena šola Ljubljana Moste-Polje 30. 11. 2026 Viteška dvorana, Križanke | /sl/koledar-dogodkov/[…]
 <div class=date-location> 30. 11. 2026 Viteška dvorana, Križanke | 
+<div class=date-location> 23. 11. 2026 18. 12. 2026 Preddverje Križank | 
 <div class=p-event-list-item.swiper-slide> Glasba 8. Božični koncert: Glasbena šola Arsem 1. 12. 2026 Viteška dvorana, Križanke Brezplačna vstopnica | /sl/koledar-dogodkov/[…]
 <div class=row> Glasba 8. Božični koncert: Glasbena šola Arsem 1. 12. 2026 Viteška dvorana, Križanke Brezplačna vstopnica | /sl/koledar-dogodkov/[…]
 <div class=col-12.col-lg-6.d-flex> Glasba 8. Božični koncert: Glasbena šola Arsem 1. 12. 2026 Viteška dvorana, Križanke | /sl/koledar-dogodkov/[…]
@@ -60,4 +52,12 @@ jsonld types:
 <div class=p-event-list-item.swiper-slide> Glasba 19. Božični koncert: Glasbena šola Vič Rudnik 12. 12. 2026 Viteška dvorana, Križanke Brezplačna vstopnica | /sl/koledar-dogodkov/[…]
 <div class=row> Glasba 19. Božični koncert: Glasbena šola Vič Rudnik 12. 12. 2026 Viteška dvorana, Križanke Brezplačna vstopnica | /sl/koledar-dogodkov/[…]
 <div class=col-12.col-lg-6.d-flex> Glasba 19. Božični koncert: Glasbena šola Vič Rudnik 12. 12. 2026 Viteška dvorana, Križanke | /sl/koledar-dogodkov/[…]
-poveznice (29): //www.ljubljanafestival.si/sl/koledar-dogodkov/?fid=[…]&ct=catalogues.events.category.exhibition&pg=1 //www.ljubljanafestival.si/sl/koledar-dogodkov/?fid=[…]&ct=catalogues.events.category.music&pg=1 //www.ljubljanafestival.si/sl/koledar-dogodkov/?fid=[…]&ct=catalogues.events.category.ostalo&pg=1 /en/events-calendar/ /sl/dogodki/[…]/ /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] https://www.eventim.si/artist/ljubljana-festival-dogodki/?affiliate=S1J
+<div class=date-location> 12. 12. 2026 Viteška dvorana, Križanke | 
+<div class=p-event-list-item.swiper-slide> Glasba 20. Božični koncert: Glasbena šola Vič Rudnik 13. 12. 2026 Viteška dvorana, Križanke Brezplačna vstopnica | /sl/koledar-dogodkov/[…]
+<div class=row> Glasba 20. Božični koncert: Glasbena šola Vič Rudnik 13. 12. 2026 Viteška dvorana, Križanke Brezplačna vstopnica | /sl/koledar-dogodkov/[…]
+<div class=col-12.col-lg-6.d-flex> Glasba 20. Božični koncert: Glasbena šola Vič Rudnik 13. 12. 2026 Viteška dvorana, Križanke | /sl/koledar-dogodkov/[…]
+<div class=date-location> 13. 12. 2026 Viteška dvorana, Križanke | 
+<div class=p-event-list-item.swiper-slide> Glasba 21. Božični koncert: Glasbena šola Ljubljana Moste-Polje 14. 12. 2026 Viteška dvorana, Križanke Brezplačna vstopnica | /sl/koledar-dogodkov/[…]
+<div class=row> Glasba 21. Božični koncert: Glasbena šola Ljubljana Moste-Polje 14. 12. 2026 Viteška dvorana, Križanke Brezplačna vstopnica | /sl/koledar-dogodkov/[…]
+<div class=col-12.col-lg-6.d-flex> Glasba 21. Božični koncert: Glasbena šola Ljubljana Moste-Polje 14. 12. 2026 Viteška dvorana, Križanke | /sl/koledar-dogodkov/[…]
+poveznice (28): //www.ljubljanafestival.si/sl/koledar-dogodkov/?fid=[…]&ct=catalogues.events.category.exhibition&pg=1 //www.ljubljanafestival.si/sl/koledar-dogodkov/?fid=[…]&ct=catalogues.events.category.music&pg=1 //www.ljubljanafestival.si/sl/koledar-dogodkov/?fid=[…]&ct=catalogues.events.category.ostalo&pg=1 /en/events-calendar/ /sl/dogodki/[…]/ /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] /sl/koledar-dogodkov/[…] https://www.eventim.si/artist/ljubljana-festival-dogodki/?affiliate=S1J https://www.eventim.si/event/[…]/?affiliate=S1J
