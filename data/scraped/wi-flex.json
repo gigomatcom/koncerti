@@ -1,38 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "time": "19:00",
-  "title": "Glaive",
-  "venue": "wi-flex",
-  "genre": "",
-  "price": "",
-  "url": "https://flex.at/event/glaive/",
-  "city": "bec",
-  "source": "wi-flex"
- },
- {
-  "date": "2026-11-28",
-  "time": "19:00",
-  "title": "Hänsel",
-  "venue": "wi-flex",
-  "genre": "",
-  "price": "",
-  "url": "https://flex.at/event/haensel/",
-  "city": "bec",
-  "source": "wi-flex"
- },
- {
-  "date": "2026-11-28",
-  "time": "23:00",
-  "title": "Switch!",
-  "venue": "wi-flex",
-  "genre": "",
-  "price": "",
-  "url": "https://flex.at/event/switch-2/",
-  "city": "bec",
-  "source": "wi-flex"
- },
- {
   "date": "2026-11-29",
   "time": "19:00",
   "title": "Pete & Bas",

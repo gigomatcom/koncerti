@@ -176,6 +176,18 @@
   "query": "50 Jahre Vienna Art Orchestra",
   "v": 2
  },
+ "5nizza": {
+  "checked": "2026-11-29",
+  "country": "UA",
+  "genre": "world",
+  "links": {
+   "instagram": "https://www.instagram.com/5nizza_official/"
+  },
+  "mbid": "18eefb0f-7f1c-4ca4-a9b1-d0f2f11bd6b1",
+  "name": "5’nizza",
+  "query": "5’nizza",
+  "v": 2
+ },
  "6 bozicni koncert": {
   "checked": "2026-11-10",
   "query": "6. Božični koncert",
@@ -2984,6 +2996,11 @@
  "direkt u glavu": {
   "checked": "2026-11-08",
   "query": "Direkt u Glavu"
+ },
+ "ditka volk in duo chameleon": {
+  "checked": "2026-11-29",
+  "query": "Ditka Volk in Duo Chameleon",
+  "v": 2
  },
  "dj kraak": {
   "checked": "2026-11-09",
@@ -8435,6 +8452,11 @@
  "new frequency": {
   "checked": "2026-11-28",
   "query": "New Frequency",
+  "v": 2
+ },
+ "new gold dream advent special": {
+  "checked": "2026-11-29",
+  "query": "New Gold Dream Advent Special",
   "v": 2
  },
  "new years celebration at noon w": {

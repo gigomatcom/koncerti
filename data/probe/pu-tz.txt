@@ -1,10 +1,7 @@
 title: Arhiva Concerts - Tourism Office Pula
 jsonld types: CollectionPage, ImageObject, BreadcrumbList, ListItem, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
-bez prepoznatih datuma; html bytes=233301
+bez prepoznatih datuma; html bytes=230692
 api/json hints: //fonts.googleapis.com
-<div class=carousel-caption> ZIDAR BETONSKY + SVOJAT Klub Kotač - DC Rojc, 28/11/2026
-<div class=thumbcaption> ZIDAR BETONSKY + SVOJAT Klub Kotač - DC Rojc, 28/11/2026
-<div class=color-caption> ZIDAR BETONSKY + SVOJAT Event type Concerts Location Klub Kotač - DC Rojc Date 28/11/2026 Time 21:00 Full info
 <div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula Ring – ABBA tribute ispred Arene, 29/11/2026 Ring – ABBA tribute Event type Concerts Location ispred Arene Date 29/11/2026 Time 19:00 F
 <article class=list-article.post-9371.pula-events> Advent in Pula Ring – ABBA tribute ispred Arene, 29/11/2026 Ring – ABBA tribute Event type Concerts Location ispred Arene Date 29/11/2026 Time 19:00 F
 <div class=carousel-caption> Advent in Pula Ring – ABBA tribute ispred Arene, 29/11/2026
@@ -62,4 +59,7 @@ api/json hints: //fonts.googleapis.com
 <div class=carousel-caption> Advent in Pula 4 Tenora ispred Arene, 11/12/2026
 <div class=thumbcaption> Advent in Pula 4 Tenora ispred Arene, 11/12/2026
 <div class=color-caption> 4 Tenora Event type Concerts Location ispred Arene Date 11/12/2026 Time 20:30 Full info
-poveznice (61): https://pulainfo.hr/de/events-type/konzerte/ https://pulainfo.hr/events-type/concerts/ https://pulainfo.hr/events-type/other-events/ https://pulainfo.hr/events-type/theatre/ https://pulainfo.hr/events/ https://pulainfo.hr/hr/events-type/koncerti/ https://pulainfo.hr/it/events-type/concerti/ https://pulainfo.hr/pula-events/4-tenora/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/advent-in-pula/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/atomsko-skloniste/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/big-band-2/ https://pulainfo.hr/pula-events/bsh-amphitheatre-pula-2027/ https://pulainfo.hr/pula-events/christmas-at-ink-magazin/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/dj-livak-i-dj-coil/ https://pulainfo.hr/pula-events/dj-pez/ https://pulainfo.hr/pula-events/dj-plexy/ https://pulainfo.hr/pula-events/dj-segy-with-the-liquid-formula/ https://pulainfo.hr/pula-events/dj-stonef/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/
+<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula Lucy Kaštel, 11/12/2026 Lucy Event type Concerts Location Kaštel Date 11/12/2026 Time 20:00 Full info
+<article class=list-article.post-9371.pula-events> Advent in Pula Lucy Kaštel, 11/12/2026 Lucy Event type Concerts Location Kaštel Date 11/12/2026 Time 20:00 Full info
+<div class=carousel-caption> Advent in Pula Lucy Kaštel, 11/12/2026
+poveznice (60): https://pulainfo.hr/de/events-type/konzerte/ https://pulainfo.hr/events-type/concerts/ https://pulainfo.hr/events-type/other-events/ https://pulainfo.hr/events-type/theatre/ https://pulainfo.hr/events/ https://pulainfo.hr/hr/events-type/koncerti/ https://pulainfo.hr/it/events-type/concerti/ https://pulainfo.hr/pula-events/4-tenora/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/advent-in-pula/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/atomsko-skloniste/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/big-band-2/ https://pulainfo.hr/pula-events/bsh-amphitheatre-pula-2027/ https://pulainfo.hr/pula-events/christmas-at-ink-magazin/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/dj-livak-i-dj-coil/ https://pulainfo.hr/pula-events/dj-pez/ https://pulainfo.hr/pula-events/dj-plexy/ https://pulainfo.hr/pula-events/dj-segy-with-the-liquid-formula/ https://pulainfo.hr/pula-events/dj-stonef/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/

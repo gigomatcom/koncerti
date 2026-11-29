@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "time": "",
-  "title": "5. Božični koncert: Glasbena šola Ljubljana Moste-Polje",
-  "venue": "lj-krizanke",
-  "genre": "",
-  "price": "",
-  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25169-5-bozicni-koncert-glasbena-sola-ljubljana-moste-polje",
-  "city": "ljubljana",
-  "source": "lj-festival"
- },
- {
   "date": "2026-11-29",
   "time": "",
   "title": "6. Božični koncert: Glasbena šola Ljubljana Moste-Polje",
@@ -249,6 +238,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24502-jusuke-savai-kana-furukava-zala-vidic-anze-rupnik",
+  "city": "ljubljana",
+  "source": "lj-festival"
+ },
+ {
+  "date": "2027-01-28",
+  "time": "",
+  "title": "Ditka Volk in Duo Chameleon",
+  "venue": "lj-krizanke",
+  "genre": "",
+  "price": "",
+  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24504-ditka-volk-in-duo-chameleon",
   "city": "ljubljana",
   "source": "lj-festival"
  }

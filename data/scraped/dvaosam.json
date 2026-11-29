@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "time": "22:00",
-  "title": "New Order and Friends plus Eighties Party",
-  "venue": "dvaosam",
-  "genre": "dj",
-  "price": "",
-  "url": "https://dvaosam.com/event-detail/6ad89ce9af4ecaea55cec030/",
-  "city": "zagreb",
-  "source": "dvaosam"
- },
- {
   "date": "2026-12-03",
   "time": "21:00",
   "title": "Die Hausers",
@@ -62,6 +51,17 @@
   "genre": "",
   "price": "",
   "url": "https://dvaosam.com/event-detail/6af97ea6322483ef656772ed/",
+  "city": "zagreb",
+  "source": "dvaosam"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "22:00",
+  "title": "New Gold Dream Advent Special",
+  "venue": "dvaosam",
+  "genre": "",
+  "price": "",
+  "url": "https://dvaosam.com/event-detail/6b0032caf01fcc6e8c9ba82d/",
   "city": "zagreb",
   "source": "dvaosam"
  }

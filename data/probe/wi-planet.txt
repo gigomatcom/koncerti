@@ -1,17 +1,5 @@
 title: Planet Music & Media
 jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebPage, Person, ImageObject, Article
-<div class=pl-card> Sa., 28. November 2026 Sa., 28. November 2026 Ausverkauft BOAH IST DAS KRASS 2 Beginn: 17:00 Uhr DIKKA Ausverkauft BOAH IST DAS KRASS 2 Beginn: 17:00 Uhr | 
-<div class=pl-card-front.pl-pointer> Sa., 28. November 2026 Sa., 28. November 2026 Ausverkauft BOAH IST DAS KRASS 2 Beginn: 17:00 Uhr DIKKA | 
-<div class=pl-date> Sa., 28. November 2026 | 
-<div class=pl-thumbnail> Sa., 28. November 2026 Ausverkauft BOAH IST DAS KRASS 2 Beginn: 17:00 Uhr | 
-<div class=pl-thumb-desc> Sa., 28. November 2026 Ausverkauft BOAH IST DAS KRASS 2 Beginn: 17:00 Uhr | 
-<div class=pl-date> Sa., 28. November 2026 | 
-<div class=pl-card> Sa., 28. November 2026 Sa., 28. November 2026 30 Jahre Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 37,20 € HGich.T + ACID AFTERSHOW 30 Jahre Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 37,20 € | 
-<div class=pl-card-front.pl-pointer> Sa., 28. November 2026 Sa., 28. November 2026 30 Jahre Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 37,20 € HGich.T + ACID AFTERSHOW | 
-<div class=pl-date> Sa., 28. November 2026 | 
-<div class=pl-thumbnail> Sa., 28. November 2026 30 Jahre Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 37,20 € | 
-<div class=pl-thumb-desc> Sa., 28. November 2026 30 Jahre Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 37,20 € | 
-<div class=pl-date> Sa., 28. November 2026 | 
 <div class=pl-card> So., 29. November 2026 So., 29. November 2026 VIVA MOLDOVA EUROPE TOUR Beginn: 19:00 Uhr Vorverkauf: 49,36 € SATOSHI VIVA MOLDOVA EUROPE TOUR Beginn: 19:00 Uhr Vorverkauf: 49,36 € | 
 <div class=pl-card-front.pl-pointer> So., 29. November 2026 So., 29. November 2026 VIVA MOLDOVA EUROPE TOUR Beginn: 19:00 Uhr Vorverkauf: 49,36 € SATOSHI | 
 <div class=pl-date> So., 29. November 2026 | 
@@ -30,4 +18,16 @@ jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebP
 <div class=pl-thumbnail> Mo., 30. November 2026 Presenting their new record SOLARIS Beginn: 19:30 Uhr Vorverkauf: 40,40 € | 
 <div class=pl-thumb-desc> Mo., 30. November 2026 Presenting their new record SOLARIS Beginn: 19:30 Uhr Vorverkauf: 40,40 € | 
 <div class=pl-date> Mo., 30. November 2026 | 
+<div class=pl-card> Di., 1. Dezember 2026 Di., 1. Dezember 2026 Beginn: 19:00 Uhr Vorverkauf: 50,15 € THROWN Beginn: 19:00 Uhr Vorverkauf: 50,15 € | 
+<div class=pl-card-front.pl-pointer> Di., 1. Dezember 2026 Di., 1. Dezember 2026 Beginn: 19:00 Uhr Vorverkauf: 50,15 € THROWN | 
+<div class=pl-date> Di., 1. Dezember 2026 | 
+<div class=pl-thumbnail> Di., 1. Dezember 2026 Beginn: 19:00 Uhr Vorverkauf: 50,15 € | 
+<div class=pl-thumb-desc> Di., 1. Dezember 2026 Beginn: 19:00 Uhr Vorverkauf: 50,15 € | 
+<div class=pl-date> Di., 1. Dezember 2026 | 
+<div class=pl-card> Di., 1. Dezember 2026 Di., 1. Dezember 2026 Abgesagt LIVE TOUR 2026 Beginn: 20:00 Uhr ELIF Abgesagt LIVE TOUR 2026 Beginn: 20:00 Uhr | 
+<div class=pl-card-front.pl-pointer> Di., 1. Dezember 2026 Di., 1. Dezember 2026 Abgesagt LIVE TOUR 2026 Beginn: 20:00 Uhr ELIF | 
+<div class=pl-date> Di., 1. Dezember 2026 | 
+<div class=pl-thumbnail> Di., 1. Dezember 2026 Abgesagt LIVE TOUR 2026 Beginn: 20:00 Uhr | 
+<div class=pl-thumb-desc> Di., 1. Dezember 2026 Abgesagt LIVE TOUR 2026 Beginn: 20:00 Uhr | 
+<div class=pl-date> Di., 1. Dezember 2026 | 
 poveznice (0): 

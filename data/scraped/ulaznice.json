@@ -1,41 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "time": "21:00",
-  "title": "Devito u Splitu – Veliki Koncert u Dvorani Gripe!",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/devito-u-splitu-veliki-koncert-u-dvorani-gripe-34463",
-  "city": "split",
-  "venue_name": "Dvorana Gripe",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-11-28",
-  "time": "22:00",
-  "title": "Croatia Goes Hardcore",
-  "venue": "medika",
-  "genre": "punk",
-  "price": "",
-  "url": "https://www.entrio.hr/event/croatia-goes-hardcore-32702",
-  "city": "zagreb",
-  "venue_name": "Akc Attack",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-11-28",
-  "time": "23:00",
-  "title": "Back To the 2000",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/back-to-the-2000-porat-35186",
-  "city": "split",
-  "venue_name": "Porat Club Split",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-03",
   "time": "21:00",
   "title": "Eagle Eye Cherry",

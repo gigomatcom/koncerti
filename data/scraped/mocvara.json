@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "time": "22:00",
-  "title": "SRCE Super sedmica, drugi dan",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6aeb190663694136b1d5ad87/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-11-29",
   "time": "12:00",
   "title": "73. Močvarin sajam ploča i stripova",
@@ -132,6 +121,17 @@
   "source": "mocvara"
  },
  {
+  "date": "2026-12-08",
+  "time": "21:00",
+  "title": "Desire, MOTHERMARY, Johnny Jewel",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6a352d0cad796c9981d65fa6/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
   "date": "2027-04-12",
   "time": "",
   "title": "Agriculture",
@@ -139,17 +139,6 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6afec77b8c62b05525e32f0d/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
-  "date": "2026-12-08",
-  "time": "",
-  "title": "Desire, MOTHERMARY, Johnny Jewel",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6a352d0cad796c9981d65fa6/",
   "city": "zagreb",
   "source": "mocvara"
  }

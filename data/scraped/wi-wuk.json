@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "time": "20:00",
-  "title": "Trinix",
-  "venue": "wi-werkstattenkulturhau",
-  "genre": "",
-  "price": "",
-  "url": "https://www.wuk.at/programm/trinix/",
-  "city": "bec",
-  "source": "wi-wuk"
- },
- {
   "date": "2026-11-29",
   "time": "20:00",
   "title": "Mothers Finest",
@@ -62,6 +51,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.wuk.at/programm/kwame/",
+  "city": "bec",
+  "source": "wi-wuk"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "20:00",
+  "title": "Shantel & Bucovina Club Soundsystem",
+  "venue": "wi-werkstattenkulturhau",
+  "genre": "",
+  "price": "",
+  "url": "https://www.wuk.at/programm/shantel-bucovina-club-soundsystem-2026/",
   "city": "bec",
   "source": "wi-wuk"
  }
