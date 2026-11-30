@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-11-29",
-  "time": "17:00",
-  "title": "30. Hrvatski Dječji Festival 2026.",
-  "venue": "lisV",
-  "genre": "djeca",
-  "price": "rasprodano",
-  "url": "https://www.lisinski.hr/hr/dogadanja/30-hrvatski-djecji-festival-2026/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
   "date": "2026-11-30",
   "time": "19:30",
   "title": "„vrijeme Plesa“ Svečani Godišnji Koncert Ansambla Lado",
@@ -90,11 +79,11 @@
  {
   "date": "2026-12-05",
   "time": "19:00",
-  "title": "Lisinski Da Camera Dunja Bontek, Marija Andrejaš, Monika Leskovar, Martina Filjak",
+  "title": "Lisinski Da Camera Marija Andrejaš, Branimir Pustički, Martina Filjak",
   "venue": "lisM",
   "genre": "klasika",
   "price": "20 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/lisinski-da-camera-br-dunja-bontek-br-marija-and-4/",
+  "url": "https://www.lisinski.hr/hr/dogadanja/lisinski-da-camera-br-marija-andrejas-br-branimir-/",
   "city": "zagreb",
   "source": "lisinski"
  },
@@ -335,7 +324,7 @@
   "title": "Tradicionalni Koncert Zvonka Bogdana i Tamburaškog Sastava Iz Vojvodine – Panonska Duša",
   "venue": "lisV",
   "genre": "trad",
-  "price": "rasprodano",
+  "price": "30–40 €",
   "url": "https://www.lisinski.hr/hr/dogadanja/tradicionalni-koncert-zvonka-bogdana-i-tamburask-4/",
   "city": "zagreb",
   "source": "lisinski"
@@ -1083,7 +1072,7 @@
   "title": "Jacques Houdek 'dajem Vam Pjesmu!' – Gospodin Glas Pjeva za Vas Po Željama",
   "venue": "lisV",
   "genre": "",
-  "price": "",
+  "price": "30–50 €",
   "url": "https://www.lisinski.hr/hr/dogadanja/jacques-houdek-br-dajem-vam-pjesmu-br-gospodin-g-2/",
   "city": "zagreb",
   "source": "lisinski"

@@ -2,7 +2,7 @@
  {
   "date": "2026-12-02",
   "time": "20:00",
-  "title": "Tvar' (RS), Sheik Anorak (SE)",
+  "title": "Tvar' (RS), Pilot Voyager",
   "venue": "bp-a38shipa38",
   "genre": "",
   "price": "",
@@ -12,7 +12,7 @@
  },
  {
   "date": "2026-12-03",
-  "time": "20:00",
+  "time": "19:50",
   "title": "Kolibri, guest: Héra Barnabás",
   "venue": "bp-a38shipa38",
   "genre": "",
@@ -23,7 +23,7 @@
  },
  {
   "date": "2026-12-04",
-  "time": "20:00",
+  "time": "19:50",
   "title": "Kolibri @ A38 - 2nd day, guest: StEFREM",
   "venue": "bp-a38shipa38",
   "genre": "",
@@ -161,17 +161,6 @@
   "genre": "dj",
   "price": "",
   "url": "https://www.a38.hu/en/program/anima-sound-system-32105",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
-  "date": "2026-12-31",
-  "time": "18:00",
-  "title": "A38 × Telekom Magenta Moments – Exclusive New Year’s Eve Experience",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/program/telekom-a38-szilveszter",
   "city": "budimpesta",
   "source": "bp-a38"
  },

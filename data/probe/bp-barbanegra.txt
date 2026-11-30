@@ -1,7 +1,7 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 30 NOV HÉT Blue Stage MCND - Devil Youth Club 2026 Fan Tour Kapunyitás: 19:00 Csak online Részletek | /program/mcnd_20261130
-<div class=body> 30 NOV HÉT Blue Stage MCND - Devil Youth Club 2026 Fan Tour Kapunyitás: 19:00 Csak online Részletek | /program/mcnd_20261130
+<article class=event-card> 30 NOV HÉT Blue Stage MCND - Devil Youth Club 2026 Fan Tour Kapunyitás: 19:00 Lezárva Részletek | /program/mcnd_20261130
+<div class=body> 30 NOV HÉT Blue Stage MCND - Devil Youth Club 2026 Fan Tour Kapunyitás: 19:00 Lezárva Részletek | /program/mcnd_20261130
 <div class=top-row> 30 NOV HÉT Blue Stage | 
 <div class=date-stamp> 30 NOV HÉT | 
 <article class=event-card> 01 DEC KEDD Blue Stage DOMINUM Kapunyitás: 18:00 Elérhető Részletek | /program/dominum_20261201
@@ -60,4 +60,4 @@ jsonld types:
 <div class=body> 27 DEC VAS Red Stage VAD FRUTTIK Csak online Részletek | /program/vad-fruttik_20261227
 <div class=top-row> 27 DEC VAS Red Stage | 
 <div class=date-stamp> 27 DEC VAS | 
-poveznice (62): /program/accept_20261206 /program/akcioegyseg-35_20270306 /program/aljas-kuszobab_20261211 /program/amorphis_20270127 /program/anthrax_20270404 /program/avatar_20261205 /program/bikini_20261218 /program/black-veil-brides_20270206 /program/carcass_20270313 /program/[…] /program/depresszio-budapest_20261219 /program/dominum_20261201 /program/dragonforce_20270427 /program/edda-muvek_20261204 /program/[…] /program/firkin_20270319 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907
+poveznice (63): /program/accept_20261206 /program/akcioegyseg-35_20270306 /program/aljas-kuszobab_20261211 /program/amorphis_20270127 /program/anthrax_20270404 /program/avatar_20261205 /program/bikini_20261218 /program/black-veil-brides_20270206 /program/carcass_20270313 /program/[…] /program/depresszio-budapest_20261219 /program/dominum_20261201 /program/dragonforce_20270427 /program/edda-muvek_20261204 /program/[…] /program/firkin_20270319 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907

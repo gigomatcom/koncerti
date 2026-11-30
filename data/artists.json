@@ -348,6 +348,11 @@
   "checked": "2026-11-08",
   "query": "Advent Prije Adventa 2026"
  },
+ "advent s operom hnk a u zagrebu": {
+  "checked": "2026-11-30",
+  "query": "Advent s Operom HNK-a u Zagrebu",
+  "v": 2
+ },
  "aecef euceet joint conference 2027": {
   "checked": "2026-11-08",
   "query": "AECEF-EUCEET Joint Conference 2027"
@@ -460,6 +465,11 @@
  "akvarium klub presents": {
   "checked": "2026-11-14",
   "query": "Akvárium Klub Presents.",
+  "v": 2
+ },
+ "akvawaves pres": {
+  "checked": "2026-11-30",
+  "query": "Akvawaves pres.",
   "v": 2
  },
  "al cook": {
@@ -2887,6 +2897,11 @@
   "query": "Dick Brave",
   "v": 2
  },
+ "die arzte 12 05 2027 13 05 2027 halle d": {
+  "checked": "2026-11-30",
+  "query": "die ärzte 12.05.2027–13.05.2027 Halle D",
+  "v": 2
+ },
  "die arzte 12 05 2027 13 05 2027 halle d sold out": {
   "checked": "2026-11-11",
   "query": "die ärzte 12.05.2027–13.05.2027 Halle D Sold Out",
@@ -2925,6 +2940,11 @@
  "die monche des shaolin kung fu": {
   "checked": "2026-11-11",
   "query": "Die Mönche des Shaolin Kung Fu",
+  "v": 2
+ },
+ "die monche des shaolin kung fu adventaktion": {
+  "checked": "2026-11-30",
+  "query": "Die Mönche des Shaolin Kung Fu ADVENTAKTION",
   "v": 2
  },
  "die nacht der filmmusik 2026": {
@@ -3973,6 +3993,23 @@
   "checked": "2026-11-08",
   "query": "FLUX"
  },
+ "folkshilfe": {
+  "checked": "2026-11-30",
+  "country": "",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/5389905",
+   "facebook": "https://www.facebook.com/folkshilfe",
+   "instagram": "https://www.instagram.com/fohiofficial/",
+   "spotify": "https://open.spotify.com/artist/415CxUpa6CcHgLB9o7C4jJ",
+   "web": "http://folkshilfe.at/",
+   "youtube": "https://www.youtube.com/channel/UC1cbi6x2MYzzPAT_5p-efwA"
+  },
+  "mbid": "afd20642-40c2-454c-88e3-327aed0ad133",
+  "name": "folkshilfe",
+  "query": "folkshilfe",
+  "v": 2
+ },
  "follakzoid": {
   "checked": "2026-11-09",
   "country": "CL",
@@ -3990,6 +4027,23 @@
   "mbid": "3940a6c3-a334-4fc8-a5d5-1706f59118fe",
   "name": "Föllakzoid",
   "query": "Föllakzoid",
+  "v": 2
+ },
+ "follow the flow": {
+  "checked": "2026-11-30",
+  "country": "HU",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/11800683",
+   "facebook": "https://www.facebook.com/Follow-The-Flow-1074617072569380",
+   "instagram": "https://www.instagram.com/followtheflowofficial/",
+   "spotify": "https://open.spotify.com/artist/1UIPahyz7pEKaU6RQvU3FC",
+   "web": "https://followtheflow.hu/",
+   "youtube": "https://www.youtube.com/channel/UCsqTOFZHuXdzhfcZKbYOqAw"
+  },
+  "mbid": "bb62ec84-5a96-412f-a2d7-e1ccbc192cb2",
+  "name": "Follow the Flow",
+  "query": "Follow The Flow",
   "v": 2
  },
  "foltin": {
@@ -6237,6 +6291,11 @@
   "query": "Konstantinos Argiros",
   "v": 2
  },
+ "konstantinos argiros heute": {
+  "checked": "2026-11-30",
+  "query": "Konstantinos Argiros Heute",
+  "v": 2
+ },
  "kontra k": {
   "checked": "2026-11-11",
   "country": "",
@@ -7583,6 +7642,11 @@
   "query": "Masters of Dirt",
   "v": 2
  },
+ "masters of dirt adventaktion": {
+  "checked": "2026-11-30",
+  "query": "Masters of Dirt ADVENTAKTION",
+  "v": 2
+ },
  "masters of dirt black week": {
   "checked": "2026-11-19",
   "query": "Masters of Dirt BLACK WEEK",
@@ -7771,6 +7835,11 @@
   "mbid": "21c1b2dd-907e-4386-b4e0-b7db44611f78",
   "name": "Metaklapa",
   "query": "Metaklapa",
+  "v": 2
+ },
+ "metal farsang": {
+  "checked": "2026-11-30",
+  "query": "Metal Farsang",
   "v": 2
  },
  "metrik": {
@@ -9107,6 +9176,11 @@
   "query": "Passo Falso",
   "v": 2
  },
+ "paul dangl fretless": {
+  "checked": "2026-11-30",
+  "query": "Paul Dangl 'Fretless",
+  "v": 2
+ },
  "paul panzer": {
   "checked": "2026-11-10",
   "country": "DE",
@@ -10167,6 +10241,11 @@
   "query": "ŠAJETA",
   "v": 2
  },
+ "salin": {
+  "checked": "2026-11-30",
+  "query": "Salin",
+  "v": 2
+ },
  "saloma": {
   "checked": "2026-11-12",
   "query": "Saloma",
@@ -10441,6 +10520,11 @@
  "seun kuti": {
   "checked": "2026-11-13",
   "query": "Seun Kuti",
+  "v": 2
+ },
+ "shake it off": {
+  "checked": "2026-11-30",
+  "query": "Shake it off!",
   "v": 2
  },
  "shantel": {
@@ -11124,6 +11208,11 @@
   "query": "ŠPIL LIGA",
   "v": 2
  },
+ "spiritualitat": {
+  "checked": "2026-11-30",
+  "query": "SPIRITUALITÄT",
+  "v": 2
+ },
  "spitting ibex live album release show": {
   "checked": "2026-11-10",
   "query": "Spitting Ibex 'Live Album Release Show'",
@@ -11545,6 +11634,11 @@
   "mbid": "b3adc16a-abdb-4668-9b05-baabbf942db6",
   "name": "Tash Sultana",
   "query": "Tash Sultana",
+  "v": 2
+ },
+ "tbf": {
+  "checked": "2026-11-30",
+  "query": "Tbf",
   "v": 2
  },
  "techno pilates": {
@@ -12557,6 +12651,11 @@
   "query": "Torsten Sträter",
   "v": 2
  },
+ "total dance cabrio": {
+  "checked": "2026-11-30",
+  "query": "Total Dance Cabrio",
+  "v": 2
+ },
  "tradicionalni koncert zvonka bogdana i tamburaskog sastava iz vojvodine": {
   "checked": "2026-11-23",
   "query": "Tradicionalni Koncert Zvonka Bogdana i Tamburaškog Sastava Iz Vojvodine",
@@ -13165,9 +13264,34 @@
   "query": "Wednesday Night Prayer Orchestra",
   "v": 2
  },
+ "wednesday night prayer orchestra call": {
+  "checked": "2026-11-30",
+  "query": "Wednesday Night Prayer Orchestra 'Call",
+  "v": 2
+ },
+ "wednesday night prayer orchestra clarke boland": {
+  "checked": "2026-11-30",
+  "query": "Wednesday Night Prayer Orchestra 'Clarke-Boland'",
+  "v": 2
+ },
  "wednesday night prayer orchestra grande finale": {
   "checked": "2026-11-11",
   "query": "Wednesday Night Prayer Orchestra 'Grande Finale'",
+  "v": 2
+ },
+ "wednesday night prayer orchestra home sweet home": {
+  "checked": "2026-11-30",
+  "query": "Wednesday Night Prayer Orchestra 'Home Sweet Home'",
+  "v": 2
+ },
+ "wednesday night prayer orchestra look see love know": {
+  "checked": "2026-11-30",
+  "query": "Wednesday Night Prayer Orchestra 'Look See Love Know'",
+  "v": 2
+ },
+ "wednesday night prayer orchestra mani planzers evolution": {
+  "checked": "2026-11-30",
+  "query": "Wednesday Night Prayer Orchestra 'Mani Planzers Evolution'",
   "v": 2
  },
  "wellhello": {
@@ -13289,6 +13413,11 @@
  "world of bricks 2027": {
   "checked": "2026-11-10",
   "query": "World of Bricks 2027",
+  "v": 2
+ },
+ "world of bricks 2027 adventaktion": {
+  "checked": "2026-11-30",
+  "query": "World of Bricks 2027 ADVENTAKTION",
   "v": 2
  },
  "x mas finest": {

@@ -860,7 +860,7 @@
  {
   "date": "2027-02-16",
   "time": "20:30",
-  "title": "Wednesday Night Prayer Orchestra (A)",
+  "title": "Wednesday Night Prayer Orchestra 'Look See Love Know' (A)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
@@ -1102,7 +1102,7 @@
  {
   "date": "2027-03-13",
   "time": "20:30",
-  "title": "Wednesday Night Prayer Orchestra (A)",
+  "title": "Wednesday Night Prayer Orchestra 'Mani Planzers Evolution' feat. Nina Reiter (A)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
@@ -1322,7 +1322,7 @@
  {
   "date": "2027-04-07",
   "time": "20:30",
-  "title": "Wednesday Night Prayer Orchestra (A)",
+  "title": "Wednesday Night Prayer Orchestra 'Home Sweet Home' (A)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
@@ -1382,6 +1382,17 @@
   "genre": "jazz",
   "price": "",
   "url": "https://www.porgy.at/events/stage/1/",
+  "city": "bec",
+  "source": "wi-porgy"
+ },
+ {
+  "date": "2027-04-14",
+  "time": "20:30",
+  "title": "Salin (CAN)",
+  "venue": "wi-porgybess",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.porgy.at/events/series/79/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -1608,7 +1619,7 @@
  {
   "date": "2027-05-12",
   "time": "20:30",
-  "title": "Wednesday Night Prayer Orchestra (A)",
+  "title": "Wednesday Night Prayer Orchestra 'Call & Response' (A)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
@@ -1760,6 +1771,17 @@
   "source": "wi-porgy"
  },
  {
+  "date": "2027-06-01",
+  "time": "20:30",
+  "title": "Paul Dangl 'Fretless – Five2Three' (A/IR)",
+  "venue": "wi-porgybess",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.porgy.at/events/series/79/",
+  "city": "bec",
+  "source": "wi-porgy"
+ },
+ {
   "date": "2027-06-02",
   "time": "20:30",
   "title": "Chuffdrone 'On' (A/CH)",
@@ -1806,7 +1828,7 @@
  {
   "date": "2027-06-09",
   "time": "20:30",
-  "title": "Wednesday Night Prayer Orchestra 'Grande Finale' (A)",
+  "title": "Wednesday Night Prayer Orchestra 'Clarke-Boland' feat. Christian Radovan (A)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",

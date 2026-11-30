@@ -1,10 +1,10 @@
 title: Kino Šiška – Center urbane kulture
 jsonld types: 
-<tr class=> 29. 11. / 20:00 Linhartova dvorana CoFestival 2026 I Moritz Ostruschnjak: Non + Ultras Ples/gledališče Nakup vstopnice | https://www.kinosiska.si/dogodek/[…]/
 <tr class=> 05. 12. / 20:00 dvorana Katedrala EAGLE-EYE CHERRY I PRESTAVLJENO Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/eagle-eye-cherry/
 <tr class=> 07. 12. / 18:00 dvorana Katedrala Aksioma x Weiblov inštitut: Filmsko vesolje teorije vstop prost | https://www.kinosiska.si/dogodek/[…]/
 <tr class=> 08. 12. / 17:00 dvorana Katedrala CikCak koncerti: MRFY I RAZPRODANO Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/cikcak-koncerti-mrfy/
 <tr class=> 09. 12. / 19:00 dvorana Katedrala JUNAKI SOČE Film Nakup vstopnice | https://www.kinosiska.si/dogodek/junaki-soce/
+<tr class=> 10. 12. / 20:00 dvorana Katedrala INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija Film Nakup vstopnice | https://www.kinosiska.si/dogodek/birtija/
 <a class=no-hover> Ples/gledališče 27. 11. - 04. 12. CoFestival 2026 15. mednarodni festival sodobnega plesa Nakup vstopnice | https://www.kinosiska.si/dogodek/cofestival-2026/
 <div class=card-event-full-width> Ples/gledališče 27. 11. - 04. 12. CoFestival 2026 15. mednarodni festival sodobnega plesa Nakup vstopnice | 
 <div class=header> Ples/gledališče 27. 11. - 04. 12. CoFestival 2026 15. mednarodni festival sodobnega plesa Nakup vstopnice | 

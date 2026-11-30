@@ -1,15 +1,7 @@
 title: Arhiva Concerts - Tourism Office Pula
 jsonld types: CollectionPage, ImageObject, BreadcrumbList, ListItem, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
-bez prepoznatih datuma; html bytes=230691
+bez prepoznatih datuma; html bytes=225097
 api/json hints: //fonts.googleapis.com
-<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula Ring – ABBA tribute ispred Arene, 29/11/2026 Ring – ABBA tribute Event type Concerts Location ispred Arene Date 29/11/2026 Time 19:00 F
-<article class=list-article.post-9371.pula-events> Advent in Pula Ring – ABBA tribute ispred Arene, 29/11/2026 Ring – ABBA tribute Event type Concerts Location ispred Arene Date 29/11/2026 Time 19:00 F
-<div class=carousel-caption> Advent in Pula Ring – ABBA tribute ispred Arene, 29/11/2026
-<div class=thumbcaption> Advent in Pula Ring – ABBA tribute ispred Arene, 29/11/2026
-<div class=color-caption> Ring – ABBA tribute Event type Concerts Location ispred Arene Date 29/11/2026 Time 19:00 Full info
-<div class=carousel-caption> Advent in Pula Kaštel Opening w/ Beats & Treats Residents – Kool S & 207 Kaštel, 29/11/2026
-<div class=thumbcaption> Advent in Pula Kaštel Opening w/ Beats & Treats Residents – Kool S & 207 Kaštel, 29/11/2026
-<div class=color-caption> Kaštel Opening w/ Beats & Treats Residents – Kool S & 207 Event type Concerts Location Kaštel Date 29/11/2026 Time 17:00 - 00:00 Full info
 <div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula 29/11/2026 - 06/01/2027 Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
 <article class=list-article.post-9371.pula-events> Advent in Pula 29/11/2026 - 06/01/2027 Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
 <div class=carousel-caption> Advent in Pula 29/11/2026 - 06/01/2027
@@ -62,4 +54,12 @@ api/json hints: //fonts.googleapis.com
 <div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula Lucy Kaštel, 11/12/2026 Lucy Event type Concerts Location Kaštel Date 11/12/2026 Time 20:00 Full info
 <article class=list-article.post-9371.pula-events> Advent in Pula Lucy Kaštel, 11/12/2026 Lucy Event type Concerts Location Kaštel Date 11/12/2026 Time 20:00 Full info
 <div class=carousel-caption> Advent in Pula Lucy Kaštel, 11/12/2026
-poveznice (60): https://pulainfo.hr/de/events-type/konzerte/ https://pulainfo.hr/events-type/concerts/ https://pulainfo.hr/events-type/other-events/ https://pulainfo.hr/events-type/theatre/ https://pulainfo.hr/events/ https://pulainfo.hr/hr/events-type/koncerti/ https://pulainfo.hr/it/events-type/concerti/ https://pulainfo.hr/pula-events/4-tenora/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/advent-in-pula/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/atomsko-skloniste/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/big-band-2/ https://pulainfo.hr/pula-events/bsh-amphitheatre-pula-2027/ https://pulainfo.hr/pula-events/christmas-at-ink-magazin/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/dj-livak-i-dj-coil/ https://pulainfo.hr/pula-events/dj-pez/ https://pulainfo.hr/pula-events/dj-plexy/ https://pulainfo.hr/pula-events/dj-segy-with-the-liquid-formula/ https://pulainfo.hr/pula-events/dj-stonef/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/
+<div class=thumbcaption> Advent in Pula Lucy Kaštel, 11/12/2026
+<div class=color-caption> Lucy Event type Concerts Location Kaštel Date 11/12/2026 Time 20:00 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula Hiljson Mandela ispred Arene, 12/12/2026 Hiljson Mandela Event type Concerts Location ispred Arene Date 12/12/2026 Time 20:30 Full info
+<article class=list-article.post-9371.pula-events> Advent in Pula Hiljson Mandela ispred Arene, 12/12/2026 Hiljson Mandela Event type Concerts Location ispred Arene Date 12/12/2026 Time 20:30 Full info
+<div class=carousel-caption> Advent in Pula Hiljson Mandela ispred Arene, 12/12/2026
+<div class=thumbcaption> Advent in Pula Hiljson Mandela ispred Arene, 12/12/2026
+<div class=color-caption> Hiljson Mandela Event type Concerts Location ispred Arene Date 12/12/2026 Time 20:30 Full info
+<div class=carousel-caption> Advent in Pula Dubstep is Dead W Proove,Dega,207 and JOKER (Uk) Kaštel, 12/12/2026
+poveznice (58): https://pulainfo.hr/de/events-type/konzerte/ https://pulainfo.hr/events-type/concerts/ https://pulainfo.hr/events-type/other-events/ https://pulainfo.hr/events-type/theatre/ https://pulainfo.hr/events/ https://pulainfo.hr/hr/events-type/koncerti/ https://pulainfo.hr/it/events-type/concerti/ https://pulainfo.hr/pula-events/4-tenora/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/advent-in-pula/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/atomsko-skloniste/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/big-band-2/ https://pulainfo.hr/pula-events/bsh-amphitheatre-pula-2027/ https://pulainfo.hr/pula-events/christmas-at-ink-magazin/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/dj-livak-i-dj-coil/ https://pulainfo.hr/pula-events/dj-pez/ https://pulainfo.hr/pula-events/dj-plexy/ https://pulainfo.hr/pula-events/dj-segy-with-the-liquid-formula/ https://pulainfo.hr/pula-events/dj-stonef/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/

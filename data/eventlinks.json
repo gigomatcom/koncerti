@@ -23,6 +23,18 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/akvawaves-pres-massano/": {
+  "checked": "2026-11-30",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "spotify": "https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/ana-moura/": {
   "checked": "2026-11-10",
   "clean": {
@@ -223,6 +235,15 @@
  },
  "https://akvariumklub.hu/programok/deep-forest/": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
+ "https://akvariumklub.hu/programok/don1ka-houseparty-akvarium-powered-by-project-808/": {
+  "checked": "2026-11-30",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/akvariumklub/",
@@ -1676,6 +1697,16 @@
    "instagram": "https://www.instagram.com/zagrebpride/"
   }
  },
+ "https://core-event.co/events/flux-sintetizirane-80-e-ft-sjemeniste-kolektiv-64ab/": {
+  "checked": "2026-11-30",
+  "clean": {
+   "instagram": "https://www.instagram.com/zagrebpride/"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/zagrebpride/"
+  }
+ },
  "https://core-event.co/events/fontaines-dc-u-zagrebu-62e5/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -2162,6 +2193,14 @@
    "instagram": "https://www.instagram.com/novaevents.cro"
   }
  },
+ "https://core-event.co/events/nova-grinchmas-3402/": {
+  "checked": "2026-11-30",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/novaevents.cro"
+  }
+ },
  "https://core-event.co/events/nova-who-stole-christmas-dd3b/": {
   "checked": "2026-11-24",
   "clean": {},
@@ -2621,6 +2660,14 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/core_event/"
+  }
+ },
+ "https://core-event.co/events/tbf-idu-hobiti-regenerator-zabok-a996/": {
+  "checked": "2026-11-30",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/zcuk_regenerator/"
   }
  },
  "https://core-event.co/events/the-black-wizards-u-the-beertiji-eb1d/": {
@@ -3673,6 +3720,24 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6b0d4f3ae24893e270d43268/": {
+  "checked": "2026-11-30",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b0d9864e24893e2705f731a/": {
+  "checked": "2026-11-30",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://pulainfo.hr/events-type/concerts/": {
   "checked": "2026-11-11",
   "clean": {
@@ -4501,6 +4566,15 @@
    "youtube": "https://www.youtube.com/@barbanegrahungary1929"
   }
  },
+ "https://www.barbanegra.hu/program/metal-farsang_20270219": {
+  "checked": "2026-11-30",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
+   "instagram": "https://www.instagram.com/barbanegrahungary",
+   "youtube": "https://www.youtube.com/@barbanegrahungary1929"
+  }
+ },
  "https://www.barbanegra.hu/program/mobilmania-vikidal-gyulaval_20261229": {
   "checked": "2026-11-11",
   "clean": {},
@@ -4770,6 +4844,18 @@
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
+ "https://www.budapestpark.hu/jegyvasarlas/event/follow-the-flow-2027-07-31": {
+  "checked": "2026-11-30",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/1UIPahyz7pEKaU6RQvU3FC"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/1UIPahyz7pEKaU6RQvU3FC",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
  "https://www.budapestpark.hu/jegyvasarlas/event/istvan-a-kiraly-a-koncert-2027-08-20": {
   "checked": "2026-11-12",
   "clean": {},
@@ -4896,6 +4982,15 @@
    "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
    "instagram": "https://www.instagram.com/budapestpark/",
    "spotify": "https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
+ "https://www.budapestpark.hu/jegyvasarlas/event/total-dance-cabrio-2027-05-29": {
+  "checked": "2026-11-30",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
@@ -5706,6 +5801,22 @@
  },
  "https://www.hnk.hr/hr/koncert/predstave/haydn-mozart-i-sax/#22.11.11.00": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
+ "https://www.hnk.hr/hr/opera/predstave/advent-s-operom-hnk-u-zagrebu/#05.12.17.30": {
+  "checked": "2026-11-30",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
+ "https://www.hnk.hr/hr/opera/predstave/advent-s-operom-hnk-u-zagrebu/#07.12.19.00": {
+  "checked": "2026-11-30",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/hnk.hr/",
@@ -6732,6 +6843,15 @@
  },
  "https://www.lisinski.hr/hr/dogadanja/lisinski-da-camera-br-dunja-bontek-br-marija-and-6/": {
   "checked": "2026-11-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/lisinski-da-camera-br-marija-andrejas-br-branimir-/": {
+  "checked": "2026-11-30",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/www.lisinski.hr",
@@ -8676,6 +8796,11 @@
   "clean": {},
   "links": {}
  },
+ "https://www.stadthalle.com/de/events/alle-events/51281/SPIRITUALITAeT-amp-Heilen-2027": {
+  "checked": "2026-11-30",
+  "clean": {},
+  "links": {}
+ },
  "https://www.stadthalle.com/de/events/alle-events/51287/Gernot-amp-Stipsits": {
   "checked": "2026-11-11",
   "clean": {},
@@ -9298,6 +9423,11 @@
  },
  "https://www.stadthalle.com/de/events/alle-events/51640/Heilung": {
   "checked": "2026-11-26",
+  "clean": {},
+  "links": {}
+ },
+ "https://www.stadthalle.com/de/events/alle-events/51642/folkshilfe": {
+  "checked": "2026-11-30",
   "clean": {},
   "links": {}
  },

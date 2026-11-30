@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-11-29",
-  "time": "20:00",
-  "title": "Altin Gün",
-  "venue": "lauba",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/altin-gun-4044/",
-  "city": "zagreb",
-  "venue_name": "Lauba",
-  "source": "coreevent"
- },
- {
   "date": "2026-11-30",
   "time": "20:00",
   "title": "Alen ISLAMOVIĆ & band",
@@ -410,6 +398,18 @@
  {
   "date": "2026-12-18",
   "time": "",
+  "title": "FLUX - sintetizirane 80-e ft. Sjemenište kolektiv",
+  "venue": "boogaloo",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/flux-sintetizirane-80-e-ft-sjemeniste-kolektiv-64ab/",
+  "city": "zagreb",
+  "venue_name": "Boogaloo",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "",
   "title": "New Frequency",
   "venue": "",
   "genre": "",
@@ -462,7 +462,7 @@
   "venue": "",
   "genre": "",
   "price": "",
-  "url": "https://core-event.co/events/nova-who-stole-christmas-dd3b/",
+  "url": "https://core-event.co/events/nova-grinchmas-3402/",
   "city": "zagreb",
   "venue_name": "Zonar Zagreb",
   "source": "coreevent"
@@ -753,6 +753,18 @@
   "url": "https://core-event.co/events/seun-kuti-egypt-80-u-tvornici-kulture-0028/",
   "city": "zagreb",
   "venue_name": "TVORNICA KULTURE",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-02-12",
+  "time": "",
+  "title": "Tbf + Idu Hobiti",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/tbf-idu-hobiti-regenerator-zabok-a996/",
+  "city": "zabok",
+  "venue_name": "Regenerator",
   "source": "coreevent"
  },
  {
