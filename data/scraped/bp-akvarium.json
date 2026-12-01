@@ -68,7 +68,7 @@
  {
   "date": "2026-12-04",
   "time": "",
-  "title": "Next Level Pres.: Flux Pavilion, Madcore, Iityx Akva Waves",
+  "title": "Elmarad! // Next Level Pres.: Flux Pavilion, Madcore, Iityx Akva Waves",
   "venue": "bp-akvariumklub",
   "genre": "",
   "price": "",
@@ -759,6 +759,17 @@
   "source": "bp-akvarium"
  },
  {
+  "date": "2027-01-23",
+  "time": "",
+  "title": "sCompany + Blank Verse",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/scompany-blank-verse/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
   "date": "2027-01-29",
   "time": "",
   "title": "Blahalouisiana ⦿ Álarcosbál ⦿ Akvárium ⦿ Földönkívüliek Találkozója – 2. Nap",
@@ -836,6 +847,17 @@
   "source": "bp-akvarium"
  },
  {
+  "date": "2027-03-12",
+  "time": "",
+  "title": "imago mundi",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/imago-mundi/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
   "date": "2027-03-14",
   "time": "",
   "title": "Haiden Henderson",
@@ -887,6 +909,17 @@
   "genre": "",
   "price": "",
   "url": "https://akvariumklub.hu/programok/stereo-mcs/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2027-06-08",
+  "time": "",
+  "title": "Beartooth",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/beartooth/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  },

@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-01T07:45:45+00:00",
+ "run_at": "2026-12-01T20:18:38+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
-   "count": 140
+   "count": 141
   },
   "tvornica": {
    "ok": true,
@@ -36,11 +36,11 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 31
+   "count": 32
   },
   "coreevent": {
    "ok": true,
-   "count": 94
+   "count": 95
   },
   "hnk-opera": {
    "ok": true,
@@ -72,7 +72,7 @@
   },
   "wi-stadthalle": {
    "ok": true,
-   "count": 142
+   "count": 143
   },
   "wi-wuk": {
    "ok": true,
@@ -80,15 +80,15 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 178
+   "count": 179
   },
   "bp-akvarium": {
    "ok": true,
-   "count": 83
+   "count": 86
   },
   "bp-budapestpark": {
    "ok": true,
-   "count": 18
+   "count": 19
   },
   "bp-barbanegra": {
    "ok": true,
@@ -96,7 +96,7 @@
   },
   "bp-a38": {
    "ok": true,
-   "count": 39
+   "count": 38
   },
   "lj-festival": {
    "ok": true,
@@ -104,11 +104,16 @@
   },
   "lj-cd": {
    "ok": true,
-   "count": 47
+   "count": 46
   },
   "hangtime": {
    "ok": true,
    "count": 10
+  },
+  "kulturazg": {
+   "ok": true,
+   "count": 0,
+   "note": "trenutno nema koncerata"
   },
   "laa": {
    "ok": true,
@@ -141,17 +146,17 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 12,
+   "count": 13,
    "note": "samo proba"
   },
   "mb-mkc": {
    "ok": true,
-   "count": 12,
+   "count": 13,
    "note": "samo proba"
   },
   "pu-tz": {
    "ok": true,
-   "count": 51
+   "count": 53
   },
   "pu-ink": {
    "ok": true,

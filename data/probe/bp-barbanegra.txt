@@ -1,7 +1,7 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 01 DEC KEDD Blue Stage DOMINUM Kapunyitás: 18:00 Elérhető Részletek | /program/dominum_20261201
-<div class=body> 01 DEC KEDD Blue Stage DOMINUM Kapunyitás: 18:00 Elérhető Részletek | /program/dominum_20261201
+<article class=event-card> 01 DEC KEDD Blue Stage DOMINUM Kapunyitás: 18:00 Lezárva Részletek | /program/dominum_20261201
+<div class=body> 01 DEC KEDD Blue Stage DOMINUM Kapunyitás: 18:00 Lezárva Részletek | /program/dominum_20261201
 <div class=top-row> 01 DEC KEDD Blue Stage | 
 <div class=date-stamp> 01 DEC KEDD | 
 <article class=event-card> 04 DEC PÉN Red Stage EDDA Művek Kapunyitás: 19:00 Elérhető Részletek | /program/edda-muvek_20261204

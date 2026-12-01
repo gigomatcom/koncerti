@@ -1,5 +1,16 @@
 [
  {
+  "date": "2027-04-29",
+  "time": "",
+  "title": "Mudfield Függőséget okoz! lemezbemutató",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/mudfield-2027-04-29",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
   "date": "2027-06-23",
   "time": "",
   "title": "alt-J",
@@ -110,28 +121,6 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-08-20",
-  "time": "",
-  "title": "ISTVÁN, A KIRÁLY - A KONCERT - Budapest Park",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/istvan-a-kiraly-a-koncert-2027-08-20",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
-  "date": "2027-04-29",
-  "time": "",
-  "title": "Mudfield Függőséget okoz! lemezbemutató",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/mudfield-2027-04-29",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
   "date": "2027-07-31",
   "time": "",
   "title": "Follow The Flow",
@@ -139,6 +128,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.budapestpark.hu/jegyvasarlas/event/follow-the-flow-2027-07-31",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-08-20",
+  "time": "",
+  "title": "ISTVÁN, A KIRÁLY - A KONCERT - Budapest Park",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/istvan-a-kiraly-a-koncert-2027-08-20",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
@@ -183,6 +183,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.budapestpark.hu/jegyvasarlas/event/skillet-20270729",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-08-15",
+  "time": "",
+  "title": "The Cult",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/the-cult-2027-08-15",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
