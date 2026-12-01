@@ -608,6 +608,10 @@ body.okopen{overflow:hidden}
 .dayhead .lm+.dch{margin-left:12px}
 :root[data-theme="dark"] .dayhead .lm{opacity:.45}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .dayhead .lm{opacity:.45}}
+.ev .tm .dd{display:none}
+body.searching .ev .tm{flex-direction:column;gap:2px}
+body.searching .ev .tm .dd{display:block;font-weight:700;font-size:14px;color:var(--accent);white-space:nowrap}
+body.searching .ev{grid-template-columns:62px minmax(0,1fr) auto}
 </style>
 </head>
 <body>
@@ -1021,7 +1025,7 @@ function priceSub(e){
 function evHTML(e){
   const fav = favs.has(e.id);
   return `<article class="ev" id="e-${e.id}">
-    <span class="tm${e.time?"":" none"}">${e.time||"—"}</span>
+    <span class="tm${e.time?"":" none"}"><span class="dd">${parse(e.date).getDate()}.${parse(e.date).getMonth()+1}.</span>${e.time||"—"}</span>
     <div class="body">
       <h3><button type="button" class="ttl" data-more="${e.id}" aria-expanded="false" aria-controls="d-${e.id}">${esc(e.artist)}</button></h3>
       <div class="sub"><span><button type="button" class="vlink" data-v="${e.vgroup}" title="Svi koncerti: ${esc(e.venue)}">${esc(e.venue)}</button></span><span class="g" style="--gc:${GCOL[e.genre]||"#121212"}">${GENRES[e.genre]}</span>${priceSub(e)}</div>
@@ -1607,7 +1611,8 @@ function render(){
   document.getElementById("reset").hidden = !filtered;
   out.innerHTML = v==="kalendar" ? renderCal(list) : renderList(list);  // "Redovne svirke" maknute: bez programa i poveznice čitatelju ne znače ništa
   renderBanner(); renderPanel(); renderSoon(); renderTop(v, filtered); syncClub();
-  renderHero(v==="popis" && !SHARED && list.length>0, list.length ? list[0].date : ""); renderDeck(v==="popis" && !SHARED); setStick();
+  renderHero(v==="popis" && !SHARED && list.length>0, list.length ? list[0].date : "");
+  document.body.classList.toggle("searching", !!(S.q||S.venue||S.genres.size||S.favOnly||S.newOnly||S.hideSold||S.freeOnly)); renderDeck(v==="popis" && !SHARED); setStick();
 }
 out.addEventListener("change", ev=>{ if (ev.target.id==="fcity"){ FCITY = ev.target.value; render(); } });
 out.addEventListener("click", ev=>{ const b = ev.target.closest("[data-fsort]"); if (b){ FSORT = b.dataset.fsort; render(); } });

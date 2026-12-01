@@ -235,7 +235,8 @@ def scrape(src: dict) -> list[dict]:
             continue
         perf = e.pop("_performers", None)
         if src.get("performers") and perf:  # naslov najave ("KAMELOT – power metal velikani…") -> izvođači
-            e["title"] = ", ".join(dict.fromkeys(perf))
+            names = [re.split(r"\s+[–—-]\s+", x, maxsplit=1)[0].strip() for x in perf]  # "CARCASS – pioniri goregrinda…" -> "CARCASS"
+            e["title"] = ", ".join(dict.fromkeys(n for n in names if n))
         if src.get("slug_title"):  # naslov iz adrese događaja (".../51342/The-Witcher-in-Concert")
             slug = (e.get("url") or "").rstrip("/").rsplit("/", 1)[-1]
             if slug:
