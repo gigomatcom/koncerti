@@ -612,6 +612,9 @@ body.okopen{overflow:hidden}
 body.searching .ev .tm{flex-direction:column;gap:2px}
 body.searching .ev .tm .dd{display:block;font-weight:700;font-size:14px;color:var(--accent);white-space:nowrap}
 body.searching .ev{grid-template-columns:62px minmax(0,1fr) auto}
+/* tijekom pretrage poveznice na prostore i žanrove ne lijepe se odmah ispod rezultata */
+body.searching .seolinks,body.searching .seocities{display:none}
+.seolinks{margin-top:40px;padding-top:16px;border-top:1px solid color-mix(in srgb,var(--ink) 20%,transparent)}
 </style>
 </head>
 <body>
