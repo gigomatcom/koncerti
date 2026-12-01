@@ -2113,6 +2113,11 @@
   "query": "Cedevita Olimpija",
   "v": 2
  },
+ "cem yildiz live": {
+  "checked": "2026-12-01",
+  "query": "Cem Yildiz live",
+  "v": 2
+ },
  "chameleons": {
   "checked": "2026-11-09",
   "country": "GB",
@@ -3902,6 +3907,11 @@
   "mbid": "871d6585-be99-4e0a-abf9-18d81a2c74c4",
   "name": "Filow",
   "query": "Filow",
+  "v": 2
+ },
+ "fink": {
+  "checked": "2026-12-01",
+  "query": "Fink",
   "v": 2
  },
  "fish": {
@@ -7618,6 +7628,24 @@
   "query": "Mašinko",
   "v": 2
  },
+ "mass of the fermenting dregs": {
+  "checked": "2026-12-01",
+  "country": "JP",
+  "genre": "rock",
+  "links": {
+   "bandcamp": "https://massofthefermentingdregs.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/633112",
+   "facebook": "https://www.facebook.com/massofthefermentingdregs",
+   "instagram": "https://www.instagram.com/massofthefermentingdregs/",
+   "spotify": "https://open.spotify.com/artist/14d5KCX9nprUcxnKIShrr1",
+   "web": "http://www.motfd.com/",
+   "youtube": "https://music.youtube.com/channel/UCcIECu0NmrvP-Nyj4iv9ZZw"
+  },
+  "mbid": "1a19b0cd-fa9d-4363-b130-b3eb394cf373",
+  "name": "MASS OF THE FERMENTING DREGS",
+  "query": "Mass Of The Fermenting Dregs",
+  "v": 2
+ },
  "master boot record": {
   "checked": "2026-11-09",
   "country": "IT",
@@ -7810,6 +7838,25 @@
   "mbid": "14e2e2bf-0950-4193-98d1-8db7407471f8",
   "name": "Merzouga",
   "query": "Merzouga",
+  "v": 2
+ },
+ "meshuggah": {
+  "checked": "2026-12-01",
+  "country": "SE",
+  "genre": "metal",
+  "links": {
+   "bandcamp": "https://meshuggah.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/2175",
+   "facebook": "https://www.facebook.com/meshuggah",
+   "instagram": "https://www.instagram.com/meshuggah/",
+   "soundcloud": "https://soundcloud.com/meshuggahofficial",
+   "spotify": "https://open.spotify.com/artist/3ggwAqZD3lyT2sbovlmfQY",
+   "web": "https://www.meshuggah.net/",
+   "youtube": "https://www.youtube.com/channel/UCxLbFcGicScOE07gwngd18g"
+  },
+  "mbid": "cf8b3b8c-118e-4136-8d1d-c37091173413",
+  "name": "Meshuggah",
+  "query": "Meshuggah",
   "v": 2
  },
  "mess": {
@@ -9018,6 +9065,11 @@
   "query": "onkraj",
   "v": 2
  },
+ "only": {
+  "checked": "2026-12-01",
+  "query": "ONLY",
+  "v": 2
+ },
  "onq composers lab presents daniel holzleitner": {
   "checked": "2026-11-10",
   "query": "onQ Composers Lab presents Daniel Holzleitner",
@@ -9809,6 +9861,11 @@
   "query": "Rea Garvey’s Christmas Calling",
   "v": 2
  },
+ "rea garveys christmas calling heute": {
+  "checked": "2026-12-01",
+  "query": "Rea Garvey’s Christmas Calling Heute",
+  "v": 2
+ },
  "rebellia 1991": {
   "checked": "2026-11-10",
   "query": "Rebellia [1991",
@@ -9909,6 +9966,22 @@
   "mbid": "4e0dffde-ad2d-45b7-9c75-d57ce55de061",
   "name": "Rhapsody of Fire",
   "query": "Rhapsody of Fire",
+  "v": 2
+ },
+ "richie kotzen": {
+  "checked": "2026-12-01",
+  "country": "",
+  "genre": "rock",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/12969",
+   "facebook": "https://www.facebook.com/richiekotzenmusic",
+   "spotify": "https://open.spotify.com/artist/6nYo7m5cO64bANRvilwVBb",
+   "web": "http://richiekotzen.com/",
+   "youtube": "https://www.youtube.com/user/RichieKotzenOfficial"
+  },
+  "mbid": "59f92889-a06b-4fdc-831d-2dcdfd3bb21e",
+  "name": "Richie Kotzen",
+  "query": "Richie Kotzen",
   "v": 2
  },
  "ricky gervais": {
@@ -11299,6 +11372,23 @@
   "checked": "2026-11-08",
   "query": "STEREO MC's u Tvornici kulture"
  },
+ "steve n seagulls": {
+  "checked": "2026-12-01",
+  "country": "FI",
+  "genre": "world",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/7700568",
+   "facebook": "https://www.facebook.com/Stevenseagulls",
+   "instagram": "https://www.instagram.com/stevenseagullsband/",
+   "spotify": "https://open.spotify.com/artist/77A9XsX4SDJlhB23yyUwQt",
+   "web": "http://stevenseagulls.com/",
+   "youtube": "https://www.youtube.com/channel/UCCmfZuv1KR-WpKt6s-FJPmQ"
+  },
+  "mbid": "c463f1c4-d19f-420f-ac88-a7b5afabeeb9",
+  "name": "Steve ’n’ Seagulls",
+  "query": "Steve ‘n’ Seagulls",
+  "v": 2
+ },
  "stone sober": {
   "checked": "2026-11-09",
   "country": "",
@@ -11484,6 +11574,11 @@
   "mbid": "618a16a1-0e99-4325-a356-657ec70dc6c2",
   "name": "Switch",
   "query": "Switch!",
+  "v": 2
+ },
+ "szebenyi daniel": {
+  "checked": "2026-12-01",
+  "query": "Szebényi Dániel",
   "v": 2
  },
  "szkym es palmyy albumbemutato": {
@@ -11897,6 +11992,20 @@
  "the erlkings beethoven": {
   "checked": "2026-11-10",
   "query": "The Erlkings 'Beethoven'",
+  "v": 2
+ },
+ "the four owls": {
+  "checked": "2026-12-01",
+  "country": "GB",
+  "genre": "hiphop",
+  "links": {
+   "bandcamp": "https://thefourowls.bandcamp.com/",
+   "facebook": "https://www.facebook.com/TheFourOwls",
+   "instagram": "https://www.instagram.com/TheFourOwls/"
+  },
+  "mbid": "fc187a16-f411-4a2f-ae51-8973c231cf83",
+  "name": "The Four Owls",
+  "query": "The Four Owls",
   "v": 2
  },
  "the halo effect": {
@@ -13091,6 +13200,16 @@
   "query": "Vienna Symphony Orchestra",
   "v": 2
  },
+ "viko": {
+  "checked": "2026-12-01",
+  "country": "",
+  "genre": "",
+  "links": {},
+  "mbid": "95bc8ce0-bbaf-4f6b-97db-4ecb05e0444e",
+  "name": "Viko",
+  "query": "Viko",
+  "v": 2
+ },
  "vincent herring": {
   "checked": "2026-11-10",
   "country": "US",
@@ -13492,6 +13611,20 @@
  "yem takes over katran": {
   "checked": "2026-11-08",
   "query": "Yem Takes Over Katran"
+ },
+ "young gun silver fox": {
+  "checked": "2026-12-01",
+  "country": "",
+  "genre": "",
+  "links": {
+   "bandcamp": "https://younggunsilverfox.bandcamp.com/",
+   "spotify": "https://open.spotify.com/artist/3qQloBz05T6e0rKubNCmjG",
+   "web": "https://www.younggunsilverfox.com/"
+  },
+  "mbid": "2e111d6d-fce9-46ff-b33a-7eed7300f9d4",
+  "name": "Young Gun Silver Fox",
+  "query": "Young Gun Silver Fox",
+  "v": 2
  },
  "z enemi 10": {
   "checked": "2026-11-23",

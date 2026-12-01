@@ -1,11 +1,5 @@
 title: Planet Music & Media
 jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebPage, Person, ImageObject, Article
-<div class=pl-card> Mo., 30. November 2026 Mo., 30. November 2026 Presenting their new record SOLARIS Beginn: 19:30 Uhr Vorverkauf: 40,40 € THE OCEAN Presenting their new record SOLARIS Beginn: 19:30 Uhr Vorverkauf: 40,4 | 
-<div class=pl-card-front.pl-pointer> Mo., 30. November 2026 Mo., 30. November 2026 Presenting their new record SOLARIS Beginn: 19:30 Uhr Vorverkauf: 40,40 € THE OCEAN | 
-<div class=pl-date> Mo., 30. November 2026 | 
-<div class=pl-thumbnail> Mo., 30. November 2026 Presenting their new record SOLARIS Beginn: 19:30 Uhr Vorverkauf: 40,40 € | 
-<div class=pl-thumb-desc> Mo., 30. November 2026 Presenting their new record SOLARIS Beginn: 19:30 Uhr Vorverkauf: 40,40 € | 
-<div class=pl-date> Mo., 30. November 2026 | 
 <div class=pl-card> Di., 1. Dezember 2026 Di., 1. Dezember 2026 Beginn: 19:00 Uhr Vorverkauf: 50,15 € THROWN Beginn: 19:00 Uhr Vorverkauf: 50,15 € | 
 <div class=pl-card-front.pl-pointer> Di., 1. Dezember 2026 Di., 1. Dezember 2026 Beginn: 19:00 Uhr Vorverkauf: 50,15 € THROWN | 
 <div class=pl-date> Di., 1. Dezember 2026 | 
@@ -29,5 +23,11 @@ jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebP
 <div class=pl-date> Mi., 2. Dezember 2026 | 
 <div class=pl-thumbnail> Mi., 2. Dezember 2026 Machen Sie sich bitte frei! Beginn: 20:00 Uhr Vorverkauf: 37,50 € | 
 <div class=pl-thumb-desc> Mi., 2. Dezember 2026 Machen Sie sich bitte frei! Beginn: 20:00 Uhr Vorverkauf: 37,50 € | 
+<div class=pl-date> Mi., 2. Dezember 2026 | 
+<div class=pl-card> Mi., 2. Dezember 2026 Mi., 2. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 62,90 € INNA Beginn: 20:00 Uhr Vorverkauf: 62,90 € | 
+<div class=pl-card-front.pl-pointer> Mi., 2. Dezember 2026 Mi., 2. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 62,90 € INNA | 
+<div class=pl-date> Mi., 2. Dezember 2026 | 
+<div class=pl-thumbnail> Mi., 2. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 62,90 € | 
+<div class=pl-thumb-desc> Mi., 2. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 62,90 € | 
 <div class=pl-date> Mi., 2. Dezember 2026 | 
 poveznice (0): 

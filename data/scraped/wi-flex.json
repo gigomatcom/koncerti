@@ -75,5 +75,104 @@
   "url": "https://flex.at/event/tank-and-the-bangas/",
   "city": "bec",
   "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-07",
+  "time": "19:00",
+  "title": "Soen",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/soen/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-08",
+  "time": "19:00",
+  "title": "Selig",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/selig/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "19:30",
+  "title": "Taxi 40100 Music Festival – Charity Edition",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/taxi-40100-music-festival-charity-edition/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "19:00",
+  "title": "Steve ‘n’ Seagulls",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/steve-n-seagulls/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "17:00",
+  "title": "ONLY x 808Factory pres. Torch & Toni L und Texta",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/only-x-808factory-pres-torch-toni-l-und-texta/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "23:00",
+  "title": "The Hive",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/the-hive-2/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "19:00",
+  "title": "Viko & Penglord",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/viko-penglord/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "19:00",
+  "title": "5Nizza",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/5nizza/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "19:00",
+  "title": "The Four Owls",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/the-four-owls/",
+  "city": "bec",
+  "source": "wi-flex"
  }
 ]

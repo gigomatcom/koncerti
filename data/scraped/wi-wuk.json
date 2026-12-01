@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "time": "20:00",
-  "title": "Thomas D The Kbcs",
-  "venue": "wi-werkstattenkulturhau",
-  "genre": "",
-  "price": "",
-  "url": "https://www.wuk.at/programm/thomas-d-the-kbcs/",
-  "city": "bec",
-  "source": "wi-wuk"
- },
- {
-  "date": "2026-11-30",
-  "time": "20:00",
-  "title": "Thomas D & The KBCS",
-  "venue": "wi-werkstattenkulturhau",
-  "genre": "",
-  "price": "",
-  "url": "https://www.wuk.at/programm/thomas-d-the-kbcs/",
-  "city": "bec",
-  "source": "wi-wuk"
- },
- {
   "date": "2026-12-04",
   "time": "20:00",
   "title": "Jawoi 2026",
@@ -73,6 +51,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.wuk.at/programm/hidden-gemz/",
+  "city": "bec",
+  "source": "wi-wuk"
+ },
+ {
+  "date": "2027-01-20",
+  "time": "20:00",
+  "title": "Young Gun Silver Fox",
+  "venue": "wi-werkstattenkulturhau",
+  "genre": "",
+  "price": "",
+  "url": "https://www.wuk.at/programm/young-gun-silver-fox/",
   "city": "bec",
   "source": "wi-wuk"
  }

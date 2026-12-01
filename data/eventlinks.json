@@ -776,6 +776,15 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/mass-of-the-fermenting-dregs-iwaou-the-tour/": {
+  "checked": "2026-12-01",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/megtalallak-meg-flm-nagykoncert/": {
   "checked": "2026-11-11",
   "clean": {},
@@ -2946,6 +2955,11 @@
    "instagram": "https://www.instagram.com/jabuka2.8"
   }
  },
+ "https://flex.at/event/5nizza/": {
+  "checked": "2026-12-01",
+  "clean": {},
+  "links": {}
+ },
  "https://flex.at/event/8409/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -3049,6 +3063,11 @@
   "clean": {},
   "links": {}
  },
+ "https://flex.at/event/only-x-808factory-pres-torch-toni-l-und-texta/": {
+  "checked": "2026-12-01",
+  "clean": {},
+  "links": {}
+ },
  "https://flex.at/event/our-promise/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -3064,8 +3083,23 @@
   "clean": {},
   "links": {}
  },
+ "https://flex.at/event/selig/": {
+  "checked": "2026-12-01",
+  "clean": {},
+  "links": {}
+ },
+ "https://flex.at/event/soen/": {
+  "checked": "2026-12-01",
+  "clean": {},
+  "links": {}
+ },
  "https://flex.at/event/son-mieux/": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {}
+ },
+ "https://flex.at/event/steve-n-seagulls/": {
+  "checked": "2026-12-01",
   "clean": {},
   "links": {}
  },
@@ -3089,6 +3123,15 @@
   "clean": {},
   "links": {}
  },
+ "https://flex.at/event/taxi-40100-music-festival-charity-edition/": {
+  "checked": "2026-12-01",
+  "clean": {
+   "instagram": "https://www.instagram.com/wienerblond/"
+  },
+  "links": {
+   "instagram": "https://www.instagram.com/wienerblond/"
+  }
+ },
  "https://flex.at/event/terror/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -3104,6 +3147,16 @@
   "clean": {},
   "links": {}
  },
+ "https://flex.at/event/the-four-owls/": {
+  "checked": "2026-12-01",
+  "clean": {},
+  "links": {}
+ },
+ "https://flex.at/event/the-hive-2/": {
+  "checked": "2026-12-01",
+  "clean": {},
+  "links": {}
+ },
  "https://flex.at/event/the-hive/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -3116,6 +3169,11 @@
  },
  "https://flex.at/event/united-battle-culture-2/": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {}
+ },
+ "https://flex.at/event/viko-penglord/": {
+  "checked": "2026-12-01",
   "clean": {},
   "links": {}
  },
@@ -3765,6 +3823,33 @@
   "clean": {},
   "links": {}
  },
+ "https://www.a38.hu/en/picture-gallery/cem-yildiz-live-tr-balkan-taksim-ro-daniel-ban-daniel-santiago": {
+  "checked": "2026-12-01",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
+ "https://www.a38.hu/en/picture-gallery/fink-live-band-uk-angela-autumn-us": {
+  "checked": "2026-12-01",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
+ "https://www.a38.hu/en/picture-gallery/szebenyi-daniel-lemezbemutato-live-bluesbaltica": {
+  "checked": "2026-12-01",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
  "https://www.a38.hu/en/program/4s-street-hu-31029": {
   "checked": "2026-11-20",
   "clean": {},
@@ -4100,6 +4185,15 @@
  },
  "https://www.a38.hu/en/program/psychedelic-porn-crumpets-au": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
+ "https://www.a38.hu/en/program/richie-kotzen-us-32659": {
+  "checked": "2026-12-01",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/a38.hajo",
@@ -4559,6 +4653,15 @@
  },
  "https://www.barbanegra.hu/program/mcnd_20261130": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
+   "instagram": "https://www.instagram.com/barbanegrahungary",
+   "youtube": "https://www.youtube.com/@barbanegrahungary1929"
+  }
+ },
+ "https://www.barbanegra.hu/program/meshuggah_20271013": {
+  "checked": "2026-12-01",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
@@ -9587,6 +9690,14 @@
  },
  "https://www.wuk.at/programm/xzibit/": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/wukvienna/",
+   "instagram": "http://instagram.com/wukvienna"
+  }
+ },
+ "https://www.wuk.at/programm/young-gun-silver-fox/": {
+  "checked": "2026-12-01",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/wukvienna/",

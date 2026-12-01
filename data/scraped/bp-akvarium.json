@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "time": "",
-  "title": "Macy Gray",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/macy-gray/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
   "date": "2026-12-01",
   "time": "",
   "title": "TECHNO YOGA // 5th Birthday & Santa Yoga",
@@ -909,6 +898,17 @@
   "genre": "",
   "price": "",
   "url": "https://akvariumklub.hu/programok/the-interrupters-us-support-the-suicide-machines-us/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2027-10-05",
+  "time": "",
+  "title": "Mass Of The Fermenting Dregs – Iwaou The Tour",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/mass-of-the-fermenting-dregs-iwaou-the-tour/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  }

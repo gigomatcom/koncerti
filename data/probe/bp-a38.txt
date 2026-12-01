@@ -16,7 +16,6 @@ jsonld types:
 <div class=md:min-w-40> Friday Dec 18. | 
 <div class=md:min-w-40> Saturday Dec 19. | 
 <div class=md:min-w-40> Sunday Dec 20. | 
-<div class=flex.flex-col.md:flex-row> Sunday Dec 27. 20:00 · Concert hall Kiscsillag One of the most time-honored Christmas traditions: the year-end bash by the band Kiscsillag on the A38 Ship! Elővételes jegy 7 900 HUF Buy tickets | https://www.a38.hu/en/program/kiscsillag-hu-31191
 <div class=md:min-w-40> Sunday Dec 27. | 
 <div class=md:min-w-40> Monday Dec 28. | 
 <div class=md:min-w-40> Tuesday Dec 29. | 
@@ -45,6 +44,7 @@ jsonld types:
 <div class=md:min-w-40> Saturday May 29. | 
 <div class=md:min-w-40> Saturday Jun 5. | 
 <div class=md:min-w-40> Saturday Jun 19. | 
+<div class=md:min-w-40> Thursday Jul 22. | 
 <li class=glide__slide> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | https://www.a38.hu/en/picture-gallery/[…]
 <a class=hover-zoom-container.block.cursor-pointer> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | https://www.a38.hu/en/picture-gallery/[…]
 <div class=bg-red-2/50.flex.flex-col> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | 
@@ -60,4 +60,4 @@ jsonld types:
 <li class=glide__slide> Next Level pres.: Modestep Liv... 2026 Nov 13. | https://www.a38.hu/en/picture-gallery/[…]
 <a class=hover-zoom-container.block.cursor-pointer> Next Level pres.: Modestep Liv... 2026 Nov 13. | https://www.a38.hu/en/picture-gallery/[…]
 <div class=bg-pink-3/50.flex.flex-col> Next Level pres.: Modestep Liv... 2026 Nov 13. | 
-poveznice (104): https://ec.europa.eu/programmes/creative-europe/ https://www.a38.hu/en/event-organizing https://www.a38.hu/en/ical/programs https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/program/4s-street-hu-31029 https://www.a38.hu/en/program/allah-las-us-32318 https://www.a38.hu/en/program/allah-las-us-32318?#!checkout https://www.a38.hu/en/program/anima-sound-system-32105 https://www.a38.hu/en/program/anima-sound-system-32105?#!checkout https://www.a38.hu/en/program/aranyakkord-hu-32647 https://www.a38.hu/en/program/aranyakkord-hu-32647?#!checkout https://www.a38.hu/en/program/baby-lasagna-hr https://www.a38.hu/en/program/baby-lasagna-hr?#!checkout https://www.a38.hu/en/program/bed-by-10pm-uk https://www.a38.hu/en/program/bed-by-10pm-uk?#!checkout https://www.a38.hu/en/program/budapest-bar-hu-32378 https://www.a38.hu/en/program/budapest-bar-hu-32378?#!checkout https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385 https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385?#!checkout https://www.a38.hu/en/program/deluxe-fr-32756 https://www.a38.hu/en/program/deluxe-fr-32756?#!checkout https://www.a38.hu/en/program/down-for-whatever-hu https://www.a38.hu/en/program/dressed-like-boys-be https://www.a38.hu/en/program/dressed-like-boys-be?#!checkout
+poveznice (105): https://ec.europa.eu/programmes/creative-europe/ https://www.a38.hu/en/event-organizing https://www.a38.hu/en/ical/programs https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/program/4s-street-hu-31029 https://www.a38.hu/en/program/allah-las-us-32318 https://www.a38.hu/en/program/allah-las-us-32318?#!checkout https://www.a38.hu/en/program/anima-sound-system-32105 https://www.a38.hu/en/program/anima-sound-system-32105?#!checkout https://www.a38.hu/en/program/aranyakkord-hu-32647 https://www.a38.hu/en/program/aranyakkord-hu-32647?#!checkout https://www.a38.hu/en/program/baby-lasagna-hr https://www.a38.hu/en/program/baby-lasagna-hr?#!checkout https://www.a38.hu/en/program/bed-by-10pm-uk https://www.a38.hu/en/program/bed-by-10pm-uk?#!checkout https://www.a38.hu/en/program/budapest-bar-hu-32378 https://www.a38.hu/en/program/budapest-bar-hu-32378?#!checkout https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385 https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385?#!checkout https://www.a38.hu/en/program/deluxe-fr-32756 https://www.a38.hu/en/program/deluxe-fr-32756?#!checkout https://www.a38.hu/en/program/down-for-whatever-hu https://www.a38.hu/en/program/dressed-like-boys-be https://www.a38.hu/en/program/dressed-like-boys-be?#!checkout
