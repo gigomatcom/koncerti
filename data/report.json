@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-01T20:24:09+00:00",
+ "run_at": "2026-12-01T20:37:29+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -108,12 +108,7 @@
   },
   "hangtime": {
    "ok": true,
-   "count": 10
-  },
-  "kulturazg": {
-   "ok": true,
-   "count": 0,
-   "note": "trenutno nema koncerata"
+   "count": 13
   },
   "laa": {
    "ok": true,
