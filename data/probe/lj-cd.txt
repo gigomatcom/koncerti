@@ -1,25 +1,20 @@
 title: Glasba | Cankarjev dom
 jsonld types: 
-<div class=carouselSingle> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba/isimangaliso
-<div class=single--wrapper> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba/isimangaliso
-<div class=hero--content> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba
-<div class=content--wrapper> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba
-<div class=hero--date> 31. dec. 19:00 | 
-<div class=carouselSingle> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
-<div class=single--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
-<div class=hero--content> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
-<div class=content--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
-<div class=hero--date> 25. maj 19:30 | 
-<div class=carouselSingle> Glasba Abonma Glasbe sveta 4. dec. 20:00 Votia (Reunion) Preberi več | /kultura/glasba/votia-reunion
-<div class=single--wrapper> Glasba Abonma Glasbe sveta 4. dec. 20:00 Votia (Reunion) Preberi več | /kultura/glasba/votia-reunion
-<div class=hero--content> Glasba Abonma Glasbe sveta 4. dec. 20:00 Votia (Reunion) Preberi več | /kultura/glasba
-<div class=content--wrapper> Glasba Abonma Glasbe sveta 4. dec. 20:00 Votia (Reunion) Preberi več | /kultura/glasba
-<div class=hero--date> 4. dec. 20:00 | 
 <div class=carouselSingle> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
 <div class=single--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
 <div class=hero--content> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
 <div class=content--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
 <div class=hero--date> 29. dec. 18:00 | 
+<div class=carouselSingle> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba/isimangaliso
+<div class=single--wrapper> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba/isimangaliso
+<div class=hero--content> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba
+<div class=content--wrapper> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba
+<div class=hero--date> 31. dec. 19:00 | 
+<div class=carouselSingle> Glasba Abonma Glasbe sveta 4. dec. 20:00 Votia (Reunion) Preberi več | /kultura/glasba/votia-reunion
+<div class=single--wrapper> Glasba Abonma Glasbe sveta 4. dec. 20:00 Votia (Reunion) Preberi več | /kultura/glasba/votia-reunion
+<div class=hero--content> Glasba Abonma Glasbe sveta 4. dec. 20:00 Votia (Reunion) Preberi več | /kultura/glasba
+<div class=content--wrapper> Glasba Abonma Glasbe sveta 4. dec. 20:00 Votia (Reunion) Preberi več | /kultura/glasba
+<div class=hero--date> 4. dec. 20:00 | 
 <div class=singleThumb> 2. dec., Michael Spyres, baritenor & Mathieu Pordoy, klavir | /kultura/glasba/[…]
 <div class=singleThumb--wrapper> 2. dec., Michael Spyres, baritenor & Mathieu Pordoy, klavir | /kultura/glasba/[…]
 <div class=content> 2. dec., Michael Spyres, baritenor & Mathieu Pordoy, klavir | /kultura/glasba/[…]
@@ -60,4 +55,9 @@ jsonld types:
 <div class=singleThumb--wrapper> Prireditev drugega organizatorja 8. dec., Božično-novoletni koncert ORKSV | /kultura/[…]/bozicno-novoletni-koncert-orksv
 <div class=content> 8. dec., Božično-novoletni koncert ORKSV | /kultura/[…]/bozicno-novoletni-koncert-orksv
 <div class=content--wrapper> 8. dec., Božično-novoletni koncert ORKSV | /kultura/[…]/bozicno-novoletni-koncert-orksv
+<div class=meta> 8. dec., | 
+<div class=date> 8. dec., | 
+<div class=singleThumb> 9. dec., Sedimenti postajanja: Koncertni atelje Društva slovenskih skladateljev | /kultura/glasba/[…]
+<div class=singleThumb--wrapper> 9. dec., Sedimenti postajanja: Koncertni atelje Društva slovenskih skladateljev | /kultura/glasba/[…]
+<div class=content> 9. dec., Sedimenti postajanja: Koncertni atelje Društva slovenskih skladateljev | /kultura/glasba/[…]
 poveznice (9): /[…] /kultura/glasba/kromatika-6-dogadin-in-christ /kultura/glasba/[…] /kultura/glasba/[…] /kultura/[…]/[…] /kultura/[…]/bozicno-novoletni-koncert-orksv /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…]

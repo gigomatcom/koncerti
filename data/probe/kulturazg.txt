@@ -1,7 +1,12 @@
-title: Događanja u Zagrebu | Guru za kulturu
-jsonld types: WebSite, SearchAction, SiteNavigationElement
-bez prepoznatih datuma; html bytes=29847
-api/json hints: 
-<div class=[…]> Gradski ured za kulturu i civilno društvo Pravila korištenja Upute za korištenje © 2026 Differo Studio
-<div class=[…]> Gradski ured za kulturu i civilno društvo Pravila korištenja Upute za korištenje © 2026 Differo Studio
-poveznice (1): /dogadanja
+sitemap, adresa: 5
+https://kultura.zagreb.hr
+https://kultura.zagreb.hr/dogadanja
+https://kultura.zagreb.hr/organizacije
+https://kultura.zagreb.hr/kontakt
+https://kultura.zagreb.hr/pravila-koristenja
+…
+https://kultura.zagreb.hr
+https://kultura.zagreb.hr/dogadanja
+https://kultura.zagreb.hr/organizacije
+https://kultura.zagreb.hr/kontakt
+https://kultura.zagreb.hr/pravila-koristenja
