@@ -108,10 +108,7 @@ SOURCES = [
     # Promotori (javni programi; robots.txt se provjerava prije čitanja). Hangtime: samo Zagreb (imaju i Beograd).
     {"key": "hangtime", "venue": None, "locality": True, "allow_empty": True, "parser": "detail", "performers": True,
      "link_pattern": r"/hr/event/[\w-]{4,}", "limit": 40, "exclude": THEATRE, "urls": ["https://hangtimeagency.com/hr/events/"]},
-    # Grad Zagreb: službeni kalendar događanja (kultura.zagreb.hr) – samo tip "Koncert"; proba
-    {"key": "kulturazg", "venue": None, "locality": True, "probe": True, "allow_empty": True, "parser": "detail",
-     "link_pattern": r"/dogadanja/[\w-]{10,}", "limit": 60, "exclude": THEATRE,
-     "urls": ["https://kultura.zagreb.hr/sitemap.xml"]},
+    # Grad Zagreb (kultura.zagreb.hr): popis se slaže skriptom (Next.js), sitemap ima samo 5 adresa – zatražiti feed od Gradskog ureda za kulturu.
     {"key": "laa", "venue": None, "parser": "slash", "allow_empty": True, "exclude": THEATRE, "urls": ["https://www.laa.hr/koncerti-buduci"]},
     # Proba: Lauba, Sax, Studentski centar (Kino SC) – robots.txt dopušta
     {"key": "lauba", "venue": "lauba", "probe": True, "probe_only": True, "allow_empty": True, "urls": ["https://www.lauba.hr/"]},
