@@ -1390,12 +1390,20 @@ async function shareEvent(e, btn){
   m.className = "sharemenu"; m.setAttribute("role", "menu");
   m.innerHTML = `<a role="menuitem" href="https://wa.me/?text=${enc}" target="_blank" rel="noopener">WhatsApp</a>
     <a role="menuitem" href="viber://forward?text=${enc}">Viber</a>
-    <a role="menuitem" href="mailto:?subject=${encodeURIComponent(e.artist)}&body=${enc}">E-mail</a>
+    <a role="menuitem" href="https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(e.artist)}&body=${enc}" target="_blank" rel="noopener">Gmail</a>
+    <a role="menuitem" href="mailto:?subject=${encodeURIComponent(e.artist)}&body=${enc}">E-mail (aplikacija)</a>
     <button role="menuitem" type="button" data-copylink>Kopiraj link</button>`;
-  m.querySelector("[data-copylink]").onclick = async ()=>{
-    try { await navigator.clipboard.writeText(full); flash("Link kopiran."); } catch(err) { flash(url); }
+  m.querySelector("[data-copylink]").onclick = async (ev)=>{
+    ev.stopPropagation();
+    let ok = false;
+    try { await navigator.clipboard.writeText(url); ok = true; } catch(err) {
+      const t = document.createElement("textarea"); t.value = url; t.setAttribute("readonly",""); t.style.position="fixed"; t.style.opacity="0";
+      document.body.appendChild(t); t.select(); try { ok = document.execCommand("copy"); } catch(_) {} t.remove();
+    }
+    flash(ok ? "Link kopiran." : url);
     closeShare();
   };
+  m.querySelectorAll("a").forEach(a=>a.addEventListener("click", ()=>setTimeout(closeShare, 50)));
   btn.parentElement.appendChild(m);
   m.querySelector("a,button").focus();
   setTimeout(()=>document.addEventListener("click", outShare), 0);
