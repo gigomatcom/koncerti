@@ -618,6 +618,7 @@ body.okopen{overflow:hidden}
       <h1><button type="button" class="citybtn" id="cityBtn" aria-expanded="false" aria-controls="cities"><span id="cityIn">Zagreb</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></h1>
       <span class="topacts">
         <a class="addgig" href="prijavi.html" aria-label="Prijavi događaj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Prijavi događaj</span></a>
+        <button type="button" class="bellbtn" id="searchBtn" aria-label="Traži izvođača ili prostor" title="Traži"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
         <button type="button" class="bellbtn" id="panelBtn" aria-expanded="false" aria-controls="panel" title="Kalendar i obavijesti" aria-label="Kalendar i obavijesti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button>
         <button type="button" class="minebtn" id="mineBtn" aria-pressed="false" title="Moji koncerti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><span id="mineN">0</span></button>
       </span>
@@ -645,7 +646,7 @@ body.okopen{overflow:hidden}
     <div class="row">
       <label class="search" for="q">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="q" type="search" placeholder="Izvođač, prostor…" autocomplete="off">
+        <input id="q" type="search" placeholder="Traži izvođača ili prostor (svi datumi)…" autocomplete="off">
       </label>
       <nav class="views" aria-label="Prikaz">
         <a href="#popis" id="v-popis">Popis</a>
@@ -947,6 +948,11 @@ document.getElementById("genres").addEventListener("click", ev=>{
   b.setAttribute("aria-pressed", S.genres.has(g)); render();
 });
 
+document.getElementById("searchBtn").addEventListener("click", ()=>{
+  const q = document.getElementById("q");
+  q.scrollIntoView({block:"center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+  setTimeout(()=>q.focus({preventScroll:true}), 250);
+});
 document.getElementById("q").addEventListener("input", e=>{ S.q=e.target.value.trim(); render(); });
 ["hideSold","freeOnly","favOnly"].forEach(id=>document.getElementById(id).addEventListener("change", e=>{ S[id]=e.target.checked; render(); }));
 document.getElementById("reset").addEventListener("click", ()=>{
