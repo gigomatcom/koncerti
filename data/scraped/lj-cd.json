@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-04",
+  "time": "20:00",
+  "title": "Votia (Reunion)",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/votia-reunion",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
   "date": "2026-12-31",
   "time": "19:00",
   "title": "Isimangaliso",
@@ -29,17 +40,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/kromatika-3-operna-noc",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
-  "date": "2026-12-04",
-  "time": "",
-  "title": "Votia (Reunion)",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/votia-reunion",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -315,6 +315,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/gulzoda-uzbekistan",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-03-15",
+  "time": "",
+  "title": "Jeff Mills: Tomorrow Comes the Harvest",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
   "city": "ljubljana",
   "source": "lj-cd"
  },

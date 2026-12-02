@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "time": "11:00",
-  "title": "Školski Sat s Ladom",
-  "venue": "lisV",
-  "genre": "trad",
-  "price": "8 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/skolski-sat-s-ladom-4/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
-  "date": "2026-12-01",
-  "time": "20:00",
-  "title": "Glazbeni Umjetnici Zagrebu Emilia Rukavina, Mezzosopran David Vuković, Klavir",
-  "venue": "lisM",
-  "genre": "klasika",
-  "price": "15 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/glazbeni-umjetnici-zagrebu-br-emilia-rukavina-mezz/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
   "date": "2026-12-02",
   "time": "19:30",
   "title": "„vrijeme Plesa“ Svečani Godišnji Koncert Ansambla Lado",
@@ -387,22 +365,22 @@
  {
   "date": "2026-12-31",
   "time": "12:00",
-  "title": "Premium Božićni Paket: Švedski Komorni Orkestar, Marko Tolja, Labuđe Jezero",
-  "venue": "lisV",
-  "genre": "klasika",
-  "price": "85–114 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/premium-bozicni-paket-br-svedski-komorni-orkestar-/",
+  "title": "Dječji Božićni Paket: Zalutali u Bajci, Čudnovata Dama Trema, Učimo O Glazbi uz Zagrebačke Soliste",
+  "venue": "lisM",
+  "genre": "djeca",
+  "price": "18 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/djecji-bozicni-paket-br-zalutali-u-bajci-br-cudnov/",
   "city": "zagreb",
   "source": "lisinski"
  },
  {
   "date": "2026-12-31",
   "time": "12:00",
-  "title": "Dječji Božićni Paket: Zalutali u Bajci, Čudnovata Dama Trema, Učimo O Glazbi uz Zagrebačke Soliste",
-  "venue": "lisM",
-  "genre": "djeca",
-  "price": "18 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/djecji-bozicni-paket-br-zalutali-u-bajci-br-cudnov/",
+  "title": "Premium Božićni Paket: Švedski Komorni Orkestar, Marko Tolja, Labuđe Jezero",
+  "venue": "lisV",
+  "genre": "klasika",
+  "price": "85–114 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/premium-bozicni-paket-br-svedski-komorni-orkestar-/",
   "city": "zagreb",
   "source": "lisinski"
  },

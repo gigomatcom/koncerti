@@ -107,6 +107,18 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/beartooth/": {
+  "checked": "2026-12-02",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/6vwjIs0tbIiseJMR3pqwiL"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "spotify": "https://open.spotify.com/artist/6vwjIs0tbIiseJMR3pqwiL",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/belano/": {
   "checked": "2026-11-10",
   "clean": {
@@ -587,6 +599,18 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/imago-mundi/": {
+  "checked": "2026-12-02",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/4pD0Y4NqCiTWh4IhpH2NQO"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "spotify": "https://open.spotify.com/artist/4pD0Y4NqCiTWh4IhpH2NQO",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/indigo-live-band-meditation/": {
   "checked": "2026-11-10",
   "clean": {
@@ -967,6 +991,15 @@
  },
  "https://akvariumklub.hu/programok/rubor-labii-26/": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
+ "https://akvariumklub.hu/programok/scompany-blank-verse/": {
+  "checked": "2026-12-02",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/akvariumklub/",
@@ -1476,9 +1509,7 @@
  },
  "https://core-event.co/events/bitanga-princeza-best-of-ex-yu-hits-6409/": {
   "checked": "2026-11-09",
-  "clean": {
-   "instagram": "https://www.instagram.com/slusaonica_tilchika"
-  },
+  "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/slusaonica_tilchika"
@@ -1888,6 +1919,14 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/tvornicakulture/"
+  }
+ },
+ "https://core-event.co/events/karaoke-ft-ex-yu-rock-by-slusaonica-tilcika-16c2/": {
+  "checked": "2026-12-02",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/slusaonica_tilchika"
   }
  },
  "https://core-event.co/events/karma-party-crkva-rijeka-a5ac/": {
@@ -2400,9 +2439,7 @@
  },
  "https://core-event.co/events/retro-nova-godina-by-slusaonica-tilcika-f5cd/": {
   "checked": "2026-11-23",
-  "clean": {
-   "instagram": "https://www.instagram.com/slusaonica_tilchika"
-  },
+  "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/slusaonica_tilchika"
@@ -3118,6 +3155,11 @@
   "clean": {},
   "links": {}
  },
+ "https://flex.at/event/switch/": {
+  "checked": "2026-12-02",
+  "clean": {},
+  "links": {}
+ },
  "https://flex.at/event/tank-and-the-bangas/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -3291,6 +3333,21 @@
    "instagram": "https://www.instagram.com/moonspellofficial",
    "spotify": "https://open.spotify.com/artist/17bYSQ9ZRnreVnJjE5X2x6",
    "youtube": "https://www.youtube.com/channel/UCsh-FOHtF-_bGOzftZYP5VA"
+  }
+ },
+ "https://hangtimeagency.com/hr/event/morbidfest-2026-i-am-morbid-atheist-cancer-i-stellvris-vecer-death-metal-klasika/": {
+  "checked": "2026-12-02",
+  "clean": {
+   "facebook": "https://www.facebook.com/hangtime.agency",
+   "instagram": "https://www.instagram.com/atheistband",
+   "spotify": "https://open.spotify.com/artist/5QPy3HBn3AwzLEAQ8QeIo4",
+   "youtube": "https://www.youtube.com/@AtheistOfficial"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/hangtime.agency",
+   "instagram": "https://www.instagram.com/atheistband",
+   "spotify": "https://open.spotify.com/artist/5QPy3HBn3AwzLEAQ8QeIo4",
+   "youtube": "https://www.youtube.com/@AtheistOfficial"
   }
  },
  "https://hangtimeagency.com/hr/event/nicim-izazvan-premijerno-predstavljanje-novih-pjesama-i-omiljeni-hitovi/": {
@@ -4273,6 +4330,15 @@
    "youtube": "https://www.youtube.com/user/A38Captain"
   }
  },
+ "https://www.a38.hu/en/program/the-body": {
+  "checked": "2026-12-02",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
  "https://www.a38.hu/en/program/the-devotees-hu-32432": {
   "checked": "2026-11-11",
   "clean": {},
@@ -5076,6 +5142,18 @@
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
+ "https://www.budapestpark.hu/jegyvasarlas/event/the-cult-2027-08-15": {
+  "checked": "2026-12-02",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/49DW3KvkyjHO35mK1JnSyS"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/49DW3KvkyjHO35mK1JnSyS",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
  "https://www.budapestpark.hu/jegyvasarlas/event/the-neighbourhood-2027-06-28": {
   "checked": "2026-11-12",
   "clean": {
@@ -5261,6 +5339,15 @@
    "facebook": "https://www.facebook.com/radgonskimajk&nbsp",
    "instagram": "https://www.instagram.com/leopold_prvi&nbsp",
    "youtube": "https://www.youtube.com/@Val2o2/playlists&nbsp"
+  }
+ },
+ "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest": {
+  "checked": "2026-12-02",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
+   "instagram": "https://www.instagram.com/cankarjevdom/",
+   "youtube": "https://www.youtube.com/user/Cankarjevdom"
   }
  },
  "https://www.cd-cc.si/kultura/glasba/josipa-lisac": {
@@ -6559,6 +6646,15 @@
  },
  "https://www.lisinski.hr/hr/dogadanja/cudnovata-dama-trema-2/": {
   "checked": "2026-11-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/dan-dvorane-2026-br-otvorena-vrata-mic-a-br-55-god/": {
+  "checked": "2026-12-02",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/www.lisinski.hr",
@@ -7954,6 +8050,15 @@
  },
  "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24504-ditka-volk-in-duo-chameleon": {
   "checked": "2026-11-29",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/LjubljanaFestival",
+   "instagram": "https://www.instagram.com/festival_ljubljana",
+   "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
+  }
+ },
+ "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25005-istanbulski-drzavni-simfonicni-orkester-in-solisti": {
+  "checked": "2026-12-02",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/LjubljanaFestival",
@@ -9531,6 +9636,16 @@
  },
  "https://www.stadthalle.com/de/events/alle-events/51642/folkshilfe": {
   "checked": "2026-11-30",
+  "clean": {},
+  "links": {}
+ },
+ "https://www.stadthalle.com/de/events/alle-events/51644/Dream-Theater": {
+  "checked": "2026-12-02",
+  "clean": {},
+  "links": {}
+ },
+ "https://www.stadthalle.com/de/events/alle-events/51646/Erste-Bank-Open": {
+  "checked": "2026-12-02",
   "clean": {},
   "links": {}
  },

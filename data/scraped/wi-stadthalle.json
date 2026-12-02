@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "time": "",
-  "title": "Rea Garvey’s Christmas Calling Heute",
-  "venue": "wi-stadthalle",
-  "genre": "",
-  "price": "",
-  "url": "https://www.stadthalle.com/de/events/alle-events/51242/Rea-Garveys-Christmas-Calling",
-  "city": "bec",
-  "source": "wi-stadthalle"
- },
- {
   "date": "2026-12-03",
   "time": "",
   "title": "Jodokcello",
@@ -1162,6 +1151,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.stadthalle.com/de/events/alle-events/51396/Die-Moenche-des-Shaolin-Kung-Fu",
+  "city": "bec",
+  "source": "wi-stadthalle"
+ },
+ {
+  "date": "2027-10-23",
+  "time": "",
+  "title": "Erste Bank Open",
+  "venue": "wi-stadthalle",
+  "genre": "",
+  "price": "",
+  "url": "https://www.stadthalle.com/de/events/alle-events/51646/Erste-Bank-Open",
   "city": "bec",
   "source": "wi-stadthalle"
  },

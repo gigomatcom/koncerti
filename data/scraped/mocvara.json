@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "time": "20:00",
-  "title": "\"Tvoja snaga, moja inspiracija!\"",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6af30013c919d00386ecf869/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-02",
   "time": "19:00",
   "title": "Lara Mitraković, Nora Verde, Robert Perišić",
@@ -128,6 +117,17 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6af300f2c919d00386ef0c32/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "22:00",
+  "title": "Tim Reaper",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6af5a8fb6f44c2a5708354d9/",
   "city": "zagreb",
   "source": "mocvara"
  },

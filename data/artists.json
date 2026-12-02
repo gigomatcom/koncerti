@@ -1274,6 +1274,25 @@
   "query": "BC Vienna vs Partizan Mozzart Bet",
   "v": 2
  },
+ "beartooth": {
+  "checked": "2026-12-02",
+  "country": "US",
+  "genre": "metal",
+  "links": {
+   "bandcamp": "https://beartoothband.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/5010303",
+   "facebook": "https://www.facebook.com/BEARTOOTHband",
+   "instagram": "https://www.instagram.com/beartoothband/",
+   "soundcloud": "https://soundcloud.com/beartoothband",
+   "spotify": "https://open.spotify.com/artist/6vwjIs0tbIiseJMR3pqwiL",
+   "web": "http://www.beartoothband.com/",
+   "youtube": "https://www.youtube.com/channel/UC5d3EwBqgsmHHyBCcq_Af_A"
+  },
+  "mbid": "98a1e0ab-35fa-40dd-b62c-9fda46fdb061",
+  "name": "Beartooth",
+  "query": "Beartooth",
+  "v": 2
+ },
  "beat it": {
   "checked": "2026-11-10",
   "query": "Beat It!",
@@ -2213,6 +2232,19 @@
   "query": "Chelsea Wolfe",
   "v": 2
  },
+ "cherry bombz": {
+  "checked": "2026-12-02",
+  "country": "FI",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/4815294",
+   "spotify": "https://open.spotify.com/artist/5sGZmxW2MeLwr1M6eyt11O"
+  },
+  "mbid": "8af65fd0-75d3-491c-93c5-e34f15008703",
+  "name": "The Cherry Bombz",
+  "query": "Cherry Bombz",
+  "v": 2
+ },
  "cherry flavoured predstavlja prvenec akt": {
   "checked": "2026-11-13",
   "query": "Cherry Flavoured predstavlja prvenec AKT",
@@ -2245,6 +2277,11 @@
   "mbid": "ee93d61d-67c3-4a58-80b1-2ecf346d767e",
   "name": "Chloe Slater",
   "query": "chloe slater",
+  "v": 2
+ },
+ "chop suey": {
+  "checked": "2026-12-02",
+  "query": "Chop Suey",
   "v": 2
  },
  "chris gall prepared": {
@@ -2617,6 +2654,11 @@
   "query": "Daily Thompson",
   "v": 2
  },
+ "dan dvorane 2026 otvorena vrata mic a 55 godina u sluzbi glazbe": {
+  "checked": "2026-12-02",
+  "query": "Dan Dvorane 2026. Otvorena Vrata Mic-a 55 Godina u Službi Glazbe",
+  "v": 2
+ },
  "dan zajednice": {
   "checked": "2026-11-26",
   "query": "Dan zajednice",
@@ -2880,6 +2922,11 @@
   "mbid": "c8dd5b47-a9c7-4dc8-be8f-ec089a622599",
   "name": "Despised Icon",
   "query": "Despised Icon",
+  "v": 2
+ },
+ "devils house": {
+  "checked": "2026-12-02",
+  "query": "Devil's House",
   "v": 2
  },
  "devito u splitu": {
@@ -3194,6 +3241,25 @@
   "mbid": "f8ddbcd8-a856-4508-a353-0b43159b8f65",
   "name": "Dražen Zečić",
   "query": "Dražen Zečić",
+  "v": 2
+ },
+ "dream theater": {
+  "checked": "2026-12-02",
+  "country": "US",
+  "genre": "metal",
+  "links": {
+   "bandcamp": "https://dreamtheaterofficial.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/828",
+   "facebook": "https://www.facebook.com/dreamtheater",
+   "instagram": "https://www.instagram.com/dreamtheaterofficial/",
+   "soundcloud": "https://soundcloud.com/dreamtheater",
+   "spotify": "https://open.spotify.com/artist/2aaLAng2L2aWD2FClzwiep",
+   "web": "https://dreamtheater.net/",
+   "youtube": "https://www.youtube.com/channel/UCBHhdnYxvu94yefpeZABY9g"
+  },
+  "mbid": "28503ab7-8bf2-4666-a7bd-2644bfc7cb1d",
+  "name": "Dream Theater",
+  "query": "Dream Theater",
   "v": 2
  },
  "dreamers exyu": {
@@ -3654,6 +3720,11 @@
   "mbid": "5c14e10e-735e-4108-a8a5-74d8771672da",
   "name": "ERRA",
   "query": "Erra",
+  "v": 2
+ },
+ "erste bank open": {
+  "checked": "2026-12-02",
+  "query": "Erste Bank Open",
   "v": 2
  },
  "es megfottek a vizilovak": {
@@ -4991,6 +5062,11 @@
   "checked": "2026-11-08",
   "query": "HUSH! W"
  },
+ "hvob live": {
+  "checked": "2026-12-02",
+  "query": "HVOB live",
+  "v": 2
+ },
  "i am from austria": {
   "checked": "2026-11-10",
   "query": "I am from Austria",
@@ -5132,6 +5208,22 @@
  "ima neka tajna veza": {
   "checked": "2026-11-20",
   "query": "Ima Neka Tajna Veza",
+  "v": 2
+ },
+ "imago mundi": {
+  "checked": "2026-12-02",
+  "country": "RO",
+  "genre": "",
+  "links": {
+   "bandcamp": "https://imagomundi.bandcamp.com/",
+   "facebook": "https://www.facebook.com/imagomundi.ro",
+   "soundcloud": "https://soundcloud.com/imago-mundi",
+   "spotify": "https://open.spotify.com/artist/3DOajSDqmAC4cxMzYFyxdp",
+   "web": "https://www.imagomundi.ro/"
+  },
+  "mbid": "3cd80089-f809-4420-9fbf-0c074b9e681b",
+  "name": "Imago Mundi",
+  "query": "imago mundi",
   "v": 2
  },
  "imminence": {
@@ -5496,6 +5588,22 @@
   "mbid": "cdf26dee-04b3-43b0-ae07-2b0e05ff9332",
   "name": "Jeff Aug",
   "query": "Jeff Aug",
+  "v": 2
+ },
+ "jeff mills": {
+  "checked": "2026-12-02",
+  "country": "US",
+  "genre": "elektro",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/8290",
+   "facebook": "https://www.facebook.com/JeffMills",
+   "instagram": "https://www.instagram.com/jeff_mills_official/",
+   "spotify": "https://open.spotify.com/artist/2eIDAcLKnWc4D350YyzvgS",
+   "web": "http://www.axisrecords.com/"
+  },
+  "mbid": "470a4ced-1323-4c91-8fd5-0bb3fb4c932a",
+  "name": "Jeff Mills",
+  "query": "Jeff Mills",
   "v": 2
  },
  "jeno puporka": {
@@ -5865,6 +5973,16 @@
   "mbid": "69689acf-d9cd-4d20-a972-47db4ed51b1a",
   "name": "Kansas",
   "query": "Kansas",
+  "v": 2
+ },
+ "karaoke": {
+  "checked": "2026-12-02",
+  "country": "",
+  "genre": "",
+  "links": {},
+  "mbid": "d1ce264f-81a0-466c-9aff-3646189a825f",
+  "name": "Karaoke",
+  "query": "KARAOKE",
   "v": 2
  },
  "karl ratzer trio": {
@@ -8195,6 +8313,11 @@
   "query": "MORANA KASAPOVIĆ",
   "v": 2
  },
+ "morbidfest": {
+  "checked": "2026-12-02",
+  "query": "Morbidfest",
+  "v": 2
+ },
  "morgan jay": {
   "checked": "2026-11-11",
   "country": "",
@@ -10485,6 +10608,11 @@
   "query": "Schwanensee",
   "v": 2
  },
+ "scompany": {
+  "checked": "2026-12-02",
+  "query": "sCompany",
+  "v": 2
+ },
  "scooter": {
   "checked": "2026-11-21",
   "country": "DE",
@@ -11943,6 +12071,23 @@
   "query": "The Chameleons",
   "v": 2
  },
+ "the cult": {
+  "checked": "2026-12-02",
+  "country": "GB",
+  "genre": "rock",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/2492",
+   "facebook": "https://www.facebook.com/officialcult",
+   "instagram": "https://www.instagram.com/officialcult/",
+   "spotify": "https://open.spotify.com/artist/49DW3KvkyjHO35mK1JnSyS",
+   "web": "http://www.thecult.us/",
+   "youtube": "https://www.youtube.com/user/TheCULTofficial"
+  },
+  "mbid": "8846e4ff-0c19-4af2-872b-7a8dc7497f68",
+  "name": "The Cult",
+  "query": "The Cult",
+  "v": 2
+ },
  "the dark tenor": {
   "checked": "2026-11-09",
   "country": "",
@@ -11982,6 +12127,19 @@
  "the disorientalists": {
   "checked": "2026-11-10",
   "query": "The Disorientalists",
+  "v": 2
+ },
+ "the doors alive": {
+  "checked": "2026-12-02",
+  "country": "GB",
+  "genre": "",
+  "links": {
+   "facebook": "https://www.facebook.com/thedoorsalive",
+   "web": "http://www.thedoorsalive.co.uk/"
+  },
+  "mbid": "95996d9f-a57e-47d7-b688-98e4b6217f8e",
+  "name": "The Doors Alive",
+  "query": "The Doors Alive",
   "v": 2
  },
  "the dreams": {

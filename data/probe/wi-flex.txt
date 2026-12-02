@@ -1,5 +1,5 @@
 title: Veranstaltungen für Dezember 2026 – Flex
-jsonld types: Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event
+jsonld types: Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event
 <div class=[…].[…].tribe-common-a11y-hidden> 1 Veranstaltung, 2 19:00 - 23:00 Kid Kapichi 2 Dezember @ 19:00 - 23:00 Kid Kapichi Down The Rabbit Hole | https://flex.at/events/2026-12-02/
 <div class=[…]> 19:00 - 23:00 Kid Kapichi 2 Dezember @ 19:00 - 23:00 Kid Kapichi Down The Rabbit Hole | https://flex.at/event/kid-kapichi/
 <article class=[…].post-8051.tribe_events> 19:00 - 23:00 Kid Kapichi 2 Dezember @ 19:00 - 23:00 Kid Kapichi Down The Rabbit Hole | https://flex.at/event/kid-kapichi/
@@ -28,7 +28,12 @@ jsonld types: Event, Event, Event, Event, Event, Event, Event, Event, Event, Eve
 <div class=[…]> 14 Dezember @ 19:00 - 23:00 | 
 <div class=[…]> 17 Dezember @ 19:00 - 23:00 | 
 <div class=[…]> 19 Dezember @ 19:00 - 23:00 | 
-<div class=[…]> 2 Dezember 2 Dezember @ 19:00 - 23:00 Kid Kapichi | https://flex.at/event/kid-kapichi/
+<article class=[…].post-8878.tribe_events> 23:00 SWITCH! 19 Dezember @ 23:00 SWITCH! Switch! presents: AC13 PYTHIUS Demased Splinta Concept One Mina Schat_Lag hosted by MC Word Live Visuals by Moving Eyes Eintritt ab 16 Jahren | https://flex.at/event/switch/
+<div class=[…]> 23:00 SWITCH! 19 Dezember @ 23:00 SWITCH! Switch! presents: AC13 PYTHIUS Demased Splinta Concept One Mina Schat_Lag hosted by MC Word Live Visuals by Moving Eyes Eintritt ab 16 Jahren | https://flex.at/event/switch/
+<div class=[…].tribe-common-a11y-hidden> 19 Dezember @ 23:00 SWITCH! Switch! presents: AC13 PYTHIUS Demased Splinta Concept One Mina Schat_Lag hosted by MC Word Live Visuals by Moving Eyes Eintritt ab 16 Jahren | https://flex.at/event/switch/
+<div class=[…]> 19 Dezember @ 23:00 SWITCH! Switch! presents: AC13 PYTHIUS Demased Splinta Concept One Mina Schat_Lag hosted by MC Word Live Visuals by Moving Eyes Eintritt ab 16 Jahren | https://flex.at/event/switch/
+<div class=[…]> 19 Dezember @ 23:00 | 
+<div class=[…].[…]> 2 Dezember 2 Dezember @ 19:00 - 23:00 Kid Kapichi | https://flex.at/event/kid-kapichi/
 <div class=tribe-events-c-day-marker.[…]> 2 Dezember | 
 <article class=[…].post-8051.tribe_events> 2 Dezember @ 19:00 - 23:00 Kid Kapichi | https://flex.at/event/kid-kapichi/
 <div class=[…]> 2 Dezember @ 19:00 - 23:00 Kid Kapichi | https://flex.at/event/kid-kapichi/
@@ -55,9 +60,4 @@ jsonld types: Event, Event, Event, Event, Event, Event, Event, Event, Event, Eve
 <div class=[…]> 5 Dezember @ 23:00 What’s My Age Again? | https://flex.at/event/whats-my-age-again/
 <div class=[…].tribe-common-b2> 5 Dezember @ 23:00 | 
 <div class=[…]> 6 Dezember 6 Dezember @ 19:00 - 23:00 TANK AND THE BANGAS | https://flex.at/event/tank-and-the-bangas/
-<div class=tribe-events-c-day-marker.[…]> 6 Dezember | 
-<article class=[…].post-8451.tribe_events> 6 Dezember @ 19:00 - 23:00 TANK AND THE BANGAS | https://flex.at/event/tank-and-the-bangas/
-<div class=[…]> 6 Dezember @ 19:00 - 23:00 TANK AND THE BANGAS | https://flex.at/event/tank-and-the-bangas/
-<div class=[…].tribe-common-b2> 6 Dezember @ 19:00 - 23:00 | 
-<div class=[…]> 7 Dezember 7 Dezember @ 19:00 - 23:00 SOEN | https://flex.at/event/soen/
-poveznice (39): https://flex.at/event/5nizza/ https://flex.at/event/donna-savage-brenk-sinatra/ https://flex.at/event/kid-kapichi/ https://flex.at/event/oage-tekke/ https://flex.at/event/[…]/ https://flex.at/event/selig/ https://flex.at/event/soen/ https://flex.at/event/steve-n-seagulls/ https://flex.at/event/superthai/ https://flex.at/event/tank-and-the-bangas/ https://flex.at/event/[…]/ https://flex.at/event/the-four-owls/ https://flex.at/event/the-hive-2/ https://flex.at/event/united-battle-culture-2/ https://flex.at/event/viko-penglord/ https://flex.at/event/whats-my-age-again/ https://flex.at/events/ https://flex.at/events/2026-12-02/ https://flex.at/events/2026-12-03/ https://flex.at/events/2026-12-04/ https://flex.at/events/2026-12-05/ https://flex.at/events/2026-12-06/ https://flex.at/events/2026-12-07/ https://flex.at/events/2026-12-08/ https://flex.at/events/2026-12-10/
+poveznice (40): https://flex.at/event/5nizza/ https://flex.at/event/donna-savage-brenk-sinatra/ https://flex.at/event/kid-kapichi/ https://flex.at/event/oage-tekke/ https://flex.at/event/[…]/ https://flex.at/event/selig/ https://flex.at/event/soen/ https://flex.at/event/steve-n-seagulls/ https://flex.at/event/superthai/ https://flex.at/event/switch/ https://flex.at/event/tank-and-the-bangas/ https://flex.at/event/[…]/ https://flex.at/event/the-four-owls/ https://flex.at/event/the-hive-2/ https://flex.at/event/united-battle-culture-2/ https://flex.at/event/viko-penglord/ https://flex.at/event/whats-my-age-again/ https://flex.at/events/ https://flex.at/events/2026-12-02/ https://flex.at/events/2026-12-03/ https://flex.at/events/2026-12-04/ https://flex.at/events/2026-12-05/ https://flex.at/events/2026-12-06/ https://flex.at/events/2026-12-07/ https://flex.at/events/2026-12-08/

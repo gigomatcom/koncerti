@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "time": "",
-  "title": "8. Božični koncert: Glasbena šola Arsem",
-  "venue": "lj-krizanke",
-  "genre": "",
-  "price": "",
-  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25172-8-bozicni-koncert-glasbena-sola-arsem",
-  "city": "ljubljana",
-  "source": "lj-festival"
- },
- {
   "date": "2026-12-02",
   "time": "",
   "title": "9. Božični koncert: Glasbeni center Edgar Willems",
@@ -227,6 +216,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24504-ditka-volk-in-duo-chameleon",
+  "city": "ljubljana",
+  "source": "lj-festival"
+ },
+ {
+  "date": "2027-02-10",
+  "time": "",
+  "title": "Istanbulski državni simfonični orkester in solisti",
+  "venue": "lj-cankarjev",
+  "genre": "klasika",
+  "price": "",
+  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25005-istanbulski-drzavni-simfonicni-orkester-in-solisti",
   "city": "ljubljana",
   "source": "lj-festival"
  }

@@ -174,5 +174,16 @@
   "url": "https://flex.at/event/the-four-owls/",
   "city": "bec",
   "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "23:00",
+  "title": "Switch!",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/switch/",
+  "city": "bec",
+  "source": "wi-flex"
  }
 ]

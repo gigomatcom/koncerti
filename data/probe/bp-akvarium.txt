@@ -1,11 +1,5 @@
 title: Programok • Akvárium
 jsonld types: CollectionPage, BreadcrumbList, ListItem, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
-<a class=grid-item.m-card.december> Dec. 01. kedd TECHNO YOGA // 5th Birthday & Santa Yoga | https://akvariumklub.hu/programok/[…]/
-<div class=m-card__date.override-bg.override-color> Dec. 01. kedd | 
-<a class=grid-item.m-card.december> Dec. 01. kedd Kormos Anett est – A nőknek nincs humora | https://akvariumklub.hu/programok/[…]/
-<div class=m-card__date.override-bg.override-color> Dec. 01. kedd | 
-<a class=grid-item.m-card.december> Dec. 01. kedd A SICC PRODUCTION BEMUTATJA: MIZANTRÓP 26 | https://akvariumklub.hu/programok/[…]/
-<div class=m-card__date.override-bg.override-color> Dec. 01. kedd | 
 <a class=grid-item.m-card.december> Dec. 04. péntek GAB & 4ma: Vacsora & szupé dupla lemezbemutató | https://akvariumklub.hu/programok/gab-4ma-dupla-lemezbemutato/
 <div class=m-card__date.override-bg.override-color> Dec. 04. péntek | 
 <a class=grid-item.m-card.december> Dec. 04. péntek BELANO | https://akvariumklub.hu/programok/belano/
@@ -60,4 +54,10 @@ jsonld types: CollectionPage, BreadcrumbList, ListItem, ListItem, WebSite, Searc
 <div class=m-card__date.override-bg.override-color> Dec. 14. hétfő | 
 <a class=grid-item.m-card.december> Dec. 15. kedd SZTÁRBAN SZTÁR ALL STARS | https://akvariumklub.hu/programok/sztarban-sztar-all-stars/
 <div class=m-card__date.override-bg.override-color> Dec. 15. kedd | 
-poveznice (112): https://akvariumklub.hu/en/events/ https://akvariumklub.hu/programok/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/akvawaves-pres-massano/ https://akvariumklub.hu/programok/ana-moura/ https://akvariumklub.hu/programok/andrea-vanzo-ultetett/ https://akvariumklub.hu/programok/andrea-vanzo/ https://akvariumklub.hu/programok/apollo-brown-x-skyzoo/ https://akvariumklub.hu/programok/artur-rambo/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/balkan-vip/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/beartooth/ https://akvariumklub.hu/programok/belano/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/bladerunnaz-pres-mozey/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/bm-music-school-melyviz/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/budapest-open-mic-2026-donto/
+<a class=grid-item.m-card.december> Dec. 15. kedd bazsa – MÉGIS FÉNY adventi koncert | https://akvariumklub.hu/programok/[…]/
+<div class=m-card__date.override-bg.override-color> Dec. 15. kedd | 
+<a class=grid-item.m-card.december> Dec. 18. péntek BUDAPEST OPEN MIC 2026 DÖNTŐ | https://akvariumklub.hu/programok/budapest-open-mic-2026-donto/
+<div class=m-card__date.override-bg.override-color> Dec. 18. péntek | 
+<a class=grid-item.m-card.december> Dec. 18. péntek Little G Weevil, Tommy Katona, Petendi Tamás – Blues Guitar Showdown: Három gitárlegenda egy színpadon! | https://akvariumklub.hu/programok/[…]
+<div class=m-card__date.override-bg.override-color> Dec. 18. péntek | 
+poveznice (109): https://akvariumklub.hu/en/events/ https://akvariumklub.hu/programok/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/akvawaves-pres-massano/ https://akvariumklub.hu/programok/ana-moura/ https://akvariumklub.hu/programok/andrea-vanzo-ultetett/ https://akvariumklub.hu/programok/andrea-vanzo/ https://akvariumklub.hu/programok/apollo-brown-x-skyzoo/ https://akvariumklub.hu/programok/artur-rambo/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/balkan-vip/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/beartooth/ https://akvariumklub.hu/programok/belano/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/bladerunnaz-pres-mozey/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/bm-music-school-melyviz/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/budapest-open-mic-2026-donto/ https://akvariumklub.hu/programok/[…]/
