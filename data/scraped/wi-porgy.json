@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-02",
-  "time": "19:00",
-  "title": "Katrin Blantar & Mareike Wiening",
-  "venue": "wi-porgybess",
-  "genre": "jazz",
-  "price": "",
-  "url": "https://www.porgy.at/events/stage/1/",
-  "city": "bec",
-  "source": "wi-porgy"
- },
- {
   "date": "2026-12-03",
   "time": "19:00",
   "title": "Veronika Morschers Blooming & Strings",
@@ -276,12 +265,12 @@
  },
  {
   "date": "2026-12-27",
-  "time": "20:30",
-  "title": "Zur Eisernen Zeit feat. Wolfram Berger (A)",
+  "time": "16:00",
+  "title": "Tea Recital w/ Kenji Herbert & Golnar Shahyar",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
+  "url": "https://www.porgy.at/events/stage/3/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -397,12 +386,12 @@
  },
  {
   "date": "2027-01-07",
-  "time": "19:00",
-  "title": "Pynzenyk/Kienberger Duo 'Pinselig ein Berg'",
+  "time": "16:00",
+  "title": "Anni Leonova 'The king of the cold sea'",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/stage/1/",
+  "url": "https://www.porgy.at/events/stage/3/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -507,12 +496,12 @@
  },
  {
   "date": "2027-01-17",
-  "time": "15:00",
-  "title": "BruadaHertz (A)",
+  "time": "11:00",
+  "title": "Wild but Heart – Markus Kupferblum frühstückt mit Isabel Weicken",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
+  "url": "https://www.porgy.at/events/13413/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -904,7 +893,7 @@
  {
   "date": "2027-02-22",
   "time": "20:30",
-  "title": "Lorenz Raab Septet 'In A Silent Way' (A/CZ)",
+  "title": "Lorenz Raab Octet 'In A Silent Way' (A/CZ)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
@@ -969,8 +958,8 @@
  },
  {
   "date": "2027-02-28",
-  "time": "20:30",
-  "title": "Markus Stockhausen 'Between Earth and Sky, Matter and Spirit' feat. Annie Barbazza (D/I)",
+  "time": "11:00",
+  "title": "Wild but Heart – Markus Kupferblum frühstückt mit Michael Reinprecht",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
@@ -1024,8 +1013,8 @@
  },
  {
   "date": "2027-03-07",
-  "time": "20:30",
-  "title": "VKB Band a.k.a. Vicki Kristina Barcelona (USA)",
+  "time": "11:00",
+  "title": "Wild but Heart – Markus Kupferblum frühstückt mit Vera Russwurm",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
@@ -1332,12 +1321,12 @@
  },
  {
   "date": "2027-04-11",
-  "time": "20:30",
-  "title": "Saul Williams 'Leap Life Tour' (USA)",
+  "time": "11:00",
+  "title": "Wild but Heart – Markus Kupferblum frühstückt Stephanie Reinsperger",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
+  "url": "https://www.porgy.at/events/13416/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -1508,12 +1497,12 @@
  },
  {
   "date": "2027-04-27",
-  "time": "20:30",
-  "title": "Tyreek McDole (USA)",
+  "time": "19:00",
+  "title": "The Talking Birds",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
+  "url": "https://www.porgy.at/events/stage/1/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -1553,7 +1542,7 @@
  {
   "date": "2027-05-01",
   "time": "20:30",
-  "title": "Michael Mantler 'Cerco un Paese Innocente' & 'Hide and Seek' (A/GB/I/AUS)",
+  "title": "Michael Mantler ''Many Have No Speech' & 'Hide and Seek' (A/GB/I/F/AUS)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
@@ -1850,7 +1839,7 @@
  {
   "date": "2027-09-04",
   "time": "20:30",
-  "title": "Michael Mantler 'Many Have No Speech' & 'Comment c'est' (A/GB/I/AUS)",
+  "title": "Michael Mantler 'Cerco un Paese Innocente' & 'How It Is' (A/GB/I/AUS)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",

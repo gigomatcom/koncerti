@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-02T09:03:42+00:00",
+ "run_at": "2026-12-03T13:31:17+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
-   "count": 139
+   "count": 138
   },
   "tvornica": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "kset": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "attack": {
    "ok": true,
@@ -40,11 +40,11 @@
   },
   "coreevent": {
    "ok": true,
-   "count": 94
+   "count": 95
   },
   "hnk-opera": {
    "ok": true,
-   "count": 54
+   "count": 53
   },
   "hnk-koncert": {
    "ok": true,
@@ -80,15 +80,15 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 178
+   "count": 177
   },
   "bp-akvarium": {
    "ok": true,
-   "count": 84
+   "count": 87
   },
   "bp-budapestpark": {
    "ok": true,
-   "count": 19
+   "count": 20
   },
   "bp-barbanegra": {
    "ok": true,
@@ -96,15 +96,15 @@
   },
   "bp-a38": {
    "ok": true,
-   "count": 39
+   "count": 41
   },
   "lj-festival": {
    "ok": true,
-   "count": 21
+   "count": 20
   },
   "lj-cd": {
    "ok": true,
-   "count": 47
+   "count": 46
   },
   "hangtime": {
    "ok": true,
@@ -121,7 +121,7 @@
   },
   "sax": {
    "ok": true,
-   "count": 2,
+   "count": 4,
    "note": "samo proba"
   },
   "sczg": {
@@ -131,7 +131,7 @@
   },
   "mb-narodnidom": {
    "ok": true,
-   "count": 18,
+   "count": 19,
    "note": "samo proba"
   },
   "mb-stuk": {
@@ -141,12 +141,12 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 13,
+   "count": 15,
    "note": "samo proba"
   },
   "mb-mkc": {
    "ok": true,
-   "count": 12,
+   "count": 10,
    "note": "samo proba"
   },
   "pu-tz": {

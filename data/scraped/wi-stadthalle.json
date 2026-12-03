@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "time": "",
-  "title": "Jodokcello",
-  "venue": "wi-stadthalle",
-  "genre": "",
-  "price": "",
-  "url": "https://www.stadthalle.com/de/events/alle-events/51230/JODOKCELLO",
-  "city": "bec",
-  "source": "wi-stadthalle"
- },
- {
   "date": "2026-12-04",
   "time": "",
   "title": "BAP",
@@ -260,6 +249,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.stadthalle.com/de/events/alle-events/51358/Das-Phantom-der-Oper",
+  "city": "bec",
+  "source": "wi-stadthalle"
+ },
+ {
+  "date": "2027-01-21",
+  "time": "",
+  "title": "Loboda",
+  "venue": "wi-stadthalle",
+  "genre": "",
+  "price": "",
+  "url": "https://www.stadthalle.com/de/events/alle-events/51648/LOBODA",
   "city": "bec",
   "source": "wi-stadthalle"
  },

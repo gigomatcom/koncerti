@@ -55,17 +55,6 @@
   "source": "tvornica"
  },
  {
-  "date": "2026-12-02",
-  "time": "20:00",
-  "title": "Splean",
-  "venue": "tvornica",
-  "genre": "",
-  "price": "",
-  "url": "https://www.tvornicakulture.com/2026/11/splean-u-tvornici-kulture/",
-  "city": "zagreb",
-  "source": "tvornica"
- },
- {
   "date": "2026-12-20",
   "time": "10:00",
   "title": "Abracadabra – Božićni Specijal",
@@ -348,6 +337,17 @@
   "genre": "",
   "price": "",
   "url": "https://core-event.co/events/jasna-zlokic-zagreb-tvornica-kulture-9903",
+  "city": "zagreb",
+  "source": "tvornica"
+ },
+ {
+  "date": "2027-10-22",
+  "time": "20:00",
+  "title": "Stereo Mc's",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/stereo-m-cs-u-tvornici-kulture-e538",
   "city": "zagreb",
   "source": "tvornica"
  }

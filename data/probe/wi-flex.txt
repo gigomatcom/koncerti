@@ -1,5 +1,5 @@
 title: Veranstaltungen für Dezember 2026 – Flex
-jsonld types: Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event
+jsonld types: Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event, Event
 <div class=[…].[…].tribe-common-a11y-hidden> 1 Veranstaltung, 2 19:00 - 23:00 Kid Kapichi 2 Dezember @ 19:00 - 23:00 Kid Kapichi Down The Rabbit Hole | https://flex.at/events/2026-12-02/
 <div class=[…]> 19:00 - 23:00 Kid Kapichi 2 Dezember @ 19:00 - 23:00 Kid Kapichi Down The Rabbit Hole | https://flex.at/event/kid-kapichi/
 <article class=[…].post-8051.tribe_events> 19:00 - 23:00 Kid Kapichi 2 Dezember @ 19:00 - 23:00 Kid Kapichi Down The Rabbit Hole | https://flex.at/event/kid-kapichi/
@@ -11,6 +11,11 @@ jsonld types: Event, Event, Event, Event, Event, Event, Event, Event, Event, Eve
 <div class=[…]> 3 Dezember @ 18:00 - 23:00 United Battle Culture Battlerap in Wien - UBC im FLEX Das letzte mal vor der Winterpause! Acapella Battles DJ Battle Freestyle Turnier Ein gebührender Saisonabschluss! | https://flex.at/event/united-battle-culture-2/
 <div class=[…]> 3 Dezember @ 18:00 - 23:00 | 
 <div class=[…]> 4 Dezember @ 18:30 - 23:00 | 
+<article class=[…].post-8881.tribe_events> 19:00 - 23:00 Ludex 4 Dezember @ 19:00 - 23:00 Ludex | https://flex.at/event/ludex/
+<div class=[…]> 19:00 - 23:00 Ludex 4 Dezember @ 19:00 - 23:00 Ludex | https://flex.at/event/ludex/
+<div class=[…].tribe-common-a11y-hidden> 4 Dezember @ 19:00 - 23:00 Ludex | https://flex.at/event/ludex/
+<div class=[…]> 4 Dezember @ 19:00 - 23:00 Ludex | https://flex.at/event/ludex/
+<div class=[…]> 4 Dezember @ 19:00 - 23:00 | 
 <article class=[…].post-8871.tribe_events> 23:00 Oage Tekke 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/oage-tekke/
 <div class=[…]> 23:00 Oage Tekke 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/oage-tekke/
 <div class=[…].tribe-common-a11y-hidden> 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/oage-tekke/
@@ -33,31 +38,26 @@ jsonld types: Event, Event, Event, Event, Event, Event, Event, Event, Event, Eve
 <div class=[…].tribe-common-a11y-hidden> 19 Dezember @ 23:00 SWITCH! Switch! presents: AC13 PYTHIUS Demased Splinta Concept One Mina Schat_Lag hosted by MC Word Live Visuals by Moving Eyes Eintritt ab 16 Jahren | https://flex.at/event/switch/
 <div class=[…]> 19 Dezember @ 23:00 SWITCH! Switch! presents: AC13 PYTHIUS Demased Splinta Concept One Mina Schat_Lag hosted by MC Word Live Visuals by Moving Eyes Eintritt ab 16 Jahren | https://flex.at/event/switch/
 <div class=[…]> 19 Dezember @ 23:00 | 
-<div class=[…].[…]> 2 Dezember 2 Dezember @ 19:00 - 23:00 Kid Kapichi | https://flex.at/event/kid-kapichi/
+<div class=[…]> 2 Dezember 2 Dezember @ 19:00 - 23:00 Kid Kapichi | https://flex.at/event/kid-kapichi/
 <div class=tribe-events-c-day-marker.[…]> 2 Dezember | 
 <article class=[…].post-8051.tribe_events> 2 Dezember @ 19:00 - 23:00 Kid Kapichi | https://flex.at/event/kid-kapichi/
 <div class=[…]> 2 Dezember @ 19:00 - 23:00 Kid Kapichi | https://flex.at/event/kid-kapichi/
 <div class=[…].tribe-common-b2> 2 Dezember @ 19:00 - 23:00 | 
-<div class=[…]> 3 Dezember 3 Dezember @ 18:00 - 23:00 United Battle Culture | https://flex.at/event/united-battle-culture-2/
+<div class=[…].[…]> 3 Dezember 3 Dezember @ 18:00 - 23:00 United Battle Culture | https://flex.at/event/united-battle-culture-2/
 <div class=tribe-events-c-day-marker.[…]> 3 Dezember | 
 <article class=[…].post-8824.tribe_events> 3 Dezember @ 18:00 - 23:00 United Battle Culture | https://flex.at/event/united-battle-culture-2/
 <div class=[…]> 3 Dezember @ 18:00 - 23:00 United Battle Culture | https://flex.at/event/united-battle-culture-2/
 <div class=[…].tribe-common-b2> 3 Dezember @ 18:00 - 23:00 | 
-<div class=[…]> 4 Dezember 4 Dezember @ 18:30 - 23:00 DONNA SAVAGE & BRENK SINATRA 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/donna-savage-brenk-sinatra/
+<div class=[…]> 4 Dezember 4 Dezember @ 18:30 - 23:00 DONNA SAVAGE & BRENK SINATRA 4 Dezember @ 19:00 - 23:00 Ludex 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/donna-savage-brenk-sinatra/
 <div class=tribe-events-c-day-marker.[…]> 4 Dezember | 
 <article class=[…].post-8462.tribe_events> 4 Dezember @ 18:30 - 23:00 DONNA SAVAGE & BRENK SINATRA | https://flex.at/event/donna-savage-brenk-sinatra/
 <div class=[…]> 4 Dezember @ 18:30 - 23:00 DONNA SAVAGE & BRENK SINATRA | https://flex.at/event/donna-savage-brenk-sinatra/
 <div class=[…].tribe-common-b2> 4 Dezember @ 18:30 - 23:00 | 
+<article class=[…].post-8881.tribe_events> 4 Dezember @ 19:00 - 23:00 Ludex | https://flex.at/event/ludex/
+<div class=[…]> 4 Dezember @ 19:00 - 23:00 Ludex | https://flex.at/event/ludex/
+<div class=[…].tribe-common-b2> 4 Dezember @ 19:00 - 23:00 | 
 <article class=[…].post-8871.tribe_events> 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/oage-tekke/
 <div class=[…]> 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/oage-tekke/
 <div class=[…].tribe-common-b2> 4 Dezember @ 23:00 | 
 <div class=[…]> 5 Dezember 5 Dezember @ 19:00 - 23:00 SuperThai 5 Dezember @ 23:00 What’s My Age Again? | https://flex.at/event/superthai/
-<div class=tribe-events-c-day-marker.[…]> 5 Dezember | 
-<article class=[…].post-8846.tribe_events> 5 Dezember @ 19:00 - 23:00 SuperThai | https://flex.at/event/superthai/
-<div class=[…]> 5 Dezember @ 19:00 - 23:00 SuperThai | https://flex.at/event/superthai/
-<div class=[…].tribe-common-b2> 5 Dezember @ 19:00 - 23:00 | 
-<article class=[…].post-8806.tribe_events> 5 Dezember @ 23:00 What’s My Age Again? | https://flex.at/event/whats-my-age-again/
-<div class=[…]> 5 Dezember @ 23:00 What’s My Age Again? | https://flex.at/event/whats-my-age-again/
-<div class=[…].tribe-common-b2> 5 Dezember @ 23:00 | 
-<div class=[…]> 6 Dezember 6 Dezember @ 19:00 - 23:00 TANK AND THE BANGAS | https://flex.at/event/tank-and-the-bangas/
-poveznice (40): https://flex.at/event/5nizza/ https://flex.at/event/donna-savage-brenk-sinatra/ https://flex.at/event/kid-kapichi/ https://flex.at/event/oage-tekke/ https://flex.at/event/[…]/ https://flex.at/event/selig/ https://flex.at/event/soen/ https://flex.at/event/steve-n-seagulls/ https://flex.at/event/superthai/ https://flex.at/event/switch/ https://flex.at/event/tank-and-the-bangas/ https://flex.at/event/[…]/ https://flex.at/event/the-four-owls/ https://flex.at/event/the-hive-2/ https://flex.at/event/united-battle-culture-2/ https://flex.at/event/viko-penglord/ https://flex.at/event/whats-my-age-again/ https://flex.at/events/ https://flex.at/events/2026-12-02/ https://flex.at/events/2026-12-03/ https://flex.at/events/2026-12-04/ https://flex.at/events/2026-12-05/ https://flex.at/events/2026-12-06/ https://flex.at/events/2026-12-07/ https://flex.at/events/2026-12-08/
+poveznice (41): https://flex.at/event/5nizza/ https://flex.at/event/donna-savage-brenk-sinatra/ https://flex.at/event/kid-kapichi/ https://flex.at/event/ludex/ https://flex.at/event/oage-tekke/ https://flex.at/event/[…]/ https://flex.at/event/selig/ https://flex.at/event/soen/ https://flex.at/event/steve-n-seagulls/ https://flex.at/event/superthai/ https://flex.at/event/switch/ https://flex.at/event/tank-and-the-bangas/ https://flex.at/event/[…]/ https://flex.at/event/the-four-owls/ https://flex.at/event/the-hive-2/ https://flex.at/event/united-battle-culture-2/ https://flex.at/event/viko-penglord/ https://flex.at/event/whats-my-age-again/ https://flex.at/events/ https://flex.at/events/2026-12-02/ https://flex.at/events/2026-12-03/ https://flex.at/events/2026-12-04/ https://flex.at/events/2026-12-05/ https://flex.at/events/2026-12-06/ https://flex.at/events/2026-12-07/

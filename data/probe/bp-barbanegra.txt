@@ -1,15 +1,11 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 04 DEC PÉN Red Stage EDDA Művek Kapunyitás: 19:00 Elérhető Részletek | /program/edda-muvek_20261204
-<div class=body> 04 DEC PÉN Red Stage EDDA Művek Kapunyitás: 19:00 Elérhető Részletek | /program/edda-muvek_20261204
-<div class=top-row> 04 DEC PÉN Red Stage | 
-<div class=date-stamp> 04 DEC PÉN | 
 <article class=event-card> 05 DEC SZO Blue Stage NEMZETI HANG - Budapest Kapunyitás: 19:00 Elérhető Részletek | /program/nemzetihang-budapest_20261205
 <div class=body> 05 DEC SZO Blue Stage NEMZETI HANG - Budapest Kapunyitás: 19:00 Elérhető Részletek | /program/nemzetihang-budapest_20261205
 <div class=top-row> 05 DEC SZO Blue Stage | 
 <div class=date-stamp> 05 DEC SZO | 
-<article class=event-card> 05 DEC SZO Red Stage AVATAR Csak online Részletek | /program/avatar_20261205
-<div class=body> 05 DEC SZO Red Stage AVATAR Csak online Részletek | /program/avatar_20261205
+<article class=event-card> 05 DEC SZO Red Stage AVATAR Kapunyitás: 18:00 Csak online Részletek | /program/avatar_20261205
+<div class=body> 05 DEC SZO Red Stage AVATAR Kapunyitás: 18:00 Csak online Részletek | /program/avatar_20261205
 <div class=top-row> 05 DEC SZO Red Stage | 
 <div class=date-stamp> 05 DEC SZO | 
 <article class=event-card> 06 DEC VAS Red Stage ACCEPT Kapunyitás: 18:00 Elérhető Részletek | /program/accept_20261206
@@ -44,6 +40,10 @@ jsonld types:
 <div class=body> 19 DEC SZO Red Stage DEPRESSZIÓ - Budapest Kapunyitás: 19:30 Elérhető Részletek | /program/depresszio-budapest_20261219
 <div class=top-row> 19 DEC SZO Red Stage | 
 <div class=date-stamp> 19 DEC SZO | 
+<article class=event-card> 20 DEC VAS Red Stage EDDA Művek Kapunyitás: 18:00 Elérhető Részletek | /program/edda-muvek_20261220
+<div class=body> 20 DEC VAS Red Stage EDDA Művek Kapunyitás: 18:00 Elérhető Részletek | /program/edda-muvek_20261220
+<div class=top-row> 20 DEC VAS Red Stage | 
+<div class=date-stamp> 20 DEC VAS | 
 <article class=event-card> 27 DEC VAS Blue Stage Ős-P.BOX és Varga Miklós | Új Babylon Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
 <div class=body> 27 DEC VAS Blue Stage Ős-P.BOX és Varga Miklós | Új Babylon Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
 <div class=top-row> 27 DEC VAS Blue Stage | 
@@ -60,4 +60,4 @@ jsonld types:
 <div class=body> 29 DEC KEDD Red Stage MOBILMÁNIA - Vikidál Gyulával | Bajnok 75 Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
 <div class=top-row> 29 DEC KEDD Red Stage | 
 <div class=date-stamp> 29 DEC KEDD | 
-poveznice (61): /program/accept_20261206 /program/akcioegyseg-35_20270306 /program/aljas-kuszobab_20261211 /program/amorphis_20270127 /program/anthrax_20270404 /program/avatar_20261205 /program/bikini_20261218 /program/black-veil-brides_20270206 /program/carcass_20270313 /program/[…] /program/depresszio-budapest_20261219 /program/dragonforce_20270427 /program/edda-muvek_20261204 /program/[…] /program/firkin_20270319 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…]
+poveznice (61): /program/accept_20261206 /program/akcioegyseg-35_20270306 /program/aljas-kuszobab_20261211 /program/amorphis_20270127 /program/anthrax_20270404 /program/avatar_20261205 /program/bikini_20261218 /program/black-veil-brides_20270206 /program/carcass_20270313 /program/[…] /program/depresszio-budapest_20261219 /program/dragonforce_20270427 /program/edda-muvek_20261220 /program/[…] /program/firkin_20270319 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…]

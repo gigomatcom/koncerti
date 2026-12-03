@@ -1,6 +1,5 @@
 title: Events - A38 Ship
 jsonld types: 
-<div class=md:min-w-40> Wednesday Dec 2. | 
 <div class=md:min-w-40> Thursday Dec 3. | 
 <div class=md:min-w-40> Friday Dec 4. | 
 <div class=md:min-w-40> Saturday Dec 5. | 
@@ -22,6 +21,7 @@ jsonld types:
 <div class=md:min-w-40> Wednesday Dec 30. | 
 <div class=md:min-w-40> Thursday Dec 31. | 
 <div class=md:min-w-40> Thursday Jan 14. | 
+<div class=md:min-w-40> Friday Jan 15. | 
 <div class=md:min-w-40> Friday Jan 22. | 
 <div class=md:min-w-40> Thursday Jan 28. | 
 <div class=flex.flex-col.md:flex-row> Friday Jan 29. 19:30 · Concert hall Intim Torna Illegál "Tekereg az élet" is already out—you can hear it live on the ship, alongside all your old favorites. Buy tickets | https://www.a38.hu/en/program/intim-torna-illegal-32651
@@ -45,7 +45,9 @@ jsonld types:
 <div class=md:min-w-40> Saturday May 29. | 
 <div class=md:min-w-40> Saturday Jun 5. | 
 <div class=md:min-w-40> Saturday Jun 19. | 
+<div class=md:min-w-40> Wednesday Jul 21. | 
 <div class=md:min-w-40> Thursday Jul 22. | 
+<div class=md:min-w-40> Tuesday Jul 27. | 
 <li class=glide__slide> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | https://www.a38.hu/en/picture-gallery/[…]
 <a class=hover-zoom-container.block.cursor-pointer> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | https://www.a38.hu/en/picture-gallery/[…]
 <div class=bg-red-2/50.flex.flex-col> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | 
@@ -58,6 +60,4 @@ jsonld types:
 <a class=hover-zoom-container.block.cursor-pointer> Psychedelic Porn Crumpets (AU) 2026 Nov 17. | https://www.a38.hu/en/picture-gallery/psychedelic-porn-crumpets-au
 <div class=bg-blue-5/50.flex.flex-col> Psychedelic Porn Crumpets (AU) 2026 Nov 17. | 
 <div class=card-content.text-left> Psychedelic Porn Crumpets (AU) 2026 Nov 17. | 
-<li class=glide__slide> Next Level pres.: Modestep Liv... 2026 Nov 13. | https://www.a38.hu/en/picture-gallery/[…]
-<a class=hover-zoom-container.block.cursor-pointer> Next Level pres.: Modestep Liv... 2026 Nov 13. | https://www.a38.hu/en/picture-gallery/[…]
-poveznice (109): https://ec.europa.eu/programmes/creative-europe/ https://www.a38.hu/en/event-organizing https://www.a38.hu/en/ical/programs https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/program/2330-bladerunnaz https://www.a38.hu/en/program/2330-bladerunnaz?#!checkout https://www.a38.hu/en/program/4s-street-hu-31029 https://www.a38.hu/en/program/allah-las-us-32318 https://www.a38.hu/en/program/allah-las-us-32318?#!checkout https://www.a38.hu/en/program/anima-sound-system-32105 https://www.a38.hu/en/program/anima-sound-system-32105?#!checkout https://www.a38.hu/en/program/aranyakkord-hu-32647 https://www.a38.hu/en/program/aranyakkord-hu-32647?#!checkout https://www.a38.hu/en/program/baby-lasagna-hr https://www.a38.hu/en/program/baby-lasagna-hr?#!checkout https://www.a38.hu/en/program/bed-by-10pm-uk https://www.a38.hu/en/program/bed-by-10pm-uk?#!checkout https://www.a38.hu/en/program/budapest-bar-hu-32378 https://www.a38.hu/en/program/budapest-bar-hu-32378?#!checkout https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385 https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385?#!checkout https://www.a38.hu/en/program/deluxe-fr-32756 https://www.a38.hu/en/program/deluxe-fr-32756?#!checkout https://www.a38.hu/en/program/down-for-whatever-hu
+poveznice (113): https://ec.europa.eu/programmes/creative-europe/ https://www.a38.hu/en/event-organizing https://www.a38.hu/en/ical/programs https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/program/2330-bladerunnaz https://www.a38.hu/en/program/2330-bladerunnaz?#!checkout https://www.a38.hu/en/program/4s-street-hu-31029 https://www.a38.hu/en/program/allah-las-us-32318 https://www.a38.hu/en/program/allah-las-us-32318?#!checkout https://www.a38.hu/en/program/anima-sound-system-32105 https://www.a38.hu/en/program/anima-sound-system-32105?#!checkout https://www.a38.hu/en/program/aranyakkord-hu-32647 https://www.a38.hu/en/program/aranyakkord-hu-32647?#!checkout https://www.a38.hu/en/program/baby-lasagna-hr https://www.a38.hu/en/program/baby-lasagna-hr?#!checkout https://www.a38.hu/en/program/bed-by-10pm-uk https://www.a38.hu/en/program/bed-by-10pm-uk?#!checkout https://www.a38.hu/en/program/budapest-bar-hu-32378 https://www.a38.hu/en/program/budapest-bar-hu-32378?#!checkout https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385 https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385?#!checkout https://www.a38.hu/en/program/deluxe-fr-32756 https://www.a38.hu/en/program/deluxe-fr-32756?#!checkout https://www.a38.hu/en/program/down-for-whatever-hu

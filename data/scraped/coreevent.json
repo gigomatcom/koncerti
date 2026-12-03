@@ -1,6 +1,6 @@
 [
  {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "time": "",
   "title": "Silente u Sax-u!",
   "venue": "sax",
@@ -326,7 +326,7 @@
  {
   "date": "2026-12-17",
   "time": "20:00",
-  "title": "Božični Koncert Prohaska Big Banda",
+  "title": "Božićni Koncert Prohaska Big Banda",
   "venue": "",
   "genre": "",
   "price": "",
@@ -777,6 +777,18 @@
   "url": "https://core-event.co/events/my-new-band-believe-6de0/",
   "city": "zagreb",
   "venue_name": "Močvara",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-02-19",
+  "time": "",
+  "title": "ABOP: Future Retro / Boogaloo, Zagreb",
+  "venue": "boogaloo",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/abop-future-retro-boogaloo-zagreb-96a7/",
+  "city": "zagreb",
+  "venue_name": "Boogaloo",
   "source": "coreevent"
  },
  {

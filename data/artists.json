@@ -265,6 +265,22 @@
   "query": "Abgesagt!! Facesoul",
   "v": 2
  },
+ "abop": {
+  "checked": "2026-12-03",
+  "country": "",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/652670",
+   "facebook": "https://www.facebook.com/abop.zg",
+   "soundcloud": "https://soundcloud.com/a-b-o-p",
+   "spotify": "https://open.spotify.com/artist/6FDQZiYIwZvI2fwBr0Vhbo",
+   "web": "https://www.abopmusic.com/"
+  },
+  "mbid": "5b4e4464-54df-48cf-b03a-91d23453434b",
+  "name": "ABOP",
+  "query": "ABOP",
+  "v": 2
+ },
  "aca lukas": {
   "checked": "2026-11-20",
   "country": "RS",
@@ -886,6 +902,11 @@
   "mbid": "0a172f7d-b3b1-40bf-833d-192892e04b5a",
   "name": "Annett Louisan",
   "query": "Annett Louisan",
+  "v": 2
+ },
+ "anni leonova the king of the cold sea": {
+  "checked": "2026-12-03",
+  "query": "Anni Leonova 'The king of the cold sea'",
   "v": 2
  },
  "annis wilde tierabenteuer": {
@@ -1527,6 +1548,11 @@
  "bitanga": {
   "checked": "2026-11-08",
   "query": "Bitanga"
+ },
+ "black mamba pres": {
+  "checked": "2026-12-03",
+  "query": "Black Mamba Pres.",
+  "v": 2
  },
  "black veil brides": {
   "checked": "2026-11-10",
@@ -3214,6 +3240,11 @@
   "query": "Dragonforce",
   "v": 2
  },
+ "dragstvo i jedinstvo": {
+  "checked": "2026-12-03",
+  "query": "Dragstvo i jedinstvo",
+  "v": 2
+ },
  "drawn and quartered": {
   "checked": "2026-11-09",
   "country": "",
@@ -4515,6 +4546,11 @@
   "query": "Good News Radio Quartet",
   "v": 2
  },
+ "goran karan 30 za 30": {
+  "checked": "2026-12-03",
+  "query": "Goran Karan 30 za 30",
+  "v": 2
+ },
  "gospel christmas": {
   "checked": "2026-11-10",
   "query": "Gospel Christmas",
@@ -5515,6 +5551,11 @@
  "jawoi 2026": {
   "checked": "2026-11-26",
   "query": "Jawoi 2026",
+  "v": 2
+ },
+ "jawoi dj kollektiv": {
+  "checked": "2026-12-03",
+  "query": "Jawoi! DJ Kollektiv",
   "v": 2
  },
  "jazz": {
@@ -7118,6 +7159,24 @@
   "query": "Liz Rosa",
   "v": 2
  },
+ "loboda": {
+  "checked": "2026-12-03",
+  "country": "UA",
+  "genre": "pop",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/819827",
+   "facebook": "https://www.facebook.com/loboda.official",
+   "instagram": "https://www.instagram.com/lobodaofficial/",
+   "soundcloud": "https://soundcloud.com/loboda",
+   "spotify": "https://open.spotify.com/artist/59oe7CAquFZ5mNjQ1efKPN",
+   "web": "http://loboda.com/",
+   "youtube": "https://www.youtube.com/channel/UCiU8w7NabK3xFgjxmHovjCg"
+  },
+  "mbid": "8544e819-41a1-47ce-8c78-d8c44ec099e4",
+  "name": "LOBODA",
+  "query": "Loboda",
+  "v": 2
+ },
  "loci jatszik": {
   "checked": "2026-11-10",
   "country": "HU",
@@ -7187,6 +7246,11 @@
   "mbid": "c1e5344e-1bff-4727-9417-a4f55e41b5ff",
   "name": "Loreena McKennitt",
   "query": "Loreena McKennitt",
+  "v": 2
+ },
+ "lorenz raab octet in a silent way": {
+  "checked": "2026-12-03",
+  "query": "Lorenz Raab Octet 'In A Silent Way'",
   "v": 2
  },
  "lorenz raab septet in a silent way": {
@@ -7307,6 +7371,11 @@
   "mbid": "0a6b9a9f-20f3-464b-aa10-3e29d9fe6d04",
   "name": "Lucy Dreams",
   "query": "Lucy Dreams",
+  "v": 2
+ },
+ "ludex": {
+  "checked": "2026-12-03",
+  "query": "Ludex",
   "v": 2
  },
  "luka nizetic autoportret s juga 25 godina karijere": {
@@ -7445,6 +7514,19 @@
   "mbid": "2d81c2cb-1f13-4ee9-b9b6-e86d6fd85dd0",
   "name": "Magazin",
   "query": "Magazin",
+  "v": 2
+ },
+ "magyar banda": {
+  "checked": "2026-12-03",
+  "country": "HU",
+  "genre": "",
+  "links": {
+   "facebook": "https://www.facebook.com/magyarbandaofficial",
+   "youtube": "https://music.youtube.com/@MagyarBanda"
+  },
+  "mbid": "3feef88d-dbab-4fe7-b63d-535dc5926f37",
+  "name": "Magyar Banda",
+  "query": "Magyar Banda",
   "v": 2
  },
  "mahan mirarab": {
@@ -8036,9 +8118,19 @@
   "query": "Michael Mantler 'Cerco un Paese Innocente' & 'Hide and Seek'",
   "v": 2
  },
+ "michael mantler cerco un paese innocente how it is": {
+  "checked": "2026-12-03",
+  "query": "Michael Mantler 'Cerco un Paese Innocente' & 'How It Is'",
+  "v": 2
+ },
  "michael mantler many have no speech comment cest": {
   "checked": "2026-11-11",
   "query": "Michael Mantler 'Many Have No Speech' & 'Comment c'est'",
+  "v": 2
+ },
+ "michael mantler many have no speech hide and seek": {
+  "checked": "2026-12-03",
+  "query": "Michael Mantler ''Many Have No Speech' & 'Hide and Seek'",
   "v": 2
  },
  "mickey lyxx": {
@@ -8088,6 +8180,11 @@
   "mbid": "7b042ebf-ce1d-499a-a3ba-d3aa11535d2f",
   "name": "Mika Male",
   "query": "Mika Male",
+  "v": 2
+ },
+ "mike love": {
+  "checked": "2026-12-03",
+  "query": "Mike Love",
   "v": 2
  },
  "mine": {
@@ -9313,6 +9410,11 @@
  "pal utcai fiuk vendeg": {
   "checked": "2026-11-10",
   "query": "Pál Utcai Fiúk vendég",
+  "v": 2
+ },
+ "palackposta": {
+  "checked": "2026-12-03",
+  "query": "Palackposta",
   "v": 2
  },
  "paris texas": {
@@ -10983,6 +11085,16 @@
   "query": "Šišmiš",
   "v": 2
  },
+ "six feet under": {
+  "checked": "2026-12-03",
+  "country": "",
+  "genre": "",
+  "links": {},
+  "mbid": "308b979d-cee5-442b-ba07-ce322fe495e4",
+  "name": "Six Feet Under",
+  "query": "Six Feet Under",
+  "v": 2
+ },
  "sixteen horsepower": {
   "checked": "2026-11-08",
   "query": "Sixteen Horsepower"
@@ -11864,6 +11976,11 @@
   "query": "Tbf",
   "v": 2
  },
+ "tea recital w": {
+  "checked": "2026-12-03",
+  "query": "Tea Recital w",
+  "v": 2
+ },
  "techno pilates": {
   "checked": "2026-11-10",
   "query": "TECHNO PILATES",
@@ -12037,6 +12154,21 @@
   "mbid": "fb759bfb-34ec-4f1d-91f9-fd46549bc3cd",
   "name": "The Browning",
   "query": "The Browning",
+  "v": 2
+ },
+ "the canyon observer": {
+  "checked": "2026-12-03",
+  "country": "SI",
+  "genre": "metal",
+  "links": {
+   "facebook": "https://www.facebook.com/TheCanyonObserver",
+   "instagram": "https://www.instagram.com/thecanyonobserver/",
+   "spotify": "https://open.spotify.com/artist/0w8Y1Re3MYYbayNbq9xrdx",
+   "youtube": "https://www.youtube.com/channel/UC2r15SsLlJ6rGmkGmlNeufQ"
+  },
+  "mbid": "8163e27c-e45d-4f7f-9153-3c3644f9406f",
+  "name": "The Canyon Observer",
+  "query": "The Canyon Observer",
   "v": 2
  },
  "the cassandra complex": {
@@ -12552,6 +12684,11 @@
   "mbid": "c9265ddc-089a-41d5-822f-b550a316c62f",
   "name": "The Sun Project",
   "query": "The Sun Project",
+  "v": 2
+ },
+ "the talking birds": {
+  "checked": "2026-12-03",
+  "query": "The Talking Birds",
   "v": 2
  },
  "the tiger lillies": {

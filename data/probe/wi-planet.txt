@@ -1,23 +1,5 @@
 title: Planet Music & Media
 jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebPage, Person, ImageObject, Article
-<div class=pl-card> Mi., 2. Dezember 2026 Mi., 2. Dezember 2026 NIGHT IS CALLING TOUR Beginn: 19:00 Uhr Vorverkauf: 53,50 € DOMINUM NIGHT IS CALLING TOUR Beginn: 19:00 Uhr Vorverkauf: 53,50 € | 
-<div class=pl-card-front.pl-pointer> Mi., 2. Dezember 2026 Mi., 2. Dezember 2026 NIGHT IS CALLING TOUR Beginn: 19:00 Uhr Vorverkauf: 53,50 € DOMINUM | 
-<div class=pl-date> Mi., 2. Dezember 2026 | 
-<div class=pl-thumbnail> Mi., 2. Dezember 2026 NIGHT IS CALLING TOUR Beginn: 19:00 Uhr Vorverkauf: 53,50 € | 
-<div class=pl-thumb-desc> Mi., 2. Dezember 2026 NIGHT IS CALLING TOUR Beginn: 19:00 Uhr Vorverkauf: 53,50 € | 
-<div class=pl-date> Mi., 2. Dezember 2026 | 
-<div class=pl-card> Mi., 2. Dezember 2026 Mi., 2. Dezember 2026 Machen Sie sich bitte frei! Beginn: 20:00 Uhr Vorverkauf: 37,50 € DER PHYSIOPATH Machen Sie sich bitte frei! Beginn: 20:00 Uhr Vorverkauf: 37,50 € | 
-<div class=pl-card-front.pl-pointer> Mi., 2. Dezember 2026 Mi., 2. Dezember 2026 Machen Sie sich bitte frei! Beginn: 20:00 Uhr Vorverkauf: 37,50 € DER PHYSIOPATH | 
-<div class=pl-date> Mi., 2. Dezember 2026 | 
-<div class=pl-thumbnail> Mi., 2. Dezember 2026 Machen Sie sich bitte frei! Beginn: 20:00 Uhr Vorverkauf: 37,50 € | 
-<div class=pl-thumb-desc> Mi., 2. Dezember 2026 Machen Sie sich bitte frei! Beginn: 20:00 Uhr Vorverkauf: 37,50 € | 
-<div class=pl-date> Mi., 2. Dezember 2026 | 
-<div class=pl-card> Mi., 2. Dezember 2026 Mi., 2. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 62,90 € INNA Beginn: 20:00 Uhr Vorverkauf: 62,90 € | 
-<div class=pl-card-front.pl-pointer> Mi., 2. Dezember 2026 Mi., 2. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 62,90 € INNA | 
-<div class=pl-date> Mi., 2. Dezember 2026 | 
-<div class=pl-thumbnail> Mi., 2. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 62,90 € | 
-<div class=pl-thumb-desc> Mi., 2. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 62,90 € | 
-<div class=pl-date> Mi., 2. Dezember 2026 | 
 <div class=pl-card> Do., 3. Dezember 2026 Do., 3. Dezember 2026 Rebellen & Helden Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 36,99 € RAUHBEIN Rebellen & Helden Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 36,99 € | 
 <div class=pl-card-front.pl-pointer> Do., 3. Dezember 2026 Do., 3. Dezember 2026 Rebellen & Helden Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 36,99 € RAUHBEIN | 
 <div class=pl-date> Do., 3. Dezember 2026 | 
@@ -30,4 +12,20 @@ jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebP
 <div class=pl-thumbnail> Fr., 4. Dezember 2026 Half a Century of Metal 1976-2026 Beginn: 19:00 Uhr Vorverkauf: 69,40 € | 
 <div class=pl-thumb-desc> Fr., 4. Dezember 2026 Half a Century of Metal 1976-2026 Beginn: 19:00 Uhr Vorverkauf: 69,40 € | 
 <div class=pl-date> Fr., 4. Dezember 2026 | 
+<div class=pl-card-front.pl-pointer> Fr., 4. Dezember 2026 Fr., 4. Dezember 2026 AUTUMN BRIDE | DEEP SUN | ALIA TEMPORA | THE CRESCENT'S CALL Beginn: 19:00 Uhr Vorverkauf: 21,00 € NIGHT OF SYMPHONIC POWER | 
+<div class=pl-date> Fr., 4. Dezember 2026 | 
+<div class=pl-thumbnail> Fr., 4. Dezember 2026 AUTUMN BRIDE | DEEP SUN | ALIA TEMPORA | THE CRESCENT'S CALL Beginn: 19:00 Uhr Vorverkauf: 21,00 € | 
+<div class=pl-thumb-desc> Fr., 4. Dezember 2026 AUTUMN BRIDE | DEEP SUN | ALIA TEMPORA | THE CRESCENT'S CALL Beginn: 19:00 Uhr Vorverkauf: 21,00 € | 
+<div class=pl-date> Fr., 4. Dezember 2026 | 
+<div class=pl-card> Fr., 4. Dezember 2026 Fr., 4. Dezember 2026 Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 44,60 € MIGHTY OAKS Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 44,60 € | 
+<div class=pl-card-front.pl-pointer> Fr., 4. Dezember 2026 Fr., 4. Dezember 2026 Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 44,60 € MIGHTY OAKS | 
+<div class=pl-date> Fr., 4. Dezember 2026 | 
+<div class=pl-thumbnail> Fr., 4. Dezember 2026 Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 44,60 € | 
+<div class=pl-thumb-desc> Fr., 4. Dezember 2026 Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 44,60 € | 
+<div class=pl-date> Fr., 4. Dezember 2026 | 
+<div class=pl-card-front.pl-pointer> Sa., 5. Dezember 2026 Sa., 5. Dezember 2026 MORTAL STRIKE | INFEST | DARKFALL | FALLEN UTOPIA | DYSTRUST Beginn: 18:30 Uhr Vorverkauf: 25,00 € HEADBANGERS UNITED PT V | 
+<div class=pl-date> Sa., 5. Dezember 2026 | 
+<div class=pl-thumbnail> Sa., 5. Dezember 2026 MORTAL STRIKE | INFEST | DARKFALL | FALLEN UTOPIA | DYSTRUST Beginn: 18:30 Uhr Vorverkauf: 25,00 € | 
+<div class=pl-thumb-desc> Sa., 5. Dezember 2026 MORTAL STRIKE | INFEST | DARKFALL | FALLEN UTOPIA | DYSTRUST Beginn: 18:30 Uhr Vorverkauf: 25,00 € | 
+<div class=pl-date> Sa., 5. Dezember 2026 | 
 poveznice (0): 

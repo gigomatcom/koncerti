@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-02",
-  "time": "19:30",
-  "title": "„vrijeme Plesa“ Svečani Godišnji Koncert Ansambla Lado",
-  "venue": "lisV",
-  "genre": "trad",
-  "price": "22–33 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/vrijeme-plesa-br-svecani-godisnji-koncert-ansamb-2/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
-  "date": "2026-12-02",
-  "time": "20:00",
-  "title": "Lisinski Srijedom Afro Gitano",
-  "venue": "lisM",
-  "genre": "",
-  "price": "25 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/lisinski-srijedom-br-afro-gitano/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
   "date": "2026-12-03",
   "time": "19:00",
   "title": "MORANA KASAPOVIĆ: KNJIGA S RAZLOGOM, predstavljanje knjige",
@@ -71,7 +49,7 @@
   "title": "Jacques Houdek \"kad Si Sretan\" – Najljepše Dječje Pjesme",
   "venue": "lisV",
   "genre": "djeca",
-  "price": "rasprodano",
+  "price": "25 €",
   "url": "https://www.lisinski.hr/hr/dogadanja/jacques-houdek-kad-si-sretan-najljepse-djecje-pj-3/",
   "city": "zagreb",
   "source": "lisinski"
@@ -324,7 +302,7 @@
   "title": "Josipa Lisac u Lisinskom",
   "venue": "lisV",
   "genre": "",
-  "price": "rasprodano",
+  "price": "36 €",
   "url": "https://www.lisinski.hr/hr/dogadanja/josipa-lisac-br-u-lisinskom-2/",
   "city": "zagreb",
   "source": "lisinski"
@@ -502,6 +480,17 @@
   "genre": "klasika",
   "price": "70–95 €",
   "url": "https://www.lisinski.hr/hr/dogadanja/100-violina-budimpestanski-romski-simfonijski-or-2/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-02-02",
+  "time": "20:00",
+  "title": "Goran Karan „30 za 30\": 30 Godina Moje Glazbe i Vaše Ljubavi",
+  "venue": "lisV",
+  "genre": "",
+  "price": "30–50 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/goran-karan-br-30-za-30-br-30-godina-moje-glazbe-i/",
   "city": "zagreb",
   "source": "lisinski"
  },
@@ -750,22 +739,22 @@
  {
   "date": "2027-02-23",
   "time": "20:00",
-  "title": "Glazbeni Umjetnici Zagrebu Goran Filipec, Klavir",
-  "venue": "lisM",
-  "genre": "klasika",
-  "price": "15 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/glazbeni-umjetnici-zagrebu-br-goran-filipec-klavir/",
+  "title": "Ima Neka Tajna Veza",
+  "venue": "lisV",
+  "genre": "",
+  "price": "32–55 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/ima-neka-tajna-veza/",
   "city": "zagreb",
   "source": "lisinski"
  },
  {
   "date": "2027-02-23",
   "time": "20:00",
-  "title": "Ima Neka Tajna Veza",
-  "venue": "lisV",
-  "genre": "",
-  "price": "32–55 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/ima-neka-tajna-veza/",
+  "title": "Glazbeni Umjetnici Zagrebu Goran Filipec, Klavir",
+  "venue": "lisM",
+  "genre": "klasika",
+  "price": "15 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/glazbeni-umjetnici-zagrebu-br-goran-filipec-klavir/",
   "city": "zagreb",
   "source": "lisinski"
  },

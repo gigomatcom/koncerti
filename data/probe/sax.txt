@@ -2,7 +2,10 @@ title: SAX!
 jsonld types: Organization, ImageObject, WebSite, SearchAction, EntryPoint
 <article class=event-card.reveal> 26.11., 27.11., 2.12, 3.12., 4.12., 10.12., 11.12., 16.12., 17.12. Silente Koncert Silente se vraća u Sax odraditi čak osam koncerata! Kupi ulaznicu online Dostupno i na blagajni kluba Silente | https://core-event.co/en/events/silente-u-sax-u-5b70/
 <div class=event-card-date> 26.11., 27.11., 2.12, 3.12., 4.12., 10.12., 11.12., 16.12., 17.12. | 
-<article class=event-card.reveal> nedjelja, 6.12. Ante Balen koncert Kupi ulaznicu online Ante Balen | https://core-event.co/events/[…]/
+<article class=event-card.reveal> nedjelja, 6.12. Ante Balen koncert Rasprodano Ante Balen | 
 <div class=event-card-date> nedjelja, 6.12. | 
 <div class=event-card-date> subota, 12.12. | 
-poveznice (3): https://core-event.co/en/events/silente-u-sax-u-5b70/ https://core-event.co/events/[…]/ https://core-event.co/events/when-tomorrow-comes-1df5/?fbclid=[…]
+<div class=event-card-date> nedjelja, 20.12. | 
+<article class=event-card.reveal> petak, 29.1. Podočnjaci koncert Vrijem je da Podočnjaci ponovno naprave najjači party za najjače fanove u najjačem gradu! Kupi ulaznicu online Dostupno i na blagajni kluba Podočnjaci | https://core-event.co/events/podocnjaci-0b88/
+<div class=event-card-date> petak, 29.1. | 
+poveznice (3): https://core-event.co/en/events/silente-u-sax-u-5b70/ https://core-event.co/events/podocnjaci-0b88/ https://core-event.co/events/when-tomorrow-comes-1df5/?fbclid=[…]

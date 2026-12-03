@@ -1,10 +1,10 @@
 title: Kino Šiška – Center urbane kulture
 jsonld types: 
-<tr class=> 05. 12. / 20:00 dvorana Katedrala EAGLE-EYE CHERRY I PRESTAVLJENO Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/eagle-eye-cherry/
 <tr class=> 07. 12. / 18:00 dvorana Katedrala Aksioma x Weiblov inštitut: Filmsko vesolje teorije vstop prost | https://www.kinosiska.si/dogodek/[…]/
 <tr class=> 08. 12. / 17:00 dvorana Katedrala CikCak koncerti: MRFY I RAZPRODANO Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/cikcak-koncerti-mrfy/
 <tr class=> 09. 12. / 19:00 dvorana Katedrala JUNAKI SOČE Film Nakup vstopnice | https://www.kinosiska.si/dogodek/junaki-soce/
 <tr class=> 10. 12. / 20:00 dvorana Katedrala INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija Film Nakup vstopnice | https://www.kinosiska.si/dogodek/birtija/
+<tr class=> 11. 12. / 19:30 dvorana Katedrala ŠPIL LIGA: 2. večer 14. sezone Glasba vstop prost | https://www.kinosiska.si/dogodek/spil-liga-2-vecer-14-sezone/
 <a class=no-hover> Ples/gledališče 27. 11. - 04. 12. CoFestival 2026 15. mednarodni festival sodobnega plesa Nakup vstopnice | https://www.kinosiska.si/dogodek/cofestival-2026/
 <div class=card-event-full-width> Ples/gledališče 27. 11. - 04. 12. CoFestival 2026 15. mednarodni festival sodobnega plesa Nakup vstopnice | 
 <div class=header> Ples/gledališče 27. 11. - 04. 12. CoFestival 2026 15. mednarodni festival sodobnega plesa Nakup vstopnice | 
@@ -25,18 +25,18 @@ jsonld types:
 <a class=no-hover> Vizualna umetnost 01. 10.                        - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | https://www.kinosiska.si/dogodek/dogodki-v-dobrivagi/
 <article class=card-event-small> Vizualna umetnost 01. 10.                        - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | 
 <div class=content.pass-on-hover> 01. 10.                        - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | 
-<div class=col-md-4.mt-1> Glasba 05. 12. / sob  / 20:00 EAGLE-EYE CHERRY I PRESTAVLJENO koncert | https://www.kinosiska.si/dogodek/eagle-eye-cherry/
-<a class=no-hover> Glasba 05. 12. / sob  / 20:00 EAGLE-EYE CHERRY I PRESTAVLJENO koncert | https://www.kinosiska.si/dogodek/eagle-eye-cherry/
-<article class=card-event-small> Glasba 05. 12. / sob  / 20:00 EAGLE-EYE CHERRY I PRESTAVLJENO koncert | 
-<div class=content.pass-on-hover> 05. 12. / sob  / 20:00 EAGLE-EYE CHERRY I PRESTAVLJENO koncert | 
 <div class=col-md-4.mt-1> 07. 12. / pon  / 18:00 Aksioma x Weiblov inštitut: Filmsko vesolje teorije simpozij | https://www.kinosiska.si/dogodek/[…]/
 <a class=no-hover> 07. 12. / pon  / 18:00 Aksioma x Weiblov inštitut: Filmsko vesolje teorije simpozij | https://www.kinosiska.si/dogodek/[…]/
 <article class=card-event-small> 07. 12. / pon  / 18:00 Aksioma x Weiblov inštitut: Filmsko vesolje teorije simpozij | 
 <div class=content.pass-on-hover> 07. 12. / pon  / 18:00 Aksioma x Weiblov inštitut: Filmsko vesolje teorije simpozij | 
-<div class=col-md-4.mt-1> Film 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert | https://www.kinosiska.si/dogodek/birtija/
-<a class=no-hover> Film 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert | https://www.kinosiska.si/dogodek/birtija/
-<article class=card-event-small> Film 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert | 
-<div class=content.pass-on-hover> 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert | 
+<div class=col-md-4.mt-1> Glasba 08. 12. / tor  / 17:00 CikCak koncerti: MRFY I RAZPRODANO cikel koncertov za mlada ušesa | https://www.kinosiska.si/dogodek/cikcak-koncerti-mrfy/
+<a class=no-hover> Glasba 08. 12. / tor  / 17:00 CikCak koncerti: MRFY I RAZPRODANO cikel koncertov za mlada ušesa | https://www.kinosiska.si/dogodek/cikcak-koncerti-mrfy/
+<article class=card-event-small> Glasba 08. 12. / tor  / 17:00 CikCak koncerti: MRFY I RAZPRODANO cikel koncertov za mlada ušesa | 
+<div class=content.pass-on-hover> 08. 12. / tor  / 17:00 CikCak koncerti: MRFY I RAZPRODANO cikel koncertov za mlada ušesa | 
+<div class=col-md-4.mt-1> Glasba 11. 12. / pet  / 19:30 ŠPIL LIGA: 2. večer 14. sezone koncert | https://www.kinosiska.si/dogodek/spil-liga-2-vecer-14-sezone/
+<a class=no-hover> Glasba 11. 12. / pet  / 19:30 ŠPIL LIGA: 2. večer 14. sezone koncert | https://www.kinosiska.si/dogodek/spil-liga-2-vecer-14-sezone/
+<article class=card-event-small> Glasba 11. 12. / pet  / 19:30 ŠPIL LIGA: 2. večer 14. sezone koncert | 
+<div class=content.pass-on-hover> 11. 12. / pet  / 19:30 ŠPIL LIGA: 2. večer 14. sezone koncert | 
 <div class=col-md-8.mt-1> Ples/gledališče 27. 11.                                    - 04. 12. CoFestival 2026 15. mednarodni festival sodobnega plesa Nakup vstopnice | https://www.kinosiska.si/dogodek/cofestival-2026/
 <a class=no-hover> Ples/gledališče 27. 11.                                    - 04. 12. CoFestival 2026 15. mednarodni festival sodobnega plesa Nakup vstopnice | https://www.kinosiska.si/dogodek/cofestival-2026/
 <div class=card-event-featured> Ples/gledališče 27. 11.                                    - 04. 12. CoFestival 2026 15. mednarodni festival sodobnega plesa Nakup vstopnice | 
@@ -60,4 +60,4 @@ jsonld types:
 <div class=container.text-shadow.pointer-events-disable> 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert Nakup vstopnice | 
 <div class=row> 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert Nakup vstopnice | 
 <div class=col-md-12> 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert Nakup vstopnice | 
-poveznice (4): https://www.eventim.si/event/19972932/?affiliate=VC1 https://www.kinosiska.si/dogodek/cikcak-koncerti-alostari/ https://www.kinosiska.si/dogodek/cikcak-koncerti-mrfy/ https://www.kinosiska.si/[…]/
+poveznice (5): https://www.eventim.si/event/19972932/?affiliate=VC1 https://www.kinosiska.si/dogodek/cikcak-koncerti-alostari/ https://www.kinosiska.si/dogodek/cikcak-koncerti-mrfy/ https://www.kinosiska.si/[…]/ https://www.kinosiska.si/[…]/

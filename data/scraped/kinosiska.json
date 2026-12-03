@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "time": "20:00",
-  "title": "Eagle-eye Cherry i Prestavljeno",
-  "venue": "lj-kinosiska",
-  "genre": "",
-  "price": "",
-  "url": "https://www.kinosiska.si/dogodek/eagle-eye-cherry/",
-  "city": "ljubljana",
-  "source": "kinosiska"
- },
- {
   "date": "2026-12-08",
   "time": "17:00",
   "title": "CikCak koncerti: MRFY I RAZPRODANO",
@@ -18,6 +7,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.kinosiska.si/dogodek/cikcak-koncerti-mrfy/",
+  "city": "ljubljana",
+  "source": "kinosiska"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "19:30",
+  "title": "ŠPIL LIGA: 2. večer 14. sezone",
+  "venue": "lj-kinosiska",
+  "genre": "",
+  "price": "",
+  "url": "https://www.kinosiska.si/dogodek/spil-liga-2-vecer-14-sezone/",
   "city": "ljubljana",
   "source": "kinosiska"
  }

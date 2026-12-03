@@ -6,12 +6,6 @@ jsonld types:
 <li class=event-item.tcenter.relative> Detailinfos zu Das Weihnachtspostamt Heute Das Weihnachtspostamt 12.11.2026–23.12.2026 Studio F Tickets Nähere Infos zu Das Weihnachtspostamt | /de/events/alle-events/51574/Das-Weihnachtspostamt
 <div class=event-item-inner> Detailinfos zu Das Weihnachtspostamt Heute Das Weihnachtspostamt 12.11.2026–23.12.2026 Studio F Tickets Nähere Infos zu Das Weihnachtspostamt | /de/events/alle-events/51574/Das-Weihnachtspostamt
 <a class=text-deco-none.back-side.absolute> Das Weihnachtspostamt 12.11.2026–23.12.2026 Studio F Tickets | /de/events/alle-events/51574/Das-Weihnachtspostamt
-<li class=event-item.tcenter.relative> Detailinfos zu Rea Garvey’s Christmas Calling Rea Garvey’s Christmas Calling Dienstag, 01.12.2026 Halle F Tickets Nähere Infos zu Rea Garvey’s Christmas Calling | /de/events/alle-events/51242/Rea-Garveys-Christmas-Calling
-<div class=event-item-inner> Detailinfos zu Rea Garvey’s Christmas Calling Rea Garvey’s Christmas Calling Dienstag, 01.12.2026 Halle F Tickets Nähere Infos zu Rea Garvey’s Christmas Calling | /de/events/alle-events/51242/Rea-Garveys-Christmas-Calling
-<a class=text-deco-none.back-side.absolute> Rea Garvey’s Christmas Calling Dienstag, 01.12.2026 Halle F Tickets | /de/events/alle-events/51242/Rea-Garveys-Christmas-Calling
-<li class=event-item.tcenter.relative> Detailinfos zu JODOKCELLO JODOKCELLO Donnerstag, 03.12.2026 Halle F Tickets Nähere Infos zu JODOKCELLO | /de/events/alle-events/51230/JODOKCELLO
-<div class=event-item-inner> Detailinfos zu JODOKCELLO JODOKCELLO Donnerstag, 03.12.2026 Halle F Tickets Nähere Infos zu JODOKCELLO | /de/events/alle-events/51230/JODOKCELLO
-<a class=text-deco-none.back-side.absolute> JODOKCELLO Donnerstag, 03.12.2026 Halle F Tickets | /de/events/alle-events/51230/JODOKCELLO
 <li class=event-item.tcenter.relative> Detailinfos zu BAP BAP Freitag, 04.12.2026 Halle F Tickets Nähere Infos zu BAP | /de/events/alle-events/51142/BAP
 <div class=event-item-inner> Detailinfos zu BAP BAP Freitag, 04.12.2026 Halle F Tickets Nähere Infos zu BAP | /de/events/alle-events/51142/BAP
 <a class=text-deco-none.back-side.absolute> BAP Freitag, 04.12.2026 Halle F Tickets | /de/events/alle-events/51142/BAP
@@ -27,8 +21,8 @@ jsonld types:
 <li class=event-item.tcenter.relative> Detailinfos zu Let's Dance Let's Dance 07.12.2026–08.12.2026 Halle D Tickets Nähere Infos zu Let&#039;s Dance | /de/events/alle-events/51327/Let039s-Dance
 <div class=event-item-inner> Detailinfos zu Let's Dance Let's Dance 07.12.2026–08.12.2026 Halle D Tickets Nähere Infos zu Let&#039;s Dance | /de/events/alle-events/51327/Let039s-Dance
 <a class=text-deco-none.back-side.absolute> Let's Dance 07.12.2026–08.12.2026 Halle D Tickets | /de/events/alle-events/51327/Let039s-Dance
-<li class=event-item.tcenter.relative> Detailinfos zu Der Nussknacker - UCB Der Nussknacker - UCB Dienstag, 08.12.2026 Halle F Tickets Nähere Infos zu Der Nussknacker - UCB | /de/events/alle-events/51285/Der-Nussknacker-UCB
-<div class=event-item-inner> Detailinfos zu Der Nussknacker - UCB Der Nussknacker - UCB Dienstag, 08.12.2026 Halle F Tickets Nähere Infos zu Der Nussknacker - UCB | /de/events/alle-events/51285/Der-Nussknacker-UCB
+<li class=event-item.tcenter.relative> Detailinfos zu Der Nussknacker - UCB ADVENTAKTION Der Nussknacker - UCB Dienstag, 08.12.2026 Halle F Tickets Nähere Infos zu Der Nussknacker - UCB | /de/events/alle-events/51285/Der-Nussknacker-UCB
+<div class=event-item-inner> Detailinfos zu Der Nussknacker - UCB ADVENTAKTION Der Nussknacker - UCB Dienstag, 08.12.2026 Halle F Tickets Nähere Infos zu Der Nussknacker - UCB | /de/events/alle-events/51285/Der-Nussknacker-UCB
 <a class=text-deco-none.back-side.absolute> Der Nussknacker - UCB Dienstag, 08.12.2026 Halle F Tickets | /de/events/alle-events/51285/Der-Nussknacker-UCB
 <li class=event-item.tcenter.relative> Detailinfos zu Gospel Christmas Gospel Christmas Mittwoch, 09.12.2026 Halle F Tickets Nähere Infos zu Gospel Christmas | /de/events/alle-events/51539/Gospel-Christmas
 <div class=event-item-inner> Detailinfos zu Gospel Christmas Gospel Christmas Mittwoch, 09.12.2026 Halle F Tickets Nähere Infos zu Gospel Christmas | /de/events/alle-events/51539/Gospel-Christmas
@@ -60,4 +54,10 @@ jsonld types:
 <li class=event-item.tcenter.relative> Detailinfos zu Wanda 2026 Wanda 2026 Samstag, 19.12.2026 Halle D Nähere Infos zu Wanda 2026 | /de/events/alle-events/51200/Wanda-2026
 <div class=event-item-inner> Detailinfos zu Wanda 2026 Wanda 2026 Samstag, 19.12.2026 Halle D Nähere Infos zu Wanda 2026 | /de/events/alle-events/51200/Wanda-2026
 <a class=text-deco-none.back-side.absolute> Wanda 2026 Samstag, 19.12.2026 Halle D | /de/events/alle-events/51200/Wanda-2026
+<li class=event-item.tcenter.relative> Detailinfos zu Lords of the Sound - Magic Symphony Lords of the Sound - Magic Symphony Dienstag, 22.12.2026 Halle F Tickets Nähere Infos zu Lords of the Sound - Magic Symphony | /de/events/alle-events/51376/[…]
+<div class=event-item-inner> Detailinfos zu Lords of the Sound - Magic Symphony Lords of the Sound - Magic Symphony Dienstag, 22.12.2026 Halle F Tickets Nähere Infos zu Lords of the Sound - Magic Symphony | /de/events/alle-events/51376/[…]
+<a class=text-deco-none.back-side.absolute> Lords of the Sound - Magic Symphony Dienstag, 22.12.2026 Halle F Tickets | /de/events/alle-events/51376/[…]
+<li class=event-item.tcenter.relative> Detailinfos zu Shen Yun Shen Yun 27.12.2026–30.12.2026 Halle F Tickets Nähere Infos zu Shen Yun | /de/events/alle-events/51430/Shen-Yun
+<div class=event-item-inner> Detailinfos zu Shen Yun Shen Yun 27.12.2026–30.12.2026 Halle F Tickets Nähere Infos zu Shen Yun | /de/events/alle-events/51430/Shen-Yun
+<a class=text-deco-none.back-side.absolute> Shen Yun 27.12.2026–30.12.2026 Halle F Tickets | /de/events/alle-events/51430/Shen-Yun
 poveznice (185): /de/events /de/events/after-the-show-party /de/events/alle-events /de/events/alle-events/50873/Paul-Panzer /de/events/alle-events/50980/Buelent-Ceylan-Diktatuerk /de/events/alle-events/51036/[…] /de/events/alle-events/51058/The-Music-of-Queen-Live /de/events/alle-events/51094/Tash-Sultana /de/events/alle-events/51110/Unheilig /de/events/alle-events/51138/[…] /de/events/alle-events/51142/BAP /de/events/alle-events/51148/Andrea-Berg /de/events/alle-events/51150/LEA /de/events/alle-events/51160/Nimo /de/events/alle-events/51172/One-Vision-of-Queen /de/events/alle-events/51180/Martin-Ruetter /de/events/alle-events/51182/Die-Fantastischen-Vier /de/events/alle-events/51186/Seiler-uampd-Speer /de/events/alle-events/51200/Wanda-2026 /de/events/alle-events/51202/Die-Nacht-der-Filmmusik-2026 /de/events/alle-events/51220/Riverdance-30 /de/events/alle-events/51228/[…] /de/events/alle-events/51230/JODOKCELLO /de/events/alle-events/51232/Parov-Stelar /de/events/alle-events/51238/Herbert-Groenemeyer-2027

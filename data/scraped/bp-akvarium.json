@@ -143,6 +143,17 @@
   "source": "bp-akvarium"
  },
  {
+  "date": "2026-12-10",
+  "time": "",
+  "title": "Palackposta x POKET díjátadó gála",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/palackposta-x-poket-dijatado-gala/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
   "date": "2026-12-11",
   "time": "",
   "title": "KOLG8EIGHT – VÉRREL MEGY lemezbemutató",
@@ -150,6 +161,17 @@
   "genre": "",
   "price": "",
   "url": "https://akvariumklub.hu/programok/kolg8eight-verrel-megy-lemezbemutato/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "",
+  "title": "Shift_happens/ After W. DJ Tinder",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/shift_happens-after-w-djtinder/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  },
@@ -431,7 +453,7 @@
  {
   "date": "2026-12-22",
   "time": "",
-  "title": "TARÁNY TAMÁS – Élő Show koncert",
+  "title": "TARÁNY TAMÁS – Élő Show koncert // vendég: Bíró Olivér",
   "venue": "bp-akvariumklub",
   "genre": "",
   "price": "",
@@ -458,6 +480,17 @@
   "genre": "",
   "price": "",
   "url": "https://akvariumklub.hu/programok/jamie-winchester-hrutka-robert-back-underground/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "",
+  "title": "Black Mamba Pres.: Mateo & Spirit, Beta and More Akva Waves",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/black-mamba-pres-mateo-spirit-beta-and-more/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  },
@@ -827,7 +860,7 @@
  {
   "date": "2027-03-12",
   "time": "",
-  "title": "imago mundi",
+  "title": "TELT HÁZ! imago mundi",
   "venue": "bp-akvariumklub",
   "genre": "",
   "price": "",

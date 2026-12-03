@@ -1,8 +1,8 @@
 title: Musik
 jsonld types: 
-<div class=col-xl-2.col-md-4.col-sm-6> Jawoi 2026 23 years of celluloid rock Fr 4.12.2026 20.00 Saal Barrierefrei zugänglich Mehr lesen | /programm/jawoi-2026/
-<div class=fce-teaser-event.w-100> Jawoi 2026 23 years of celluloid rock Fr 4.12.2026 20.00 Saal Barrierefrei zugänglich Mehr lesen | /programm/jawoi-2026/
-<div class=mt-auto.font-size-xs> Fr 4.12.2026 20.00 Saal Barrierefrei zugänglich | 
+<div class=col-xl-2.col-md-4.col-sm-6> Jawoi! DJ Kollektiv Roland Wagner | Wolfgang Wanderer Fr 4.12.2026 20.00 Foyer Barrierefrei zugänglich Mehr lesen | /programm/jawoi-2026/
+<div class=fce-teaser-event.w-100> Jawoi! DJ Kollektiv Roland Wagner | Wolfgang Wanderer Fr 4.12.2026 20.00 Foyer Barrierefrei zugänglich Mehr lesen | /programm/jawoi-2026/
+<div class=mt-auto.font-size-xs> Fr 4.12.2026 20.00 Foyer Barrierefrei zugänglich | 
 <div class=col-xl-2.col-md-4.col-sm-6> Elektro Guzzi & Special Guests Sa 5.12.2026 21.00 Saal Barrierefrei zugänglich Mehr lesen | /programm/elektro-guzzi-palazzo-festival/
 <div class=fce-teaser-event.w-100> Elektro Guzzi & Special Guests Sa 5.12.2026 21.00 Saal Barrierefrei zugänglich Mehr lesen | /programm/elektro-guzzi-palazzo-festival/
 <div class=mt-auto.font-size-xs> Sa 5.12.2026 21.00 Saal Barrierefrei zugänglich | 

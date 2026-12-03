@@ -131,6 +131,15 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/black-mamba-pres-mateo-spirit-beta-and-more/": {
+  "checked": "2026-12-03",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/bladerunnaz-pres-metrik-goddard-emily-makis/": {
   "checked": "2026-11-11",
   "clean": {},
@@ -950,6 +959,15 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/palackposta-x-poket-dijatado-gala/": {
+  "checked": "2026-12-03",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/pop-punk-maraton/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -1036,6 +1054,15 @@
  },
  "https://akvariumklub.hu/programok/secret-market-12-20/": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
+ "https://akvariumklub.hu/programok/shift_happens-after-w-djtinder/": {
+  "checked": "2026-12-03",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/akvariumklub/",
@@ -1375,6 +1402,14 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/tvornicakulture/"
+  }
+ },
+ "https://core-event.co/events/abop-future-retro-boogaloo-zagreb-96a7/": {
+  "checked": "2026-12-03",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/el_ej_ej/"
   }
  },
  "https://core-event.co/events/abracadabra-bozicni-specijal-64a1": {
@@ -3080,6 +3115,11 @@
   "clean": {},
   "links": {}
  },
+ "https://flex.at/event/ludex/": {
+  "checked": "2026-12-03",
+  "clean": {},
+  "links": {}
+ },
  "https://flex.at/event/marten/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -3716,6 +3756,17 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6aedb55538551ff50fbda0bd/": {
+  "checked": "2026-12-03",
+  "clean": {
+   "instagram": "https://www.instagram.com/dragstvo_i_jedinstvo"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/dragstvo_i_jedinstvo",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://mochvara.hr/event-detail/6af0a60f5b67d31433d22702/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -3850,6 +3901,19 @@
   "links": {
    "facebook": "https://www.facebook.com/mochvara",
    "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b0ec100795ced87d381bb89/": {
+  "checked": "2026-12-03",
+  "clean": {
+   "bandcamp": "https://kaparecords.bandcamp.com/album/figura",
+   "instagram": "https://www.instagram.com/thecanyonobserver/"
+  },
+  "links": {
+   "bandcamp": "https://kaparecords.bandcamp.com/album/figura",
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/thecanyonobserver/",
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
@@ -4096,6 +4160,15 @@
    "youtube": "https://www.youtube.com/user/A38Captain"
   }
  },
+ "https://www.a38.hu/en/program/keep-floyding-hu-29785": {
+  "checked": "2026-12-03",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
  "https://www.a38.hu/en/program/kiscsillag-hu-31191": {
   "checked": "2026-11-11",
   "clean": {},
@@ -4204,6 +4277,15 @@
    "youtube": "https://www.youtube.com/user/A38Captain"
   }
  },
+ "https://www.a38.hu/en/program/mike-love-us": {
+  "checked": "2026-12-03",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
  "https://www.a38.hu/en/program/nagy-emma-quintet": {
   "checked": "2026-11-19",
   "clean": {},
@@ -4296,6 +4378,15 @@
  },
  "https://www.a38.hu/en/program/signs-of-the-swarm-us": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
+ "https://www.a38.hu/en/program/six-feet-under-us": {
+  "checked": "2026-12-03",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/a38.hajo",
@@ -4521,6 +4612,15 @@
  },
  "https://www.barbanegra.hu/program/edda-muvek_20261204": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
+   "instagram": "https://www.instagram.com/barbanegrahungary",
+   "youtube": "https://www.youtube.com/@barbanegrahungary1929"
+  }
+ },
+ "https://www.barbanegra.hu/program/edda-muvek_20261220": {
+  "checked": "2026-12-03",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
@@ -5055,6 +5155,18 @@
    "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
    "instagram": "https://www.instagram.com/budapestpark/",
    "spotify": "https://open.spotify.com/artist/5KABRFD9YdzjhjS69vkq6D",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
+ "https://www.budapestpark.hu/jegyvasarlas/event/magyar-banda-2027-05-06": {
+  "checked": "2026-12-03",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/5cBPafhUiCnGzEnCwPaDGu"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/5cBPafhUiCnGzEnCwPaDGu",
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
@@ -6351,6 +6463,15 @@
    "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
   }
  },
+ "https://www.kinosiska.si/dogodek/spil-liga-2-vecer-14-sezone/": {
+  "checked": "2026-12-03",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/kinosiska.si/",
+   "instagram": "http://www.instagram.com/kinosiska",
+   "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
+  }
+ },
  "https://www.kinosiska.si/dogodek/sub_bar-taktilna-zvocna-izkusnja-za-gluhe-in-slisece/": {
   "checked": "2026-11-12",
   "clean": {},
@@ -6817,6 +6938,15 @@
  },
  "https://www.lisinski.hr/hr/dogadanja/glazbeni-umjetnici-zagrebu-br-trio-bmi-ana-batinic/": {
   "checked": "2026-11-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/goran-karan-br-30-za-30-br-30-godina-moje-glazbe-i/": {
+  "checked": "2026-12-03",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/www.lisinski.hr",
@@ -8429,6 +8559,14 @@
    "instagram": "https://www.instagram.com/orto_bar_slovenija/"
   }
  },
+ "https://www.orto-bar.com/dogodki/koncerti/master-boot-record-fulci-arottenbit/": {
+  "checked": "2026-12-03",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/noplacelikeorto",
+   "instagram": "https://www.instagram.com/orto_bar_slovenija/"
+  }
+ },
  "https://www.orto-bar.com/dogodki/koncerti/metropolis-ob-letu-osorej-ze-32-let/": {
   "checked": "2026-11-14",
   "clean": {
@@ -8736,6 +8874,20 @@
  },
  "https://www.porgy.at/events/13406/": {
   "checked": "2026-11-28",
+  "clean": {},
+  "links": {
+   "facebook": "http://www.facebook.com/share.php"
+  }
+ },
+ "https://www.porgy.at/events/13413/": {
+  "checked": "2026-12-03",
+  "clean": {},
+  "links": {
+   "facebook": "http://www.facebook.com/share.php"
+  }
+ },
+ "https://www.porgy.at/events/13416/": {
+  "checked": "2026-12-03",
   "clean": {},
   "links": {
    "facebook": "http://www.facebook.com/share.php"
@@ -9646,6 +9798,11 @@
  },
  "https://www.stadthalle.com/de/events/alle-events/51646/Erste-Bank-Open": {
   "checked": "2026-12-02",
+  "clean": {},
+  "links": {}
+ },
+ "https://www.stadthalle.com/de/events/alle-events/51648/LOBODA": {
+  "checked": "2026-12-03",
   "clean": {},
   "links": {}
  },

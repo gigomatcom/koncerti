@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-02",
-  "time": "19:00",
-  "title": "Lara Mitraković, Nora Verde, Robert Perišić",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6b0957add1495caf2417cc61/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
-  "date": "2026-12-02",
-  "time": "20:00",
-  "title": "Splean",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6a059ce1821d9c9648304d37/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-03",
   "time": "21:00",
   "title": "Foltin",
@@ -100,7 +78,7 @@
  },
  {
   "date": "2026-12-08",
-  "time": "21:00",
+  "time": "20:00",
   "title": "Desire, MOTHERMARY, Johnny Jewel",
   "venue": "mocvara",
   "genre": "",
@@ -128,6 +106,28 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6af5a8fb6f44c2a5708354d9/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "20:00",
+  "title": "Dragstvo i jedinstvo x Kefirno nebo x Sjemenište",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6aedb55538551ff50fbda0bd/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "21:00",
+  "title": "The Canyon Observer, Umiru",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b0ec100795ced87d381bb89/",
   "city": "zagreb",
   "source": "mocvara"
  },
