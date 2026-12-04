@@ -1,9 +1,5 @@
 title: Program dogodkov Narodni dom Maribor - Narodni dom Maribor
 jsonld types: 
-<div class=event-row> čet 3 dec 2026 18:00 Priporočamo Mladi za mlade: Urban Šivec solo, skupina Undecent Koncert Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/[…]/
-<div class=flag> čet 3 dec 2026 18:00 | 
-<div class=event-row> čet 3 dec 2026 19:30 Razprodano Beneški baročni orkester, Andrea Marcon, Chouchane Siranossian Orkestrski cikel Koncert 7 € - 29 € e-nakup Preberite več | https://nd-mb.si/dogodek/beneski-barocni-orkester/
-<div class=flag> čet 3 dec 2026 19:30 | 
 <div class=event-row> pet 4 dec 2026 17:00 Priporočamo Nahranimo ptice v mestu Zelena nit Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/nahranimo-ptice-v-mestu/
 <div class=flag> pet 4 dec 2026 17:00 | 
 <div class=event-row> pet 4 dec 2026 20:00 pon 14 dec 2026 20:00 Žival si! Abonma Komedija 2026/2027 22 € - 24 € e-nakup Preberite več | https://nd-mb.si/dogodek/zival-si/
@@ -60,4 +56,8 @@ jsonld types:
 <div class=event-row> sob 26 dec 2026 19:00 Priporočamo Ana Mrzla Mariborska: Ščepec soli Ulično gledališče Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/[…]/
 <div class=flag> sob 26 dec 2026 19:00 | 
 <div class=event-row> ned 27 dec 2026 11:00 Priporočamo Kroki praznuje Predstava Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/kroki-praznuje/
+<div class=flag> ned 27 dec 2026 11:00 | 
+<div class=event-row> ned 27 dec 2026 17:00 Priporočamo Vilinski ples z Rozalijo Ples Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/vilinski-ples-z-rozalijo/
+<div class=flag> ned 27 dec 2026 17:00 | 
+<div class=event-row> ned 27 dec 2026 19:00 Priporočamo Ana Mrzla Mariborska: Rokovnjači Ulično gledališče Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/ana-mrzla-mariborska-rokovnjaci/
 poveznice (28): /narodni-dom-maribor/programski-sklopi/festivali/ https://nd-mb.si/dogodek/[…]/ https://nd-mb.si/dogodek/[…]/ https://nd-mb.si/narodni-dom-maribor/o-narodnem-domu-maribor/koncertna-poslovalnica/ https://nd-mb.si/narodni-dom-maribor/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/abomna-kekec/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/abonma-komedija/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/art-kamp/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festival-lent/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festival-maribor/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festivali/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/jazz-v-narodnem-domu/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/komorni-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/kulturni-dnevnik/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/lastna-produkcija/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/mladinski-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/orkestrski-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/promenadni-koncerti/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/vetrinjski-dvor/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/vilinsko-mesto/ https://nd-mb.si/tag/koncert/ https://nd-mb.si/vetrinjski-dvor/program-vetrinjski-dvor/

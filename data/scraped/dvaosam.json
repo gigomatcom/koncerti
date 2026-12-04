@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "time": "21:00",
-  "title": "Die Hausers",
-  "venue": "dvaosam",
-  "genre": "",
-  "price": "",
-  "url": "https://dvaosam.com/event-detail/6ae3203a681449a5268388da/",
-  "city": "zagreb",
-  "source": "dvaosam"
- },
- {
   "date": "2026-12-04",
   "time": "22:30",
   "title": "Proper. - 1st Edition W/ Chris Shely, Día Un, Ivy Lunn",
@@ -62,6 +51,17 @@
   "genre": "",
   "price": "",
   "url": "https://dvaosam.com/event-detail/6b0032caf01fcc6e8c9ba82d/",
+  "city": "zagreb",
+  "source": "dvaosam"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "20:00",
+  "title": "SLAYGROUND Christmas Edittion",
+  "venue": "dvaosam",
+  "genre": "",
+  "price": "",
+  "url": "https://dvaosam.com/event-detail/6b0d3511547eb2bd3f66e6ba/",
   "city": "zagreb",
   "source": "dvaosam"
  }

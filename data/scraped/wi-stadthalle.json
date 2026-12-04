@@ -2,7 +2,7 @@
  {
   "date": "2026-12-04",
   "time": "",
-  "title": "BAP",
+  "title": "BAP Heute",
   "venue": "wi-stadthalle",
   "genre": "",
   "price": "",
@@ -13,7 +13,7 @@
  {
   "date": "2026-12-04",
   "time": "",
-  "title": "Parov Stelar",
+  "title": "Parov Stelar Heute",
   "venue": "wi-stadthalle",
   "genre": "",
   "price": "",
@@ -1008,6 +1008,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.stadthalle.com/de/events/alle-events/51562/6K-UNITED",
+  "city": "bec",
+  "source": "wi-stadthalle"
+ },
+ {
+  "date": "2027-07-20",
+  "time": "",
+  "title": "Jennifer Lopez",
+  "venue": "wi-stadthalle",
+  "genre": "",
+  "price": "",
+  "url": "https://www.stadthalle.com/de/events/alle-events/51650/Jennifer-Lopez",
   "city": "bec",
   "source": "wi-stadthalle"
  },

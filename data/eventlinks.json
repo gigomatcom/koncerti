@@ -2488,6 +2488,14 @@
    "instagram": "https://www.instagram.com/crkva_rijeka/"
   }
  },
+ "https://core-event.co/events/ri-rock-kipic-2026-svecana-dodjela-i-koncert-klub-palach-534f/": {
+  "checked": "2026-12-04",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/core_event/"
+  }
+ },
  "https://core-event.co/events/ring-abba-tribute-u-pogonu-badb/": {
   "checked": "2026-11-09",
   "clean": {
@@ -3021,6 +3029,14 @@
  },
  "https://dvaosam.com/event-detail/6b058d1a965933454d1e0b68/": {
   "checked": "2026-11-24",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/jabuka2.8",
+   "instagram": "https://www.instagram.com/jabuka2.8"
+  }
+ },
+ "https://dvaosam.com/event-detail/6b0d3511547eb2bd3f66e6ba/": {
+  "checked": "2026-12-04",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/jabuka2.8",
@@ -3839,6 +3855,15 @@
  },
  "https://mochvara.hr/event-detail/6afb0f56322483ef651df021/": {
   "checked": "2026-11-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6afb100f322483ef6520289c/": {
+  "checked": "2026-12-04",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/mochvara",
@@ -5125,6 +5150,18 @@
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
+ "https://www.budapestpark.hu/jegyvasarlas/event/horvath-tamas-2027-07-02": {
+  "checked": "2026-12-04",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/4I1y8Rd0H2NGXMzmT6JWsz"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/4I1y8Rd0H2NGXMzmT6JWsz",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
  "https://www.budapestpark.hu/jegyvasarlas/event/istvan-a-kiraly-a-koncert-2027-08-20": {
   "checked": "2026-11-12",
   "clean": {},
@@ -5206,6 +5243,18 @@
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
+ "https://www.budapestpark.hu/jegyvasarlas/event/nagy-bogi-2027-09-23": {
+  "checked": "2026-12-04",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/3VgOKuwKvAYU4aT7atESfM"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/3VgOKuwKvAYU4aT7atESfM",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
  "https://www.budapestpark.hu/jegyvasarlas/event/og-fluor-2027-08-07": {
   "checked": "2026-11-12",
   "clean": {
@@ -5284,6 +5333,18 @@
   "links": {
    "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
    "instagram": "https://www.instagram.com/budapestpark/",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
+ "https://www.budapestpark.hu/jegyvasarlas/event/wellhello-2027-06-04": {
+  "checked": "2026-12-04",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/4URlJ0EofF5gUvCGDtxr3m"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/4URlJ0EofF5gUvCGDtxr3m",
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
@@ -5438,6 +5499,19 @@
    "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
    "instagram": "https://www.instagram.com/cankarjevdom/",
    "youtube": "https://www.youtube.com/user/Cankarjevdom"
+  }
+ },
+ "https://www.cd-cc.si/kultura/glasba/izstekani-freekind": {
+  "checked": "2026-12-04",
+  "clean": {
+   "facebook": "https://www.facebook.com/freekindmusic",
+   "instagram": "https://www.instagram.com/freekindmusic",
+   "youtube": "https://www.youtube.com/@Val2o2/playlists"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/freekindmusic",
+   "instagram": "https://www.instagram.com/freekindmusic",
+   "youtube": "https://www.youtube.com/@Val2o2/playlists"
   }
  },
  "https://www.cd-cc.si/kultura/glasba/izstekani-leopold-i": {
@@ -6546,6 +6620,15 @@
  },
  "https://www.kset.org/dogadaj/2026-12-02-kset50-lip-sync-crni-macak/": {
   "checked": "2026-11-25",
+  "clean": {},
+  "links": {
+   "facebook": "http://www.facebook.com/KSETZg",
+   "instagram": "https://www.instagram.com/klubkset/",
+   "youtube": "http://www.youtube.com/user/KsetVideo"
+  }
+ },
+ "https://www.kset.org/dogadaj/2026-12-07-sam-svoj-majstor-kset/": {
+  "checked": "2026-12-04",
   "clean": {},
   "links": {
    "facebook": "http://www.facebook.com/KSETZg",
@@ -8437,6 +8520,14 @@
    "instagram": "https://www.instagram.com/orto_bar_slovenija/"
   }
  },
+ "https://www.orto-bar.com/dogodki/dj/predbozicni-orto-discofunky-70s80s90s-party-4/": {
+  "checked": "2026-12-04",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/noplacelikeorto",
+   "instagram": "https://www.instagram.com/orto_bar_slovenija/"
+  }
+ },
  "https://www.orto-bar.com/dogodki/koncerti/30-let-foltin/": {
   "checked": "2026-11-27",
   "clean": {
@@ -8537,6 +8628,14 @@
  },
  "https://www.orto-bar.com/dogodki/koncerti/kequetz-zda-1-se-te-mam-rad-ep-release/": {
   "checked": "2026-11-18",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/noplacelikeorto",
+   "instagram": "https://www.instagram.com/orto_bar_slovenija/"
+  }
+ },
+ "https://www.orto-bar.com/dogodki/koncerti/led-zeppelin-2-0-led-zeppelin-tribute-band-3/": {
+  "checked": "2026-12-04",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/noplacelikeorto",
@@ -9803,6 +9902,11 @@
  },
  "https://www.stadthalle.com/de/events/alle-events/51648/LOBODA": {
   "checked": "2026-12-03",
+  "clean": {},
+  "links": {}
+ },
+ "https://www.stadthalle.com/de/events/alle-events/51650/Jennifer-Lopez": {
+  "checked": "2026-12-04",
   "clean": {},
   "links": {}
  },

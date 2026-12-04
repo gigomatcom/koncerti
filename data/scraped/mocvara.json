@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "time": "21:00",
-  "title": "Foltin",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6aba39cd285befa19b3eba6d/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-04",
   "time": "21:00",
   "title": "Kriva Istina, FNC Diverzant, Suplexx, Kiselly",
@@ -128,6 +117,17 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6b0ec100795ced87d381bb89/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "22:00",
+  "title": "Balkan rock",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6afb100f322483ef6520289c/",
   "city": "zagreb",
   "source": "mocvara"
  },

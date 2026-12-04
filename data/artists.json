@@ -1275,6 +1275,11 @@
   "query": "BAP",
   "v": 2
  },
+ "bap heute": {
+  "checked": "2026-12-04",
+  "query": "BAP Heute",
+  "v": 2
+ },
  "barbara bruckmuller jazz orchestra all is move": {
   "checked": "2026-11-10",
   "query": "Barbara Bruckmüller Jazz Orchestra 'All Is Move",
@@ -3468,6 +3473,11 @@
   "checked": "2026-11-08",
   "query": "EDO MAAJKA na Šalati!"
  },
+ "efrat alony am i a stand in": {
+  "checked": "2026-12-04",
+  "query": "Efrat Alony 'Am I a stand in",
+  "v": 2
+ },
  "egy a multunk": {
   "checked": "2026-11-21",
   "query": "Egy a Múltunk",
@@ -5052,6 +5062,23 @@
   "query": "Horizontal Zebra",
   "v": 2
  },
+ "horvath tamas": {
+  "checked": "2026-12-04",
+  "country": "HU",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/5540849",
+   "facebook": "https://www.facebook.com/107742272604153",
+   "instagram": "https://www.instagram.com/Horvathtomi/",
+   "spotify": "https://open.spotify.com/artist/4I1y8Rd0H2NGXMzmT6JWsz",
+   "web": "https://horvathtamas.com/",
+   "youtube": "https://www.youtube.com/channel/UCulee-FYP6F4PVYC2qSObDA"
+  },
+  "mbid": "ccc3b93a-d0cf-4d24-b64e-8e9c1afcbd11",
+  "name": "Horváth Tamás",
+  "query": "Horváth Tamás",
+  "v": 2
+ },
  "howie day": {
   "checked": "2026-11-09",
   "country": "US",
@@ -5446,6 +5473,11 @@
   "checked": "2026-11-08",
   "query": "Iza ugla"
  },
+ "izstekani freekind": {
+  "checked": "2026-12-04",
+  "query": "Izštekani freekind.",
+  "v": 2
+ },
  "izstekani leopold i": {
   "checked": "2026-11-10",
   "query": "Izštekani Leopold I.",
@@ -5645,6 +5677,24 @@
   "mbid": "470a4ced-1323-4c91-8fd5-0bb3fb4c932a",
   "name": "Jeff Mills",
   "query": "Jeff Mills",
+  "v": 2
+ },
+ "jennifer lopez": {
+  "checked": "2026-12-04",
+  "country": "US",
+  "genre": "pop",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/45",
+   "facebook": "https://www.facebook.com/jenniferlopez",
+   "instagram": "https://www.instagram.com/jlo/",
+   "soundcloud": "https://soundcloud.com/jenniferlopez",
+   "spotify": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR",
+   "web": "https://onthejlo.com/",
+   "youtube": "https://www.youtube.com/user/JenniferLopez"
+  },
+  "mbid": "f0602f55-1770-483d-89bd-4bae0d0ac086",
+  "name": "Jennifer Lopez",
+  "query": "Jennifer Lopez",
   "v": 2
  },
  "jeno puporka": {
@@ -8649,6 +8699,11 @@
   "query": "Nagy Bogi",
   "v": 2
  },
+ "nagy bogi egy valora valt alom": {
+  "checked": "2026-12-04",
+  "query": "Nagy Bogi Egy valóra vált álom",
+  "v": 2
+ },
  "nagy emma quintet": {
   "checked": "2026-11-09",
   "country": "HU",
@@ -10193,6 +10248,11 @@
   "query": "Rhapsody of Fire",
   "v": 2
  },
+ "ri rock kipic 2026": {
+  "checked": "2026-12-04",
+  "query": "Ri Rock Kipić 2026",
+  "v": 2
+ },
  "richie kotzen": {
   "checked": "2026-12-01",
   "country": "",
@@ -10362,6 +10422,22 @@
   "mbid": "d006fbef-d230-4082-863a-2d779b6848d4",
   "name": "Rómeó vérzik",
   "query": "Rómeó Vérzik",
+  "v": 2
+ },
+ "roni kaspi": {
+  "checked": "2026-12-04",
+  "country": "IL",
+  "genre": "jazz",
+  "links": {
+   "facebook": "https://www.facebook.com/RONIPONIMUSIC",
+   "instagram": "https://www.instagram.com/roniponi100/",
+   "spotify": "https://open.spotify.com/artist/12mubYgIHWEtjzaEi41bv9",
+   "web": "https://www.ronikaspi.com/",
+   "youtube": "https://www.youtube.com/channel/UCX8WYTT1p_1ogmu82n81Zbw"
+  },
+  "mbid": "907bf2df-8f45-4913-8a51-e3cb84d8ea89",
+  "name": "Roni Kaspi",
+  "query": "Roni Kaspi",
   "v": 2
  },
  "rostiljarka live 2026": {
@@ -10547,6 +10623,11 @@
  "saloma": {
   "checked": "2026-11-12",
   "query": "Saloma",
+  "v": 2
+ },
+ "sam svoj majstor": {
+  "checked": "2026-12-04",
+  "query": "Sam svoj majstor",
   "v": 2
  },
  "santiano": {
@@ -11201,6 +11282,11 @@
   "mbid": "86b510a3-b939-4fc4-9f71-94c6e7018f57",
   "name": "Slavonske Lole",
   "query": "Slavonske Lole",
+  "v": 2
+ },
+ "slayground christmas edittion": {
+  "checked": "2026-12-04",
+  "query": "SLAYGROUND Christmas Edittion",
   "v": 2
  },
  "slusaj ovo": {

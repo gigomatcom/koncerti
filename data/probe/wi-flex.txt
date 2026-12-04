@@ -43,12 +43,12 @@ jsonld types: Event, Event, Event, Event, Event, Event, Event, Event, Event, Eve
 <article class=[…].post-8051.tribe_events> 2 Dezember @ 19:00 - 23:00 Kid Kapichi | https://flex.at/event/kid-kapichi/
 <div class=[…]> 2 Dezember @ 19:00 - 23:00 Kid Kapichi | https://flex.at/event/kid-kapichi/
 <div class=[…].tribe-common-b2> 2 Dezember @ 19:00 - 23:00 | 
-<div class=[…].[…]> 3 Dezember 3 Dezember @ 18:00 - 23:00 United Battle Culture | https://flex.at/event/united-battle-culture-2/
+<div class=[…]> 3 Dezember 3 Dezember @ 18:00 - 23:00 United Battle Culture | https://flex.at/event/united-battle-culture-2/
 <div class=tribe-events-c-day-marker.[…]> 3 Dezember | 
 <article class=[…].post-8824.tribe_events> 3 Dezember @ 18:00 - 23:00 United Battle Culture | https://flex.at/event/united-battle-culture-2/
 <div class=[…]> 3 Dezember @ 18:00 - 23:00 United Battle Culture | https://flex.at/event/united-battle-culture-2/
 <div class=[…].tribe-common-b2> 3 Dezember @ 18:00 - 23:00 | 
-<div class=[…]> 4 Dezember 4 Dezember @ 18:30 - 23:00 DONNA SAVAGE & BRENK SINATRA 4 Dezember @ 19:00 - 23:00 Ludex 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/donna-savage-brenk-sinatra/
+<div class=[…].[…]> 4 Dezember 4 Dezember @ 18:30 - 23:00 DONNA SAVAGE & BRENK SINATRA 4 Dezember @ 19:00 - 23:00 Ludex 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/donna-savage-brenk-sinatra/
 <div class=tribe-events-c-day-marker.[…]> 4 Dezember | 
 <article class=[…].post-8462.tribe_events> 4 Dezember @ 18:30 - 23:00 DONNA SAVAGE & BRENK SINATRA | https://flex.at/event/donna-savage-brenk-sinatra/
 <div class=[…]> 4 Dezember @ 18:30 - 23:00 DONNA SAVAGE & BRENK SINATRA | https://flex.at/event/donna-savage-brenk-sinatra/

@@ -1,6 +1,6 @@
 [
  {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "time": "",
   "title": "Silente u Sax-u!",
   "venue": "sax",
@@ -9,18 +9,6 @@
   "url": "https://core-event.co/events/silente-u-sax-u-5b70/",
   "city": "zagreb",
   "venue_name": "SAX club",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-03",
-  "time": "21:00",
-  "title": "Svemirko u Vintage-u!",
-  "venue": "vintage",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/svemirko-u-vintage-u-ece8/",
-  "city": "zagreb",
-  "venue_name": "Vintage Industrial Bar",
   "source": "coreevent"
  },
  {
@@ -669,6 +657,18 @@
   "url": "https://core-event.co/events/repetitor-u-tvornici-kulture-07d0/",
   "city": "zagreb",
   "venue_name": "TVORNICA KULTURE",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-01-30",
+  "time": "21:00",
+  "title": "Ri Rock Kipić 2026: svečana dodjela i koncert",
+  "venue": "ri-palach",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/ri-rock-kipic-2026-svecana-dodjela-i-koncert-klub-palach-534f/",
+  "city": "rijeka",
+  "venue_name": "Klub Palach",
   "source": "coreevent"
  },
  {

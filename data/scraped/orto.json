@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "time": "",
-  "title": "The Dreams",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "20 €",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/the-dreams-2/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
-  "date": "2026-12-03",
-  "time": "",
-  "title": "Interferenzza",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "13 €",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/interferenzza-3/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
   "date": "2026-12-04",
   "time": "",
   "title": "30 let Foltin",
@@ -73,6 +51,28 @@
   "genre": "",
   "price": "",
   "url": "https://www.orto-bar.com/dogodki/koncerti/master-boot-record-fulci-arottenbit/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "",
+  "title": "Predbožični Orto DISCO,FUNKY 70’S,80’S,90’S PARTY",
+  "venue": "lj-orto",
+  "genre": "dj",
+  "price": "8–10 €",
+  "url": "https://www.orto-bar.com/dogodki/dj/predbozicni-orto-discofunky-70s80s90s-party-4/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "",
+  "title": "LED ZEPPELIN 2.0. – Led Zeppelin Tribute Band",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "12–15 €",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/led-zeppelin-2-0-led-zeppelin-tribute-band-3/",
   "city": "ljubljana",
   "source": "orto"
  }

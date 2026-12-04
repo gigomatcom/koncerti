@@ -132,6 +132,28 @@
   "source": "bp-budapestpark"
  },
  {
+  "date": "2027-06-04",
+  "time": "",
+  "title": "Wellhello",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/wellhello-2027-06-04",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-07-02",
+  "time": "",
+  "title": "Horváth Tamás",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/horvath-tamas-2027-07-02",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
   "date": "2027-07-31",
   "time": "",
   "title": "Follow The Flow",
@@ -150,6 +172,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.budapestpark.hu/jegyvasarlas/event/istvan-a-kiraly-a-koncert-2027-08-20",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-09-23",
+  "time": "",
+  "title": "Nagy Bogi Egy valóra vált álom",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/nagy-bogi-2027-09-23",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
