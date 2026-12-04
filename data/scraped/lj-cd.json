@@ -12,7 +12,7 @@
  },
  {
   "date": "2026-12-04",
-  "time": "20:00",
+  "time": "",
   "title": "Votia (Reunion)",
   "venue": "lj-cankarjev",
   "genre": "",
@@ -183,6 +183,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/laibach-volkswagner-re-visited",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-02-02",
+  "time": "",
+  "title": "Mihael Hrustelj in Bowrain - dvojni solo koncert",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/mihael-hrustelj-in-bowrain-dvojni-solo-koncert",
   "city": "ljubljana",
   "source": "lj-cd"
  },

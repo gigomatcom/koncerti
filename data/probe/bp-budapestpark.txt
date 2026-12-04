@@ -23,10 +23,10 @@ jsonld types:
 <div class=splide__slide__short> Scooter 2027. június 12. | 
 <div class=splide__slide__main> Scooter 2027. június 12. szombat Kapunyitás 17:00 Nemzetközi koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/scooter-2027-06-12
 <div class=box-info> Scooter 2027. június 12. szombat Kapunyitás 17:00 Nemzetközi koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/scooter-2027-06-12
-<li class=splide__slide> Csinibaba Táncdalfesztivál - Hello Tourist 2027. május 27. Csinibaba Táncdalfesztivál - Hello Tourist 2027. május 27. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/[…]
-<div class=splide__slide__short> Csinibaba Táncdalfesztivál - Hello Tourist 2027. május 27. | 
-<div class=splide__slide__main> Csinibaba Táncdalfesztivál - Hello Tourist 2027. május 27. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/[…]
-<div class=box-info> Csinibaba Táncdalfesztivál - Hello Tourist 2027. május 27. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/[…]
+<li class=splide__slide> Csinibaba Táncdalfesztivál - Hello.Tourist! 2027. május 27. Csinibaba Táncdalfesztivál - Hello.Tourist! 2027. május 27. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/[…]
+<div class=splide__slide__short> Csinibaba Táncdalfesztivál - Hello.Tourist! 2027. május 27. | 
+<div class=splide__slide__main> Csinibaba Táncdalfesztivál - Hello.Tourist! 2027. május 27. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/[…]
+<div class=box-info> Csinibaba Táncdalfesztivál - Hello.Tourist! 2027. május 27. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/[…]
 <li class=splide__slide> Motionless in White 2027. június 13. Motionless in White 2027. június 13. vasárnap Kapunyitás 18:00 Nemzetközi koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/motionless-in-white-20270613
 <div class=splide__slide__short> Motionless in White 2027. június 13. | 
 <div class=splide__slide__main> Motionless in White 2027. június 13. vasárnap Kapunyitás 18:00 Nemzetközi koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/motionless-in-white-20270613
@@ -58,6 +58,6 @@ jsonld types:
 <div class=splide__slide__short> A Káprázatos Carson Coma Cirkusz Show! ★ Porondmester: Thuróczy Szabolcs 2027. május 14. | 
 <div class=splide__slide__main> A Káprázatos Carson Coma Cirkusz Show! ★ Porondmester: Thuróczy Szabolcs 2027. május 14. péntek Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/carson-coma-2027-05-14
 <div class=box-info> A Káprázatos Carson Coma Cirkusz Show! ★ Porondmester: Thuróczy Szabolcs 2027. május 14. péntek Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/carson-coma-2027-05-14
-<li class=splide__slide> Csinibaba Táncdalfesztivál - Hello Tourist 2027. május 27. Csinibaba Táncdalfesztivál - Hello Tourist 2027. május 27. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/[…]
-<div class=splide__slide__short> Csinibaba Táncdalfesztivál - Hello Tourist 2027. május 27. | 
+<li class=splide__slide> Csinibaba Táncdalfesztivál - Hello.Tourist! 2027. május 27. Csinibaba Táncdalfesztivál - Hello.Tourist! 2027. május 27. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/[…]
+<div class=splide__slide__short> Csinibaba Táncdalfesztivál - Hello.Tourist! 2027. május 27. | 
 poveznice (45): /jegyvasarlas/event/alt-j-2027-06-23 /jegyvasarlas/event/aws-2027-06-03 /jegyvasarlas/event/carson-coma-2027-05-14 /jegyvasarlas/event/co-lee-2027-06-11 /jegyvasarlas/event/[…] /jegyvasarlas/event/follow-the-flow-2027-07-31 /jegyvasarlas/event/horvath-tamas-2027-07-02 /jegyvasarlas/event/[…] /jegyvasarlas/event/joe-bonamassa-20270720 /jegyvasarlas/event/kuplung-2027-08-05 /jegyvasarlas/event/magyar-banda-2027-05-06 /jegyvasarlas/event/[…] /jegyvasarlas/event/motionless-in-white-20270613 /jegyvasarlas/event/mudfield-2027-04-29 /jegyvasarlas/event/nagy-bogi-2027-09-23 /jegyvasarlas/event/og-fluor-2027-08-07 /jegyvasarlas/event/scooter-2027-06-12 /jegyvasarlas/event/skillet-20270729 /jegyvasarlas/event/[…] /jegyvasarlas/event/the-cult-2027-08-15 /jegyvasarlas/event/the-neighbourhood-2027-06-28 /jegyvasarlas/event/total-dance-cabrio-2027-05-29 /jegyvasarlas/event/wellhello-2027-06-04 https://www.budapestpark.hu/events/alt-j-2027-06-23 https://www.budapestpark.hu/events/aws-2027-06-03

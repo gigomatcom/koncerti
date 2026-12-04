@@ -47,17 +47,17 @@ jsonld types:
 <div class=md:min-w-40> Wednesday Jul 21. | 
 <div class=md:min-w-40> Thursday Jul 22. | 
 <div class=md:min-w-40> Tuesday Jul 27. | 
+<li class=glide__slide> Kolibri, vendég: Héra Barnabás 2026 Dec 4. | https://www.a38.hu/en/picture-gallery/kolibri-vendeg-hera-barnabas
+<a class=hover-zoom-container.block.cursor-pointer> Kolibri, vendég: Héra Barnabás 2026 Dec 4. | https://www.a38.hu/en/picture-gallery/kolibri-vendeg-hera-barnabas
+<div class=bg-red-2/50.flex.flex-col> Kolibri, vendég: Héra Barnabás 2026 Dec 4. | 
+<div class=card-content.text-left> Kolibri, vendég: Héra Barnabás 2026 Dec 4. | 
 <li class=glide__slide> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | https://www.a38.hu/en/picture-gallery/[…]
 <a class=hover-zoom-container.block.cursor-pointer> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | https://www.a38.hu/en/picture-gallery/[…]
-<div class=bg-red-2/50.flex.flex-col> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | 
+<div class=bg-blue-4/50.flex.flex-col> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | 
 <div class=card-content.text-left> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | 
 <li class=glide__slide> Lenkke_ 2026 Nov 21. | https://www.a38.hu/en/picture-gallery/lenkke_
 <a class=hover-zoom-container.block.cursor-pointer> Lenkke_ 2026 Nov 21. | https://www.a38.hu/en/picture-gallery/lenkke_
-<div class=bg-blue-4/50.flex.flex-col> Lenkke_ 2026 Nov 21. | 
+<div class=bg-blue-5/50.flex.flex-col> Lenkke_ 2026 Nov 21. | 
 <div class=card-content.text-left> Lenkke_ 2026 Nov 21. | 
 <li class=glide__slide> Psychedelic Porn Crumpets (AU) 2026 Nov 17. | https://www.a38.hu/en/picture-gallery/psychedelic-porn-crumpets-au
-<a class=hover-zoom-container.block.cursor-pointer> Psychedelic Porn Crumpets (AU) 2026 Nov 17. | https://www.a38.hu/en/picture-gallery/psychedelic-porn-crumpets-au
-<div class=bg-blue-5/50.flex.flex-col> Psychedelic Porn Crumpets (AU) 2026 Nov 17. | 
-<div class=card-content.text-left> Psychedelic Porn Crumpets (AU) 2026 Nov 17. | 
-<li class=glide__slide> Next Level pres.: Modestep Liv... 2026 Nov 13. | https://www.a38.hu/en/picture-gallery/[…]
 poveznice (113): https://ec.europa.eu/programmes/creative-europe/ https://www.a38.hu/en/event-organizing https://www.a38.hu/en/ical/programs https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/program/2330-bladerunnaz https://www.a38.hu/en/program/2330-bladerunnaz?#!checkout https://www.a38.hu/en/program/4s-street-hu-31029 https://www.a38.hu/en/program/allah-las-us-32318 https://www.a38.hu/en/program/allah-las-us-32318?#!checkout https://www.a38.hu/en/program/anima-sound-system-32105 https://www.a38.hu/en/program/anima-sound-system-32105?#!checkout https://www.a38.hu/en/program/aranyakkord-hu-32647 https://www.a38.hu/en/program/aranyakkord-hu-32647?#!checkout https://www.a38.hu/en/program/baby-lasagna-hr https://www.a38.hu/en/program/baby-lasagna-hr?#!checkout https://www.a38.hu/en/program/bed-by-10pm-uk https://www.a38.hu/en/program/bed-by-10pm-uk?#!checkout https://www.a38.hu/en/program/budapest-bar-hu-32378 https://www.a38.hu/en/program/budapest-bar-hu-32378?#!checkout https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385 https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385?#!checkout https://www.a38.hu/en/program/deluxe-fr-32756 https://www.a38.hu/en/program/deluxe-fr-32756?#!checkout https://www.a38.hu/en/program/down-for-whatever-hu

@@ -1,6 +1,6 @@
 title: HNK - Opera
 jsonld types: 
-bez prepoznatih datuma; html bytes=453506
+bez prepoznatih datuma; html bytes=453463
 api/json hints: /hr/raspored/, /hr/raspored/?predstava=aida-nova, /hr/raspored/?predstava=cabaret, /hr/raspored/?predstava=godine, /hr/raspored/?predstava=idealan-muž, /hr/raspored/?predstava=iza-kulisa, /hr/raspored/?predstava=kazimirs-colours-rossini-cards, /hr/raspored/?predstava=la-bohème, /hr/raspored/?predstava=maria-stuart, /hr/raspored/?predstava=[…], /hr/raspored/?predstava=nikola-šubić-zrinjski, /hr/raspored/?predstava=orašarr2025, /hr/raspored/?predstava=raseljene, /hr/raspored/?predstava=saloma, /hr/raspored/?predstava=tko-pjeva-zlo-ne-misli
 <select class=third.filter-select> Sve kategorije Opera Drama Balet Koncert Ostalo ZAGREBAČKI OPERNI FESTIVAL HNK2 HNK2EU
 <div class=item.keep-img-ratio> Sub 05 Opera Solisti Opernog studija i stipendisti Opere HNK-a u Zagrebu Advent s Operom HNK-a u Zagrebu Ispred kazališta 17:30 Ispred kazališta

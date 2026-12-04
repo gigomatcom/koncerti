@@ -1193,6 +1193,11 @@
   "query": "Baby Lasagna u Rijeci!",
   "v": 2
  },
+ "back to nulte": {
+  "checked": "2026-12-04",
+  "query": "Back to nulte",
+  "v": 2
+ },
  "back to the 2000": {
   "checked": "2026-11-09",
   "query": "Back To the 2000",
@@ -1456,6 +1461,11 @@
   "mbid": "b44a1850-3a9e-4784-8428-40b38a2a7a05",
   "name": "Berq",
   "query": "Berq",
+  "v": 2
+ },
+ "beyond the horizon": {
+  "checked": "2026-12-04",
+  "query": "Beyond the Horizon",
   "v": 2
  },
  "big band": {
@@ -2538,6 +2548,16 @@
   "query": "Cordoba78",
   "v": 2
  },
+ "corneus": {
+  "checked": "2026-12-04",
+  "country": "DE",
+  "genre": "",
+  "links": {},
+  "mbid": "ff09fd44-c4be-4a44-91ff-111c5daf8094",
+  "name": "Corneus",
+  "query": "Corneus",
+  "v": 2
+ },
  "corvinus kozgaz golyabal": {
   "checked": "2026-11-16",
   "query": "Corvinus Közgáz Gólyabál",
@@ -2599,6 +2619,22 @@
  "csinibaba tancdalfesztival": {
   "checked": "2026-11-11",
   "query": "Csinibaba Táncdalfesztivál",
+  "v": 2
+ },
+ "csinszka": {
+  "checked": "2026-12-04",
+  "country": "HU",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/210583287",
+   "facebook": "https://www.facebook.com/csinszkacsernik",
+   "instagram": "https://www.instagram.com/csinszka.hu/",
+   "spotify": "https://open.spotify.com/artist/5Tnw6MRgzvpCp6iH0YHKJ6",
+   "youtube": "https://www.youtube.com/channel/UCRGZQcqvRJ0zSrAtj8QU4Qw"
+  },
+  "mbid": "b4c0a7ea-af0a-4cb0-92ac-0cd49484d150",
+  "name": "Csinszka",
+  "query": "Csinszka",
   "v": 2
  },
  "cudnovata dama trema": {
@@ -4311,6 +4347,16 @@
   "query": "GAB & 4ma",
   "v": 2
  },
+ "galleries": {
+  "checked": "2026-12-04",
+  "country": "",
+  "genre": "",
+  "links": {},
+  "mbid": "78e3b1f7-5574-47f0-9059-5812ec976d8a",
+  "name": "Galleries",
+  "query": "Galleries",
+  "v": 2
+ },
  "galliano": {
   "checked": "2026-11-11",
   "country": "GB",
@@ -4684,6 +4730,23 @@
   "mbid": "bc070621-e684-4c3e-aaa0-cf3d4fbcbdfd",
   "name": "Gustafi",
   "query": "Gustafi",
+  "v": 2
+ },
+ "gwar": {
+  "checked": "2026-12-04",
+  "country": "US",
+  "genre": "metal",
+  "links": {
+   "bandcamp": "https://gwar.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/13096",
+   "facebook": "https://www.facebook.com/gwar",
+   "instagram": "https://www.instagram.com/gwar/",
+   "spotify": "https://open.spotify.com/artist/3dnH7fdVm2X07MK6Fkbhbt",
+   "web": "http://www.gwar.net/"
+  },
+  "mbid": "f7ccd53a-234c-4800-8d1b-21b201bad1de",
+  "name": "GWAR",
+  "query": "Gwar",
   "v": 2
  },
  "haiden henderson": {
@@ -6665,6 +6728,25 @@
   "query": "Kraak",
   "v": 2
  },
+ "kreator": {
+  "checked": "2026-12-04",
+  "country": "DE",
+  "genre": "metal",
+  "links": {
+   "bandcamp": "https://kreator.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/6067",
+   "facebook": "https://www.facebook.com/KreatorOfficial",
+   "instagram": "https://www.instagram.com/kreatorofficial/",
+   "soundcloud": "https://soundcloud.com/kreator-official",
+   "spotify": "https://open.spotify.com/artist/3BM0EaYmkKWuPmmHFUTQHv",
+   "web": "http://kreator-terrorzone.de/",
+   "youtube": "https://www.youtube.com/user/Kreatorofficial"
+  },
+  "mbid": "39822e8d-f24e-4f07-b51b-28b22e59fbdb",
+  "name": "Kreator",
+  "query": "Kreator",
+  "v": 2
+ },
  "krekman": {
   "checked": "2026-11-28",
   "query": "Krekman",
@@ -7519,6 +7601,11 @@
   "query": "Macy Gray",
   "v": 2
  },
+ "mad badnjak": {
+  "checked": "2026-12-04",
+  "query": "MAD Badnjak",
+  "v": 2
+ },
  "mad circus": {
   "checked": "2026-11-10",
   "country": "",
@@ -8222,6 +8309,11 @@
   "query": "Miguel Zenon 4et",
   "v": 2
  },
+ "mihael hrustelj in bowrain": {
+  "checked": "2026-12-04",
+  "query": "Mihael Hrustelj in Bowrain",
+  "v": 2
+ },
  "mika male": {
   "checked": "2026-11-20",
   "country": "",
@@ -8832,6 +8924,11 @@
  "nena": {
   "checked": "2026-11-11",
   "query": "Nena",
+  "v": 2
+ },
+ "nes umocit ni drito ispod imele": {
+  "checked": "2026-12-04",
+  "query": "Ne'š umočit ni Drito Ispod imele",
   "v": 2
  },
  "neunundneunzig": {
@@ -9888,6 +9985,11 @@
  "project days 2026": {
   "checked": "2026-11-08",
   "query": "Project Days 2026"
+ },
+ "promocija lp a izme u prostora noise rock dua pogon uz podrsku stereosister": {
+  "checked": "2026-12-04",
+  "query": "Promocija lp-a Između prostora noise rock dua Pogon uz podršku Stereosister",
+  "v": 2
  },
  "proper": {
   "checked": "2026-11-20",

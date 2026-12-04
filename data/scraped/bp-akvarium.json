@@ -847,6 +847,17 @@
   "source": "bp-akvarium"
  },
  {
+  "date": "2027-03-06",
+  "time": "",
+  "title": "Csinszka",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/csinszka/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
   "date": "2027-03-10",
   "time": "",
   "title": "Klangphonics",
@@ -898,6 +909,17 @@
   "genre": "",
   "price": "",
   "url": "https://akvariumklub.hu/programok/nagy-bogi/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2027-03-20",
+  "time": "",
+  "title": "Corneus – esküvő gyálon",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/corneus-eskuvo-gyalon/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  },
