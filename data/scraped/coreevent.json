@@ -1,53 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "time": "",
-  "title": "Silente u Sax-u!",
-  "venue": "sax",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/silente-u-sax-u-5b70/",
-  "city": "zagreb",
-  "venue_name": "SAX club",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-04",
-  "time": "21:00",
-  "title": "BluVinil",
-  "venue": "vintage",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/blu-vinil-u-zagrebu-3174/",
-  "city": "zagreb",
-  "venue_name": "Vintage Industrial Bar",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-04",
-  "time": "21:30",
-  "title": "Svemirko",
-  "venue": "ri-palach",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/svemirko-u-rijeci-e82d/",
-  "city": "rijeka",
-  "venue_name": "Klub Palach",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-04",
-  "time": "22:00",
-  "title": "PETKOM PRIJE PONOĆI | Scena PIANO: Adrian Valčić",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/petkom-prije-ponoci-scena-piano-adrian-valcic-d387/",
-  "city": "zagreb",
-  "venue_name": "Foaje, Scena Piano",
-  "source": "coreevent"
- },
- {
   "date": "2026-12-05",
   "time": "",
   "title": "Božićno čudo",
@@ -129,6 +81,18 @@
   "url": "https://core-event.co/events/ante-balen-u-zagrebu-sax-06122026-494c/",
   "city": "zagreb",
   "venue_name": "SAX!",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "",
+  "title": "Silente u Sax-u!",
+  "venue": "sax",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/silente-u-sax-u-5b70/",
+  "city": "zagreb",
+  "venue_name": "SAX club",
   "source": "coreevent"
  },
  {
@@ -381,6 +345,18 @@
   "url": "https://core-event.co/events/new-frequency-mali-barbarellas-1adc/",
   "city": "zagreb",
   "venue_name": "Mali Barbarellas",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "",
+  "title": "Seksi & Bandra",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/seksi-bandra-pietas-julia-88fd/",
+  "city": "pula",
+  "venue_name": "club Pietas Julia",
   "source": "coreevent"
  },
  {

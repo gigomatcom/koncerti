@@ -1,12 +1,5 @@
 title: Program dogodkov Narodni dom Maribor - Narodni dom Maribor
 jsonld types: 
-<div class=event-row> pet 4 dec 2026 17:00 Priporočamo Nahranimo ptice v mestu Zelena nit Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/nahranimo-ptice-v-mestu/
-<div class=flag> pet 4 dec 2026 17:00 | 
-<div class=event-row> pet 4 dec 2026 20:00 pon 14 dec 2026 20:00 Žival si! Abonma Komedija 2026/2027 22 € - 24 € e-nakup Preberite več | https://nd-mb.si/dogodek/zival-si/
-<div class=flag> pet 4 dec 2026 20:00 | 
-<div class=flag> pon 14 dec 2026 20:00 | 
-<div class=event-row> pet 4 dec 2026 20:30 Priporočamo Afro Gitano Jazz v Narodnem domu 10 €  - 15 € e-nakup Preberite več | https://nd-mb.si/dogodek/afro-gitano/
-<div class=flag> pet 4 dec 2026 20:30 | 
 <div class=event-row> sob 5 dec 2026 10:00 Priporočamo DADADISKO – prvi družinski clubbing! Koncert Vilinsko mesto 11 € - 11 € e-nakup Preberite več | https://nd-mb.si/dogodek/[…]/
 <div class=flag> sob 5 dec 2026 10:00 | 
 <div class=event-row> sob 5 dec 2026 17:00 Priporočamo Prav posebno Miklavževanje: Praznične potice Orehkove Mice Predstava Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/[…]/
@@ -33,6 +26,8 @@ jsonld types:
 <div class=event-row> sob 12 dec 2026 20:00 pet 12 feb 2027 20:00 Tadej Toš: Resno? Ne se hecat! Komedija 22 € - 24 € e-nakup Preberite več | https://nd-mb.si/dogodek/tadej-tos-resno-ne-se-hecat/
 <div class=flag> sob 12 dec 2026 20:00 | 
 <div class=flag> pet 12 feb 2027 20:00 | 
+<div class=event-row> pon 14 dec 2026 20:00 Razprodano Žival si! Abonma Komedija 2026/2027 22 € - 24 € e-nakup Preberite več | https://nd-mb.si/dogodek/zival-si/
+<div class=flag> pon 14 dec 2026 20:00 | 
 <div class=event-row> sre 16 dec 2026 18:00 Prireditev drugega organizatorja Pridi gola! Komedija 26 € - 28 € e-nakup Preberite več | https://nd-mb.si/dogodek/pridi-gola-2/
 <div class=flag> sre 16 dec 2026 18:00 | 
 <div class=event-row> čet 17 dec 2026 18:00 Priporočamo Mladi za mlade: Praznični koncert mladih jazz glasbenikov Koncert Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/[…]/
@@ -60,4 +55,9 @@ jsonld types:
 <div class=event-row> ned 27 dec 2026 17:00 Priporočamo Vilinski ples z Rozalijo Ples Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/vilinski-ples-z-rozalijo/
 <div class=flag> ned 27 dec 2026 17:00 | 
 <div class=event-row> ned 27 dec 2026 19:00 Priporočamo Ana Mrzla Mariborska: Rokovnjači Ulično gledališče Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/ana-mrzla-mariborska-rokovnjaci/
+<div class=flag> ned 27 dec 2026 19:00 | 
+<div class=event-row> tor 5 jan 2027 10:00 tor 5 jan 2027 11:00 tor 19 jan 2027 10:00 tor 26 jan 2027 10:00 Čarobne sence in lutkovna rokodelnica Kulturni dnevnik Za šole - Za šole e-nakup Preberite več | https://nd-mb.si/dogodek/[…]/
+<div class=flag> tor 5 jan 2027 10:00 | 
+<div class=flag> tor 5 jan 2027 11:00 | 
+<div class=flag> tor 19 jan 2027 10:00 | 
 poveznice (28): /narodni-dom-maribor/programski-sklopi/festivali/ https://nd-mb.si/dogodek/[…]/ https://nd-mb.si/dogodek/[…]/ https://nd-mb.si/narodni-dom-maribor/o-narodnem-domu-maribor/koncertna-poslovalnica/ https://nd-mb.si/narodni-dom-maribor/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/abomna-kekec/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/abonma-komedija/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/art-kamp/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festival-lent/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festival-maribor/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festivali/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/jazz-v-narodnem-domu/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/komorni-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/kulturni-dnevnik/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/lastna-produkcija/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/mladinski-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/orkestrski-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/promenadni-koncerti/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/vetrinjski-dvor/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/vilinsko-mesto/ https://nd-mb.si/tag/koncert/ https://nd-mb.si/vetrinjski-dvor/program-vetrinjski-dvor/

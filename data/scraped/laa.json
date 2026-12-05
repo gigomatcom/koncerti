@@ -1,29 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "time": "",
-  "title": "BluVinil",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.laa.hr/koncerti-buduci",
-  "city": "zagreb",
-  "venue_name": "Vintage Industrial Bar",
-  "source": "laa"
- },
- {
-  "date": "2026-12-04",
-  "time": "",
-  "title": "Svemirko",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.laa.hr/koncerti-buduci",
-  "city": "rijeka",
-  "venue_name": "Palach",
-  "source": "laa"
- },
- {
   "date": "2026-12-05",
   "time": "",
   "title": "Josipa Lisac",

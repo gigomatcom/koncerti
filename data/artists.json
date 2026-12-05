@@ -498,6 +498,11 @@
   "query": "Al Cook",
   "v": 2
  },
+ "alban berg": {
+  "checked": "2026-12-05",
+  "query": "Alban Berg",
+  "v": 2
+ },
  "alen islamovic": {
   "checked": "2026-11-09",
   "country": "BA",
@@ -2788,6 +2793,25 @@
   "query": "Das Phantom der Oper",
   "v": 2
  },
+ "dave hause": {
+  "checked": "2026-12-05",
+  "country": "US",
+  "genre": "punk",
+  "links": {
+   "bandcamp": "https://davehause.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/807504",
+   "facebook": "https://www.facebook.com/DaveHauseMusic",
+   "instagram": "https://www.instagram.com/davehause/",
+   "soundcloud": "https://soundcloud.com/davehause",
+   "spotify": "https://open.spotify.com/artist/6b58ZzXRHPakxMhPx7xHAx",
+   "web": "http://www.davehause.com/",
+   "youtube": "https://www.youtube.com/user/davehausemusic"
+  },
+  "mbid": "feb265ec-e510-4277-9451-914e3c6ceac5",
+  "name": "Dave Hause",
+  "query": "Dave Hause",
+  "v": 2
+ },
  "david": {
   "checked": "2026-11-10",
   "query": "David",
@@ -2921,6 +2945,11 @@
   "mbid": "919553a3-2c2f-4b2e-b0ea-efe8e2573e9c",
   "name": "Dennis Chambers",
   "query": "Dennis Chambers",
+  "v": 2
+ },
+ "depeche mode maraton 12": {
+  "checked": "2026-12-05",
+  "query": "Depeche Mode Maraton 12",
   "v": 2
  },
  "depresszio": {
@@ -3102,6 +3131,11 @@
  "die schlagernacht des jahres 2026 black week": {
   "checked": "2026-11-19",
   "query": "Die Schlagernacht des Jahres 2026 BLACK WEEK",
+  "v": 2
+ },
+ "die schlagernacht des jahres 2026 heute": {
+  "checked": "2026-12-05",
+  "query": "Die Schlagernacht des Jahres 2026 Heute",
   "v": 2
  },
  "die strottern": {
@@ -8088,6 +8122,11 @@
   "query": "Maxi Meraki",
   "v": 2
  },
+ "maxilla": {
+  "checked": "2026-12-05",
+  "query": "Maxilla",
+  "v": 2
+ },
  "mcnd": {
   "checked": "2026-11-10",
   "country": "KR",
@@ -10965,6 +11004,16 @@
  "seiler u d speer": {
   "checked": "2026-11-10",
   "query": "Seiler u&d Speer",
+  "v": 2
+ },
+ "seksi": {
+  "checked": "2026-12-05",
+  "country": "RS",
+  "genre": "",
+  "links": {},
+  "mbid": "3b54867b-8538-4158-a684-e9f7071cff86",
+  "name": "Seksi",
+  "query": "Seksi",
   "v": 2
  },
  "selig": {

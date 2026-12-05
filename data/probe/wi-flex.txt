@@ -48,7 +48,7 @@ jsonld types: Event, Event, Event, Event, Event, Event, Event, Event, Event, Eve
 <article class=[…].post-8824.tribe_events> 3 Dezember @ 18:00 - 23:00 United Battle Culture | https://flex.at/event/united-battle-culture-2/
 <div class=[…]> 3 Dezember @ 18:00 - 23:00 United Battle Culture | https://flex.at/event/united-battle-culture-2/
 <div class=[…].tribe-common-b2> 3 Dezember @ 18:00 - 23:00 | 
-<div class=[…].[…]> 4 Dezember 4 Dezember @ 18:30 - 23:00 DONNA SAVAGE & BRENK SINATRA 4 Dezember @ 19:00 - 23:00 Ludex 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/donna-savage-brenk-sinatra/
+<div class=[…]> 4 Dezember 4 Dezember @ 18:30 - 23:00 DONNA SAVAGE & BRENK SINATRA 4 Dezember @ 19:00 - 23:00 Ludex 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/donna-savage-brenk-sinatra/
 <div class=tribe-events-c-day-marker.[…]> 4 Dezember | 
 <article class=[…].post-8462.tribe_events> 4 Dezember @ 18:30 - 23:00 DONNA SAVAGE & BRENK SINATRA | https://flex.at/event/donna-savage-brenk-sinatra/
 <div class=[…]> 4 Dezember @ 18:30 - 23:00 DONNA SAVAGE & BRENK SINATRA | https://flex.at/event/donna-savage-brenk-sinatra/
@@ -59,5 +59,5 @@ jsonld types: Event, Event, Event, Event, Event, Event, Event, Event, Event, Eve
 <article class=[…].post-8871.tribe_events> 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/oage-tekke/
 <div class=[…]> 4 Dezember @ 23:00 Oage Tekke | https://flex.at/event/oage-tekke/
 <div class=[…].tribe-common-b2> 4 Dezember @ 23:00 | 
-<div class=[…]> 5 Dezember 5 Dezember @ 19:00 - 23:00 SuperThai 5 Dezember @ 23:00 What’s My Age Again? | https://flex.at/event/superthai/
+<div class=[…].[…]> 5 Dezember 5 Dezember @ 19:00 - 23:00 SuperThai 5 Dezember @ 23:00 What’s My Age Again? | https://flex.at/event/superthai/
 poveznice (41): https://flex.at/event/5nizza/ https://flex.at/event/donna-savage-brenk-sinatra/ https://flex.at/event/kid-kapichi/ https://flex.at/event/ludex/ https://flex.at/event/oage-tekke/ https://flex.at/event/[…]/ https://flex.at/event/selig/ https://flex.at/event/soen/ https://flex.at/event/steve-n-seagulls/ https://flex.at/event/superthai/ https://flex.at/event/switch/ https://flex.at/event/tank-and-the-bangas/ https://flex.at/event/[…]/ https://flex.at/event/the-four-owls/ https://flex.at/event/the-hive-2/ https://flex.at/event/united-battle-culture-2/ https://flex.at/event/viko-penglord/ https://flex.at/event/whats-my-age-again/ https://flex.at/events/ https://flex.at/events/2026-12-02/ https://flex.at/events/2026-12-03/ https://flex.at/events/2026-12-04/ https://flex.at/events/2026-12-05/ https://flex.at/events/2026-12-06/ https://flex.at/events/2026-12-07/

@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "time": "",
-  "title": "11. Božični koncert: Glasbena šola Vrhnika",
-  "venue": "lj-krizanke",
-  "genre": "",
-  "price": "",
-  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25175-11-bozicni-koncert-glasbena-sola-vrhnika",
-  "city": "ljubljana",
-  "source": "lj-festival"
- },
- {
   "date": "2026-12-05",
   "time": "",
   "title": "12. Božični koncert: Glasbena šola Ljubljana Moste-Polje",
@@ -205,6 +194,17 @@
   "genre": "klasika",
   "price": "",
   "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25005-istanbulski-drzavni-simfonicni-orkester-in-solisti",
+  "city": "ljubljana",
+  "source": "lj-festival"
+ },
+ {
+  "date": "2027-02-13",
+  "time": "",
+  "title": "Alban Berg: Wozzeck (koncertna izvedba)",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25017-alban-berg-wozzeck-koncertna-izvedba",
   "city": "ljubljana",
   "source": "lj-festival"
  }

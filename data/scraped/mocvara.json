@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "time": "21:00",
-  "title": "Kriva Istina, FNC Diverzant, Suplexx, Kiselly",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6ab812ba2b7bc72ad760d106/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-05",
   "time": "18:00",
   "title": "Ana Fazekaš, Matej Gabud, Robert Perišić",
@@ -128,6 +117,17 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6aedb55538551ff50fbda0bd/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "21:00",
+  "title": "The Canyon Observer, Umiru",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b0ec100795ced87d381bb89/",
   "city": "zagreb",
   "source": "mocvara"
  },

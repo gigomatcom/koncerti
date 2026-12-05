@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "time": "19:50",
-  "title": "Kolibri @ A38 - 2nd day, guest: StEFREM",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/program/kolibri-hu-30593",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
   "date": "2026-12-08",
   "time": "19:00",
   "title": "Master Boot Record (IT), Fulci (IT), arottenbit (IT)",
@@ -403,28 +392,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.a38.hu/en/program/six-feet-under-us",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
-  "date": "2026-12-04",
-  "time": "",
-  "title": "Galleries",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/picture-gallery/kolibri-vendeg-hera-barnabas",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
-  "date": "2026-12-04",
-  "time": "",
-  "title": "Kolibri, vendég: Héra Barnabás",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/picture-gallery/kolibri-vendeg-hera-barnabas",
   "city": "budimpesta",
   "source": "bp-a38"
  },

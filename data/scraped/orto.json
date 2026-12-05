@@ -1,22 +1,11 @@
 [
  {
-  "date": "2026-12-04",
-  "time": "",
-  "title": "30 let Foltin",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "20 €",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/30-let-foltin/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
   "date": "2026-12-05",
   "time": "",
   "title": "UBERMENSCH – Rammstein Tribute Band",
   "venue": "lj-orto",
   "genre": "",
-  "price": "14–18 €",
+  "price": "18 €",
   "url": "https://www.orto-bar.com/dogodki/koncerti/ubermensch-rammstein-tribute-band-2/",
   "city": "ljubljana",
   "source": "orto"
@@ -73,6 +62,17 @@
   "genre": "",
   "price": "12–15 €",
   "url": "https://www.orto-bar.com/dogodki/koncerti/led-zeppelin-2-0-led-zeppelin-tribute-band-3/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "",
+  "title": "Maxilla",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/maxilla/",
   "city": "ljubljana",
   "source": "orto"
  }

@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "time": "22:30",
-  "title": "Proper. - 1st Edition W/ Chris Shely, Día Un, Ivy Lunn",
-  "venue": "dvaosam",
-  "genre": "",
-  "price": "",
-  "url": "https://dvaosam.com/event-detail/6af1d00fc919d00386a0628a/",
-  "city": "zagreb",
-  "source": "dvaosam"
- },
- {
   "date": "2026-12-05",
   "time": "23:00",
   "title": "Nocturne Gathering: Sofia Van, Ivan Krželj, Boris Harfman Hari, Kalle",
@@ -62,6 +51,17 @@
   "genre": "",
   "price": "",
   "url": "https://dvaosam.com/event-detail/6b0d3511547eb2bd3f66e6ba/",
+  "city": "zagreb",
+  "source": "dvaosam"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "22:00",
+  "title": "Depeche Mode Maraton 12, by Fuki",
+  "venue": "dvaosam",
+  "genre": "",
+  "price": "",
+  "url": "https://dvaosam.com/event-detail/6aec53f562511be23541cbd1/",
   "city": "zagreb",
   "source": "dvaosam"
  }

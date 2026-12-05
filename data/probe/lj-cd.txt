@@ -1,26 +1,20 @@
 title: Glasba | Cankarjev dom
 jsonld types: 
+<div class=carouselSingle> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film/[…]
+<div class=single--wrapper> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film/[…]
+<div class=hero--content> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film
+<div class=content--wrapper> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film
+<div class=hero--date> 22. dec. 19:00 | 
 <div class=carouselSingle> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
 <div class=single--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
 <div class=hero--content> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
 <div class=content--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
 <div class=hero--date> 29. dec. 18:00 | 
-<div class=carouselSingle> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba/izstekani-freekind
-<div class=single--wrapper> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba/izstekani-freekind
-<div class=hero--content> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba
-<div class=content--wrapper> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba
-<div class=hero--date> 13. feb. 20:00 | 
-<div class=carouselSingle> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
-<div class=single--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
-<div class=hero--content> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
-<div class=content--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
-<div class=hero--date> 25. maj 19:30 | 
-<div class=singleThumb> 4. dec., Votia (Reunion) | /kultura/glasba/votia-reunion
-<div class=singleThumb--wrapper> 4. dec., Votia (Reunion) | /kultura/glasba/votia-reunion
-<div class=content> 4. dec., Votia (Reunion) | /kultura/glasba/votia-reunion
-<div class=content--wrapper> 4. dec., Votia (Reunion) | /kultura/glasba/votia-reunion
-<div class=meta> 4. dec., | 
-<div class=date> 4. dec., | 
+<div class=carouselSingle> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba/isimangaliso
+<div class=single--wrapper> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba/isimangaliso
+<div class=hero--content> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba
+<div class=content--wrapper> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba
+<div class=hero--date> 31. dec. 19:00 | 
 <div class=singleThumb> Prireditev drugega organizatorja 6. dec., Obrazi Italije, božično-novoletni koncert PPO Vevče | /kultura/[…]/[…]
 <div class=singleThumb--wrapper> Prireditev drugega organizatorja 6. dec., Obrazi Italije, božično-novoletni koncert PPO Vevče | /kultura/[…]/[…]
 <div class=content> 6. dec., Obrazi Italije, božično-novoletni koncert PPO Vevče | /kultura/[…]/[…]
@@ -60,4 +54,10 @@ jsonld types:
 <div class=singleThumb> 10. in 11. dec. 2026 ob 19.30 FKK 3: »Velika« | /kultura/glasba/fkk-3-velika
 <div class=singleThumb--wrapper> 10. in 11. dec. 2026 ob 19.30 FKK 3: »Velika« | /kultura/glasba/fkk-3-velika
 <div class=content> 10. in 11. dec. 2026 ob 19.30 FKK 3: »Velika« | /kultura/glasba/fkk-3-velika
+<div class=content--wrapper> 10. in 11. dec. 2026 ob 19.30 FKK 3: »Velika« | /kultura/glasba/fkk-3-velika
+<div class=meta> 10. in 11. dec. 2026 ob 19.30 | 
+<div class=date> 10. in 11. dec. 2026 ob 19.30 | 
+<div class=singleThumb> Prireditev drugega organizatorja 12. dec., Curawaka - prvič v Sloveniji | /kultura/[…]/curawaka-prvic-v-sloveniji
+<div class=singleThumb--wrapper> Prireditev drugega organizatorja 12. dec., Curawaka - prvič v Sloveniji | /kultura/[…]/curawaka-prvic-v-sloveniji
+<div class=content> 12. dec., Curawaka - prvič v Sloveniji | /kultura/[…]/curawaka-prvic-v-sloveniji
 poveznice (10): /[…] /kultura/glasba/kromatika-6-dogadin-in-christ /kultura/glasba/[…] /kultura/glasba/[…] /kultura/glasba/[…] /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…]
