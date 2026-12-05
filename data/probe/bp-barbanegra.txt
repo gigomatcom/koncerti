@@ -1,13 +1,5 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 05 DEC SZO Blue Stage NEMZETI HANG - Budapest Kapunyitás: 19:00 Elérhető Részletek | /program/nemzetihang-budapest_20261205
-<div class=body> 05 DEC SZO Blue Stage NEMZETI HANG - Budapest Kapunyitás: 19:00 Elérhető Részletek | /program/nemzetihang-budapest_20261205
-<div class=top-row> 05 DEC SZO Blue Stage | 
-<div class=date-stamp> 05 DEC SZO | 
-<article class=event-card> 05 DEC SZO Red Stage AVATAR Kapunyitás: 18:00 Csak online Részletek | /program/avatar_20261205
-<div class=body> 05 DEC SZO Red Stage AVATAR Kapunyitás: 18:00 Csak online Részletek | /program/avatar_20261205
-<div class=top-row> 05 DEC SZO Red Stage | 
-<div class=date-stamp> 05 DEC SZO | 
 <article class=event-card> 06 DEC VAS Red Stage ACCEPT Kapunyitás: 18:00 Elérhető Részletek | /program/accept_20261206
 <div class=body> 06 DEC VAS Red Stage ACCEPT Kapunyitás: 18:00 Elérhető Részletek | /program/accept_20261206
 <div class=top-row> 06 DEC VAS Red Stage | 
@@ -60,4 +52,12 @@ jsonld types:
 <div class=body> 29 DEC KEDD Red Stage MOBILMÁNIA - Vikidál Gyulával | Bajnok 75 Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
 <div class=top-row> 29 DEC KEDD Red Stage | 
 <div class=date-stamp> 29 DEC KEDD | 
-poveznice (62): /program/accept_20261206 /program/akcioegyseg-35_20270306 /program/aljas-kuszobab_20261211 /program/amorphis_20270127 /program/anthrax_20270404 /program/avatar_20261205 /program/bikini_20261218 /program/black-veil-brides_20270206 /program/carcass_20270313 /program/[…] /program/depresszio-budapest_20261219 /program/dragonforce_20270427 /program/edda-muvek_20261220 /program/[…] /program/firkin_20270319 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…]
+<article class=event-card> 30 DEC SZER Red Stage POKOLGÉP Lemezbemutató és MetalKarácsony Kapunyitás: 18:00 Elérhető Részletek | /program/pokolgep_20261230
+<div class=body> 30 DEC SZER Red Stage POKOLGÉP Lemezbemutató és MetalKarácsony Kapunyitás: 18:00 Elérhető Részletek | /program/pokolgep_20261230
+<div class=top-row> 30 DEC SZER Red Stage | 
+<div class=date-stamp> 30 DEC SZER | 
+<article class=event-card> 23 JAN SZO Blue Stage ISMERŐS ARCOK | Gyuszi 75 Kapunyitás: 18:00 Elérhető Részletek | /program/ismeros-arcok_20270123
+<div class=body> 23 JAN SZO Blue Stage ISMERŐS ARCOK | Gyuszi 75 Kapunyitás: 18:00 Elérhető Részletek | /program/ismeros-arcok_20270123
+<div class=top-row> 23 JAN SZO Blue Stage | 
+<div class=date-stamp> 23 JAN SZO | 
+poveznice (60): /program/accept_20261206 /program/akcioegyseg-35_20270306 /program/aljas-kuszobab_20261211 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20261218 /program/black-veil-brides_20270206 /program/carcass_20270313 /program/[…] /program/depresszio-budapest_20261219 /program/dragonforce_20270427 /program/edda-muvek_20261220 /program/[…] /program/firkin_20270319 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…] /program/lamb-of-god_20270131

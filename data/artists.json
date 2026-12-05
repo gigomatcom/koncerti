@@ -2932,6 +2932,11 @@
   "query": "Deluxe",
   "v": 2
  },
+ "dennis": {
+  "checked": "2026-12-05",
+  "query": "Dennis",
+  "v": 2
+ },
  "dennis chambers": {
   "checked": "2026-11-10",
   "country": "US",
@@ -4022,6 +4027,11 @@
  "fasza kis buli": {
   "checked": "2026-11-23",
   "query": "Fasza Kis Buli",
+  "v": 2
+ },
+ "feel the christmas pleasure w": {
+  "checked": "2026-12-05",
+  "query": "Feel the Christmas Pleasure w",
   "v": 2
  },
  "feelharmonija ususret muzickom biennalu zagreb ivan josip skender": {
@@ -6898,6 +6908,19 @@
   "query": "Kwam.E",
   "v": 2
  },
+ "kwame": {
+  "checked": "2026-12-05",
+  "country": "US",
+  "genre": "hiphop",
+  "links": {
+   "spotify": "https://open.spotify.com/artist/1umabXWvqNiWr1XHFjZQPD",
+   "youtube": "https://www.youtube.com/channel/UC3pvS0O68IHRncB_HLroXww"
+  },
+  "mbid": "03c75313-ca7f-4980-b69d-ce7253610455",
+  "name": "Kwamé",
+  "query": "Kwame",
+  "v": 2
+ },
  "kytes": {
   "checked": "2026-11-09",
   "query": "Kytes",
@@ -9286,6 +9309,11 @@
  "oage tekke": {
   "checked": "2026-11-26",
   "query": "Oage Tekke",
+  "v": 2
+ },
+ "ob luninem svitu": {
+  "checked": "2026-12-05",
+  "query": "Ob luninem svitu",
   "v": 2
  },
  "ocean": {

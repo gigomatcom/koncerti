@@ -1,18 +1,6 @@
 [
  {
   "date": "2026-12-05",
-  "time": "",
-  "title": "Božićno čudo",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/3012-bozicno-cudo-d9a2/",
-  "city": "zagreb",
-  "venue_name": "Velika dvorana",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-05",
   "time": "19:30",
   "title": "Los Caballeros mariachi",
   "venue": "",
@@ -93,6 +81,18 @@
   "url": "https://core-event.co/events/silente-u-sax-u-5b70/",
   "city": "zagreb",
   "venue_name": "SAX club",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "",
+  "title": "Božićno čudo",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/3012-bozicno-cudo-d9a2/",
+  "city": "zagreb",
+  "venue_name": "Velika dvorana",
   "source": "coreevent"
  },
  {
@@ -489,6 +489,18 @@
   "url": "https://core-event.co/events/x-mas-finest-underground-house-ac66/",
   "city": "rijeka",
   "venue_name": "Pogon",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "",
+  "title": "Feel the Christmas Pleasure w/ Mike Vale",
+  "venue": "ri-crkva",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/feel-the-christmas-pleasure-w-mike-vale-926d/",
+  "city": "rijeka",
+  "venue_name": "Crkva",
   "source": "coreevent"
  },
  {

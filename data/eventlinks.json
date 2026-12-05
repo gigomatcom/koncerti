@@ -1770,6 +1770,16 @@
    "instagram": "https://www.instagram.com/crkva_rijeka/"
   }
  },
+ "https://core-event.co/events/feel-the-christmas-pleasure-w-mike-vale-926d/": {
+  "checked": "2026-12-05",
+  "clean": {
+   "instagram": "https://www.instagram.com/feel_pleasure.official"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/feel_pleasure.official"
+  }
+ },
  "https://core-event.co/events/fit-bozicni-koncert-2c09/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -4001,6 +4011,15 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6b1294a1d67fccf808b39974/": {
+  "checked": "2026-12-05",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://mochvara.hr/event-detail/6b1299f7d67fccf808bdc645/": {
   "checked": "2026-12-04",
   "clean": {
@@ -4431,6 +4450,15 @@
  },
  "https://www.a38.hu/en/program/psychedelic-porn-crumpets-au": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
+ "https://www.a38.hu/en/program/reggaeton-boat-party-hu-30735": {
+  "checked": "2026-12-05",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/a38.hajo",
@@ -8388,6 +8416,15 @@
    "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
   }
  },
+ "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25018-ob-luninem-svitu": {
+  "checked": "2026-12-05",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/LjubljanaFestival",
+   "instagram": "https://www.instagram.com/festival_ljubljana",
+   "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
+  }
+ },
  "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25165-1-bozicni-koncert-glasbena-sola-matije-tomca": {
   "checked": "2026-11-10",
   "clean": {},
@@ -10095,6 +10132,14 @@
   }
  },
  "https://www.wuk.at/programm/dave-hause/": {
+  "checked": "2026-12-05",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/wukvienna/",
+   "instagram": "http://instagram.com/wukvienna"
+  }
+ },
+ "https://www.wuk.at/programm/dennis-jesko/": {
   "checked": "2026-12-05",
   "clean": {},
   "links": {

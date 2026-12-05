@@ -1,15 +1,15 @@
 title: Glasba | Cankarjev dom
 jsonld types: 
-<div class=carouselSingle> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film/[…]
-<div class=single--wrapper> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film/[…]
-<div class=hero--content> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film
-<div class=content--wrapper> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film
-<div class=hero--date> 22. dec. 19:00 | 
 <div class=carouselSingle> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
 <div class=single--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
 <div class=hero--content> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
 <div class=content--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
 <div class=hero--date> 29. dec. 18:00 | 
+<div class=carouselSingle> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba/izstekani-freekind
+<div class=single--wrapper> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba/izstekani-freekind
+<div class=hero--content> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba
+<div class=content--wrapper> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba
+<div class=hero--date> 13. feb. 20:00 | 
 <div class=carouselSingle> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba/isimangaliso
 <div class=single--wrapper> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba/isimangaliso
 <div class=hero--content> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba

@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "time": "19:00",
-  "title": "NEMZETI HANG - Budapest",
-  "venue": "bp-barbanegra",
-  "genre": "",
-  "price": "",
-  "url": "https://www.barbanegra.hu/program/nemzetihang-budapest_20261205",
-  "city": "budimpesta",
-  "source": "bp-barbanegra"
- },
- {
-  "date": "2026-12-05",
-  "time": "18:00",
-  "title": "Avatar",
-  "venue": "bp-barbanegra",
-  "genre": "",
-  "price": "",
-  "url": "https://www.barbanegra.hu/program/avatar_20261205",
-  "city": "budimpesta",
-  "source": "bp-barbanegra"
- },
- {
   "date": "2026-12-06",
   "time": "18:00",
   "title": "Accept",

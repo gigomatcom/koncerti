@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "time": "",
-  "title": "12. Božični koncert: Glasbena šola Ljubljana Moste-Polje",
-  "venue": "lj-krizanke",
-  "genre": "",
-  "price": "",
-  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25176-12-bozicni-koncert-glasbena-sola-ljubljana-moste-polje",
-  "city": "ljubljana",
-  "source": "lj-festival"
- },
- {
   "date": "2026-12-06",
   "time": "",
   "title": "13. Božični koncert: Glasbena šola Ljubljana Moste-Polje",
@@ -205,6 +194,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25017-alban-berg-wozzeck-koncertna-izvedba",
+  "city": "ljubljana",
+  "source": "lj-festival"
+ },
+ {
+  "date": "2027-02-14",
+  "time": "",
+  "title": "Ob luninem svitu",
+  "venue": "lj-filharmonija",
+  "genre": "",
+  "price": "",
+  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25018-ob-luninem-svitu",
   "city": "ljubljana",
   "source": "lj-festival"
  }
