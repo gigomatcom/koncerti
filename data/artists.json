@@ -6772,6 +6772,18 @@
   "query": "Kraak",
   "v": 2
  },
+ "kranks": {
+  "checked": "2026-12-06",
+  "country": "",
+  "genre": "",
+  "links": {
+   "bandcamp": "https://kranksvz.bandcamp.com/"
+  },
+  "mbid": "76f5bfc3-e049-4ed7-b33c-6011ba085af3",
+  "name": "Kranks",
+  "query": "Kranks",
+  "v": 2
+ },
  "kreator": {
   "checked": "2026-12-04",
   "country": "DE",
@@ -7184,6 +7196,11 @@
  "lexington": {
   "checked": "2026-11-08",
   "query": "Lexington"
+ },
+ "liederabend ii": {
+  "checked": "2026-12-06",
+  "query": "Liederabend II",
+  "v": 2
  },
  "liederabend iii": {
   "checked": "2026-11-10",

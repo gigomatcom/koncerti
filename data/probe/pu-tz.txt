@@ -1,22 +1,12 @@
 title: Arhiva Concerts - Tourism Office Pula
 jsonld types: CollectionPage, ImageObject, BreadcrumbList, ListItem, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
-bez prepoznatih datuma; html bytes=224487
+bez prepoznatih datuma; html bytes=219183
 api/json hints: //fonts.googleapis.com
 <div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula 29/11/2026 - 06/01/2027 Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
 <article class=list-article.post-9371.pula-events> Advent in Pula 29/11/2026 - 06/01/2027 Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
 <div class=carousel-caption> Advent in Pula 29/11/2026 - 06/01/2027
 <div class=thumbcaption> Advent in Pula 29/11/2026 - 06/01/2027
 <div class=color-caption> Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
-<div class=col-sm-6.col-lg-4.col-xl-3> Advent u Puli Vojko V ispred Arene, 05/12/2026 Vojko V Event type Concerts Location ispred Arene Date 05/12/2026 Time 20:30 Full info
-<article class=list-article.post-9371.pula-events> Advent u Puli Vojko V ispred Arene, 05/12/2026 Vojko V Event type Concerts Location ispred Arene Date 05/12/2026 Time 20:30 Full info
-<div class=carousel-caption> Advent u Puli Vojko V ispred Arene, 05/12/2026
-<div class=thumbcaption> Advent u Puli Vojko V ispred Arene, 05/12/2026
-<div class=color-caption> Vojko V Event type Concerts Location ispred Arene Date 05/12/2026 Time 20:30 Full info
-<div class=col-sm-6.col-lg-4.col-xl-3> Advent u Puli Sunny Sunn (Slo) w/ Damian Kaštel, 05/12/2026 Sunny Sunn (Slo) w/ Damian Event type Concerts Location Kaštel Date 05/12/2026 Time 22:00 
-<article class=list-article.post-9371.pula-events> Advent u Puli Sunny Sunn (Slo) w/ Damian Kaštel, 05/12/2026 Sunny Sunn (Slo) w/ Damian Event type Concerts Location Kaštel Date 05/12/2026 Time 22:00 
-<div class=carousel-caption> Advent u Puli Sunny Sunn (Slo) w/ Damian Kaštel, 05/12/2026
-<div class=thumbcaption> Advent u Puli Sunny Sunn (Slo) w/ Damian Kaštel, 05/12/2026
-<div class=color-caption> Sunny Sunn (Slo) w/ Damian Event type Concerts Location Kaštel Date 05/12/2026 Time 22:00 Full info
 <div class=carousel-caption> Advent in Pula Advent at the Cathedral: Bruno Krajcar and Zsa Zsa Katedrala Uznesenja Blažene Djevice Marije, 06/12/2026
 <div class=thumbcaption> Advent in Pula Advent at the Cathedral: Bruno Krajcar and Zsa Zsa Katedrala Uznesenja Blažene Djevice Marije, 06/12/2026
 <div class=color-caption> Advent at the Cathedral: Bruno Krajcar and Zsa Zsa Event type Concerts Location Katedrala Uznesenja Blažene Djevice Marije Date 06/12/2026 Time 19:00 
@@ -62,4 +52,14 @@ api/json hints: //fonts.googleapis.com
 <div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula DJ Stonef Kaštel, 17/12/2026 DJ Stonef Event type Concerts Location Kaštel Date 17/12/2026 Time 20:00 Full info
 <article class=list-article.post-9371.pula-events> Advent in Pula DJ Stonef Kaštel, 17/12/2026 DJ Stonef Event type Concerts Location Kaštel Date 17/12/2026 Time 20:00 Full info
 <div class=carousel-caption> Advent in Pula DJ Stonef Kaštel, 17/12/2026
-poveznice (59): https://pulainfo.hr/de/events-type/konzerte/ https://pulainfo.hr/events-type/concerts/ https://pulainfo.hr/events-type/other-events/ https://pulainfo.hr/events-type/theatre/ https://pulainfo.hr/events/ https://pulainfo.hr/hr/events-type/koncerti/ https://pulainfo.hr/it/events-type/concerti/ https://pulainfo.hr/pula-events/4-tenora/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/advent-in-pula/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/atomsko-skloniste/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/big-band-2/ https://pulainfo.hr/pula-events/bsh-amphitheatre-pula-2027/ https://pulainfo.hr/pula-events/cherry-bombz/ https://pulainfo.hr/pula-events/christmas-at-ink-magazin/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/dj-livak-i-dj-coil/ https://pulainfo.hr/pula-events/dj-pez/ https://pulainfo.hr/pula-events/dj-plexy/ https://pulainfo.hr/pula-events/dj-segy-with-the-liquid-formula/ https://pulainfo.hr/pula-events/dj-stonef/
+<div class=thumbcaption> Advent in Pula DJ Stonef Kaštel, 17/12/2026
+<div class=color-caption> DJ Stonef Event type Concerts Location Kaštel Date 17/12/2026 Time 20:00 Full info
+<div class=carousel-caption> Advent in Pula Giuliano & Diktatori ispred Arene, 18/12/2026
+<div class=thumbcaption> Advent in Pula Giuliano & Diktatori ispred Arene, 18/12/2026
+<div class=color-caption> Giuliano & Diktatori Event type Concerts Location ispred Arene Date 18/12/2026 Time 20:30 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula Krekman Kaštel, 18/12/2026 Krekman Event type Concerts Location Kaštel Date 18/12/2026 Time 22:00 Full info
+<article class=list-article.post-9371.pula-events> Advent in Pula Krekman Kaštel, 18/12/2026 Krekman Event type Concerts Location Kaštel Date 18/12/2026 Time 22:00 Full info
+<div class=carousel-caption> Advent in Pula Krekman Kaštel, 18/12/2026
+<div class=thumbcaption> Advent in Pula Krekman Kaštel, 18/12/2026
+<div class=color-caption> Krekman Event type Concerts Location Kaštel Date 18/12/2026 Time 22:00 Full info
+poveznice (57): https://pulainfo.hr/de/events-type/konzerte/ https://pulainfo.hr/events-type/concerts/ https://pulainfo.hr/events-type/other-events/ https://pulainfo.hr/events-type/theatre/ https://pulainfo.hr/events/ https://pulainfo.hr/hr/events-type/koncerti/ https://pulainfo.hr/it/events-type/concerti/ https://pulainfo.hr/pula-events/4-tenora/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/advent-in-pula/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/atomsko-skloniste/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/big-band-2/ https://pulainfo.hr/pula-events/bsh-amphitheatre-pula-2027/ https://pulainfo.hr/pula-events/cherry-bombz/ https://pulainfo.hr/pula-events/christmas-at-ink-magazin/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/dj-livak-i-dj-coil/ https://pulainfo.hr/pula-events/dj-pez/ https://pulainfo.hr/pula-events/dj-plexy/ https://pulainfo.hr/pula-events/dj-segy-with-the-liquid-formula/ https://pulainfo.hr/pula-events/dj-stonef/

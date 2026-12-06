@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "time": "19:00",
-  "title": "Lisinski Da Camera Marija Andrejaš, Branimir Pustički, Martina Filjak",
-  "venue": "lisM",
-  "genre": "klasika",
-  "price": "20 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/lisinski-da-camera-br-marija-andrejas-br-branimir-/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
-  "date": "2026-12-05",
-  "time": "20:00",
-  "title": "Josipa Lisac u Lisinskom",
-  "venue": "lisV",
-  "genre": "",
-  "price": "rasprodano",
-  "url": "https://www.lisinski.hr/hr/dogadanja/josipa-lisac-br-u-lisinskom/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
   "date": "2026-12-06",
   "time": "10:00",
   "title": "Jacques Houdek \"kad Si Sretan\" – Najljepše Dječje Pjesme",
@@ -717,22 +695,22 @@
  {
   "date": "2027-02-23",
   "time": "20:00",
-  "title": "Ima Neka Tajna Veza",
-  "venue": "lisV",
-  "genre": "",
-  "price": "32–55 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/ima-neka-tajna-veza/",
+  "title": "Glazbeni Umjetnici Zagrebu Goran Filipec, Klavir",
+  "venue": "lisM",
+  "genre": "klasika",
+  "price": "15 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/glazbeni-umjetnici-zagrebu-br-goran-filipec-klavir/",
   "city": "zagreb",
   "source": "lisinski"
  },
  {
   "date": "2027-02-23",
   "time": "20:00",
-  "title": "Glazbeni Umjetnici Zagrebu Goran Filipec, Klavir",
-  "venue": "lisM",
-  "genre": "klasika",
-  "price": "15 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/glazbeni-umjetnici-zagrebu-br-goran-filipec-klavir/",
+  "title": "Ima Neka Tajna Veza",
+  "venue": "lisV",
+  "genre": "",
+  "price": "32–55 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/ima-neka-tajna-veza/",
   "city": "zagreb",
   "source": "lisinski"
  },

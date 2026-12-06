@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "time": "23:00",
-  "title": "Nocturne Gathering: Sofia Van, Ivan Krželj, Boris Harfman Hari, Kalle",
-  "venue": "dvaosam",
-  "genre": "",
-  "price": "",
-  "url": "https://dvaosam.com/event-detail/6af1db36c919d00386c4c81d/",
-  "city": "zagreb",
-  "source": "dvaosam"
- },
- {
   "date": "2026-12-09",
   "time": "20:00",
   "title": "Slavimo 5. rođendan w/ Family & beyond",
@@ -62,6 +51,17 @@
   "genre": "",
   "price": "",
   "url": "https://dvaosam.com/event-detail/6aec53f562511be23541cbd1/",
+  "city": "zagreb",
+  "source": "dvaosam"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "21:00",
+  "title": "Kranks, promocija vinila 'Babin kut' + gosti: The Detroit Manifest",
+  "venue": "dvaosam",
+  "genre": "",
+  "price": "",
+  "url": "https://dvaosam.com/event-detail/6ae32147681449a526859188/",
   "city": "zagreb",
   "source": "dvaosam"
  }

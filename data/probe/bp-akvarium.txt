@@ -1,15 +1,5 @@
 title: Programok • Akvárium
 jsonld types: CollectionPage, BreadcrumbList, ListItem, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
-<a class=grid-item.m-card.december> Dec. 05. szombat Balaton az Akváriumban – Merülj el az ízekben! | https://akvariumklub.hu/programok/[…]/
-<div class=m-card__date.override-bg.override-color> Dec. 05. szombat | 
-<a class=grid-item.m-card.december> Dec. 05. szombat Néhány nap – Groovehouse – Nagykoncert | https://akvariumklub.hu/programok/[…]/
-<div class=m-card__date.override-bg.override-color> Dec. 05. szombat | 
-<a class=grid-item.m-card.december> Dec. 05. szombat Pop Punk Maraton | https://akvariumklub.hu/programok/pop-punk-maraton/
-<div class=m-card__date.override-bg.override-color> Dec. 05. szombat | 
-<a class=grid-item.m-card.december> Dec. 05. szombat ELMARAD! Szkym és Palmyy albumbemutato??? | https://akvariumklub.hu/programok/szkym-es-palmyy-album-bemutato/
-<div class=m-card__date.override-bg.override-color> Dec. 05. szombat | 
-<a class=grid-item.m-card.december> Dec. 05. szombat NECC PARTY | https://akvariumklub.hu/programok/necc-party-12-05/
-<div class=m-card__date.override-bg.override-color> Dec. 05. szombat | 
 <a class=grid-item.m-card.free> Dec. 06. vasárnap Secret Market – 12.06. | https://akvariumklub.hu/programok/secret-market-12-06/
 <div class=m-card__date.override-bg.override-color> Dec. 06. vasárnap | 
 <div class=m-card__inner-wrapper> Secret Market – 12.06. | 
@@ -60,4 +50,14 @@ jsonld types: CollectionPage, BreadcrumbList, ListItem, ListItem, WebSite, Searc
 <div class=m-card__date.override-bg.override-color> Dec. 19. szombat | 
 <a class=grid-item.m-card.december> Dec. 19. szombat THE PALACE – ISTEN TENYERÉN LEMEZBEMUTATÓ | https://akvariumklub.hu/programok/[…]/
 <div class=m-card__date.override-bg.override-color> Dec. 19. szombat | 
-poveznice (110): https://akvariumklub.hu/en/events/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/akvawaves-pres-massano/ https://akvariumklub.hu/programok/ana-moura/ https://akvariumklub.hu/programok/andrea-vanzo-ultetett/ https://akvariumklub.hu/programok/andrea-vanzo/ https://akvariumklub.hu/programok/apollo-brown-x-skyzoo/ https://akvariumklub.hu/programok/artur-rambo/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/balkan-vip/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/beartooth/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/bladerunnaz-pres-mozey/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/bm-music-school-melyviz/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/budapest-open-mic-2026-donto/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/cloud-9-15-szulinap/
+<a class=grid-item.m-card.december> Dec. 19. szombat Keep Floyding: Animals, in Construction | https://akvariumklub.hu/programok/[…]/
+<div class=m-card__date.override-bg.override-color> Dec. 19. szombat | 
+<a class=grid-item.m-card.december> Dec. 19. szombat GERAPPAAA ☾ 2000’S BANGERS ☾ AKVÁRIUM KLUB – 12.19. | https://akvariumklub.hu/programok/[…]/
+<div class=m-card__date.override-bg.override-color> Dec. 19. szombat | 
+<a class=grid-item.m-card.december> Dec. 19. szombat Bladerunnaz pres. Metrik – goddard. – Emily Makis AKVA WAVES | https://akvariumklub.hu/programok/[…]/
+<div class=m-card__date.override-bg.override-color> Dec. 19. szombat | 
+<a class=grid-item.m-card.december> Dec. 19. szombat K-OSZ DISCO 3BDAY W/ MOLLYWOOD, HAZETOMIKA, 26CKAY, STARBOYROLO, BATBOY, PUMPED GABO | https://akvariumklub.hu/programok/k-osz-disco-3bday/
+<div class=m-card__date.override-bg.override-color> Dec. 19. szombat | 
+<a class=grid-item.m-card.free> Dec. 20. vasárnap Secret Market – 12.20. | https://akvariumklub.hu/programok/secret-market-12-20/
+<div class=m-card__date.override-bg.override-color> Dec. 20. vasárnap | 
+poveznice (105): https://akvariumklub.hu/en/events/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/akvawaves-pres-massano/ https://akvariumklub.hu/programok/ana-moura/ https://akvariumklub.hu/programok/andrea-vanzo-ultetett/ https://akvariumklub.hu/programok/andrea-vanzo/ https://akvariumklub.hu/programok/apollo-brown-x-skyzoo/ https://akvariumklub.hu/programok/artur-rambo/ https://akvariumklub.hu/programok/balkan-vip/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/beartooth/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/bladerunnaz-pres-mozey/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/bm-music-school-melyviz/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/budapest-open-mic-2026-donto/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/cloud-9-15-szulinap/ https://akvariumklub.hu/programok/corneus-eskuvo-gyalon/

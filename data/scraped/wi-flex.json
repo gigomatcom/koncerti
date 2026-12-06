@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "time": "19:00",
-  "title": "SuperThai",
-  "venue": "wi-flex",
-  "genre": "",
-  "price": "",
-  "url": "https://flex.at/event/superthai/",
-  "city": "bec",
-  "source": "wi-flex"
- },
- {
-  "date": "2026-12-05",
-  "time": "23:00",
-  "title": "What’s My Age Again?",
-  "venue": "wi-flex",
-  "genre": "",
-  "price": "",
-  "url": "https://flex.at/event/whats-my-age-again/",
-  "city": "bec",
-  "source": "wi-flex"
- },
- {
   "date": "2026-12-06",
   "time": "19:00",
   "title": "Tank and the Bangas",

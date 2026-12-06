@@ -1,29 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "time": "20:30",
-  "title": "Vojko V",
-  "venue": "pu-ispredarene",
-  "genre": "",
-  "price": "",
-  "url": "https://pulainfo.hr/events-type/concerts/",
-  "venue_name": "ispred Arene",
-  "city": "pula",
-  "source": "pu-tz"
- },
- {
-  "date": "2026-12-05",
-  "time": "22:00",
-  "title": "Sunny Sunn (Slo) w/ Damian",
-  "venue": "pu-kastel",
-  "genre": "",
-  "price": "",
-  "url": "https://pulainfo.hr/events-type/concerts/",
-  "venue_name": "Kaštel",
-  "city": "pula",
-  "source": "pu-tz"
- },
- {
   "date": "2026-12-06",
   "time": "19:00",
   "title": "Bruno Krajcar and Zsa Zsa",

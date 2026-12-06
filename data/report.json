@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-05T23:17:02+00:00",
+ "run_at": "2026-12-06T14:27:40+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
-   "count": 136
+   "count": 134
   },
   "tvornica": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "attack": {
    "ok": true,
-   "count": 3
+   "count": 1
   },
   "vintage": {
    "ok": true,
@@ -36,15 +36,15 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 29
+   "count": 27
   },
   "coreevent": {
    "ok": true,
-   "count": 96
+   "count": 91
   },
   "hnk-opera": {
    "ok": true,
-   "count": 50
+   "count": 48
   },
   "hnk-koncert": {
    "ok": true,
@@ -63,7 +63,7 @@
   },
   "wi-flex": {
    "ok": true,
-   "count": 13
+   "count": 11
   },
   "wi-planet": {
    "ok": true,
@@ -80,11 +80,11 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 177
+   "count": 178
   },
   "bp-akvarium": {
    "ok": true,
-   "count": 84
+   "count": 79
   },
   "bp-budapestpark": {
    "ok": true,
@@ -96,7 +96,7 @@
   },
   "bp-a38": {
    "ok": true,
-   "count": 39
+   "count": 38
   },
   "lj-festival": {
    "ok": true,
@@ -112,7 +112,7 @@
   },
   "laa": {
    "ok": true,
-   "count": 21
+   "count": 20
   },
   "lauba": {
    "ok": true,
@@ -146,12 +146,12 @@
   },
   "mb-mkc": {
    "ok": true,
-   "count": 10,
+   "count": 8,
    "note": "samo proba"
   },
   "pu-tz": {
    "ok": true,
-   "count": 51
+   "count": 49
   },
   "pu-ink": {
    "ok": true,

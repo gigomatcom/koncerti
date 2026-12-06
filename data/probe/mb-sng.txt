@@ -28,7 +28,7 @@ jsonld types:
                                 20.00 | https://www.sng-mb.si/event/uberkrajina/
 <div class=datetime> 17. 12. 2026 |
                                 20.00 | 
-<div class=d-flex.date-container> 06 Dec Ned Ida Mlakar, Maja Borin Ida Mlakar, Maja Borin Kako sta Bibi in Gusti sipala srečo 16.00 Komorni oder | https://www.sng-mb.si/event/[…]/
+<div class=d-flex.date-container> 06 Dec Ned Odpade Ida Mlakar, Maja Borin Ida Mlakar, Maja Borin Kako sta Bibi in Gusti sipala srečo 16.00 Komorni oder | https://www.sng-mb.si/event/[…]/
 <div class=content__programs--date> 06 Dec Ned | 
 <div class=d-flex.date-container> 07 Dec Pon Ken Ludwig Ken Ludwig Kje je primadona? 20.00 Dvorana Frana Žižka ABONMA KOMEDIJA | https://www.sng-mb.si/event/kje-je-primadona/
 <div class=content__programs--date> 07 Dec Pon | 
@@ -46,7 +46,7 @@ jsonld types:
 <div class=content__programs--date> 16 Dec Sre | 
 <div class=d-flex.date-container> 18 Dec Pet Božično-novoletni koncert 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/
 <div class=content__programs--date> 18 Dec Pet | 
-<div class=d-flex.date-container> 06 Dec Ned Ida Mlakar, Maja Borin Ida Mlakar, Maja Borin Kako sta Bibi in Gusti sipala srečo 16.00 Komorni oder | https://www.sng-mb.si/event/[…]/
+<div class=d-flex.date-container> 06 Dec Ned Odpade Ida Mlakar, Maja Borin Ida Mlakar, Maja Borin Kako sta Bibi in Gusti sipala srečo 16.00 Komorni oder | https://www.sng-mb.si/event/[…]/
 <div class=content__programs--date> 06 Dec Ned | 
 <div class=d-flex.date-container> 07 Dec Pon Ken Ludwig Ken Ludwig Kje je primadona? 20.00 Dvorana Frana Žižka ABONMA KOMEDIJA | https://www.sng-mb.si/event/kje-je-primadona/
 <div class=content__programs--date> 07 Dec Pon | 

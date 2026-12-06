@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "time": "22:00",
-  "title": "Shake it off!",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6b0d4f3ae24893e270d43268/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-06",
   "time": "11:00",
   "title": "Meridin božićni sajam i buvljak",
@@ -128,6 +117,17 @@
   "genre": "dj",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6b1294a1d67fccf808b39974/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "22:00",
+  "title": "Balkan rock",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6afb100f322483ef6520289c/",
   "city": "zagreb",
   "source": "mocvara"
  },
