@@ -1498,6 +1498,16 @@
    "instagram": "https://www.instagram.com/sakura.season.events/"
   }
  },
+ "https://core-event.co/events/ante-balen-boogaloo-17042027-6800/": {
+  "checked": "2026-12-06",
+  "clean": {
+   "instagram": "https://www.instagram.com/k.s.v.creation/"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/k.s.v.creation/"
+  }
+ },
  "https://core-event.co/events/ante-balen-u-zagrebu-sax-06122026-494c/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -2233,6 +2243,14 @@
   "links": {
    "facebook": "https://www.facebook.com/MusicMissionVision/",
    "instagram": "https://www.instagram.com/kazaliste_knap/"
+  }
+ },
+ "https://core-event.co/events/motorhead-za-svaki-slucaj-10d6/": {
+  "checked": "2026-12-06",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/pogonkulturerijeka/"
   }
  },
  "https://core-event.co/events/mudro-brk-predstavlja-rolo-gdinjko-i-turbo-trans-turisti-c076/": {
@@ -3652,6 +3670,22 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6ab13169da412c9e09905dd6/": {
+  "checked": "2026-12-06",
+  "clean": {
+   "bandcamp": "https://lalalar.bandcamp.com/music",
+   "facebook": "https://www.facebook.com/lalalarmusic/",
+   "instagram": "https://www.instagram.com/lalalarspor/",
+   "spotify": "https://open.spotify.com/artist/6CWQ7KWveleaeFagKCz26T"
+  },
+  "links": {
+   "bandcamp": "https://lalalar.bandcamp.com/music",
+   "facebook": "https://www.facebook.com/lalalarmusic/",
+   "instagram": "https://www.instagram.com/lalalarspor/",
+   "spotify": "https://open.spotify.com/artist/6CWQ7KWveleaeFagKCz26T",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://mochvara.hr/event-detail/6ab3c6ea555a499361410214/": {
   "checked": "2026-11-09",
   "clean": {
@@ -3952,6 +3986,15 @@
  },
  "https://mochvara.hr/event-detail/6b01728bd339d69a335e3d2e/": {
   "checked": "2026-11-21",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b05f78e965933454dd7bdee/": {
+  "checked": "2026-12-06",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/mochvara",
@@ -8433,6 +8476,15 @@
    "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
   }
  },
+ "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25019-med-brahmsom-in-beethovnom": {
+  "checked": "2026-12-06",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/LjubljanaFestival",
+   "instagram": "https://www.instagram.com/festival_ljubljana",
+   "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
+  }
+ },
  "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25165-1-bozicni-koncert-glasbena-sola-matije-tomca": {
   "checked": "2026-11-10",
   "clean": {},
@@ -10173,6 +10225,14 @@
    "facebook": "https://www.facebook.com/wukvienna/",
    "instagram": "https://www.instagram.com/catu_diosis",
    "soundcloud": "https://soundcloud.com/fingersofgod"
+  }
+ },
+ "https://www.wuk.at/programm/get-well-soon-2027/": {
+  "checked": "2026-12-06",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/wukvienna/",
+   "instagram": "http://instagram.com/wukvienna"
   }
  },
  "https://www.wuk.at/programm/hidden-gemz/": {

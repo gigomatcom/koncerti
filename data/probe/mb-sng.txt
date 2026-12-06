@@ -1,15 +1,15 @@
 title: SNG – Slovensko narodno gledališče
 jsonld types: 
-<div class=show.active> opera Johann Strauss ml. Netopir 6. 12. 2026 | 17.00 | https://www.sng-mb.si/event/netopir-3/
+<div class=show.active> opera Johann Strauss ml. Netopir 7. 12. 2026 | 18.00 | https://www.sng-mb.si/event/netopir-3/
 <div class=show> drama Branislav Nušić Gospa ministrica 9. 12. 2026 | 20.00 | https://www.sng-mb.si/event/gospa-ministrica/
 <div class=show> drama Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa Jutra v Dženinu 14. 12. 2026 | 19.00 | https://www.sng-mb.si/event/jutra-v-dzeninu/
 <div class=show> drama Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 17. 12. 2026 | 20.00 | https://www.sng-mb.si/event/uberkrajina/
-<div class=swiper-slide.active> opera Johann Strauss ml. Netopir 6. 12. 2026 |
-                                17.00 | https://www.sng-mb.si/event/netopir-3/
-<a class=show__list--item.p-3> opera Johann Strauss ml. Netopir 6. 12. 2026 |
-                                17.00 | https://www.sng-mb.si/event/netopir-3/
-<div class=datetime> 6. 12. 2026 |
-                                17.00 | 
+<div class=swiper-slide.active> opera Johann Strauss ml. Netopir 7. 12. 2026 |
+                                18.00 | https://www.sng-mb.si/event/netopir-3/
+<a class=show__list--item.p-3> opera Johann Strauss ml. Netopir 7. 12. 2026 |
+                                18.00 | https://www.sng-mb.si/event/netopir-3/
+<div class=datetime> 7. 12. 2026 |
+                                18.00 | 
 <div class=swiper-slide> drama Branislav Nušić Gospa ministrica 9. 12. 2026 |
                                 20.00 | https://www.sng-mb.si/event/gospa-ministrica/
 <a class=show__list--item.p-3> drama Branislav Nušić Gospa ministrica 9. 12. 2026 |
@@ -28,16 +28,14 @@ jsonld types:
                                 20.00 | https://www.sng-mb.si/event/uberkrajina/
 <div class=datetime> 17. 12. 2026 |
                                 20.00 | 
-<div class=d-flex.date-container> 06 Dec Ned Odpade Ida Mlakar, Maja Borin Ida Mlakar, Maja Borin Kako sta Bibi in Gusti sipala srečo 16.00 Komorni oder | https://www.sng-mb.si/event/[…]/
-<div class=content__programs--date> 06 Dec Ned | 
 <div class=d-flex.date-container> 07 Dec Pon Ken Ludwig Ken Ludwig Kje je primadona? 20.00 Dvorana Frana Žižka ABONMA KOMEDIJA | https://www.sng-mb.si/event/kje-je-primadona/
 <div class=content__programs--date> 07 Dec Pon | 
 <div class=d-flex.date-container> 09 Dec Sre Branislav Nušić Branislav Nušić Gospa ministrica 20.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/gospa-ministrica/
 <div class=content__programs--date> 09 Dec Sre | 
 <div class=d-flex.date-container> 10 Dec Čet Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 11.00 Mali oder Branislav Nušić Branislav Nušić Gospa ministrica 20.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/janko-in-metka/
 <div class=content__programs--date> 10 Dec Čet | 
-<div class=d-flex.date-container> 06 Dec Ned Johann Strauss ml. Johann Strauss ml. Netopir 17.00 Dvorana Ondine Otta Klasinc abonma OPERA BALET POPOLDANSKI | https://www.sng-mb.si/event/netopir-3/
-<div class=content__programs--date> 06 Dec Ned | 
+<div class=d-flex.date-container> 11 Dec Pet Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 11.00 Mali oder | https://www.sng-mb.si/event/janko-in-metka/
+<div class=content__programs--date> 11 Dec Pet | 
 <div class=d-flex.date-container> 07 Dec Pon Johann Strauss ml. Johann Strauss ml. Netopir 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/netopir-3/
 <div class=content__programs--date> 07 Dec Pon | 
 <div class=d-flex.date-container> 15 Dec Tor Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc DRUŽINSKI GLEDALIŠKI ABONMA | https://www.sng-mb.si/event/hrestac/
@@ -46,16 +44,16 @@ jsonld types:
 <div class=content__programs--date> 16 Dec Sre | 
 <div class=d-flex.date-container> 18 Dec Pet Božično-novoletni koncert 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/
 <div class=content__programs--date> 18 Dec Pet | 
-<div class=d-flex.date-container> 06 Dec Ned Odpade Ida Mlakar, Maja Borin Ida Mlakar, Maja Borin Kako sta Bibi in Gusti sipala srečo 16.00 Komorni oder | https://www.sng-mb.si/event/[…]/
-<div class=content__programs--date> 06 Dec Ned | 
+<div class=d-flex.date-container> 19 Dec Sob Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
+<div class=content__programs--date> 19 Dec Sob | 
 <div class=d-flex.date-container> 07 Dec Pon Ken Ludwig Ken Ludwig Kje je primadona? 20.00 Dvorana Frana Žižka ABONMA KOMEDIJA | https://www.sng-mb.si/event/kje-je-primadona/
 <div class=content__programs--date> 07 Dec Pon | 
 <div class=d-flex.date-container> 09 Dec Sre Branislav Nušić Branislav Nušić Gospa ministrica 20.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/gospa-ministrica/
 <div class=content__programs--date> 09 Dec Sre | 
 <div class=d-flex.date-container> 10 Dec Čet Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 11.00 Mali oder Branislav Nušić Branislav Nušić Gospa ministrica 20.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/janko-in-metka/
 <div class=content__programs--date> 10 Dec Čet | 
-<div class=d-flex.date-container> 06 Dec Ned Johann Strauss ml. Johann Strauss ml. Netopir 17.00 Dvorana Ondine Otta Klasinc abonma OPERA BALET POPOLDANSKI | https://www.sng-mb.si/event/netopir-3/
-<div class=content__programs--date> 06 Dec Ned | 
+<div class=d-flex.date-container> 11 Dec Pet Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 11.00 Mali oder | https://www.sng-mb.si/event/janko-in-metka/
+<div class=content__programs--date> 11 Dec Pet | 
 <div class=d-flex.date-container> 07 Dec Pon Johann Strauss ml. Johann Strauss ml. Netopir 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/netopir-3/
 <div class=content__programs--date> 07 Dec Pon | 
 <div class=d-flex.date-container> 15 Dec Tor Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc DRUŽINSKI GLEDALIŠKI ABONMA | https://www.sng-mb.si/event/hrestac/
@@ -64,6 +62,8 @@ jsonld types:
 <div class=content__programs--date> 16 Dec Sre | 
 <div class=d-flex.date-container> 18 Dec Pet Božično-novoletni koncert 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/
 <div class=content__programs--date> 18 Dec Pet | 
+<div class=d-flex.date-container> 19 Dec Sob Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
+<div class=content__programs--date> 19 Dec Sob | 
 <div class=swiper-slide.hover-zoom> Izjava solidarnosti z Narodno opero v Kijevu Objavljeno 3. 12. 2026 | https://www.sng-mb.si/2026/12/03/[…]/
 <a class=news-item.d-flex.flex-column> Izjava solidarnosti z Narodno opero v Kijevu Objavljeno 3. 12. 2026 | https://www.sng-mb.si/2026/12/03/[…]/
 <div class=news-content> Izjava solidarnosti z Narodno opero v Kijevu Objavljeno 3. 12. 2026 | 
@@ -72,4 +72,4 @@ jsonld types:
 <a class=news-item.d-flex.flex-column> Vlado Novak prejel nagrado za najboljšega igralca v stranski vlogi Objavljeno 30. 11. 2026 | https://www.sng-mb.si/2026/11/30/[…]/
 <div class=news-content> Vlado Novak prejel nagrado za najboljšega igralca v stranski vlogi Objavljeno 30. 11. 2026 | 
 <div class=news-date> Objavljeno 30. 11. 2026 | 
-poveznice (14): https://sngmb.mojekarte.si/si/bozicno-novoletni-koncert/vstopnice-1211331.html https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/ https://www.sng-mb.si/event/gospa-ministrica/ https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/janko-in-metka/ https://www.sng-mb.si/event/jutra-v-dzeninu/ https://www.sng-mb.si/event/[…]/ https://www.sng-mb.si/event/kje-je-primadona/ https://www.sng-mb.si/event/netopir-3/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl
+poveznice (13): https://sngmb.mojekarte.si/si/bozicno-novoletni-koncert/vstopnice-1211331.html https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/ https://www.sng-mb.si/event/gospa-ministrica/ https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/janko-in-metka/ https://www.sng-mb.si/event/jutra-v-dzeninu/ https://www.sng-mb.si/event/kje-je-primadona/ https://www.sng-mb.si/event/netopir-3/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl

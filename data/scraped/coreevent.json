@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-06",
-  "time": "20:00",
-  "title": "Ante Balen u Zagrebu / SAX! / 06.12.2026",
-  "venue": "sax",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/ante-balen-u-zagrebu-sax-06122026-494c/",
-  "city": "zagreb",
-  "venue_name": "SAX!",
-  "source": "coreevent"
- },
- {
   "date": "2026-12-09",
   "time": "",
   "title": "Silente u Sax-u!",
@@ -405,6 +393,18 @@
   "url": "https://core-event.co/events/mad-badnjak-maila-x-mad-d-js-38f5/",
   "city": "pula",
   "venue_name": "Maila listening bar",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "",
+  "title": "Motorhead za svaki slučaj",
+  "venue": "ri-beertija",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/motorhead-za-svaki-slucaj-10d6/",
+  "city": "rijeka",
+  "venue_name": "The Beertija",
   "source": "coreevent"
  },
  {
@@ -888,6 +888,18 @@
   "source": "coreevent"
  },
  {
+  "date": "2027-04-17",
+  "time": "20:00",
+  "title": "Ante Balen / Boogaloo / 17.04.2027",
+  "venue": "boogaloo",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/ante-balen-boogaloo-17042027-6800/",
+  "city": "zagreb",
+  "venue_name": "Boogaloo",
+  "source": "coreevent"
+ },
+ {
   "date": "2027-04-24",
   "time": "20:00",
   "title": "Sixteen Horsepower",
@@ -1089,6 +1101,18 @@
   "url": "https://core-event.co/events/stereo-m-cs-u-tvornici-kulture-e538/",
   "city": "zagreb",
   "venue_name": "TVORNICA KULTURE",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-06",
+  "time": "20:00",
+  "title": "Ante Balen u Zagrebu / SAX! / 06.12.2026",
+  "venue": "sax",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/ante-balen-u-zagrebu-sax-06122026-494c/",
+  "city": "zagreb",
+  "venue_name": "SAX!",
   "source": "coreevent"
  }
 ]

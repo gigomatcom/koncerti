@@ -1,9 +1,5 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 06 DEC VAS Red Stage ACCEPT Kapunyitás: 18:00 Elérhető Részletek | /program/accept_20261206
-<div class=body> 06 DEC VAS Red Stage ACCEPT Kapunyitás: 18:00 Elérhető Részletek | /program/accept_20261206
-<div class=top-row> 06 DEC VAS Red Stage | 
-<div class=date-stamp> 06 DEC VAS | 
 <article class=event-card> 11 DEC PÉN Blue Stage ALJAS KÚSZÓBAB - EPIZÓD VIII. Kapunyitás: 18:00 Csak online Részletek | /program/aljas-kuszobab_20261211
 <div class=body> 11 DEC PÉN Blue Stage ALJAS KÚSZÓBAB - EPIZÓD VIII. Kapunyitás: 18:00 Csak online Részletek | /program/aljas-kuszobab_20261211
 <div class=top-row> 11 DEC PÉN Blue Stage | 
@@ -60,4 +56,8 @@ jsonld types:
 <div class=body> 23 JAN SZO Blue Stage ISMERŐS ARCOK | Gyuszi 75 Kapunyitás: 18:00 Elérhető Részletek | /program/ismeros-arcok_20270123
 <div class=top-row> 23 JAN SZO Blue Stage | 
 <div class=date-stamp> 23 JAN SZO | 
-poveznice (60): /program/accept_20261206 /program/akcioegyseg-35_20270306 /program/aljas-kuszobab_20261211 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20261218 /program/black-veil-brides_20270206 /program/carcass_20270313 /program/[…] /program/depresszio-budapest_20261219 /program/dragonforce_20270427 /program/edda-muvek_20261220 /program/[…] /program/firkin_20270319 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…] /program/lamb-of-god_20270131
+<article class=event-card> 25 JAN HÉT Red Stage IMMINENCE Csak online Részletek | /program/imminence_20270125
+<div class=body> 25 JAN HÉT Red Stage IMMINENCE Csak online Részletek | /program/imminence_20270125
+<div class=top-row> 25 JAN HÉT Red Stage | 
+<div class=date-stamp> 25 JAN HÉT | 
+poveznice (59): /program/akcioegyseg-35_20270306 /program/aljas-kuszobab_20261211 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20261218 /program/black-veil-brides_20270206 /program/carcass_20270313 /program/[…] /program/depresszio-budapest_20261219 /program/dragonforce_20270427 /program/edda-muvek_20261220 /program/[…] /program/firkin_20270319 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…] /program/lamb-of-god_20270131 /program/lorna-shore_20270614

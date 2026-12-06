@@ -945,6 +945,11 @@
   "checked": "2026-11-08",
   "query": "Ansambl LADO"
  },
+ "ante balen": {
+  "checked": "2026-12-06",
+  "query": "Ante Balen",
+  "v": 2
+ },
  "ante balen u zagrebu": {
   "checked": "2026-11-08",
   "query": "Ante Balen u Zagrebu"
@@ -4475,6 +4480,16 @@
   "query": "Gert Steinbäcker",
   "v": 2
  },
+ "get well soon": {
+  "checked": "2026-12-06",
+  "country": "DE",
+  "genre": "",
+  "links": {},
+  "mbid": "7bfdd0ec-adc2-455e-bd1f-eba31d64aa3a",
+  "name": "Get Well Soon",
+  "query": "Get Well Soon",
+  "v": 2
+ },
  "ghostface killah": {
   "checked": "2026-11-10",
   "country": "US",
@@ -6870,6 +6885,11 @@
   "query": "Kukus u Tvornici",
   "v": 2
  },
+ "kum predstavlja uciliste mladih zkm a antigona u molenbeeku": {
+  "checked": "2026-12-06",
+  "query": "KUM predstavlja Učilište mladih ZKM-a — Antigona u Molenbeeku",
+  "v": 2
+ },
  "kumovi": {
   "checked": "2026-11-17",
   "country": "HR",
@@ -7006,6 +7026,24 @@
   "mbid": "c779e090-909f-4403-a90e-c1d08cdbb719",
   "name": "Laibach",
   "query": "Laibach",
+  "v": 2
+ },
+ "lalalar": {
+  "checked": "2026-12-06",
+  "country": "",
+  "genre": "rock",
+  "links": {
+   "bandcamp": "https://lalalar.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/59127832",
+   "facebook": "https://www.facebook.com/lalalarspor",
+   "instagram": "https://www.instagram.com/lalalarspor/",
+   "soundcloud": "https://soundcloud.com/lalalarspor",
+   "spotify": "https://open.spotify.com/artist/6CWQ7KWveleaeFagKCz26T",
+   "youtube": "https://www.youtube.com/channel/UC_5Cfo_JXP4NrbZFtAhP9cQ"
+  },
+  "mbid": "992e0d8a-bf9f-4ceb-9ca3-6bc9be688e52",
+  "name": "Lalalar",
+  "query": "Lalalar",
   "v": 2
  },
  "lalalar istanbulska psihodelija": {
@@ -7196,6 +7234,11 @@
  "lexington": {
   "checked": "2026-11-08",
   "query": "Lexington"
+ },
+ "liederabend": {
+  "checked": "2026-12-06",
+  "query": "Liederabend",
+  "v": 2
  },
  "liederabend ii": {
   "checked": "2026-12-06",
@@ -8184,6 +8227,11 @@
   "query": "MCND",
   "v": 2
  },
+ "med brahmsom in beethovnom": {
+  "checked": "2026-12-06",
+  "query": "Med Brahmsom in Beethovnom",
+  "v": 2
+ },
  "megtalallak meg flm nagykoncert": {
   "checked": "2026-11-10",
   "query": "Megtalállak Még FLM Nagykoncert",
@@ -8698,6 +8746,11 @@
   "mbid": "1c5b9bd6-76e8-4fe7-a6df-3bc0b5a452cc",
   "name": "Motionless in White",
   "query": "Motionless In White",
+  "v": 2
+ },
+ "motorhead za svaki slucaj": {
+  "checked": "2026-12-06",
+  "query": "Motorhead za svaki slučaj",
   "v": 2
  },
  "mozart": {
@@ -11120,6 +11173,11 @@
   "mbid": "fc79b760-fc4a-4efa-b0e5-f0387d7cd25f",
   "name": "Shantel",
   "query": "Shantel",
+  "v": 2
+ },
+ "shantel bucovina club soundsystem 2026": {
+  "checked": "2026-12-06",
+  "query": "Shantel Bucovina Club Soundsystem 2026",
   "v": 2
  },
  "she loves pablo": {

@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-06T14:27:40+00:00",
+ "run_at": "2026-12-06T23:24:37+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -40,7 +40,7 @@
   },
   "coreevent": {
    "ok": true,
-   "count": 91
+   "count": 93
   },
   "hnk-opera": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "wi-planet": {
    "ok": true,
-   "count": 5,
+   "count": 4,
    "note": "samo proba"
   },
   "wi-stadthalle": {
@@ -80,7 +80,7 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 178
+   "count": 176
   },
   "bp-akvarium": {
    "ok": true,
@@ -92,7 +92,7 @@
   },
   "bp-barbanegra": {
    "ok": true,
-   "count": 44
+   "count": 43
   },
   "bp-a38": {
    "ok": true,
@@ -141,7 +141,7 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 13,
+   "count": 15,
    "note": "samo proba"
   },
   "mb-mkc": {

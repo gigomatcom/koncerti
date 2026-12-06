@@ -1,11 +1,5 @@
 title: Planet Music & Media
 jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebPage, Person, ImageObject, Article
-<div class=pl-card> So., 6. Dezember 2026 So., 6. Dezember 2026 Ausverkauft Farewell Tour Beginn: 20:00 Uhr KODALINE Ausverkauft Farewell Tour Beginn: 20:00 Uhr | 
-<div class=pl-card-front.pl-pointer> So., 6. Dezember 2026 So., 6. Dezember 2026 Ausverkauft Farewell Tour Beginn: 20:00 Uhr KODALINE | 
-<div class=pl-date> So., 6. Dezember 2026 | 
-<div class=pl-thumbnail> So., 6. Dezember 2026 Ausverkauft Farewell Tour Beginn: 20:00 Uhr | 
-<div class=pl-thumb-desc> So., 6. Dezember 2026 Ausverkauft Farewell Tour Beginn: 20:00 Uhr | 
-<div class=pl-date> So., 6. Dezember 2026 | 
 <div class=pl-card> Mo., 7. Dezember 2026 Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 15:30 Uhr Vorverkauf: 49,90 € LICHTERKINDER Millionen Sterne Tour 2026 Beginn: 15:30 Uhr Vorverkauf: 49,90 € | 
 <div class=pl-card-front.pl-pointer> Mo., 7. Dezember 2026 Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 15:30 Uhr Vorverkauf: 49,90 € LICHTERKINDER | 
 <div class=pl-date> Mo., 7. Dezember 2026 | 
@@ -29,5 +23,11 @@ jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebP
 <div class=pl-date> Mi., 9. Dezember 2026 | 
 <div class=pl-thumbnail> Mi., 9. Dezember 2026 Ausverkauft Beginn: 20:00 Uhr | 
 <div class=pl-thumb-desc> Mi., 9. Dezember 2026 Ausverkauft Beginn: 20:00 Uhr | 
+<div class=pl-date> Mi., 9. Dezember 2026 | 
+<div class=pl-card> Mi., 9. Dezember 2026 Mi., 9. Dezember 2026 Verlegt Beginn: 20:00 Uhr MAMMOTH Verlegt Beginn: 20:00 Uhr | 
+<div class=pl-card-front.pl-pointer> Mi., 9. Dezember 2026 Mi., 9. Dezember 2026 Verlegt Beginn: 20:00 Uhr MAMMOTH | 
+<div class=pl-date> Mi., 9. Dezember 2026 | 
+<div class=pl-thumbnail> Mi., 9. Dezember 2026 Verlegt Beginn: 20:00 Uhr | 
+<div class=pl-thumb-desc> Mi., 9. Dezember 2026 Verlegt Beginn: 20:00 Uhr | 
 <div class=pl-date> Mi., 9. Dezember 2026 | 
 poveznice (0): 
