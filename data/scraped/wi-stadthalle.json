@@ -2,7 +2,7 @@
  {
   "date": "2026-12-07",
   "time": "",
-  "title": "Let's Dance",
+  "title": "Let's Dance Heute",
   "venue": "wi-stadthalle",
   "genre": "",
   "price": "",
@@ -1408,6 +1408,17 @@
   "source": "wi-stadthalle"
  },
  {
+  "date": "2027-12-07",
+  "time": "",
+  "title": "Teddy",
+  "venue": "wi-stadthalle",
+  "genre": "",
+  "price": "",
+  "url": "https://www.stadthalle.com/de/events/alle-events/51654/Teddy",
+  "city": "bec",
+  "source": "wi-stadthalle"
+ },
+ {
   "date": "2027-12-08",
   "time": "",
   "title": "Maite Kelly Live mit Band",
@@ -1459,6 +1470,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.stadthalle.com/de/events/alle-events/51404/Eine-Weihnachtsgeschichte",
+  "city": "bec",
+  "source": "wi-stadthalle"
+ },
+ {
+  "date": "2028-02-05",
+  "time": "",
+  "title": "JODOKCELLO Neuer Termin",
+  "venue": "wi-stadthalle",
+  "genre": "",
+  "price": "",
+  "url": "https://www.stadthalle.com/de/events/alle-events/51230/JODOKCELLO",
   "city": "bec",
   "source": "wi-stadthalle"
  },

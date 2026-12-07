@@ -1,23 +1,23 @@
 [
  {
-  "date": "2026-12-06",
-  "time": "19:00",
-  "title": "Tank and the Bangas",
-  "venue": "wi-flex",
-  "genre": "",
-  "price": "",
-  "url": "https://flex.at/event/tank-and-the-bangas/",
-  "city": "bec",
-  "source": "wi-flex"
- },
- {
   "date": "2026-12-07",
-  "time": "19:00",
+  "time": "18:00",
   "title": "Soen",
   "venue": "wi-flex",
   "genre": "",
   "price": "",
   "url": "https://flex.at/event/soen/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-07",
+  "time": "23:00",
+  "title": "Step To Tek",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/step-to-tek/",
   "city": "bec",
   "source": "wi-flex"
  },
@@ -51,6 +51,17 @@
   "genre": "",
   "price": "",
   "url": "https://flex.at/event/steve-n-seagulls/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "23:00",
+  "title": "La Casa del Perreo",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/la-casa-del-perreo/",
   "city": "bec",
   "source": "wi-flex"
  },

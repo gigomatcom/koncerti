@@ -1393,6 +1393,14 @@
    "instagram": "https://www.instagram.com/core_event/"
   }
  },
+ "https://core-event.co/events/37-bozic-u-ciboni-95bc/": {
+  "checked": "2026-12-07",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/core_event/"
+  }
+ },
  "https://core-event.co/events/48-ri-rock-festival-662e/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -1868,6 +1876,18 @@
    "instagram": "https://www.instagram.com/greenlight.collective/"
   }
  },
+ "https://core-event.co/events/hocu-sport-humanitarni-koncert-tvornica-kulutre-7a96": {
+  "checked": "2026-12-07",
+  "clean": {
+   "instagram": "https://www.instagram.com/paraolimpijac_hpo/",
+   "youtube": "https://www.youtube.com/@paraolimpijac5172"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/paraolimpijac_hpo/",
+   "youtube": "https://www.youtube.com/@paraolimpijac5172"
+  }
+ },
  "https://core-event.co/events/hohcajt-w-vladimir-ivkovic-pepi-8045/": {
   "checked": "2026-11-09",
   "clean": {
@@ -2208,6 +2228,14 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/pogonkulturerijeka/"
+  }
+ },
+ "https://core-event.co/events/masinko-ignor-picke-vriste-regenerator-zabok-d682/": {
+  "checked": "2026-12-07",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/zcuk_regenerator/"
   }
  },
  "https://core-event.co/events/metaklapa-10-godina-a-cappella-metala-a613/": {
@@ -2591,6 +2619,14 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/core_event/"
+  }
+ },
+ "https://core-event.co/events/savrseni-marginalci-kriva-istina-regenerator-zabok-b6b5/": {
+  "checked": "2026-12-07",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/zcuk_regenerator/"
   }
  },
  "https://core-event.co/events/savrseni-marginalci-u-boogaloo-u-ad2b/": {
@@ -3217,6 +3253,11 @@
   "clean": {},
   "links": {}
  },
+ "https://flex.at/event/la-casa-del-perreo/": {
+  "checked": "2026-12-07",
+  "clean": {},
+  "links": {}
+ },
  "https://flex.at/event/ludex/": {
   "checked": "2026-12-03",
   "clean": {},
@@ -3274,6 +3315,11 @@
  },
  "https://flex.at/event/son-mieux/": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {}
+ },
+ "https://flex.at/event/step-to-tek/": {
+  "checked": "2026-12-07",
   "clean": {},
   "links": {}
  },
@@ -4082,6 +4128,15 @@
    "bandcamp": "https://guranjeslitice.bandcamp.com/album/session-u-prostoru",
    "facebook": "https://www.facebook.com/pogon.404",
    "instagram": "https://www.instagram.com/pogon_404",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b16b6311a2f8a8306095edf/": {
+  "checked": "2026-12-07",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
@@ -5299,6 +5354,18 @@
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
+ "https://www.budapestpark.hu/jegyvasarlas/event/david-kushner-2027-07-26": {
+  "checked": "2026-12-07",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/33NVpKoXjItPwUJTMZIOiY"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/33NVpKoXjItPwUJTMZIOiY",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
  "https://www.budapestpark.hu/jegyvasarlas/event/follow-the-flow-2027-07-31": {
   "checked": "2026-11-30",
   "clean": {
@@ -5751,6 +5818,15 @@
    "youtube": "https://www.youtube.com/user/Cankarjevdom"
   }
  },
+ "https://www.cd-cc.si/kultura/glasba/koroska-pesem-brez-meja-0": {
+  "checked": "2026-12-07",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
+   "instagram": "https://www.instagram.com/cankarjevdom/",
+   "youtube": "https://www.youtube.com/user/Cankarjevdom"
+  }
+ },
  "https://www.cd-cc.si/kultura/glasba/kristijan-krajncan-5tet-alchymia-xxi": {
   "checked": "2026-11-10",
   "clean": {},
@@ -5870,6 +5946,15 @@
  },
  "https://www.cd-cc.si/kultura/glasba/michael-spyres-baritenor-mathieu-pordoy-klavir": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
+   "instagram": "https://www.instagram.com/cankarjevdom/",
+   "youtube": "https://www.youtube.com/user/Cankarjevdom"
+  }
+ },
+ "https://www.cd-cc.si/kultura/glasba/mihael-hrustelj-in-bowrain": {
+  "checked": "2026-12-07",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
@@ -8907,6 +8992,14 @@
    "instagram": "https://www.instagram.com/orto_bar_slovenija/"
   }
  },
+ "https://www.orto-bar.com/dogodki/koncerti/pekinska-patka-konji-drhal-orto-bar/": {
+  "checked": "2026-12-07",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/noplacelikeorto",
+   "instagram": "https://www.instagram.com/orto_bar_slovenija/"
+  }
+ },
  "https://www.orto-bar.com/dogodki/koncerti/plateauranr/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -10134,6 +10227,11 @@
  },
  "https://www.stadthalle.com/de/events/alle-events/51652/BEYOND-THE-HORIZON-THE-SOUNDS-OF-VANGELIS": {
   "checked": "2026-12-04",
+  "clean": {},
+  "links": {}
+ },
+ "https://www.stadthalle.com/de/events/alle-events/51654/Teddy": {
+  "checked": "2026-12-07",
   "clean": {},
   "links": {}
  },

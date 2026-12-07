@@ -2034,6 +2034,11 @@
   "query": "Calum Graham",
   "v": 2
  },
+ "cancelled": {
+  "checked": "2026-12-07",
+  "query": "Cancelled",
+  "v": 2
+ },
  "candlelight ficus nach art des hauses a": {
   "checked": "2026-11-10",
   "query": "Candlelight Ficus 'Nach Art des Hauses' A)",
@@ -2839,6 +2844,11 @@
   "mbid": "567533af-f026-4923-b5d3-16fd50776b69",
   "name": "David Eugene Edwards",
   "query": "David Eugene Edwards",
+  "v": 2
+ },
+ "david kushner": {
+  "checked": "2026-12-07",
+  "query": "David Kushner",
   "v": 2
  },
  "david mccredie": {
@@ -5137,6 +5147,11 @@
   "query": "HK Olimpija Ljubljana",
   "v": 2
  },
+ "hocu sport": {
+  "checked": "2026-12-07",
+  "query": "HOĆU SPORT",
+  "v": 2
+ },
  "hohcajt w": {
   "checked": "2026-11-08",
   "query": "hohcajt w"
@@ -5886,6 +5901,11 @@
  "jodokcello": {
   "checked": "2026-11-10",
   "query": "Jodokcello",
+  "v": 2
+ },
+ "jodokcello neuer termin": {
+  "checked": "2026-12-07",
+  "query": "JODOKCELLO Neuer Termin",
   "v": 2
  },
  "joe bonamassa": {
@@ -6704,6 +6724,11 @@
   "query": "Korn",
   "v": 2
  },
+ "koroska pesem brez meja": {
+  "checked": "2026-12-07",
+  "query": "Koroška pesem brez meja",
+  "v": 2
+ },
  "kosarkaski klub dinamo zagreb": {
   "checked": "2026-11-08",
   "query": "Košarkaški Klub Dinamo Zagreb"
@@ -6970,6 +6995,11 @@
   "query": "La Bohème",
   "v": 2
  },
+ "la casa del perreo": {
+  "checked": "2026-12-07",
+  "query": "La Casa del Perreo",
+  "v": 2
+ },
  "labfour": {
   "checked": "2026-11-11",
   "query": "LabFour",
@@ -7229,6 +7259,11 @@
  "lets dance black week": {
   "checked": "2026-11-19",
   "query": "Let's Dance BLACK WEEK",
+  "v": 2
+ },
+ "lets dance heute": {
+  "checked": "2026-12-07",
+  "query": "Let's Dance Heute",
   "v": 2
  },
  "lexington": {
@@ -7731,6 +7766,11 @@
   "mbid": "3a029e60-1ec1-4339-a049-b6746ce92827",
   "name": "The Mad Circus",
   "query": "Mad Circus",
+  "v": 2
+ },
+ "mad xmas": {
+  "checked": "2026-12-07",
+  "query": "MAD XMAS",
   "v": 2
  },
  "madsen": {
@@ -9774,6 +9814,21 @@
   "query": "Peacefor b2b KRLZ",
   "v": 2
  },
+ "pekinska patka": {
+  "checked": "2026-12-07",
+  "country": "YU",
+  "genre": "punk",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/4728549",
+   "instagram": "https://www.instagram.com/pekinskapatka.official/",
+   "spotify": "https://open.spotify.com/artist/3MLvHfCCGFQqX0XMV8KVAS",
+   "web": "http://www.popboks.com/pekinskapatka/"
+  },
+  "mbid": "e2bee35f-f7e3-4eb3-8fec-7c0939089f13",
+  "name": "Pekinška patka",
+  "query": "Pekinška Patka",
+  "v": 2
+ },
  "peoples kitchen": {
   "checked": "2026-11-12",
   "query": "People's Kitchen",
@@ -10109,6 +10164,11 @@
  "prica mi se prica": {
   "checked": "2026-11-08",
   "query": "Priča mi se priča"
+ },
+ "primijenjena i klasicna u mocvari": {
+  "checked": "2026-12-07",
+  "query": "Primijenjena i Klasična u Močvari",
+  "v": 2
  },
  "progledaj srcem 2027": {
   "checked": "2026-11-08",
@@ -11913,6 +11973,11 @@
   "query": "Stefanie Boltz 'Female'",
   "v": 2
  },
+ "step to tek": {
+  "checked": "2026-12-07",
+  "query": "Step To Tek",
+  "v": 2
+ },
  "stepan flagar solo": {
   "checked": "2026-11-10",
   "query": "Štěpán Flagar Solo",
@@ -12339,6 +12404,11 @@
  "technokunst pres acidmoon w": {
   "checked": "2026-11-09",
   "query": "Technokunst pres. Acidmoon w",
+  "v": 2
+ },
+ "teddy": {
+  "checked": "2026-12-07",
+  "query": "Teddy",
   "v": 2
  },
  "teddy lee": {

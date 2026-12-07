@@ -1,9 +1,21 @@
 title: Budapest Park
 jsonld types: 
-<li class=splide__slide> KoriPark November 28-tól január 31-ig! 2026. november 28. KoriPark November 28-tól január 31-ig! 2026. november 28. szombat Kapunyitás 10:00 Korcsolyapálya Jegyek, részletek | https://www.budapestpark.hu/hu/koripark
-<div class=splide__slide__short> KoriPark November 28-tól január 31-ig! 2026. november 28. | 
-<div class=splide__slide__main> KoriPark November 28-tól január 31-ig! 2026. november 28. szombat Kapunyitás 10:00 Korcsolyapálya Jegyek, részletek | https://www.budapestpark.hu/hu/koripark
-<div class=box-info> KoriPark November 28-tól január 31-ig! 2026. november 28. szombat Kapunyitás 10:00 Korcsolyapálya Jegyek, részletek | https://www.budapestpark.hu/hu/koripark
+<li class=splide__slide> KoriPark November 28-tól január 31-ig! 2027. január 31. KoriPark November 28-tól január 31-ig! 2027. január 31. vasárnap Kapunyitás 10:00 Korcsolyapálya Jegyek, részletek | https://www.budapestpark.hu/hu/koripark
+<div class=splide__slide__short> KoriPark November 28-tól január 31-ig! 2027. január 31. | 
+<div class=splide__slide__main> KoriPark November 28-tól január 31-ig! 2027. január 31. vasárnap Kapunyitás 10:00 Korcsolyapálya Jegyek, részletek | https://www.budapestpark.hu/hu/koripark
+<div class=box-info> KoriPark November 28-tól január 31-ig! 2027. január 31. vasárnap Kapunyitás 10:00 Korcsolyapálya Jegyek, részletek | https://www.budapestpark.hu/hu/koripark
+<li class=splide__slide> Follow The Flow 2027. július 31. Follow The Flow 2027. július 31. szombat Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/follow-the-flow-2027-07-31
+<div class=splide__slide__short> Follow The Flow 2027. július 31. | 
+<div class=splide__slide__main> Follow The Flow 2027. július 31. szombat Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/follow-the-flow-2027-07-31
+<div class=box-info> Follow The Flow 2027. július 31. szombat Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/follow-the-flow-2027-07-31
+<li class=splide__slide> Horváth Tamás 2027. július 2. Horváth Tamás 2027. július 2. péntek Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/horvath-tamas-2027-07-02
+<div class=splide__slide__short> Horváth Tamás 2027. július 2. | 
+<div class=splide__slide__main> Horváth Tamás 2027. július 2. péntek Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/horvath-tamas-2027-07-02
+<div class=box-info> Horváth Tamás 2027. július 2. péntek Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/horvath-tamas-2027-07-02
+<li class=splide__slide> Magyar Banda 2027. május 6. Magyar Banda 2027. május 6. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/magyar-banda-2027-05-06
+<div class=splide__slide__short> Magyar Banda 2027. május 6. | 
+<div class=splide__slide__main> Magyar Banda 2027. május 6. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/magyar-banda-2027-05-06
+<div class=box-info> Magyar Banda 2027. május 6. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/magyar-banda-2027-05-06
 <li class=splide__slide> Mudfield Függőséget okoz! lemezbemutató 2027. április 29. Mudfield Függőséget okoz! lemezbemutató 2027. április 29. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/mudfield-2027-04-29
 <div class=splide__slide__short> Mudfield Függőséget okoz! lemezbemutató 2027. április 29. | 
 <div class=splide__slide__main> Mudfield Függőséget okoz! lemezbemutató 2027. április 29. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/mudfield-2027-04-29
@@ -35,29 +47,17 @@ jsonld types:
 <div class=splide__slide__short> Kuplung 2027. augusztus 5. | 
 <div class=splide__slide__main> Kuplung 2027. augusztus 5. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/kuplung-2027-08-05
 <div class=box-info> Kuplung 2027. augusztus 5. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/kuplung-2027-08-05
-<li class=splide__slide> AWS 2027. június 3. AWS 2027. június 3. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/aws-2027-06-03
-<div class=splide__slide__short> AWS 2027. június 3. | 
-<div class=splide__slide__main> AWS 2027. június 3. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/aws-2027-06-03
-<div class=box-info> AWS 2027. június 3. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/aws-2027-06-03
-<li class=splide__slide> Slash ft. Myles Kennedy and The Conspirators 2027. július 14. Slash ft. Myles Kennedy and The Conspirators 2027. július 14. szerda Kapunyitás 18:00 Nemzetközi koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/[…]
-<div class=splide__slide__short> Slash ft. Myles Kennedy and The Conspirators 2027. július 14. | 
-<div class=splide__slide__main> Slash ft. Myles Kennedy and The Conspirators 2027. július 14. szerda Kapunyitás 18:00 Nemzetközi koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/[…]
-<div class=box-info> Slash ft. Myles Kennedy and The Conspirators 2027. július 14. szerda Kapunyitás 18:00 Nemzetközi koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/[…]
-<li class=splide__slide> OG Fluor 2027. augusztus 7. OG Fluor 2027. augusztus 7. szombat Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/og-fluor-2027-08-07
-<div class=splide__slide__short> OG Fluor 2027. augusztus 7. | 
-<div class=splide__slide__main> OG Fluor 2027. augusztus 7. szombat Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/og-fluor-2027-08-07
-<div class=box-info> OG Fluor 2027. augusztus 7. szombat Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/og-fluor-2027-08-07
 <li class=splide__slide> Mudfield Függőséget okoz! lemezbemutató 2027. április 29. Mudfield Függőséget okoz! lemezbemutató 2027. április 29. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/mudfield-2027-04-29
 <div class=splide__slide__short> Mudfield Függőséget okoz! lemezbemutató 2027. április 29. | 
 <div class=splide__slide__main> Mudfield Függőséget okoz! lemezbemutató 2027. április 29. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/mudfield-2027-04-29
 <div class=box-info> Mudfield Függőséget okoz! lemezbemutató 2027. április 29. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/mudfield-2027-04-29
-<li class=splide__slide> Magyar Banda 2027. május 6. Magyar Banda 2027. május 6. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek Részletek, koncert infók | /jegyvasarlas/event/magyar-banda-2027-05-06
+<li class=splide__slide> Magyar Banda 2027. május 6. Magyar Banda 2027. május 6. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/magyar-banda-2027-05-06
 <div class=splide__slide__short> Magyar Banda 2027. május 6. | 
-<div class=splide__slide__main> Magyar Banda 2027. május 6. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek Részletek, koncert infók | /jegyvasarlas/event/magyar-banda-2027-05-06
-<div class=box-info> Magyar Banda 2027. május 6. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek Részletek, koncert infók | /jegyvasarlas/event/magyar-banda-2027-05-06
+<div class=splide__slide__main> Magyar Banda 2027. május 6. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/magyar-banda-2027-05-06
+<div class=box-info> Magyar Banda 2027. május 6. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/magyar-banda-2027-05-06
 <div class=splide__slide__short> A Káprázatos Carson Coma Cirkusz Show! ★ Porondmester: Thuróczy Szabolcs 2027. május 14. | 
 <div class=splide__slide__main> A Káprázatos Carson Coma Cirkusz Show! ★ Porondmester: Thuróczy Szabolcs 2027. május 14. péntek Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/carson-coma-2027-05-14
 <div class=box-info> A Káprázatos Carson Coma Cirkusz Show! ★ Porondmester: Thuróczy Szabolcs 2027. május 14. péntek Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/carson-coma-2027-05-14
 <li class=splide__slide> Csinibaba Táncdalfesztivál - Hello.Tourist! 2027. május 27. Csinibaba Táncdalfesztivál - Hello.Tourist! 2027. május 27. csütörtök Kapunyitás 18:00 Koncertek - Nagyszínpad Jegyek, részletek | /jegyvasarlas/event/[…]
 <div class=splide__slide__short> Csinibaba Táncdalfesztivál - Hello.Tourist! 2027. május 27. | 
-poveznice (45): /jegyvasarlas/event/alt-j-2027-06-23 /jegyvasarlas/event/aws-2027-06-03 /jegyvasarlas/event/carson-coma-2027-05-14 /jegyvasarlas/event/co-lee-2027-06-11 /jegyvasarlas/event/[…] /jegyvasarlas/event/follow-the-flow-2027-07-31 /jegyvasarlas/event/horvath-tamas-2027-07-02 /jegyvasarlas/event/[…] /jegyvasarlas/event/joe-bonamassa-20270720 /jegyvasarlas/event/kuplung-2027-08-05 /jegyvasarlas/event/magyar-banda-2027-05-06 /jegyvasarlas/event/[…] /jegyvasarlas/event/motionless-in-white-20270613 /jegyvasarlas/event/mudfield-2027-04-29 /jegyvasarlas/event/nagy-bogi-2027-09-23 /jegyvasarlas/event/og-fluor-2027-08-07 /jegyvasarlas/event/scooter-2027-06-12 /jegyvasarlas/event/skillet-20270729 /jegyvasarlas/event/[…] /jegyvasarlas/event/the-cult-2027-08-15 /jegyvasarlas/event/the-neighbourhood-2027-06-28 /jegyvasarlas/event/total-dance-cabrio-2027-05-29 /jegyvasarlas/event/wellhello-2027-06-04 https://www.budapestpark.hu/events/alt-j-2027-06-23 https://www.budapestpark.hu/events/aws-2027-06-03
+poveznice (47): /jegyvasarlas/event/alt-j-2027-06-23 /jegyvasarlas/event/aws-2027-06-03 /jegyvasarlas/event/carson-coma-2027-05-14 /jegyvasarlas/event/co-lee-2027-06-11 /jegyvasarlas/event/[…] /jegyvasarlas/event/david-kushner-2027-07-26 /jegyvasarlas/event/follow-the-flow-2027-07-31 /jegyvasarlas/event/horvath-tamas-2027-07-02 /jegyvasarlas/event/[…] /jegyvasarlas/event/joe-bonamassa-20270720 /jegyvasarlas/event/kuplung-2027-08-05 /jegyvasarlas/event/magyar-banda-2027-05-06 /jegyvasarlas/event/[…] /jegyvasarlas/event/motionless-in-white-20270613 /jegyvasarlas/event/mudfield-2027-04-29 /jegyvasarlas/event/nagy-bogi-2027-09-23 /jegyvasarlas/event/og-fluor-2027-08-07 /jegyvasarlas/event/scooter-2027-06-12 /jegyvasarlas/event/skillet-20270729 /jegyvasarlas/event/[…] /jegyvasarlas/event/the-cult-2027-08-15 /jegyvasarlas/event/the-neighbourhood-2027-06-28 /jegyvasarlas/event/total-dance-cabrio-2027-05-29 /jegyvasarlas/event/wellhello-2027-06-04 https://www.budapestpark.hu/events/alt-j-2027-06-23

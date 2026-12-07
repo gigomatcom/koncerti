@@ -1,5 +1,49 @@
 [
  {
+  "date": "2027-01-31",
+  "time": "",
+  "title": "KoriPark November 28-tól január 31-ig!",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/hu/koripark",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-07-31",
+  "time": "",
+  "title": "Follow The Flow",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/follow-the-flow-2027-07-31",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-07-02",
+  "time": "",
+  "title": "Horváth Tamás",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/horvath-tamas-2027-07-02",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-05-06",
+  "time": "",
+  "title": "Magyar Banda",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/magyar-banda-2027-05-06",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
   "date": "2027-04-29",
   "time": "",
   "title": "Mudfield Függőséget okoz! lemezbemutató",
@@ -99,39 +143,6 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-07-14",
-  "time": "",
-  "title": "Slash ft. Myles Kennedy and The Conspirators",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/slash-ft-myles-kennedy-and-the-conspirators-2027-07-14",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
-  "date": "2027-08-07",
-  "time": "",
-  "title": "OG Fluor",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/og-fluor-2027-08-07",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
-  "date": "2027-05-06",
-  "time": "",
-  "title": "Magyar Banda",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/magyar-banda-2027-05-06",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
   "date": "2027-06-04",
   "time": "",
   "title": "Wellhello",
@@ -143,24 +154,13 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-07-02",
+  "date": "2027-08-07",
   "time": "",
-  "title": "Horváth Tamás",
+  "title": "OG Fluor",
   "venue": "bp-budapestpark",
   "genre": "",
   "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/horvath-tamas-2027-07-02",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
-  "date": "2027-07-31",
-  "time": "",
-  "title": "Follow The Flow",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/follow-the-flow-2027-07-31",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/og-fluor-2027-08-07",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
@@ -209,6 +209,17 @@
   "source": "bp-budapestpark"
  },
  {
+  "date": "2027-07-14",
+  "time": "",
+  "title": "Slash ft. Myles Kennedy and The Conspirators",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/slash-ft-myles-kennedy-and-the-conspirators-2027-07-14",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
   "date": "2027-07-20",
   "time": "",
   "title": "Joe Bonamassa",
@@ -216,6 +227,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.budapestpark.hu/jegyvasarlas/event/joe-bonamassa-20270720",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-07-26",
+  "time": "",
+  "title": "David Kushner",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/david-kushner-2027-07-26",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },

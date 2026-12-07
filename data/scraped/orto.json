@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-06",
-  "time": "",
-  "title": "Nile, Intrepid, Redsphere, Orecus",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/nile-intrepid-redsphere-orecus/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
   "date": "2026-12-07",
   "time": "",
   "title": "5’nizza",
@@ -73,6 +62,17 @@
   "genre": "",
   "price": "13–17 €",
   "url": "https://www.orto-bar.com/dogodki/koncerti/nirvana-it-nirvana-tribute-band-3/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "",
+  "title": "Pekinška Patka, Konji, Drhal – Orto bar",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/pekinska-patka-konji-drhal-orto-bar/",
   "city": "ljubljana",
   "source": "orto"
  }

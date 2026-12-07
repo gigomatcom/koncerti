@@ -386,13 +386,25 @@
  {
   "date": "2026-12-24",
   "time": "",
-  "title": "MAD Badnjak – Maila x MAD DJs",
+  "title": "MAD XMAS – Maila x MAD DJs",
   "venue": "",
   "genre": "",
   "price": "",
   "url": "https://core-event.co/events/mad-badnjak-maila-x-mad-d-js-38f5/",
   "city": "pula",
   "venue_name": "Maila listening bar",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "20:00",
+  "title": "37. Božić u Ciboni",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/37-bozic-u-ciboni-95bc/",
+  "city": "zagreb",
+  "venue_name": "KC Dražen Petrović - nenumerirano",
   "source": "coreevent"
  },
  {
@@ -513,6 +525,18 @@
   "url": "https://core-event.co/events/swingers-presents-elvis-u-tvornici-kulture-813c/",
   "city": "zagreb",
   "venue_name": "TVORNICA KULTURE",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-01-15",
+  "time": "20:00",
+  "title": "HOĆU SPORT - humanitarni koncert",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/hocu-sport-humanitarni-koncert-tvornica-kulutre-7a96/",
+  "city": "zagreb",
+  "venue_name": "Tvornica Kulture",
   "source": "coreevent"
  },
  {
@@ -741,6 +765,30 @@
   "url": "https://core-event.co/events/tamikrest-u-rijeci-78ba/",
   "city": "rijeka",
   "venue_name": "Pogon",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-02-20",
+  "time": "",
+  "title": "Mašinko + Ignor + Pičke Vrište",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/masinko-ignor-picke-vriste-regenerator-zabok-d682/",
+  "city": "zabok",
+  "venue_name": "Regenerator",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-02-26",
+  "time": "",
+  "title": "Savršeni Marginalci + Kriva Istina",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/savrseni-marginalci-kriva-istina-regenerator-zabok-b6b5/",
+  "city": "zabok",
+  "venue_name": "Regenerator",
   "source": "coreevent"
  },
  {
@@ -1101,18 +1149,6 @@
   "url": "https://core-event.co/events/stereo-m-cs-u-tvornici-kulture-e538/",
   "city": "zagreb",
   "venue_name": "TVORNICA KULTURE",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-06",
-  "time": "20:00",
-  "title": "Ante Balen u Zagrebu / SAX! / 06.12.2026",
-  "venue": "sax",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/ante-balen-u-zagrebu-sax-06122026-494c/",
-  "city": "zagreb",
-  "venue_name": "SAX!",
   "source": "coreevent"
  }
 ]

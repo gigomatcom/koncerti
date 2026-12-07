@@ -1,20 +1,6 @@
 title: Glasba | Cankarjev dom
 jsonld types: 
-<div class=carouselSingle> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
-<div class=single--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
-<div class=hero--content> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
-<div class=content--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
-<div class=hero--date> 29. dec. 18:00 | 
-<div class=carouselSingle> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba/isimangaliso
-<div class=single--wrapper> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba/isimangaliso
-<div class=hero--content> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba
-<div class=content--wrapper> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba
-<div class=hero--date> 31. dec. 19:00 | 
-<div class=carouselSingle> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film/[…]
-<div class=single--wrapper> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film/[…]
-<div class=hero--content> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film
-<div class=content--wrapper> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film
-<div class=hero--date> 22. dec. 19:00 | 
+<div class=hero--date> 30. dec. 18:00 | 
 <div class=carouselSingle> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba/izstekani-freekind
 <div class=single--wrapper> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba/izstekani-freekind
 <div class=hero--content> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba
@@ -26,16 +12,16 @@ jsonld types:
 <div class=content--wrapper> 7. dec., Tomislav Bralić in Klapa Intrade | /kultura/[…]/[…]
 <div class=meta> 7. dec., | 
 <div class=date> 7. dec., | 
-<div class=singleThumb> Prireditev drugega organizatorja 8. dec., Božično-novoletni koncert Orkestra Slovenske vojske - RAZPRODANO | /kultura/[…]/[…]
-<div class=singleThumb--wrapper> Prireditev drugega organizatorja 8. dec., Božično-novoletni koncert Orkestra Slovenske vojske - RAZPRODANO | /kultura/[…]/[…]
-<div class=content> 8. dec., Božično-novoletni koncert Orkestra Slovenske vojske - RAZPRODANO | /kultura/[…]/[…]
-<div class=content--wrapper> 8. dec., Božično-novoletni koncert Orkestra Slovenske vojske - RAZPRODANO | /kultura/[…]/[…]
-<div class=meta> 8. dec., | 
-<div class=date> 8. dec., | 
 <div class=singleThumb> 8. dec., Laeticia Hormuth, sopran & Eva Kokot, sopran | /kultura/glasba/[…]
 <div class=singleThumb--wrapper> 8. dec., Laeticia Hormuth, sopran & Eva Kokot, sopran | /kultura/glasba/[…]
 <div class=content> 8. dec., Laeticia Hormuth, sopran & Eva Kokot, sopran | /kultura/glasba/[…]
 <div class=content--wrapper> 8. dec., Laeticia Hormuth, sopran & Eva Kokot, sopran | /kultura/glasba/[…]
+<div class=meta> 8. dec., | 
+<div class=date> 8. dec., | 
+<div class=singleThumb> Prireditev drugega organizatorja 8. dec., Božično-novoletni koncert Orkestra Slovenske vojske - RAZPRODANO | /kultura/[…]/[…]
+<div class=singleThumb--wrapper> Prireditev drugega organizatorja 8. dec., Božično-novoletni koncert Orkestra Slovenske vojske - RAZPRODANO | /kultura/[…]/[…]
+<div class=content> 8. dec., Božično-novoletni koncert Orkestra Slovenske vojske - RAZPRODANO | /kultura/[…]/[…]
+<div class=content--wrapper> 8. dec., Božično-novoletni koncert Orkestra Slovenske vojske - RAZPRODANO | /kultura/[…]/[…]
 <div class=meta> 8. dec., | 
 <div class=date> 8. dec., | 
 <div class=singleThumb> 9. dec., Sedimenti postajanja: Koncertni atelje Društva slovenskih skladateljev | /kultura/glasba/[…]
@@ -60,4 +46,18 @@ jsonld types:
 <div class=singleThumb--wrapper> Prireditev drugega organizatorja 12. dec., Curawaka - prvič v Sloveniji | /kultura/[…]/curawaka-prvic-v-sloveniji
 <div class=content> 12. dec., Curawaka - prvič v Sloveniji | /kultura/[…]/curawaka-prvic-v-sloveniji
 <div class=content--wrapper> 12. dec., Curawaka - prvič v Sloveniji | /kultura/[…]/curawaka-prvic-v-sloveniji
-poveznice (9): /[…] /kultura/glasba/kromatika-6-dogadin-in-christ /kultura/glasba/[…] /kultura/glasba/[…] /kultura/glasba/[…] /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…]
+<div class=meta> 12. dec., | 
+<div class=date> 12. dec., | 
+<div class=singleThumb> Prireditev drugega organizatorja 13. dec., Gospel Night with Florida Inspirational Singers | /kultura/[…]/[…]
+<div class=singleThumb--wrapper> Prireditev drugega organizatorja 13. dec., Gospel Night with Florida Inspirational Singers | /kultura/[…]/[…]
+<div class=content> 13. dec., Gospel Night with Florida Inspirational Singers | /kultura/[…]/[…]
+<div class=content--wrapper> 13. dec., Gospel Night with Florida Inspirational Singers | /kultura/[…]/[…]
+<div class=meta> 13. dec., | 
+<div class=date> 13. dec., | 
+<div class=singleThumb> 17. - 19. dec. 2026 ob 19:30 Vlado Kreslin: Pelji me še kdaj tja | /kultura/glasba/[…]
+<div class=singleThumb--wrapper> 17. - 19. dec. 2026 ob 19:30 Vlado Kreslin: Pelji me še kdaj tja | /kultura/glasba/[…]
+<div class=content> 17. - 19. dec. 2026 ob 19:30 Vlado Kreslin: Pelji me še kdaj tja | /kultura/glasba/[…]
+<div class=content--wrapper> 17. - 19. dec. 2026 ob 19:30 Vlado Kreslin: Pelji me še kdaj tja | /kultura/glasba/[…]
+<div class=meta> 17. - 19. dec. 2026 ob 19:30 | 
+<div class=date> 17. - 19. dec. 2026 ob 19:30 | 
+poveznice (8): /[…] /kultura/glasba/kromatika-6-dogadin-in-christ /kultura/glasba/[…] /kultura/glasba/[…] /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…]

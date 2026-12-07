@@ -1,10 +1,10 @@
 title: Planet Music & Media
 jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebPage, Person, ImageObject, Article
-<div class=pl-card> Mo., 7. Dezember 2026 Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 15:30 Uhr Vorverkauf: 49,90 € LICHTERKINDER Millionen Sterne Tour 2026 Beginn: 15:30 Uhr Vorverkauf: 49,90 € | 
-<div class=pl-card-front.pl-pointer> Mo., 7. Dezember 2026 Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 15:30 Uhr Vorverkauf: 49,90 € LICHTERKINDER | 
+<div class=pl-card> Mo., 7. Dezember 2026 Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 16:30 Uhr Vorverkauf: 49,90 € LICHTERKINDER Millionen Sterne Tour 2026 Beginn: 16:30 Uhr Vorverkauf: 49,90 € | 
+<div class=pl-card-front.pl-pointer> Mo., 7. Dezember 2026 Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 16:30 Uhr Vorverkauf: 49,90 € LICHTERKINDER | 
 <div class=pl-date> Mo., 7. Dezember 2026 | 
-<div class=pl-thumbnail> Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 15:30 Uhr Vorverkauf: 49,90 € | 
-<div class=pl-thumb-desc> Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 15:30 Uhr Vorverkauf: 49,90 € | 
+<div class=pl-thumbnail> Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 16:30 Uhr Vorverkauf: 49,90 € | 
+<div class=pl-thumb-desc> Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 16:30 Uhr Vorverkauf: 49,90 € | 
 <div class=pl-date> Mo., 7. Dezember 2026 | 
 <div class=pl-card> Mo., 7. Dezember 2026 Mo., 7. Dezember 2026 Europe/UK Tour Fall 2026 Beginn: 19:00 Uhr Vorverkauf: 43,99 € MASTER BOOT RECORD | FULCI Europe/UK Tour Fall 2026 Beginn: 19:00 Uhr Vorverkauf: 43,99 € | 
 <div class=pl-card-front.pl-pointer> Mo., 7. Dezember 2026 Mo., 7. Dezember 2026 Europe/UK Tour Fall 2026 Beginn: 19:00 Uhr Vorverkauf: 43,99 € MASTER BOOT RECORD | FULCI | 

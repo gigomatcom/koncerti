@@ -99,6 +99,17 @@
   "source": "tvornica"
  },
  {
+  "date": "2027-01-15",
+  "time": "20:00",
+  "title": "HOĆU SPORT – humanitarni koncert @ Tvornica Kulutre",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/hocu-sport-humanitarni-koncert-tvornica-kulutre-7a96",
+  "city": "zagreb",
+  "source": "tvornica"
+ },
+ {
   "date": "2027-01-29",
   "time": "20:00",
   "title": "Živo Blato",
@@ -315,17 +326,6 @@
   "genre": "",
   "price": "",
   "url": "https://core-event.co/events/electric-six-u-tvornici-kulture-6818",
-  "city": "zagreb",
-  "source": "tvornica"
- },
- {
-  "date": "2027-10-01",
-  "time": "20:00",
-  "title": "Jasna Zlokić @ Zagreb – Tvornica Kulture",
-  "venue": "tvornica",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/jasna-zlokic-zagreb-tvornica-kulture-9903",
   "city": "zagreb",
   "source": "tvornica"
  }
