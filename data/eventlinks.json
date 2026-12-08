@@ -992,6 +992,15 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/pompom-nye-26-family-rave/": {
+  "checked": "2026-12-08",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/pop-punk-maraton/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -1301,6 +1310,33 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://attack.hr/hr/alternativna-elektronika-dj-ghepard-tuna-display-priroda-i-drustvo": {
+  "checked": "2026-12-08",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akc.attack",
+   "instagram": "https://www.instagram.com/akc.attack",
+   "youtube": "https://www.youtube.com/channel/UCd7ThrEyJ29upsyJ_LYTszQ"
+  }
+ },
+ "https://attack.hr/hr/cenotaph-grotesque-ceremonium-i-kloaka": {
+  "checked": "2026-12-08",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akc.attack",
+   "instagram": "https://www.instagram.com/akc.attack",
+   "youtube": "https://www.youtube.com/channel/UCd7ThrEyJ29upsyJ_LYTszQ"
+  }
+ },
+ "https://attack.hr/hr/d-day-jah-forcefield-roadtripper-crew-prevara-soundsystem": {
+  "checked": "2026-12-08",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akc.attack",
+   "instagram": "https://www.instagram.com/akc.attack",
+   "youtube": "https://www.youtube.com/channel/UCd7ThrEyJ29upsyJ_LYTszQ"
+  }
+ },
  "https://attack.hr/hr/dan-zajednice": {
   "checked": "2026-11-26",
   "clean": {},
@@ -1321,6 +1357,15 @@
  },
  "https://attack.hr/hr/people-s-kitchen-1d72ea7d-6666-42ef-a60c-dff34e8c45a3": {
   "checked": "2026-11-12",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akc.attack",
+   "instagram": "https://www.instagram.com/akc.attack",
+   "youtube": "https://www.youtube.com/channel/UCd7ThrEyJ29upsyJ_LYTszQ"
+  }
+ },
+ "https://attack.hr/hr/people-s-kitchen-8d42794d-90f7-454a-b56e-d1df3408b1ad": {
+  "checked": "2026-12-08",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/akc.attack",
@@ -3488,6 +3533,21 @@
    "youtube": "https://www.youtube.com/channel/UClG49KISq0kGbU8rwVEpcPQ"
   }
  },
+ "https://hangtimeagency.com/hr/event/harakiri-for-the-sky-premijerno-u-zagrebu-uz-anomalie/": {
+  "checked": "2026-12-08",
+  "clean": {
+   "facebook": "https://www.facebook.com/HarakiriForTheSky",
+   "instagram": "https://www.instagram.com/harakiriforthesky_official/",
+   "spotify": "https://open.spotify.com/artist/58KBq6qkQnfWYRqCjffQQq",
+   "youtube": "https://www.youtube.com/channel/UCR9vO85jjdkZwtPjqLuZWZw"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/HarakiriForTheSky",
+   "instagram": "https://www.instagram.com/harakiriforthesky_official/",
+   "spotify": "https://open.spotify.com/artist/58KBq6qkQnfWYRqCjffQQq",
+   "youtube": "https://www.youtube.com/channel/UCR9vO85jjdkZwtPjqLuZWZw"
+  }
+ },
  "https://hangtimeagency.com/hr/event/igorrr-premijerno-u-hrvatskoj-uz-secret-chiefs-3-i-fange/": {
   "checked": "2026-11-11",
   "clean": {
@@ -3856,6 +3916,20 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6ad79172af4ecaea5546b437/": {
+  "checked": "2026-12-08",
+  "clean": {
+   "facebook": "https://www.facebook.com/bearstonepromotions",
+   "instagram": "https://www.instagram.com/colourhazeband/",
+   "spotify": "https://open.spotify.com/artist/5UzFfn3lNMWSm4PHCzBDi8"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/bearstonepromotions",
+   "instagram": "https://www.instagram.com/colourhazeband/",
+   "spotify": "https://open.spotify.com/artist/5UzFfn3lNMWSm4PHCzBDi8",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://mochvara.hr/event-detail/6ae094d81a65fb5fc59790e8/": {
   "checked": "2026-11-20",
   "clean": {
@@ -4040,6 +4114,20 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6aff16358c62b055259bee64/": {
+  "checked": "2026-12-08",
+  "clean": {
+   "bandcamp": "https://sumanoise.bandcamp.com/album/let-the-churches-burn-2",
+   "facebook": "https://www.facebook.com/sumanoise",
+   "instagram": "https://www.instagram.com/sumanoise/"
+  },
+  "links": {
+   "bandcamp": "https://sumanoise.bandcamp.com/album/let-the-churches-burn-2",
+   "facebook": "https://www.facebook.com/sumanoise",
+   "instagram": "https://www.instagram.com/sumanoise/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://mochvara.hr/event-detail/6b01728bd339d69a335e3d2e/": {
   "checked": "2026-11-21",
   "clean": {},
@@ -4141,11 +4229,56 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6b12cbd1a769e9502d0ebfb2/": {
+  "checked": "2026-12-08",
+  "clean": {
+   "facebook": "https://www.facebook.com/undergangktdm",
+   "instagram": "https://www.instagram.com/undergang_official/"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/undergangktdm",
+   "instagram": "https://www.instagram.com/undergang_official/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://mochvara.hr/event-detail/6b16b6311a2f8a8306095edf/": {
   "checked": "2026-12-07",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b17deec7c647bf90bf64a4a/": {
+  "checked": "2026-12-08",
+  "clean": {
+   "facebook": "https://www.facebook.com/cinkusi",
+   "spotify": "https://open.spotify.com/artist/30AQahRCsHPWOuwPjN2xhF"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/cinkusi",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "spotify": "https://open.spotify.com/artist/30AQahRCsHPWOuwPjN2xhF",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b180a5a96704d08039460ea/": {
+  "checked": "2026-12-08",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b183b1a96704d08030fe6ec/": {
+  "checked": "2026-12-08",
+  "clean": {
+   "facebook": "https://www.facebook.com/MitoMatija/"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/MitoMatija/",
    "instagram": "https://www.instagram.com/mochvara/",
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
@@ -4924,6 +5057,15 @@
    "youtube": "https://www.youtube.com/@barbanegrahungary1929"
   }
  },
+ "https://www.barbanegra.hu/program/god-save-the-queen_20270619": {
+  "checked": "2026-12-08",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
+   "instagram": "https://www.instagram.com/barbanegrahungary",
+   "youtube": "https://www.youtube.com/@barbanegrahungary1929"
+  }
+ },
  "https://www.barbanegra.hu/program/hatebreed-plus-support-budapest_2026": {
   "checked": "2026-11-10",
   "clean": {},
@@ -5331,6 +5473,18 @@
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
+ "https://www.budapestpark.hu/jegyvasarlas/event/bagossy-brothers-company-2027-05-21": {
+  "checked": "2026-12-08",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/1vpC76RZf9ndFkOEB7agn9"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/1vpC76RZf9ndFkOEB7agn9",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
  "https://www.budapestpark.hu/jegyvasarlas/event/carson-coma-2027-05-14": {
   "checked": "2026-11-23",
   "clean": {
@@ -5385,6 +5539,15 @@
    "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
    "instagram": "https://www.instagram.com/budapestpark/",
    "spotify": "https://open.spotify.com/artist/1UIPahyz7pEKaU6RQvU3FC",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
+ "https://www.budapestpark.hu/jegyvasarlas/event/geszti-poptimista-2027-06-26": {
+  "checked": "2026-12-08",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
@@ -5490,6 +5653,15 @@
    "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
    "instagram": "https://www.instagram.com/budapestpark/",
    "spotify": "https://open.spotify.com/artist/3VgOKuwKvAYU4aT7atESfM",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
+ "https://www.budapestpark.hu/jegyvasarlas/event/neurotic40-revu-2027-05-15": {
+  "checked": "2026-12-08",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
@@ -5794,6 +5966,15 @@
  },
  "https://www.cd-cc.si/kultura/glasba/kassa-overall": {
   "checked": "2026-11-26",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
+   "instagram": "https://www.instagram.com/cankarjevdom/",
+   "youtube": "https://www.youtube.com/user/Cankarjevdom"
+  }
+ },
+ "https://www.cd-cc.si/kultura/glasba/keyon-harrold": {
+  "checked": "2026-12-08",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
@@ -7385,6 +7566,15 @@
  },
  "https://www.lisinski.hr/hr/dogadanja/hrvatska-tamburaska-rapsodija-u-lisinskom/": {
   "checked": "2026-11-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/iii-koncert-dinamove-zaklade-nema-predaje-veliko-p/": {
+  "checked": "2026-12-08",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/www.lisinski.hr",
@@ -10277,6 +10467,11 @@
  },
  "https://www.stadthalle.com/de/events/alle-events/51654/Teddy": {
   "checked": "2026-12-07",
+  "clean": {},
+  "links": {}
+ },
+ "https://www.stadthalle.com/de/events/alle-events/51658/Josh-Groban": {
+  "checked": "2026-12-08",
   "clean": {},
   "links": {}
  },

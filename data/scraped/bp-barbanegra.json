@@ -232,7 +232,7 @@
  },
  {
   "date": "2027-02-07",
-  "time": "18:00",
+  "time": "19:00",
   "title": "U.D.O.",
   "venue": "bp-barbanegra",
   "genre": "",
@@ -436,6 +436,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.barbanegra.hu/program/lorna-shore_20270614",
+  "city": "budimpesta",
+  "source": "bp-barbanegra"
+ },
+ {
+  "date": "2027-06-19",
+  "time": "",
+  "title": "God Save the Queen",
+  "venue": "bp-barbanegra",
+  "genre": "",
+  "price": "",
+  "url": "https://www.barbanegra.hu/program/god-save-the-queen_20270619",
   "city": "budimpesta",
   "source": "bp-barbanegra"
  },

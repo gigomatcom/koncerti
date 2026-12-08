@@ -1,6 +1,5 @@
 title: Events - A38 Ship
 jsonld types: 
-<div class=md:min-w-40> Tuesday Dec 8. | 
 <div class=md:min-w-40> Wednesday Dec 9. | 
 <div class=flex.flex-col.md:flex-row> Thursday Dec 10. 19:45 · Concert hall Fiúk + 6363 Kebab punk from Budapest! Elővételes jegy 5 900 HUF Buy tickets | https://www.a38.hu/en/program/fiuk-hu-31442
 <div class=md:min-w-40> Thursday Dec 10. | 
@@ -33,6 +32,7 @@ jsonld types:
 <div class=md:min-w-40> Friday Feb 19. | 
 <div class=md:min-w-40> Friday Mar 12. | 
 <div class=md:min-w-40> Thursday Apr 1. | 
+<div class=md:min-w-40> Friday Apr 2. | 
 <div class=md:min-w-40> Sunday Apr 4. | 
 <div class=md:min-w-40> Friday Apr 9. | 
 <div class=md:min-w-40> Saturday Apr 10. | 

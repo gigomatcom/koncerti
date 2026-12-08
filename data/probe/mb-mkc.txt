@@ -1,5 +1,17 @@
 title: MKC Maribor
 jsonld types: WebSite, Organization, LocalBusiness
+<div class=summary-metadata-container.[…]> December 8, 2026 | 
+<div class=summary-metadata.summary-metadata--primary> December 8, 2026 | 
+<div class=summary-metadata-container.[…]> December 8, 2026 | 
+<div class=summary-metadata.summary-metadata--primary> December 8, 2026 | 
+<div class=summary-metadata-container.[…]> December 8, 2026 | 
+<div class=summary-metadata.summary-metadata--primary> December 8, 2026 | 
+<div class=summary-metadata-container.[…]> December 7, 2026 | 
+<div class=summary-metadata.summary-metadata--primary> December 7, 2026 | 
+<div class=summary-metadata-container.[…]> December 7, 2026 | 
+<div class=summary-metadata.summary-metadata--primary> December 7, 2026 | 
+<div class=summary-metadata-container.[…]> December 7, 2026 | 
+<div class=summary-metadata.summary-metadata--primary> December 7, 2026 | 
 <div class=summary-metadata-container.[…]> December 3, 2026 | 
 <div class=summary-metadata.summary-metadata--primary> December 3, 2026 | 
 <div class=summary-metadata-container.[…]> December 3, 2026 | 
@@ -48,16 +60,4 @@ jsonld types: WebSite, Organization, LocalBusiness
 <div class=summary-metadata-container.[…]> November 23, 2026 | 
 <div class=summary-metadata.summary-metadata--primary> November 23, 2026 | 
 <div class=summary-metadata-container.[…]> November 23, 2026 | 
-<div class=summary-metadata.summary-metadata--primary> November 23, 2026 | 
-<div class=summary-metadata-container.[…]> November 20, 2026 | 
-<div class=summary-metadata.summary-metadata--primary> November 20, 2026 | 
-<div class=summary-metadata-container.[…]> November 20, 2026 | 
-<div class=summary-metadata.summary-metadata--primary> November 20, 2026 | 
-<div class=summary-metadata-container.[…]> November 20, 2026 | 
-<div class=summary-metadata.summary-metadata--primary> November 20, 2026 | 
-<div class=summary-metadata-container.[…]> November 16, 2026 | 
-<div class=summary-metadata.summary-metadata--primary> November 16, 2026 | 
-<div class=summary-metadata-container.[…]> November 16, 2026 | 
-<div class=summary-metadata.summary-metadata--primary> November 16, 2026 | 
-<div class=summary-metadata-container.[…]> November 16, 2026 | 
 poveznice (1): /program-integracije

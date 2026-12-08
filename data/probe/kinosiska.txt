@@ -33,10 +33,10 @@ jsonld types:
 <a class=no-hover> Vizualna umetnost 01. 10.                        - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | https://www.kinosiska.si/dogodek/dogodki-v-dobrivagi/
 <article class=card-event-small> Vizualna umetnost 01. 10.                        - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | 
 <div class=content.pass-on-hover> 01. 10.                        - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | 
-<div class=col-md-4.mt-1> Film 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert | https://www.kinosiska.si/dogodek/birtija/
-<a class=no-hover> Film 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert | https://www.kinosiska.si/dogodek/birtija/
-<article class=card-event-small> Film 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert | 
-<div class=content.pass-on-hover> 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert | 
+<div class=col-md-4.mt-1> Glasba 11. 12. / pet  / 19:30 ŠPIL LIGA: 2. večer 14. sezone koncert | https://www.kinosiska.si/dogodek/spil-liga-2-vecer-14-sezone/
+<a class=no-hover> Glasba 11. 12. / pet  / 19:30 ŠPIL LIGA: 2. večer 14. sezone koncert | https://www.kinosiska.si/dogodek/spil-liga-2-vecer-14-sezone/
+<article class=card-event-small> Glasba 11. 12. / pet  / 19:30 ŠPIL LIGA: 2. večer 14. sezone koncert | 
+<div class=content.pass-on-hover> 11. 12. / pet  / 19:30 ŠPIL LIGA: 2. večer 14. sezone koncert | 
 <div class=col-md-8.mt-1> Vizualna umetnost 01. 10.                                    - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | https://www.kinosiska.si/dogodek/dogodki-v-dobrivagi/
 <a class=no-hover> Vizualna umetnost 01. 10.                                    - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | https://www.kinosiska.si/dogodek/dogodki-v-dobrivagi/
 <div class=card-event-featured> Vizualna umetnost 01. 10.                                    - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | 
@@ -60,4 +60,4 @@ jsonld types:
 <div class=container.text-shadow.pointer-events-disable> 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | 
 <div class=row> 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | 
 <div class=col-md-12> 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | 
-poveznice (6): https://www.eventim.si/event/19972932/?affiliate=VC1 https://www.kinosiska.si/dogodek/cikcak-koncerti-alostari/ https://www.kinosiska.si/dogodek/cikcak-koncerti-mrfy/ https://www.kinosiska.si/dogodek/sbo-forever-poslovilni-koncert/ https://www.kinosiska.si/[…]/ https://www.kinosiska.si/[…]/
+poveznice (7): https://www.eventim.si/event/19972932/?affiliate=VC1 https://www.kinosiska.si/dogodek/cikcak-koncerti-alostari/ https://www.kinosiska.si/dogodek/cikcak-koncerti-masayah/ https://www.kinosiska.si/dogodek/cikcak-koncerti-mrfy/ https://www.kinosiska.si/dogodek/sbo-forever-poslovilni-koncert/ https://www.kinosiska.si/[…]/ https://www.kinosiska.si/[…]/

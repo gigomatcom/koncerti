@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-11",
+  "time": "",
+  "title": "Buč Kesidi",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.laa.hr/koncerti-buduci",
+  "city": "zagreb",
+  "venue_name": "Vintage Industrial Bar",
+  "source": "laa"
+ },
+ {
   "date": "2026-12-16",
   "time": "",
   "title": "Kries",
@@ -219,6 +231,30 @@
   "date": "2027-06-30",
   "time": "",
   "title": "ZEP",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.laa.hr/koncerti-buduci",
+  "city": "pula",
+  "venue_name": "Arena",
+  "source": "laa"
+ },
+ {
+  "date": "2027-07-02",
+  "time": "",
+  "title": "Billy Idol",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.laa.hr/koncerti-buduci",
+  "city": "pula",
+  "venue_name": "Arena",
+  "source": "laa"
+ },
+ {
+  "date": "2027-07-02",
+  "time": "",
+  "title": "Band of Skulls",
   "venue": "",
   "genre": "",
   "price": "",

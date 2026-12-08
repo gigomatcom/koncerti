@@ -34,6 +34,17 @@
  },
  {
   "date": "2026-12-11",
+  "time": "19:00",
+  "title": "Jeka",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b180a5a96704d08039460ea/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-11",
   "time": "22:00",
   "title": "Back to nulte",
   "venue": "mocvara",
@@ -51,6 +62,17 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6af5a8fb6f44c2a5708354d9/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-13",
+  "time": "20:00",
+  "title": "\"Slučaj Vidra: Dundo Maroje\"",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b183b1a96704d08030fe6ec/",
   "city": "zagreb",
   "source": "mocvara"
  },
@@ -99,35 +121,24 @@
   "source": "mocvara"
  },
  {
-  "date": "2026-12-19",
-  "time": "22:00",
-  "title": "Balkan rock",
+  "date": "2026-12-30",
+  "time": "",
+  "title": "Cinkuši",
   "venue": "mocvara",
   "genre": "",
   "price": "",
-  "url": "https://mochvara.hr/event-detail/6afb100f322483ef6520289c/",
+  "url": "https://mochvara.hr/event-detail/6b17deec7c647bf90bf64a4a/",
   "city": "zagreb",
   "source": "mocvara"
  },
  {
-  "date": "2026-12-20",
-  "time": "21:00",
-  "title": "Lalalar",
+  "date": "2027-03-05",
+  "time": "",
+  "title": "Colour Haze",
   "venue": "mocvara",
   "genre": "",
   "price": "",
-  "url": "https://mochvara.hr/event-detail/6ab13169da412c9e09905dd6/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
-  "date": "2026-12-21",
-  "time": "20:00",
-  "title": "KUM predstavlja Učilište mladih ZKM-a — Antigona u Molenbeeku",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6b05f78e965933454dd7bdee/",
+  "url": "https://mochvara.hr/event-detail/6ad79172af4ecaea5546b437/",
   "city": "zagreb",
   "source": "mocvara"
  },
@@ -139,6 +150,28 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6afec77b8c62b05525e32f0d/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2027-03-08",
+  "time": "",
+  "title": "Suma",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6aff16358c62b055259bee64/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2027-03-13",
+  "time": "",
+  "title": "Zagreb Deathfest III",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b12cbd1a769e9502d0ebfb2/",
   "city": "zagreb",
   "source": "mocvara"
  }
