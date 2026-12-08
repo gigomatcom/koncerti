@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-07",
-  "time": "19:00",
-  "title": "Advent s Operom HNK-a u Zagrebu",
-  "venue": "hnk",
-  "genre": "opera",
-  "price": "",
-  "url": "https://www.hnk.hr/hr/opera/predstave/advent-s-operom-hnk-u-zagrebu/#07.12.19.00",
-  "city": "zagreb",
-  "source": "hnk-opera"
- },
- {
   "date": "2026-12-12",
   "time": "18:00",
   "title": "La Bohème",
@@ -271,17 +260,6 @@
   "genre": "opera",
   "price": "",
   "url": "https://www.hnk.hr/hr/opera/predstave/vještica-hillary-i-uvrijeđeni-kontrabas/#27.02.11.00",
-  "city": "zagreb",
-  "source": "hnk-opera"
- },
- {
-  "date": "2026-12-07",
-  "time": "19:30",
-  "title": "Orašar",
-  "venue": "hnk",
-  "genre": "opera",
-  "price": "",
-  "url": "https://www.hnk.hr/hr/balet/predstave/orašarr2025/#07.12.19.30",
   "city": "zagreb",
   "source": "hnk-opera"
  },

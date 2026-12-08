@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-07",
-  "time": "",
-  "title": "14. Božični koncert: Glasbena šola Ljubljana Moste-Polje",
-  "venue": "lj-krizanke",
-  "genre": "",
-  "price": "",
-  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25178-14-bozicni-koncert-glasbena-sola-ljubljana-moste-polje",
-  "city": "ljubljana",
-  "source": "lj-festival"
- },
- {
   "date": "2026-12-08",
   "time": "",
   "title": "15. Božični koncert: Waldorfska glasbena šola",
@@ -205,6 +194,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25019-med-brahmsom-in-beethovnom",
+  "city": "ljubljana",
+  "source": "lj-festival"
+ },
+ {
+  "date": "2027-03-04",
+  "time": "",
+  "title": "Klavirski duo Pucihar Gubenšek in David Tretjak",
+  "venue": "lj-krizanke",
+  "genre": "klasika",
+  "price": "",
+  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24506-klavirski-duo-pucihar-gubensek-in-david-tretjak",
   "city": "ljubljana",
   "source": "lj-festival"
  }

@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-07",
-  "time": "",
-  "title": "5’nizza",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/5nizza/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
   "date": "2026-12-10",
   "time": "",
   "title": "Master Boot Record, Fulci, Arottenbit",
@@ -73,6 +62,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.orto-bar.com/dogodki/koncerti/pekinska-patka-konji-drhal-orto-bar/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "",
+  "title": "THE NEBRASKA EXPERIENCE – Jimi Hendrix & Janis Joplin Tribute Band",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "10–13 €",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/the-nebraska-experience-jimi-hendrix-janis-joplin-tribute-band/",
   "city": "ljubljana",
   "source": "orto"
  }

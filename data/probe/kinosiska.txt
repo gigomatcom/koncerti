@@ -1,10 +1,10 @@
 title: Kino Šiška – Center urbane kulture
 jsonld types: 
-<tr class=> 07. 12. / 18:00 dvorana Katedrala Aksioma x Weiblov inštitut: Filmsko vesolje teorije vstop prost | https://www.kinosiska.si/dogodek/[…]/
 <tr class=> 08. 12. / 17:00 dvorana Katedrala CikCak koncerti: MRFY I RAZPRODANO Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/cikcak-koncerti-mrfy/
 <tr class=> 09. 12. / 19:00 dvorana Katedrala JUNAKI SOČE I RAZPRODANO Film Nakup vstopnice | https://www.kinosiska.si/dogodek/junaki-soce/
 <tr class=> 10. 12. / 20:00 dvorana Katedrala INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija Film Nakup vstopnice | https://www.kinosiska.si/dogodek/birtija/
 <tr class=> 11. 12. / 19:30 dvorana Katedrala ŠPIL LIGA: 2. večer 14. sezone Glasba vstop prost | https://www.kinosiska.si/dogodek/spil-liga-2-vecer-14-sezone/
+<tr class=> 12. 12. / 20:00 dvorana Katedrala SBO FOREVER – POSLOVILNI KONCERT Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/sbo-forever-poslovilni-koncert/
 <a class=no-hover> Glasba 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | https://www.kinosiska.si/dogodek/ment-ljubljana-2027/
 <div class=card-event-full-width> Glasba 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | 
 <div class=header> Glasba 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | 
@@ -33,10 +33,10 @@ jsonld types:
 <a class=no-hover> Vizualna umetnost 01. 10.                        - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | https://www.kinosiska.si/dogodek/dogodki-v-dobrivagi/
 <article class=card-event-small> Vizualna umetnost 01. 10.                        - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | 
 <div class=content.pass-on-hover> 01. 10.                        - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | 
-<div class=col-md-4.mt-1> Film 09. 12. / sre  / 19:00 JUNAKI SOČE I RAZPRODANO projekcija dokumentarnega filma in pogovor z ekipo filma | https://www.kinosiska.si/dogodek/junaki-soce/
-<a class=no-hover> Film 09. 12. / sre  / 19:00 JUNAKI SOČE I RAZPRODANO projekcija dokumentarnega filma in pogovor z ekipo filma | https://www.kinosiska.si/dogodek/junaki-soce/
-<article class=card-event-small> Film 09. 12. / sre  / 19:00 JUNAKI SOČE I RAZPRODANO projekcija dokumentarnega filma in pogovor z ekipo filma | 
-<div class=content.pass-on-hover> 09. 12. / sre  / 19:00 JUNAKI SOČE I RAZPRODANO projekcija dokumentarnega filma in pogovor z ekipo filma | 
+<div class=col-md-4.mt-1> Film 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert | https://www.kinosiska.si/dogodek/birtija/
+<a class=no-hover> Film 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert | https://www.kinosiska.si/dogodek/birtija/
+<article class=card-event-small> Film 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert | 
+<div class=content.pass-on-hover> 10. 12. / čet  / 20:00 INSPIRED BY x KINO-UHO x KIN-O-ZVUK: Birtija projekcija nemega filma z glasbeno spremljavo in koncert | 
 <div class=col-md-8.mt-1> Vizualna umetnost 01. 10.                                    - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | https://www.kinosiska.si/dogodek/dogodki-v-dobrivagi/
 <a class=no-hover> Vizualna umetnost 01. 10.                                    - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | https://www.kinosiska.si/dogodek/dogodki-v-dobrivagi/
 <div class=card-event-featured> Vizualna umetnost 01. 10.                                    - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | 

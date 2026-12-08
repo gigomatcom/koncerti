@@ -2717,6 +2717,16 @@
    "instagram": "https://www.instagram.com/el_ej_ej/"
   }
  },
+ "https://core-event.co/events/slick-partija-nye-36a3/": {
+  "checked": "2026-12-08",
+  "clean": {
+   "instagram": "https://www.instagram.com/slickparty/"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/slickparty/"
+  }
+ },
  "https://core-event.co/events/slick-party-lift-with-lockddd-and-ivchich-024d/": {
   "checked": "2026-11-16",
   "clean": {
@@ -6783,6 +6793,15 @@
    "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
   }
  },
+ "https://www.kinosiska.si/dogodek/sbo-forever-poslovilni-koncert/": {
+  "checked": "2026-12-08",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/kinosiska.si/",
+   "instagram": "http://www.instagram.com/kinosiska",
+   "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
+  }
+ },
  "https://www.kinosiska.si/dogodek/sonica-2026-marina-herlop-estelle-schorpp-charline-dally-litost/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -6893,6 +6912,15 @@
  },
  "https://www.kset.org/dogadaj/2026-12-09-racun-molim-kino-forum/": {
   "checked": "2026-11-25",
+  "clean": {},
+  "links": {
+   "facebook": "http://www.facebook.com/KSETZg",
+   "instagram": "https://www.instagram.com/klubkset/",
+   "youtube": "http://www.youtube.com/user/KsetVideo"
+  }
+ },
+ "https://www.kset.org/dogadaj/2026-12-09-vecer-drustvenih-igara-kset/": {
+  "checked": "2026-12-08",
   "clean": {},
   "links": {
    "facebook": "http://www.facebook.com/KSETZg",
@@ -8534,6 +8562,15 @@
    "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
   }
  },
+ "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24506-klavirski-duo-pucihar-gubensek-in-david-tretjak": {
+  "checked": "2026-12-08",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/LjubljanaFestival",
+   "instagram": "https://www.instagram.com/festival_ljubljana",
+   "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
+  }
+ },
  "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25005-istanbulski-drzavni-simfonicni-orkester-in-solisti": {
   "checked": "2026-12-02",
   "clean": {},
@@ -9042,6 +9079,14 @@
  },
  "https://www.orto-bar.com/dogodki/koncerti/the-dreams-2/": {
   "checked": "2026-11-27",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/noplacelikeorto",
+   "instagram": "https://www.instagram.com/orto_bar_slovenija/"
+  }
+ },
+ "https://www.orto-bar.com/dogodki/koncerti/the-nebraska-experience-jimi-hendrix-janis-joplin-tribute-band/": {
+  "checked": "2026-12-08",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/noplacelikeorto",

@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-07",
-  "time": "18:00",
-  "title": "Soen",
-  "venue": "wi-flex",
-  "genre": "",
-  "price": "",
-  "url": "https://flex.at/event/soen/",
-  "city": "bec",
-  "source": "wi-flex"
- },
- {
-  "date": "2026-12-07",
-  "time": "23:00",
-  "title": "Step To Tek",
-  "venue": "wi-flex",
-  "genre": "",
-  "price": "",
-  "url": "https://flex.at/event/step-to-tek/",
-  "city": "bec",
-  "source": "wi-flex"
- },
- {
   "date": "2026-12-08",
   "time": "19:00",
   "title": "Selig",

@@ -11060,6 +11060,11 @@
   "query": "Saxon",
   "v": 2
  },
+ "sbo forever": {
+  "checked": "2026-12-08",
+  "query": "Sbo Forever",
+  "v": 2
+ },
  "schattenmann": {
   "checked": "2026-11-09",
   "query": "Schattenmann",
@@ -11601,6 +11606,11 @@
  "slayground christmas edittion": {
   "checked": "2026-12-04",
   "query": "SLAYGROUND Christmas Edittion",
+  "v": 2
+ },
+ "slick partijanye u liftu 31 12 2026": {
+  "checked": "2026-12-08",
+  "query": "SLICK partijaNYE u Liftu 31.12.2026.",
   "v": 2
  },
  "slusaj ovo": {
@@ -13845,6 +13855,11 @@
   "mbid": "d3507d40-7e90-47b9-8bba-4a6d8c593cf2",
   "name": "Vazz",
   "query": "Vazz",
+  "v": 2
+ },
+ "vecer drustvenih igara": {
+  "checked": "2026-12-08",
+  "query": "Večer društvenih igara",
   "v": 2
  },
  "veja": {

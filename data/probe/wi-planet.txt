@@ -1,17 +1,5 @@
 title: Planet Music & Media
 jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebPage, Person, ImageObject, Article
-<div class=pl-card> Mo., 7. Dezember 2026 Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 16:30 Uhr Vorverkauf: 49,90 € LICHTERKINDER Millionen Sterne Tour 2026 Beginn: 16:30 Uhr Vorverkauf: 49,90 € | 
-<div class=pl-card-front.pl-pointer> Mo., 7. Dezember 2026 Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 16:30 Uhr Vorverkauf: 49,90 € LICHTERKINDER | 
-<div class=pl-date> Mo., 7. Dezember 2026 | 
-<div class=pl-thumbnail> Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 16:30 Uhr Vorverkauf: 49,90 € | 
-<div class=pl-thumb-desc> Mo., 7. Dezember 2026 Millionen Sterne Tour 2026 Beginn: 16:30 Uhr Vorverkauf: 49,90 € | 
-<div class=pl-date> Mo., 7. Dezember 2026 | 
-<div class=pl-card> Mo., 7. Dezember 2026 Mo., 7. Dezember 2026 Europe/UK Tour Fall 2026 Beginn: 19:00 Uhr Vorverkauf: 43,99 € MASTER BOOT RECORD | FULCI Europe/UK Tour Fall 2026 Beginn: 19:00 Uhr Vorverkauf: 43,99 € | 
-<div class=pl-card-front.pl-pointer> Mo., 7. Dezember 2026 Mo., 7. Dezember 2026 Europe/UK Tour Fall 2026 Beginn: 19:00 Uhr Vorverkauf: 43,99 € MASTER BOOT RECORD | FULCI | 
-<div class=pl-date> Mo., 7. Dezember 2026 | 
-<div class=pl-thumbnail> Mo., 7. Dezember 2026 Europe/UK Tour Fall 2026 Beginn: 19:00 Uhr Vorverkauf: 43,99 € | 
-<div class=pl-thumb-desc> Mo., 7. Dezember 2026 Europe/UK Tour Fall 2026 Beginn: 19:00 Uhr Vorverkauf: 43,99 € | 
-<div class=pl-date> Mo., 7. Dezember 2026 | 
 <div class=pl-card> Di., 8. Dezember 2026 Di., 8. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 45,00 € RED BULL JUKEBOX MIT RIAN Beginn: 20:00 Uhr Vorverkauf: 45,00 € | 
 <div class=pl-card-front.pl-pointer> Di., 8. Dezember 2026 Di., 8. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 45,00 € RED BULL JUKEBOX MIT RIAN | 
 <div class=pl-date> Di., 8. Dezember 2026 | 
@@ -30,4 +18,16 @@ jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebP
 <div class=pl-thumbnail> Mi., 9. Dezember 2026 Verlegt Beginn: 20:00 Uhr | 
 <div class=pl-thumb-desc> Mi., 9. Dezember 2026 Verlegt Beginn: 20:00 Uhr | 
 <div class=pl-date> Mi., 9. Dezember 2026 | 
+<div class=pl-card> Do., 10. Dezember 2026 Do., 10. Dezember 2026 A Tribute To Depeche Mode Beginn: 20:00 Uhr Vorverkauf: 40,95 € ROCK TO MODE A Tribute To Depeche Mode Beginn: 20:00 Uhr Vorverkauf: 40,95 € | 
+<div class=pl-card-front.pl-pointer> Do., 10. Dezember 2026 Do., 10. Dezember 2026 A Tribute To Depeche Mode Beginn: 20:00 Uhr Vorverkauf: 40,95 € ROCK TO MODE | 
+<div class=pl-date> Do., 10. Dezember 2026 | 
+<div class=pl-thumbnail> Do., 10. Dezember 2026 A Tribute To Depeche Mode Beginn: 20:00 Uhr Vorverkauf: 40,95 € | 
+<div class=pl-thumb-desc> Do., 10. Dezember 2026 A Tribute To Depeche Mode Beginn: 20:00 Uhr Vorverkauf: 40,95 € | 
+<div class=pl-date> Do., 10. Dezember 2026 | 
+<div class=pl-card> Fr., 11. Dezember 2026 Fr., 11. Dezember 2026 Hiniche Weihnachten Beginn: 20:00 Uhr Vorverkauf: 37,20 € 35 JAHRE DIE HINICHEN Hiniche Weihnachten Beginn: 20:00 Uhr Vorverkauf: 37,20 € | 
+<div class=pl-card-front.pl-pointer> Fr., 11. Dezember 2026 Fr., 11. Dezember 2026 Hiniche Weihnachten Beginn: 20:00 Uhr Vorverkauf: 37,20 € 35 JAHRE DIE HINICHEN | 
+<div class=pl-date> Fr., 11. Dezember 2026 | 
+<div class=pl-thumbnail> Fr., 11. Dezember 2026 Hiniche Weihnachten Beginn: 20:00 Uhr Vorverkauf: 37,20 € | 
+<div class=pl-thumb-desc> Fr., 11. Dezember 2026 Hiniche Weihnachten Beginn: 20:00 Uhr Vorverkauf: 37,20 € | 
+<div class=pl-date> Fr., 11. Dezember 2026 | 
 poveznice (0): 
