@@ -1,5 +1,20 @@
 title: Glasba | Cankarjev dom
 jsonld types: 
+<div class=carouselSingle> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
+<div class=single--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
+<div class=hero--content> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
+<div class=content--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
+<div class=hero--date> 25. maj 19:30 | 
+<div class=carouselSingle> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film/[…]
+<div class=single--wrapper> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film/[…]
+<div class=hero--content> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film
+<div class=content--wrapper> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film
+<div class=hero--date> 22. dec. 19:00 | 
+<div class=carouselSingle> Glasba 15. mar. 19:30 Jeff Mills: Tomorrow Comes the Harvest Pionir detroitskega techna v Gallusovi dvorani Preberi več | /kultura/glasba/[…]
+<div class=single--wrapper> Glasba 15. mar. 19:30 Jeff Mills: Tomorrow Comes the Harvest Pionir detroitskega techna v Gallusovi dvorani Preberi več | /kultura/glasba/[…]
+<div class=hero--content> Glasba 15. mar. 19:30 Jeff Mills: Tomorrow Comes the Harvest Pionir detroitskega techna v Gallusovi dvorani Preberi več | /kultura/glasba
+<div class=content--wrapper> Glasba 15. mar. 19:30 Jeff Mills: Tomorrow Comes the Harvest Pionir detroitskega techna v Gallusovi dvorani Preberi več | /kultura/glasba
+<div class=hero--date> 15. mar. 19:30 | 
 <div class=carouselSingle> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba/[…]
 <div class=single--wrapper> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba/[…]
 <div class=hero--content> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba
@@ -10,17 +25,6 @@ jsonld types:
 <div class=hero--content> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba
 <div class=content--wrapper> Glasba 13. feb. 20:00 Izštekani freekind. Novo, zelo drugačno poglavje v zgodbi mednarodno uveljavljenega neo soul dua Preberi več | /kultura/glasba
 <div class=hero--date> 13. feb. 20:00 | 
-<div class=carouselSingle> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
-<div class=single--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
-<div class=hero--content> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
-<div class=content--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
-<div class=hero--date> 29. dec. 18:00 | 
-<div class=hero--date> 30. dec. 18:00 | 
-<div class=carouselSingle> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba/isimangaliso
-<div class=single--wrapper> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba/isimangaliso
-<div class=hero--content> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba
-<div class=content--wrapper> Glasba Praznični december 31. dec. 19:00 Isimangaliso Pripovedovalski koncert z Boštjanom Gombačem Preberi več | /kultura/glasba
-<div class=hero--date> 31. dec. 19:00 | 
 <div class=singleThumb> 9. dec., Sedimenti postajanja: Koncertni atelje Društva slovenskih skladateljev | /kultura/glasba/[…]
 <div class=singleThumb--wrapper> 9. dec., Sedimenti postajanja: Koncertni atelje Društva slovenskih skladateljev | /kultura/glasba/[…]
 <div class=content> 9. dec., Sedimenti postajanja: Koncertni atelje Društva slovenskih skladateljev | /kultura/glasba/[…]
@@ -51,16 +55,9 @@ jsonld types:
 <div class=content--wrapper> 13. dec., Gospel Night with Florida Inspirational Singers | /kultura/[…]/[…]
 <div class=meta> 13. dec., | 
 <div class=date> 13. dec., | 
-<div class=singleThumb> 17. - 19. dec. 2026 ob 19:30 Vlado Kreslin: Pelji me še kdaj tja | /kultura/glasba/[…]
-<div class=singleThumb--wrapper> 17. - 19. dec. 2026 ob 19:30 Vlado Kreslin: Pelji me še kdaj tja | /kultura/glasba/[…]
-<div class=content> 17. - 19. dec. 2026 ob 19:30 Vlado Kreslin: Pelji me še kdaj tja | /kultura/glasba/[…]
-<div class=content--wrapper> 17. - 19. dec. 2026 ob 19:30 Vlado Kreslin: Pelji me še kdaj tja | /kultura/glasba/[…]
-<div class=meta> 17. - 19. dec. 2026 ob 19:30 | 
-<div class=date> 17. - 19. dec. 2026 ob 19:30 | 
-<div class=singleThumb> 20. dec., 
-20. dec., Božična fantazija | /kultura/glasba/bozicna-fantazija
-<div class=singleThumb--wrapper> 20. dec., 
-20. dec., Božična fantazija | /kultura/glasba/bozicna-fantazija
-<div class=content> 20. dec., 
-20. dec., Božična fantazija | /kultura/glasba/bozicna-fantazija
-poveznice (7): /[…] /kultura/glasba/kromatika-6-dogadin-in-christ /kultura/glasba/[…] /kultura/glasba/[…] /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…]
+<div class=singleThumb> Prireditev drugega organizatorja 16. dec., Božično - novoletni koncert Policijskega orkestra | /kultura/[…]/[…]
+<div class=singleThumb--wrapper> Prireditev drugega organizatorja 16. dec., Božično - novoletni koncert Policijskega orkestra | /kultura/[…]/[…]
+<div class=content> 16. dec., Božično - novoletni koncert Policijskega orkestra | /kultura/[…]/[…]
+<div class=content--wrapper> 16. dec., Božično - novoletni koncert Policijskega orkestra | /kultura/[…]/[…]
+<div class=meta> 16. dec., | 
+poveznice (8): /[…] /kultura/glasba/kromatika-6-dogadin-in-christ /kultura/glasba/[…] /kultura/glasba/[…] /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…]

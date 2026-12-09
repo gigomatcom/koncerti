@@ -11,6 +11,17 @@
   "source": "bp-budapestpark"
  },
  {
+  "date": "2027-06-04",
+  "time": "",
+  "title": "Wellhello",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/wellhello-2027-06-04",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
   "date": "2027-07-31",
   "time": "",
   "title": "Follow The Flow",
@@ -33,6 +44,28 @@
   "source": "bp-budapestpark"
  },
  {
+  "date": "2027-06-23",
+  "time": "",
+  "title": "alt-J",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/alt-j-2027-06-23",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-05-27",
+  "time": "",
+  "title": "Csinibaba Táncdalfesztivál - Hello.Tourist!",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/csinibaba-tancdalfesztival-2027-05-27",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
   "date": "2027-05-06",
   "time": "",
   "title": "Magyar Banda",
@@ -51,17 +84,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.budapestpark.hu/jegyvasarlas/event/mudfield-2027-04-29",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
-  "date": "2027-06-23",
-  "time": "",
-  "title": "alt-J",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/alt-j-2027-06-23",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
@@ -99,17 +121,6 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-05-27",
-  "time": "",
-  "title": "Csinibaba Táncdalfesztivál - Hello.Tourist!",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/csinibaba-tancdalfesztival-2027-05-27",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
   "date": "2027-06-13",
   "time": "",
   "title": "Motionless in White",
@@ -117,17 +128,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.budapestpark.hu/jegyvasarlas/event/motionless-in-white-20270613",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
-  "date": "2027-08-05",
-  "time": "",
-  "title": "Kuplung",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/kuplung-2027-08-05",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
@@ -165,17 +165,6 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-06-04",
-  "time": "",
-  "title": "Wellhello",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/wellhello-2027-06-04",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
   "date": "2027-06-26",
   "time": "",
   "title": "Geszti Poptimista",
@@ -183,6 +172,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.budapestpark.hu/jegyvasarlas/event/geszti-poptimista-2027-06-26",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-08-05",
+  "time": "",
+  "title": "Kuplung",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/kuplung-2027-08-05",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
@@ -227,6 +227,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.budapestpark.hu/jegyvasarlas/event/total-dance-cabrio-2027-05-29",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-06-06",
+  "time": "",
+  "title": "Enter Shikari",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/enter-shikari-2027-06-06",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },

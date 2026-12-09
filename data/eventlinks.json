@@ -896,6 +896,18 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/metal-church/": {
+  "checked": "2026-12-09",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/0exvkfkATkqWOJgugTjJhP"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "spotify": "https://open.spotify.com/artist/0exvkfkATkqWOJgugTjJhP",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/molnar-tamas-nagyhall/": {
   "checked": "2026-11-11",
   "clean": {},
@@ -2345,6 +2357,14 @@
    "instagram": "https://www.instagram.com/no.jazz.festival/"
   }
  },
+ "https://core-event.co/events/nero-kane-u-rijeci-dbca/": {
+  "checked": "2026-12-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/core_event/"
+  }
+ },
  "https://core-event.co/events/new-frequency-mali-barbarellas-1adc/": {
   "checked": "2026-11-28",
   "clean": {
@@ -2812,6 +2832,14 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/no.jazz.festival/"
+  }
+ },
+ "https://core-event.co/events/sretno-i-veselo-koncert-orkestra-greenhill-club-big-band-2d4a/": {
+  "checked": "2026-12-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/core_event/"
   }
  },
  "https://core-event.co/events/stereo-m-cs-u-tvornici-kulture-e538": {
@@ -3439,6 +3467,11 @@
  },
  "https://flex.at/event/the-hive-2/": {
   "checked": "2026-12-01",
+  "clean": {},
+  "links": {}
+ },
+ "https://flex.at/event/the-hive-special/": {
+  "checked": "2026-12-09",
   "clean": {},
   "links": {}
  },
@@ -4490,6 +4523,27 @@
    "youtube": "https://www.youtube.com/user/A38Captain"
   }
  },
+ "https://www.a38.hu/en/program/fran-palermo-hu-32440": {
+  "checked": "2026-12-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
+ "https://www.a38.hu/en/program/harakiri-for-the-sky-at": {
+  "checked": "2026-12-09",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/58KBq6qkQnfWYRqCjffQQq"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "spotify": "https://open.spotify.com/artist/58KBq6qkQnfWYRqCjffQQq",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
  "https://www.a38.hu/en/program/here-we-are-hu": {
   "checked": "2026-11-10",
   "clean": {},
@@ -4537,6 +4591,15 @@
  },
  "https://www.a38.hu/en/program/keep-floyding-hu-29785": {
   "checked": "2026-12-03",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
+ "https://www.a38.hu/en/program/kft-hu-32531": {
+  "checked": "2026-12-09",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/a38.hajo",
@@ -4670,6 +4733,15 @@
    "youtube": "https://www.youtube.com/user/A38Captain"
   }
  },
+ "https://www.a38.hu/en/program/omar-souleyman-sy-32546": {
+  "checked": "2026-12-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
  "https://www.a38.hu/en/program/peterfy-bori-love-band-hu-31500": {
   "checked": "2026-11-11",
   "clean": {},
@@ -4681,6 +4753,15 @@
  },
  "https://www.a38.hu/en/program/poppy-ackroyd-uk": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
+ "https://www.a38.hu/en/program/prong-us": {
+  "checked": "2026-12-09",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/a38.hajo",
@@ -4969,6 +5050,15 @@
  },
  "https://www.barbanegra.hu/program/charlotte-wessels_and_the-obsession_20270217": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
+   "instagram": "https://www.instagram.com/barbanegrahungary",
+   "youtube": "https://www.youtube.com/@barbanegrahungary1929"
+  }
+ },
+ "https://www.barbanegra.hu/program/daughtry-static-x_20270606": {
+  "checked": "2026-12-09",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
@@ -5527,6 +5617,18 @@
    "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
    "instagram": "https://www.instagram.com/budapestpark/",
    "spotify": "https://open.spotify.com/artist/33NVpKoXjItPwUJTMZIOiY",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
+ "https://www.budapestpark.hu/jegyvasarlas/event/enter-shikari-2027-06-06": {
+  "checked": "2026-12-09",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/31jvzuB4ikftPQZJwrYfCF"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/31jvzuB4ikftPQZJwrYfCF",
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
@@ -6101,6 +6203,15 @@
  },
  "https://www.cd-cc.si/kultura/glasba/laibach-volkswagner-re-visited": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
+   "instagram": "https://www.instagram.com/cankarjevdom/",
+   "youtube": "https://www.youtube.com/user/Cankarjevdom"
+  }
+ },
+ "https://www.cd-cc.si/kultura/glasba/lakecia-benjamin-we-dream": {
+  "checked": "2026-12-09",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
@@ -8230,6 +8341,15 @@
    "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
   }
  },
+ "https://www.lisinski.hr/hr/dogadanja/regoc-br-opera-za-djecu-i-mlade-27/": {
+  "checked": "2026-12-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
  "https://www.lisinski.hr/hr/dogadanja/rezidenti-muza-br-dane-franolic-udaraljke/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -8754,6 +8874,15 @@
  },
  "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24506-klavirski-duo-pucihar-gubensek-in-david-tretjak": {
   "checked": "2026-12-08",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/LjubljanaFestival",
+   "instagram": "https://www.instagram.com/festival_ljubljana",
+   "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
+  }
+ },
+ "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24508-andjela-josifoski-in-andjela-dinic": {
+  "checked": "2026-12-09",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/LjubljanaFestival",

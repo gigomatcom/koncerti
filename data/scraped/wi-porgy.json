@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-08",
-  "time": "20:30",
-  "title": "Toni Kitanovski / Baba Sissoko / DJ Goce 'Afro Gitano' (MKD/CD)",
-  "venue": "wi-porgybess",
-  "genre": "jazz",
-  "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
-  "city": "bec",
-  "source": "wi-porgy"
- },
- {
   "date": "2026-12-09",
   "time": "19:00",
   "title": "Piano Klasse Simon Raab",
@@ -1045,6 +1034,17 @@
   "source": "wi-porgy"
  },
  {
+  "date": "2027-03-14",
+  "time": "20:30",
+  "title": "Christian Reiner 'Fünf' feat. Jim Black (D/A/CH/USA)",
+  "venue": "wi-porgybess",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.porgy.at/events/series/79/",
+  "city": "bec",
+  "source": "wi-porgy"
+ },
+ {
   "date": "2027-03-15",
   "time": "20:30",
   "title": "Ciara Moser 'The Rose of Battle' (A/IRL/USA)",
@@ -1092,6 +1092,17 @@
   "date": "2027-03-19",
   "time": "20:30",
   "title": "An Evening with Jools Holland (GB)",
+  "venue": "wi-porgybess",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.porgy.at/events/series/79/",
+  "city": "bec",
+  "source": "wi-porgy"
+ },
+ {
+  "date": "2027-03-20",
+  "time": "20:30",
+  "title": "Rebecka Edlund, Laura Jurd & Ruth Goller (S/GB)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
@@ -1840,6 +1851,17 @@
   "date": "2027-09-05",
   "time": "20:30",
   "title": "CC JOP – Christoph Cech Jazz Orchestra Project 'Saison-Opening in C' (A)",
+  "venue": "wi-porgybess",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.porgy.at/events/series/79/",
+  "city": "bec",
+  "source": "wi-porgy"
+ },
+ {
+  "date": "2027-09-10",
+  "time": "20:30",
+  "title": "Baba Yaga (A)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",

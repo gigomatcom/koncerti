@@ -468,6 +468,18 @@
   "source": "coreevent"
  },
  {
+  "date": "2026-12-29",
+  "time": "20:00",
+  "title": "\"Sretno i veselo\": Koncert orkestra \"Greenhill Club big band\"",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/sretno-i-veselo-koncert-orkestra-greenhill-club-big-band-2d4a/",
+  "city": "zagreb",
+  "venue_name": "Velika dvorana",
+  "source": "coreevent"
+ },
+ {
   "date": "2026-12-31",
   "time": "",
   "title": "Doček 2027. Godine",
@@ -729,6 +741,18 @@
   "url": "https://core-event.co/events/tbf-idu-hobiti-regenerator-zabok-a996/",
   "city": "zabok",
   "venue_name": "Regenerator",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-02-12",
+  "time": "",
+  "title": "Nero Kane",
+  "venue": "ri-pogon",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/nero-kane-u-rijeci-dbca/",
+  "city": "rijeka",
+  "venue_name": "Pogon",
   "source": "coreevent"
  },
  {

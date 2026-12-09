@@ -735,6 +735,11 @@
   "query": "Ana Paula da Silva 'Promessa de Vida no Teu Coração",
   "v": 2
  },
+ "andjela josifoski in andjela dinic": {
+  "checked": "2026-12-09",
+  "query": "Andjela Josifoski in Andjela Dinić",
+  "v": 2
+ },
  "andras des dollhouse quartet": {
   "checked": "2026-11-10",
   "query": "András Dés' Dollhouse Quartet",
@@ -2423,6 +2428,11 @@
   "query": "Chris Gall 'Prepared'",
   "v": 2
  },
+ "christian reiner funf": {
+  "checked": "2026-12-09",
+  "query": "Christian Reiner 'Fünf'",
+  "v": 2
+ },
  "christian schmitt": {
   "checked": "2026-11-11",
   "country": "DE",
@@ -2917,6 +2927,11 @@
  "das phantom der oper": {
   "checked": "2026-11-10",
   "query": "Das Phantom der Oper",
+  "v": 2
+ },
+ "daughtry static x": {
+  "checked": "2026-12-09",
+  "query": "Daughtry | Static-x",
   "v": 2
  },
  "dave hause": {
@@ -3887,6 +3902,25 @@
   "query": "Ensemble Chakâm",
   "v": 2
  },
+ "enter shikari": {
+  "checked": "2026-12-09",
+  "country": "GB",
+  "genre": "punk",
+  "links": {
+   "bandcamp": "https://entershikari.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/12107",
+   "facebook": "https://www.facebook.com/entershikari",
+   "instagram": "https://www.instagram.com/entershikari/",
+   "soundcloud": "https://soundcloud.com/entershikari",
+   "spotify": "https://open.spotify.com/artist/31jvzuB4ikftPQZJwrYfCF",
+   "web": "https://www.entershikari.com/",
+   "youtube": "https://www.youtube.com/channel/UCOi91U744e2YRmq24kyuLJg"
+  },
+  "mbid": "329f95db-f02e-40bf-a5f7-0dea11529ce3",
+  "name": "Enter Shikari",
+  "query": "Enter Shikari",
+  "v": 2
+ },
  "erdling": {
   "checked": "2026-11-09",
   "country": "DE",
@@ -4429,6 +4463,21 @@
   "query": "Forq",
   "v": 2
  },
+ "fran palermo": {
+  "checked": "2026-12-09",
+  "country": "",
+  "genre": "",
+  "links": {
+   "bandcamp": "https://franpalermomusic.bandcamp.com/",
+   "facebook": "https://www.facebook.com/franpalermomusic",
+   "soundcloud": "https://soundcloud.com/franpalermomusic",
+   "spotify": "https://open.spotify.com/artist/5pey8GDHGCU8pzAFrjKslD"
+  },
+  "mbid": "1d44fa73-93bd-46c3-8b09-9379de3054ea",
+  "name": "Fran Palermo",
+  "query": "Fran Palermo",
+  "v": 2
+ },
  "fred friths fremakajo": {
   "checked": "2026-11-10",
   "query": "Fred Frith’s Fremakajo",
@@ -4805,6 +4854,11 @@
  "gospel christmas": {
   "checked": "2026-11-10",
   "query": "Gospel Christmas",
+  "v": 2
+ },
+ "gospel christmas heute": {
+  "checked": "2026-12-09",
+  "query": "Gospel Christmas Heute",
   "v": 2
  },
  "grad": {
@@ -6592,6 +6646,11 @@
   "query": "Keyon Harrold",
   "v": 2
  },
+ "kft carnival": {
+  "checked": "2026-12-09",
+  "query": "KFT Carnival",
+  "v": 2
+ },
  "kid kapichi": {
   "checked": "2026-11-09",
   "country": "",
@@ -7247,6 +7306,24 @@
   "mbid": "c779e090-909f-4403-a90e-c1d08cdbb719",
   "name": "Laibach",
   "query": "Laibach",
+  "v": 2
+ },
+ "lakecia benjamin": {
+  "checked": "2026-12-09",
+  "country": "US",
+  "genre": "jazz",
+  "links": {
+   "bandcamp": "https://lakeciabenjamin.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/1854381",
+   "facebook": "https://www.facebook.com/lakeciabenjamin",
+   "instagram": "https://www.instagram.com/Lakeciab/",
+   "spotify": "https://open.spotify.com/artist/6hvjxbUASJd6bHds2Teaul",
+   "web": "https://lakeciabenjamin.com/",
+   "youtube": "https://www.youtube.com/channel/UCVJXvqF_sZoy-l8KUIk2gog"
+  },
+  "mbid": "9cc3954e-6587-4985-9ace-44d2f0baf917",
+  "name": "Lakecia Benjamin",
+  "query": "Lakecia Benjamin",
   "v": 2
  },
  "lalalar": {
@@ -8579,6 +8656,24 @@
   "query": "Metaklapa",
   "v": 2
  },
+ "metal church": {
+  "checked": "2026-12-09",
+  "country": "US",
+  "genre": "metal",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/266681",
+   "facebook": "https://www.facebook.com/OfficialMetalChurch",
+   "instagram": "https://www.instagram.com/MetalChurchOfficial/",
+   "soundcloud": "https://soundcloud.com/metalchurch",
+   "spotify": "https://open.spotify.com/artist/0exvkfkATkqWOJgugTjJhP",
+   "web": "http://www.metalchurchofficial.com/",
+   "youtube": "https://music.youtube.com/channel/UCSRf9xcJTj7fFzCp5FwM1Dw"
+  },
+  "mbid": "09830e79-cc8d-422f-ae25-6efde4320b73",
+  "name": "Metal Church",
+  "query": "Metal Church",
+  "v": 2
+ },
  "metal farsang": {
   "checked": "2026-11-30",
   "query": "Metal Farsang",
@@ -9294,6 +9389,22 @@
   "query": "Nena",
   "v": 2
  },
+ "nero kane": {
+  "checked": "2026-12-09",
+  "country": "",
+  "genre": "alt",
+  "links": {
+   "bandcamp": "https://nerokane.bandcamp.com/",
+   "facebook": "https://www.facebook.com/nerokanemusic",
+   "instagram": "https://www.instagram.com/nerokane/",
+   "web": "https://www.nerokane.com/",
+   "youtube": "https://www.youtube.com/channel/UCneWDdyt4T9XYfgp7IGaoHg"
+  },
+  "mbid": "c52a1e34-a593-4fce-9f9e-e05549f5083f",
+  "name": "Nero Kane",
+  "query": "Nero Kane",
+  "v": 2
+ },
  "nes umocit ni drito ispod imele": {
   "checked": "2026-12-04",
   "query": "Ne'š umočit ni Drito Ispod imele",
@@ -9766,6 +9877,11 @@
   "mbid": "235abd9b-3d2f-4613-9d67-a7a1bb59ec3d",
   "name": "Omar Sosa",
   "query": "Omar Sosa",
+  "v": 2
+ },
+ "omar souleyman": {
+  "checked": "2026-12-09",
+  "query": "Omar Souleyman",
   "v": 2
  },
  "one vision of queen": {
@@ -10389,6 +10505,24 @@
   "query": "Promocija lp-a Između prostora noise rock dua Pogon uz podršku Stereosister",
   "v": 2
  },
+ "prong": {
+  "checked": "2026-12-09",
+  "country": "US",
+  "genre": "metal",
+  "links": {
+   "bandcamp": "https://prongband.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/12970",
+   "facebook": "https://www.facebook.com/prongmusic",
+   "instagram": "https://www.instagram.com/prongtheband/",
+   "spotify": "https://open.spotify.com/artist/6SER9tY2pDIDVWVf5Ql97B",
+   "web": "http://prongmusic.com/",
+   "youtube": "https://www.youtube.com/user/ProngVEVO"
+  },
+  "mbid": "366b86a0-74b2-4fcb-ba79-637258299dbb",
+  "name": "Prong",
+  "query": "Prong",
+  "v": 2
+ },
  "proper": {
   "checked": "2026-11-20",
   "query": "Proper.",
@@ -10644,6 +10778,16 @@
  "rea garveys christmas calling heute": {
   "checked": "2026-12-01",
   "query": "Rea Garvey’s Christmas Calling Heute",
+  "v": 2
+ },
+ "rebecka edlund": {
+  "checked": "2026-12-09",
+  "country": "",
+  "genre": "",
+  "links": {},
+  "mbid": "9fa889ed-b4c2-4b6f-b4df-1bd17debc6bb",
+  "name": "Rebecka Edlund",
+  "query": "Rebecka Edlund",
   "v": 2
  },
  "rebellia 1991": {
@@ -11368,6 +11512,11 @@
  "seiler u d speer": {
   "checked": "2026-11-10",
   "query": "Seiler u&d Speer",
+  "v": 2
+ },
+ "seiler u d speer 11 12 2026 12 12 2026 halle d": {
+  "checked": "2026-12-09",
+  "query": "Seiler u&d Speer 11.12.2026–12.12.2026 Halle D",
   "v": 2
  },
  "seksi": {
@@ -12179,6 +12328,11 @@
   "checked": "2026-11-08",
   "query": "SRCE Super sedmica by House of Flamingo"
  },
+ "sretno i veselo": {
+  "checked": "2026-12-09",
+  "query": "Sretno i veselo",
+  "v": 2
+ },
  "stardust rockstars not dead": {
   "checked": "2026-11-10",
   "query": "STARDUST | Rockstars Not Dead",
@@ -12987,6 +13141,11 @@
   "mbid": "13760c0f-e191-4948-baac-3371f8a7e323",
   "name": "Hive",
   "query": "The Hive",
+  "v": 2
+ },
+ "the hive special": {
+  "checked": "2026-12-09",
+  "query": "The Hive Special",
   "v": 2
  },
  "the hoosiers": {

@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-08",
-  "time": "19:00",
-  "title": "Selig",
-  "venue": "wi-flex",
-  "genre": "",
-  "price": "",
-  "url": "https://flex.at/event/selig/",
-  "city": "bec",
-  "source": "wi-flex"
- },
- {
   "date": "2026-12-10",
   "time": "19:30",
   "title": "Taxi 40100 Music Festival – Charity Edition",
@@ -106,6 +95,17 @@
   "genre": "",
   "price": "",
   "url": "https://flex.at/event/switch/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:00",
+  "title": "The Hive Special",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/the-hive-special/",
   "city": "bec",
   "source": "wi-flex"
  }

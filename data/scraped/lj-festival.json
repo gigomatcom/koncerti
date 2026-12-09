@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-08",
-  "time": "",
-  "title": "15. Božični koncert: Waldorfska glasbena šola",
-  "venue": "lj-krizanke",
-  "genre": "",
-  "price": "",
-  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25179-15-bozicni-koncert-waldorfska-glasbena-sola",
-  "city": "ljubljana",
-  "source": "lj-festival"
- },
- {
   "date": "2026-12-09",
   "time": "",
   "title": "16. Božični koncert: Glasbeni atelje Tartini",
@@ -205,6 +194,17 @@
   "genre": "klasika",
   "price": "",
   "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24506-klavirski-duo-pucihar-gubensek-in-david-tretjak",
+  "city": "ljubljana",
+  "source": "lj-festival"
+ },
+ {
+  "date": "2027-03-11",
+  "time": "",
+  "title": "Andjela Josifoski in Andjela Dinić",
+  "venue": "lj-krizanke",
+  "genre": "",
+  "price": "",
+  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24508-andjela-josifoski-in-andjela-dinic",
   "city": "ljubljana",
   "source": "lj-festival"
  }

@@ -1,6 +1,6 @@
 title: ŠTUK - Maribor
 jsonld types: WebPage, ReadAction, ImageObject, BreadcrumbList, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
-bez prepoznatih datuma; html bytes=158339
+bez prepoznatih datuma; html bytes=158768
 api/json hints: //fonts.googleapis.com
 <section class=elementor-section.elementor-top-section.elementor-element> 40 LET TRADICIJE DOMAČE OKOLJE NAJBOLJŠI DOGODKI
 <div class=elementor-container.elementor-column-gap-wider> 40 LET TRADICIJE DOMAČE OKOLJE NAJBOLJŠI DOGODKI
