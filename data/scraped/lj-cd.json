@@ -1,49 +1,5 @@
 [
  {
-  "date": "2027-03-15",
-  "time": "19:30",
-  "title": "Jeff Mills: Tomorrow Comes the Harvest",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
-  "date": "2027-01-01",
-  "time": "18:00",
-  "title": "Novoletni koncert Orkestra Slovenske filharmonije",
-  "venue": "lj-cankarjev",
-  "genre": "klasika",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
-  "date": "2027-02-13",
-  "time": "20:00",
-  "title": "Izštekani freekind.",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/izstekani-freekind",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
-  "date": "2026-12-09",
-  "time": "",
-  "title": "Sedimenti postajanja: Koncertni atelje Društva slovenskih skladateljev",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/sedimenti-postajanja-koncertni-atelje-drustva-slovenskih-skladateljev",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
   "date": "2026-12-11",
   "time": "19:30",
   "title": "FKK 3: »Velika",
@@ -84,6 +40,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/isimangaliso",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "",
+  "title": "Novoletni koncert Orkestra Slovenske filharmonije",
+  "venue": "lj-cankarjev",
+  "genre": "klasika",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -220,6 +187,17 @@
   "source": "lj-cd"
  },
  {
+  "date": "2027-02-13",
+  "time": "",
+  "title": "Izštekani freekind.",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/izstekani-freekind",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
   "date": "2027-02-14",
   "time": "",
   "title": "Vasko Atanasovski – 30 let glasbe",
@@ -227,6 +205,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/vasko-atanasovski-30-let-glasbe",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-02-23",
+  "time": "",
+  "title": "Ana Lua Caiano",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/ana-lua-caiano",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -315,6 +304,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/gulzoda-uzbekistan",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-03-15",
+  "time": "",
+  "title": "Jeff Mills: Tomorrow Comes the Harvest",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
   "city": "ljubljana",
   "source": "lj-cd"
  },

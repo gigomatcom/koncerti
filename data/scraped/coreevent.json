@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-09",
-  "time": "",
-  "title": "Silente u Sax-u!",
-  "venue": "sax",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/silente-u-sax-u-5b70/",
-  "city": "zagreb",
-  "venue_name": "SAX club",
-  "source": "coreevent"
- },
- {
   "date": "2026-12-11",
   "time": "",
   "title": "Božićno čudo",
@@ -45,6 +33,18 @@
   "url": "https://core-event.co/events/dolores-drito-ispod-4d42/",
   "city": "zagreb",
   "venue_name": "Drito Ispod",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "",
+  "title": "Silente u Sax-u!",
+  "venue": "sax",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/silente-u-sax-u-5b70/",
+  "city": "zagreb",
+  "venue_name": "SAX club",
   "source": "coreevent"
  },
  {
@@ -552,6 +552,30 @@
   "source": "coreevent"
  },
  {
+  "date": "2027-01-08",
+  "time": "",
+  "title": "Musicals Party",
+  "venue": "",
+  "genre": "dj",
+  "price": "",
+  "url": "https://core-event.co/events/musicals-party-4ed3/",
+  "city": "zagreb",
+  "venue_name": "Aquarius",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-01-09",
+  "time": "",
+  "title": "Rebelde x RBD Party",
+  "venue": "",
+  "genre": "dj",
+  "price": "",
+  "url": "https://core-event.co/events/rebelde-x-rbd-party-8d03/",
+  "city": "zagreb",
+  "venue_name": "Aquarius",
+  "source": "coreevent"
+ },
+ {
   "date": "2027-01-15",
   "time": "20:00",
   "title": "HOĆU SPORT - humanitarni koncert",
@@ -768,6 +792,18 @@
   "source": "coreevent"
  },
  {
+  "date": "2027-02-13",
+  "time": "",
+  "title": "Emo Nostalgia Party",
+  "venue": "",
+  "genre": "dj",
+  "price": "",
+  "url": "https://core-event.co/events/emo-nostalgia-party-d5dc/",
+  "city": "zagreb",
+  "venue_name": "Aquarius",
+  "source": "coreevent"
+ },
+ {
   "date": "2027-02-19",
   "time": "20:00",
   "title": "My New Band Believe",
@@ -837,6 +873,18 @@
   "url": "https://core-event.co/events/kukus-u-tvornici-ebe1/",
   "city": "zagreb",
   "venue_name": "Tvornica kulture",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-03-06",
+  "time": "",
+  "title": "Ki Klop + Frodo",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/ki-klop-frodo-regenerator-zabok-c860/",
+  "city": "zabok",
+  "venue_name": "Regenerator",
   "source": "coreevent"
  },
  {
@@ -912,6 +960,18 @@
   "source": "coreevent"
  },
  {
+  "date": "2027-03-27",
+  "time": "",
+  "title": "Kao Rani Mraz",
+  "venue": "ri-pogon",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/kao-rani-mraz-u-pogonu-8075/",
+  "city": "rijeka",
+  "venue_name": "Pogon",
+  "source": "coreevent"
+ },
+ {
   "date": "2027-04-02",
   "time": "",
   "title": "Drito Iz Boćarskog",
@@ -981,6 +1041,18 @@
   "url": "https://core-event.co/events/ante-balen-boogaloo-17042027-6800/",
   "city": "zagreb",
   "venue_name": "Boogaloo",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-04-19",
+  "time": "",
+  "title": "Morad // Eu/uk Tour 2027 // Zagreb",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/morad-euuk-tour-2027-zagreb-2856/",
+  "city": "zagreb",
+  "venue_name": "Tvornica Kulture",
   "source": "coreevent"
  },
  {

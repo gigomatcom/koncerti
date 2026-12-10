@@ -1,8 +1,5 @@
 title: Events - A38 Ship
 jsonld types: 
-<div class=md:min-w-40> Wednesday Dec 9. | 
-<div class=flex.flex-col.md:flex-row> Thursday Dec 10. 19:45 · Concert hall Fiúk + 6363 Kebab punk from Budapest! Elővételes jegy 5 900 HUF Buy tickets | https://www.a38.hu/en/program/fiuk-hu-31442
-<div class=md:min-w-40> Thursday Dec 10. | 
 <div class=md:min-w-40> Friday Dec 11. | 
 <div class=md:min-w-40> Saturday Dec 12. | 
 <div class=flex.flex-col.md:flex-row> Monday Dec 14. 20:00 · Concert hall The Tiger Lillies (UK) Death catches up with us all, sooner or later. The Tiger Lillies, however, prefer to meet it halfway. Buy tickets | https://www.a38.hu/en/program/the-tiger-lillies-uk-32186
@@ -18,7 +15,9 @@ jsonld types:
 <div class=md:min-w-40> Thursday Dec 31. | 
 <div class=md:min-w-40> Thursday Jan 14. | 
 <div class=md:min-w-40> Friday Jan 15. | 
+<div class=md:min-w-40> Saturday Jan 16. | 
 <div class=md:min-w-40> Friday Jan 22. | 
+<div class=md:min-w-40> Saturday Jan 23. | 
 <div class=md:min-w-40> Thursday Jan 28. | 
 <div class=flex.flex-col.md:flex-row> Friday Jan 29. 19:30 · Concert hall Intim Torna Illegál "Tekereg az élet" is already out—you can hear it live on the ship, alongside all your old favorites. Buy tickets | https://www.a38.hu/en/program/intim-torna-illegal-32651
 <div class=md:min-w-40> Friday Jan 29. | 
@@ -60,4 +59,5 @@ jsonld types:
 <div class=card-content.text-left> Kolibri, vendég: Héra Barnabás 2026 Dec 4. | 
 <li class=glide__slide> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | https://www.a38.hu/en/picture-gallery/[…]
 <a class=hover-zoom-container.block.cursor-pointer> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | https://www.a38.hu/en/picture-gallery/[…]
-poveznice (111): https://ec.europa.eu/programmes/creative-europe/ https://www.a38.hu/en/event-organizing https://www.a38.hu/en/ical/programs https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/program/2330-bladerunnaz https://www.a38.hu/en/program/2330-bladerunnaz?#!checkout https://www.a38.hu/en/program/4s-street-hu-31029 https://www.a38.hu/en/program/allah-las-us-32318 https://www.a38.hu/en/program/allah-las-us-32318?#!checkout https://www.a38.hu/en/program/anima-sound-system-32105 https://www.a38.hu/en/program/anima-sound-system-32105?#!checkout https://www.a38.hu/en/program/aranyakkord-hu-32647 https://www.a38.hu/en/program/aranyakkord-hu-32647?#!checkout https://www.a38.hu/en/program/bed-by-10pm-uk https://www.a38.hu/en/program/bed-by-10pm-uk?#!checkout https://www.a38.hu/en/program/budapest-bar-hu-32378 https://www.a38.hu/en/program/budapest-bar-hu-32378?#!checkout https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385 https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385?#!checkout https://www.a38.hu/en/program/deluxe-fr-32756 https://www.a38.hu/en/program/deluxe-fr-32756?#!checkout https://www.a38.hu/en/program/down-for-whatever-hu https://www.a38.hu/en/program/down-for-whatever-hu?#!checkout https://www.a38.hu/en/program/dressed-like-boys-be
+<div class=bg-blue-4/50.flex.flex-col> Ági 70 - Életműkoncert korszak... 2026 Nov 26. | 
+poveznice (112): https://ec.europa.eu/programmes/creative-europe/ https://www.a38.hu/en/event-organizing https://www.a38.hu/en/ical/programs https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/program/2330-bladerunnaz https://www.a38.hu/en/program/2330-bladerunnaz?#!checkout https://www.a38.hu/en/program/4s-street-hu-31029 https://www.a38.hu/en/program/allah-las-us-32318 https://www.a38.hu/en/program/allah-las-us-32318?#!checkout https://www.a38.hu/en/program/anima-sound-system-32105 https://www.a38.hu/en/program/anima-sound-system-32105?#!checkout https://www.a38.hu/en/program/aranyakkord-hu-32647 https://www.a38.hu/en/program/aranyakkord-hu-32647?#!checkout https://www.a38.hu/en/program/bed-by-10pm-uk https://www.a38.hu/en/program/bed-by-10pm-uk?#!checkout https://www.a38.hu/en/program/budapest-bar-hu-32378 https://www.a38.hu/en/program/budapest-bar-hu-32378?#!checkout https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385 https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385?#!checkout https://www.a38.hu/en/program/cry-free-hu-32127 https://www.a38.hu/en/program/cry-free-hu-32127?#!checkout https://www.a38.hu/en/program/deluxe-fr-32756 https://www.a38.hu/en/program/deluxe-fr-32756?#!checkout https://www.a38.hu/en/program/down-for-whatever-hu

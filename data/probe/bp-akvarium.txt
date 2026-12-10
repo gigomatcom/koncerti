@@ -48,7 +48,7 @@ jsonld types: CollectionPage, BreadcrumbList, ListItem, ListItem, WebSite, Searc
 <div class=m-card__date.override-bg.override-color> Dec. 19. szombat | 
 <a class=grid-item.m-card.december> Dec. 19. szombat Bladerunnaz pres. Metrik – goddard. – Emily Makis AKVA WAVES | https://akvariumklub.hu/programok/[…]/
 <div class=m-card__date.override-bg.override-color> Dec. 19. szombat | 
-<a class=grid-item.m-card.december> Dec. 19. szombat K-OSZ DISCO 3BDAY W/ MOLLYWOOD, HAZETOMIKA, 26CKAY, STARBOYROLO, BATBOY, PUMPED GABO | https://akvariumklub.hu/programok/k-osz-disco-3bday/
+<a class=grid-item.m-card.december> Dec. 19. szombat ELMARAD! // K-OSZ DISCO 3BDAY W/ MOLLYWOOD, HAZETOMIKA, 26CKAY, STARBOYROLO, BATBOY, PUMPED GABO | https://akvariumklub.hu/programok/k-osz-disco-3bday/
 <div class=m-card__date.override-bg.override-color> Dec. 19. szombat | 
 <a class=grid-item.m-card.free> Dec. 20. vasárnap Secret Market – 12.20. | https://akvariumklub.hu/programok/secret-market-12-20/
 <div class=m-card__date.override-bg.override-color> Dec. 20. vasárnap | 

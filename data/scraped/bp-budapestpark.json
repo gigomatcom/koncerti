@@ -11,6 +11,39 @@
   "source": "bp-budapestpark"
  },
  {
+  "date": "2027-09-23",
+  "time": "",
+  "title": "Nagy Bogi Egy valóra vált álom",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/nagy-bogi-2027-09-23",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-05-15",
+  "time": "",
+  "title": "Neked a divat mondja meg, hogy ki vagy - A Neurotic-revü",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/neurotic40-revu-2027-05-15",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-06-26",
+  "time": "",
+  "title": "Geszti Poptimista",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/geszti-poptimista-2027-06-26",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
   "date": "2027-06-04",
   "time": "",
   "title": "Wellhello",
@@ -99,50 +132,6 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-06-11",
-  "time": "",
-  "title": "Co Lee NEM VAGYOK EGYEDÜL Lemezbemutató",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/co-lee-2027-06-11",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
-  "date": "2027-06-12",
-  "time": "",
-  "title": "Scooter",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/scooter-2027-06-12",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
-  "date": "2027-06-13",
-  "time": "",
-  "title": "Motionless in White",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/motionless-in-white-20270613",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
-  "date": "2027-05-15",
-  "time": "",
-  "title": "Neked a divat mondja meg, hogy ki vagy - A Neurotic-revü",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/neurotic40-revu-2027-05-15",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
   "date": "2027-05-21",
   "time": "",
   "title": "Bagossy Brothers Company",
@@ -165,13 +154,24 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-06-26",
+  "date": "2027-06-11",
   "time": "",
-  "title": "Geszti Poptimista",
+  "title": "Co Lee NEM VAGYOK EGYEDÜL Lemezbemutató",
   "venue": "bp-budapestpark",
   "genre": "",
   "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/geszti-poptimista-2027-06-26",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/co-lee-2027-06-11",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-07-21",
+  "time": "",
+  "title": "101 Voices - Depeche Mode Special Tribute",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/101-hang-2027-07-21",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
@@ -209,17 +209,6 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-09-23",
-  "time": "",
-  "title": "Nagy Bogi Egy valóra vált álom",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/nagy-bogi-2027-09-23",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
   "date": "2027-05-29",
   "time": "",
   "title": "Total Dance Cabrio",
@@ -238,6 +227,28 @@
   "genre": "",
   "price": "",
   "url": "https://www.budapestpark.hu/jegyvasarlas/event/enter-shikari-2027-06-06",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-06-12",
+  "time": "",
+  "title": "Scooter",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/scooter-2027-06-12",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-06-13",
+  "time": "",
+  "title": "Motionless in White",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/motionless-in-white-20270613",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },

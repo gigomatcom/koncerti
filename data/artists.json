@@ -88,6 +88,11 @@
   "query": "20. Božični koncert",
   "v": 2
  },
+ "20 godina singrlica u vintageu": {
+  "checked": "2026-12-10",
+  "query": "20 GODINA SINGRLICA u Vintageu",
+  "v": 2
+ },
  "21 bozicni koncert": {
   "checked": "2026-11-20",
   "query": "21. Božični koncert",
@@ -460,6 +465,11 @@
   "checked": "2026-11-08",
   "query": "Ajngemahtec Kvintet"
  },
+ "ajs nigrutin": {
+  "checked": "2026-12-10",
+  "query": "Ajs Nigrutin",
+  "v": 2
+ },
  "akademija ribnjak": {
   "checked": "2026-11-08",
   "query": "AKADEMIJA RIBNJAK"
@@ -530,6 +540,22 @@
   "query": "Alen Sforzina",
   "v": 2
  },
+ "alen vitasovic": {
+  "checked": "2026-12-10",
+  "country": "HR",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/429706",
+   "facebook": "https://www.facebook.com/AlenVitasovicOfficial",
+   "spotify": "https://open.spotify.com/artist/5kn1w4g8PWty4ti0I58VcD",
+   "web": "http://alen-vitasovic.com/",
+   "youtube": "https://www.youtube.com/channel/UCLfdLOvVt-qzq3c0IjuqrMA"
+  },
+  "mbid": "e1a4c81d-29ca-40aa-9406-95790f7cb37a",
+  "name": "Alen Vitasović",
+  "query": "Alen Vitasović",
+  "v": 2
+ },
  "aljas kuszobab": {
   "checked": "2026-11-10",
   "country": "HU",
@@ -540,6 +566,11 @@
   "mbid": "5e6085f0-0a2e-4daa-9134-c21411f6f270",
   "name": "Aljas Kúszóbab",
   "query": "Aljas Kúszóbab",
+  "v": 2
+ },
+ "all out new year 2027": {
+  "checked": "2026-12-10",
+  "query": "All Out · New Year 2027",
   "v": 2
  },
  "all starz": {
@@ -712,6 +743,11 @@
  "ana fazekas": {
   "checked": "2026-11-12",
   "query": "Ana Fazekaš",
+  "v": 2
+ },
+ "ana lua caiano": {
+  "checked": "2026-12-10",
+  "query": "Ana Lua Caiano",
   "v": 2
  },
  "ana moura": {
@@ -1003,6 +1039,16 @@
   "query": "Apollo Brown",
   "v": 2
  },
+ "apres ski 12 12": {
+  "checked": "2026-12-10",
+  "query": "Apres Ski 12.12",
+  "v": 2
+ },
+ "apres ski 19 12 kucica sljeme": {
+  "checked": "2026-12-10",
+  "query": "Apres Ski 19.12.-KUĆICA Sljeme",
+  "v": 2
+ },
  "arab strap": {
   "checked": "2026-11-09",
   "country": "GB",
@@ -1049,6 +1095,11 @@
   "query": "Arlo Parks",
   "v": 2
  },
+ "around the world nye 2027": {
+  "checked": "2026-12-10",
+  "query": "Around the World • NYE 2027",
+  "v": 2
+ },
  "artan lili": {
   "checked": "2026-11-24",
   "country": "",
@@ -1079,6 +1130,25 @@
  "artur rambo": {
   "checked": "2026-11-10",
   "query": "Artur Rambo",
+  "v": 2
+ },
+ "as i lay dying": {
+  "checked": "2026-12-10",
+  "country": "US",
+  "genre": "metal",
+  "links": {
+   "bandcamp": "https://asilaydying.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/3823",
+   "facebook": "https://www.facebook.com/asilaydying",
+   "instagram": "https://www.instagram.com/asilaydying/",
+   "soundcloud": "https://soundcloud.com/as-i-lay-dying-official",
+   "spotify": "https://open.spotify.com/artist/2vd2HnNh4pdYa9gDVHFjEu",
+   "web": "http://asilaydying.com/",
+   "youtube": "https://www.youtube.com/channel/UC05WaqA-0OLM5Y7NmmHq1hw"
+  },
+  "mbid": "ba147ea0-60c4-4a40-9da6-0d5c2b2e7b03",
+  "name": "As I Lay Dying",
+  "query": "As i Lay Dying",
   "v": 2
  },
  "atje audio records with sven nalis and andrea ljekaj": {
@@ -1124,6 +1194,11 @@
  "atrophy": {
   "checked": "2026-11-08",
   "query": "Atrophy"
+ },
+ "audiovizualni performans nulti horizont": {
+  "checked": "2026-12-10",
+  "query": "Audiovizualni performans Nulti horizont",
+  "v": 2
  },
  "aurelis dreams": {
   "checked": "2026-11-10",
@@ -1242,6 +1317,11 @@
   "mbid": "78c4ec0d-d132-46b3-a76a-36fcb64e2bd9",
   "name": "Bad Ida",
   "query": "Bad Ida",
+  "v": 2
+ },
+ "badnjak uz hitove novih fosila": {
+  "checked": "2026-12-10",
+  "query": "Badnjak uz hitove Novih Fosila",
   "v": 2
  },
  "bagossy brothers company": {
@@ -1714,6 +1794,11 @@
   "query": "Blok3 Heute",
   "v": 2
  },
+ "blue moon": {
+  "checked": "2026-12-10",
+  "query": "Blue Moon",
+  "v": 2
+ },
  "bluvinil": {
   "checked": "2026-11-09",
   "country": "",
@@ -2067,6 +2152,11 @@
   "query": "Bullet for My Valentine",
   "v": 2
  },
+ "bunt": {
+  "checked": "2026-12-10",
+  "query": "Bunt.",
+  "v": 2
+ },
  "buzzcocks": {
   "checked": "2026-11-09",
   "country": "GB",
@@ -2088,6 +2178,11 @@
  "buzzcocks u tvornici kulture": {
   "checked": "2026-11-08",
   "query": "BUZZCOCKS u Tvornici Kulture"
+ },
+ "caga": {
+  "checked": "2026-12-10",
+  "query": "ČAGA",
+  "v": 2
  },
  "calibro 35 vs l a": {
   "checked": "2026-11-15",
@@ -2563,6 +2658,22 @@
   "query": "Climax Blues Band",
   "v": 2
  },
+ "clock dva": {
+  "checked": "2026-12-10",
+  "country": "GB",
+  "genre": "punk",
+  "links": {
+   "bandcamp": "https://clockdva.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/9776",
+   "facebook": "https://www.facebook.com/ClockDVA",
+   "spotify": "https://open.spotify.com/artist/2QjINBUJxGEexdfBUd2k99",
+   "web": "http://www.clockdva.com/"
+  },
+  "mbid": "f1f2b1fd-e570-4ca6-9244-51a0f78ecd0a",
+  "name": "Clock DVA",
+  "query": "Clock DVA",
+  "v": 2
+ },
  "co lee nem vagyok egyedul lemezbemutato": {
   "checked": "2026-11-12",
   "query": "Co Lee NEM VAGYOK EGYEDÜL Lemezbemutató",
@@ -2721,6 +2832,11 @@
   "checked": "2026-11-08",
   "query": "Croatia Goes Hardcore"
  },
+ "croatia goes hardstyle": {
+  "checked": "2026-12-10",
+  "query": "Croatia Goes Hardstyle",
+  "v": 2
+ },
  "crvena jabuka": {
   "checked": "2026-11-09",
   "country": "BA",
@@ -2870,6 +2986,11 @@
  "dan zajednice": {
   "checked": "2026-11-26",
   "query": "Dan zajednice",
+  "v": 2
+ },
+ "dance hard with dj kneza": {
+  "checked": "2026-12-10",
+  "query": "DANCE HARD with dj Kneža",
   "v": 2
  },
  "dance mix by gift": {
@@ -3171,6 +3292,11 @@
   "query": "Despised Icon",
   "v": 2
  },
+ "detonacija by peperton": {
+  "checked": "2026-12-10",
+  "query": "Detonacija By Peperton",
+  "v": 2
+ },
  "devils house": {
   "checked": "2026-12-02",
   "query": "Devil's House",
@@ -3321,9 +3447,24 @@
   "checked": "2026-11-08",
   "query": "Direkt u Glavu"
  },
+ "discoton w": {
+  "checked": "2026-12-10",
+  "query": "Discoton w",
+  "v": 2
+ },
+ "diskoteka 70s 80s hits": {
+  "checked": "2026-12-10",
+  "query": "Diskoteka | 70s & 80s Hits",
+  "v": 2
+ },
  "ditka volk in duo chameleon": {
   "checked": "2026-11-29",
   "query": "Ditka Volk in Duo Chameleon",
+  "v": 2
+ },
+ "dj jock all night long": {
+  "checked": "2026-12-10",
+  "query": "DJ Jock ALL Night Long",
   "v": 2
  },
  "dj kraak": {
@@ -3378,6 +3519,16 @@
   "checked": "2026-11-08",
   "query": "DOČEK MARTINJA UZ GUSTAFE u Tvornici kulture"
  },
+ "docek nove 2027": {
+  "checked": "2026-12-10",
+  "query": "Doček Nove 2027.",
+  "v": 2
+ },
+ "docek nove 2027 godine u vintage industrialu": {
+  "checked": "2026-12-10",
+  "query": "Doček Nove 2027. Godine u Vintage Industrialu!",
+  "v": 2
+ },
  "docekaj martinja uz gustafe": {
   "checked": "2026-11-08",
   "query": "Dočekaj Martinja uz Gustafe"
@@ -3431,6 +3582,23 @@
  "donna savage 038 brenk sinatra": {
   "checked": "2026-11-10",
   "query": "Donna Savage &#038; Brenk Sinatra",
+  "v": 2
+ },
+ "doogie white": {
+  "checked": "2026-12-10",
+  "country": "GB",
+  "genre": "",
+  "links": {
+   "web": "http://www.doogiewhite.com/"
+  },
+  "mbid": "3748dbfc-5e2d-4846-b626-2af2df245b25",
+  "name": "Doogie White",
+  "query": "Doogie White",
+  "v": 2
+ },
+ "double deep purple celebration": {
+  "checked": "2026-12-10",
+  "query": "Double Deep Purple celebration",
   "v": 2
  },
  "dr michael tsokos": {
@@ -3611,6 +3779,25 @@
   "mbid": "9ea8e077-e354-4d4a-b2da-ea7df745a026",
   "name": "Dunjaluk",
   "query": "Dunjaluk",
+  "v": 2
+ },
+ "duo kumpare vesligaj": {
+  "checked": "2026-12-10",
+  "query": "Duo Kumpare–Vešligaj",
+  "v": 2
+ },
+ "dzejla ramovic": {
+  "checked": "2026-12-10",
+  "country": "BA",
+  "genre": "",
+  "links": {
+   "facebook": "https://www.facebook.com/dzejlaramovicofficialpage",
+   "instagram": "https://www.instagram.com/dzejlaramovic/",
+   "youtube": "https://www.youtube.com/channel/UCEKze31AY63EA-ryIt8RDVQ/"
+  },
+  "mbid": "8d73e698-c5b8-4a78-86af-77b1eb3dfcd1",
+  "name": "Džejla Ramović",
+  "query": "Džejla Ramović",
   "v": 2
  },
  "dzo maracic maki": {
@@ -4341,6 +4528,19 @@
   "query": "FLAMMeS",
   "v": 2
  },
+ "flesh": {
+  "checked": "2026-12-10",
+  "country": "",
+  "genre": "",
+  "links": {
+   "bandcamp": "https://kiberflesh.bandcamp.com/",
+   "soundcloud": "https://soundcloud.com/kiberflesh"
+  },
+  "mbid": "1b1e20d0-6387-4cc9-a657-4ab0d13d9d2d",
+  "name": "[КИБЕР:FLESH]",
+  "query": "FLESH",
+  "v": 2
+ },
  "flirrt30 2027": {
   "checked": "2026-11-09",
   "query": "Flirrt30 2027",
@@ -4535,6 +4735,11 @@
   "query": "Funky Town",
   "v": 2
  },
+ "fusion conspiracy minifeszt": {
+  "checked": "2026-12-10",
+  "query": "Fusion Conspiracy Minifeszt",
+  "v": 2
+ },
  "futsal dinamo": {
   "checked": "2026-11-08",
   "query": "Futsal Dinamo"
@@ -4562,9 +4767,34 @@
   "checked": "2026-11-08",
   "query": "Future Scope"
  },
+ "future scope w alan fitzpatrick": {
+  "checked": "2026-12-10",
+  "query": "Future Scope W. Alan Fitzpatrick",
+  "v": 2
+ },
+ "future scope w chlar": {
+  "checked": "2026-12-10",
+  "query": "Future Scope w. Chlär",
+  "v": 2
+ },
+ "future scope w daria kolosova": {
+  "checked": "2026-12-10",
+  "query": "Future Scope w. DARIA KOLOSOVA",
+  "v": 2
+ },
+ "future scope w fritz kalkbrenner": {
+  "checked": "2026-12-10",
+  "query": "Future Scope w. FRITZ KALKBRENNER",
+  "v": 2
+ },
  "future scope w pan pot": {
   "checked": "2026-11-08",
   "query": "Future Scope w. PAN POT"
+ },
+ "future scope w sama abdulhadi": {
+  "checked": "2026-12-10",
+  "query": "Future Scope w. SAMA ABDULHADI",
+  "v": 2
  },
  "gab 4ma": {
   "checked": "2026-11-10",
@@ -4831,9 +5061,19 @@
   "query": "Gloryhammer",
   "v": 2
  },
+ "glue": {
+  "checked": "2026-12-10",
+  "query": "Glue",
+  "v": 2
+ },
  "god save the queen": {
   "checked": "2026-12-08",
   "query": "God Save the Queen",
+  "v": 2
+ },
+ "godina dana slave ruzica maurus": {
+  "checked": "2026-12-10",
+  "query": "GODINA DANA SLAVE Ružica Maurus",
   "v": 2
  },
  "goldi geri": {
@@ -4979,6 +5219,11 @@
   "mbid": "bc070621-e684-4c3e-aaa0-cf3d4fbcbdfd",
   "name": "Gustafi",
   "query": "Gustafi",
+  "v": 2
+ },
+ "guzva": {
+  "checked": "2026-12-10",
+  "query": "Gužva",
   "v": 2
  },
  "gwar": {
@@ -5319,6 +5564,11 @@
   "query": "Hidden Gemz",
   "v": 2
  },
+ "high hats presents": {
+  "checked": "2026-12-10",
+  "query": "High Hats Presents",
+  "v": 2
+ },
  "high voltage fairies in the pit": {
   "checked": "2026-11-10",
   "query": "High Voltage Fairies In The Pit",
@@ -5370,6 +5620,11 @@
   "mbid": "321fdfbb-426b-43f7-8295-fa9aca6348d9",
   "name": "Hollywood Undead",
   "query": "Hollywood Undead",
+  "v": 2
+ },
+ "homage collective plays christmas special": {
+  "checked": "2026-12-10",
+  "query": "Homage Collective plays Christmas Special",
   "v": 2
  },
  "hood vibes night": {
@@ -5655,6 +5910,11 @@
  "incident": {
   "checked": "2026-11-15",
   "query": "Incident",
+  "v": 2
+ },
+ "indian night": {
+  "checked": "2026-12-10",
+  "query": "Indian Night",
   "v": 2
  },
  "indie ikone tindersticks": {
@@ -6359,6 +6619,16 @@
   "checked": "2026-11-08",
   "query": "K-pop Mania"
  },
+ "k pop mania vol 2": {
+  "checked": "2026-12-10",
+  "query": "K-pop Mania Vol.2",
+  "v": 2
+ },
+ "kafansko vece 2026": {
+  "checked": "2026-12-10",
+  "query": "Kafansko Veče 2026",
+  "v": 2
+ },
  "kalandra": {
   "checked": "2026-11-09",
   "country": "",
@@ -6436,6 +6706,11 @@
   "mbid": "69689acf-d9cd-4d20-a972-47db4ed51b1a",
   "name": "Kansas",
   "query": "Kansas",
+  "v": 2
+ },
+ "kao rani mraz": {
+  "checked": "2026-12-10",
+  "query": "Kao Rani Mraz",
   "v": 2
  },
  "karaoke": {
@@ -6651,6 +6926,16 @@
   "query": "KFT Carnival",
   "v": 2
  },
+ "ki klop": {
+  "checked": "2026-12-10",
+  "country": "HR",
+  "genre": "",
+  "links": {},
+  "mbid": "9bae1145-d2b3-48de-8b2c-446d8d74adb2",
+  "name": "Ki Klop",
+  "query": "Ki Klop",
+  "v": 2
+ },
  "kid kapichi": {
   "checked": "2026-11-09",
   "country": "",
@@ -6809,6 +7094,11 @@
   "checked": "2026-11-08",
   "query": "KLINIKA DENISA KATANECA u Tvornici Kulture"
  },
+ "klub 30 zabava za 30 generaciju": {
+  "checked": "2026-12-10",
+  "query": "Klub 30+ | Zabava za 30+ Generaciju",
+  "v": 2
+ },
  "knoll": {
   "checked": "2026-11-09",
   "query": "Knoll",
@@ -6895,6 +7185,11 @@
  "koncert orkestra greenhill club big band": {
   "checked": "2026-11-11",
   "query": "Koncert orkestra Greenhill Club big band",
+  "v": 2
+ },
+ "koncert za kraj vremena": {
+  "checked": "2026-12-10",
+  "query": "Koncert za Kraj Vremena",
   "v": 2
  },
  "konstantinos argiros": {
@@ -7151,6 +7446,11 @@
   "query": "Kromatika 7",
   "v": 2
  },
+ "kruder": {
+  "checked": "2026-12-10",
+  "query": "Kruder",
+  "v": 2
+ },
  "kucno kino ribnjak": {
   "checked": "2026-11-08",
   "query": "KUĆNO KINO RIBNJAK"
@@ -7196,6 +7496,11 @@
   "mbid": "192e8d48-2950-4942-803f-53991927d4fb",
   "name": "KUZMA",
   "query": "Kuzma",
+  "v": 2
+ },
+ "kuzma shaka zulu": {
+  "checked": "2026-12-10",
+  "query": "Kuzma&Shaka Zulu",
   "v": 2
  },
  "kwam e": {
@@ -7494,6 +7799,11 @@
   "query": "Leo Middea",
   "v": 2
  },
+ "leon bridges presents the happiness anytime tour": {
+  "checked": "2026-12-10",
+  "query": "Leon Bridges Presents the Happiness Anytime Tour",
+  "v": 2
+ },
  "let 3": {
   "checked": "2026-11-09",
   "country": "HR",
@@ -7747,6 +8057,16 @@
  "lolita": {
   "checked": "2026-11-14",
   "query": "Lolita",
+  "v": 2
+ },
+ "lollipop home alone": {
+  "checked": "2026-12-10",
+  "query": "Lollipop Home Alone",
+  "v": 2
+ },
+ "lollipop home alone 2": {
+  "checked": "2026-12-10",
+  "query": "Lollipop Home Alone 2",
   "v": 2
  },
  "look mum no computer": {
@@ -8041,6 +8361,11 @@
   "query": "MAD XMAS",
   "v": 2
  },
+ "made in iron": {
+  "checked": "2026-12-10",
+  "query": "MADE IN IRON",
+  "v": 2
+ },
  "madsen": {
   "checked": "2026-11-09",
   "query": "Madsen",
@@ -8171,6 +8496,16 @@
   "mbid": "49a6efb9-9b52-44ce-8167-7cb1c21a8c45",
   "name": "Mammoth",
   "query": "Mammoth",
+  "v": 2
+ },
+ "mangroove u vintageu": {
+  "checked": "2026-12-10",
+  "query": "MANGROOVE u Vintageu",
+  "v": 2
+ },
+ "manouche de mar": {
+  "checked": "2026-12-10",
+  "query": "Manouche de Mar",
   "v": 2
  },
  "manowar": {
@@ -8782,9 +9117,40 @@
   "query": "Mike Love",
   "v": 2
  },
+ "mili": {
+  "checked": "2026-12-10",
+  "country": "JP",
+  "genre": "klasika",
+  "links": {
+   "bandcamp": "https://project-mili.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/56563392",
+   "facebook": "https://www.facebook.com/ProjectMili",
+   "instagram": "https://www.instagram.com/projectmili/",
+   "soundcloud": "https://soundcloud.com/projectmili",
+   "spotify": "https://open.spotify.com/artist/0K05TDnN7xPwIHDOwD2YYs",
+   "web": "http://projectmili.com/",
+   "youtube": "https://www.youtube.com/channel/UCVh47EKH9VLresRqiYi9txw"
+  },
+  "mbid": "d2a92ee2-27ce-4e71-bfc5-12e34fe8ef56",
+  "name": "Mili",
+  "query": "Mili",
+  "v": 2
+ },
  "mine": {
   "checked": "2026-11-09",
   "query": "Mine",
+  "v": 2
+ },
+ "ministry of sound classical": {
+  "checked": "2026-12-10",
+  "country": "",
+  "genre": "",
+  "links": {
+   "web": "https://www.ministryofsound.com/classical/"
+  },
+  "mbid": "87c4eaa0-5c68-4d79-aa3e-f16441680876",
+  "name": "Ministry of Sound Classical",
+  "query": "Ministry of Sound Classical",
   "v": 2
  },
  "mireille mathieu": {
@@ -9000,6 +9366,11 @@
   "query": "MOONSPELL",
   "v": 2
  },
+ "morad": {
+  "checked": "2026-12-10",
+  "query": "Morad",
+  "v": 2
+ },
  "morana kasapovic": {
   "checked": "2026-11-24",
   "query": "MORANA KASAPOVIĆ",
@@ -9162,6 +9533,11 @@
  "muriel grossmann quartet": {
   "checked": "2026-11-10",
   "query": "Muriel Grossmann Quartet",
+  "v": 2
+ },
+ "musicity acoustic duo": {
+  "checked": "2026-12-10",
+  "query": "MusiCity acoustic duo",
   "v": 2
  },
  "my new band believe": {
@@ -9723,6 +10099,16 @@
   "query": "NTO",
   "v": 2
  },
+ "nusa planinc": {
+  "checked": "2026-12-10",
+  "query": "Nuša Planinc",
+  "v": 2
+ },
+ "nye": {
+  "checked": "2026-12-10",
+  "query": "NYE",
+  "v": 2
+ },
  "oage tekke": {
   "checked": "2026-11-26",
   "query": "Oage Tekke",
@@ -10048,6 +10434,11 @@
   "query": "Outlander in Concert",
   "v": 2
  },
+ "overtime": {
+  "checked": "2026-12-10",
+  "query": "OVERTIME",
+  "v": 2
+ },
  "pal utcai fiuk vendeg": {
   "checked": "2026-11-10",
   "query": "Pál Utcai Fiúk vendég",
@@ -10056,6 +10447,11 @@
  "palackposta": {
   "checked": "2026-12-03",
   "query": "Palackposta",
+  "v": 2
+ },
+ "panic room croatia": {
+  "checked": "2026-12-10",
+  "query": "Panic Room Croatia",
   "v": 2
  },
  "paris texas": {
@@ -10139,6 +10535,11 @@
   "mbid": "e2bee35f-f7e3-4eb3-8fec-7c0939089f13",
   "name": "Pekinška patka",
   "query": "Pekinška Patka",
+  "v": 2
+ },
+ "pekinska patka u vintageu": {
+  "checked": "2026-12-10",
+  "query": "PEKINŠKA PATKA u Vintageu",
   "v": 2
  },
  "peoples kitchen": {
@@ -10314,6 +10715,11 @@
   "query": "Plateau",
   "v": 2
  },
+ "platinum": {
+  "checked": "2026-12-10",
+  "query": "PLATINUM",
+  "v": 2
+ },
  "plattenbau": {
   "checked": "2026-11-08",
   "query": "Plattenbau"
@@ -10348,6 +10754,11 @@
   "checked": "2026-11-08",
   "query": "Podrži scenu!"
  },
+ "poker face re": {
+  "checked": "2026-12-10",
+  "query": "Poker Face | Re",
+  "v": 2
+ },
  "pokolgep lemezbemutato es metalkaracsony": {
   "checked": "2026-11-10",
   "query": "POKOLGÉP Lemezbemutató és MetalKarácsony",
@@ -10361,6 +10772,11 @@
  "pop punk maraton": {
   "checked": "2026-11-10",
   "query": "Pop Punk Maraton",
+  "v": 2
+ },
+ "pop vs trap": {
+  "checked": "2026-12-10",
+  "query": "Pop Vs Trap",
   "v": 2
  },
  "poppy ackroyd": {
@@ -10523,6 +10939,11 @@
   "query": "Prong",
   "v": 2
  },
+ "propeller saturdays": {
+  "checked": "2026-12-10",
+  "query": "Propeller Saturdays",
+  "v": 2
+ },
  "proper": {
   "checked": "2026-11-20",
   "query": "Proper.",
@@ -10641,6 +11062,18 @@
  "racun": {
   "checked": "2026-11-25",
   "query": "Račun",
+  "v": 2
+ },
+ "rada manojlovic": {
+  "checked": "2026-12-10",
+  "country": "",
+  "genre": "",
+  "links": {
+   "instagram": "https://www.instagram.com/radamanojlovic/"
+  },
+  "mbid": "6a3bfb9d-f4a0-4e23-bed4-56e345807af6",
+  "name": "Rada Manojlović",
+  "query": "Rada Manojlović",
   "v": 2
  },
  "raf camora": {
@@ -10817,6 +11250,11 @@
   "query": "Redzed",
   "v": 2
  },
+ "remi": {
+  "checked": "2026-12-10",
+  "query": "Remi",
+  "v": 2
+ },
  "rent": {
   "checked": "2026-11-21",
   "query": "Rent",
@@ -10975,6 +11413,11 @@
   "query": "Riverdance 30",
   "v": 2
  },
+ "rnb confusion nye 2027": {
+  "checked": "2026-12-10",
+  "query": "RNB Confusion NYE 2027",
+  "v": 2
+ },
  "rock": {
   "checked": "2026-11-11",
   "query": "Rock",
@@ -11003,6 +11446,11 @@
  "rocket man black week": {
   "checked": "2026-11-19",
   "query": "Rocket Man BLACK WEEK",
+  "v": 2
+ },
+ "rocknroll docek nove godine": {
+  "checked": "2026-12-10",
+  "query": "Rock'n'roll Doček Nove Godine",
   "v": 2
  },
  "rod stewart": {
@@ -11082,6 +11530,11 @@
   "mbid": "907bf2df-8f45-4913-8a51-e3cb84d8ea89",
   "name": "Roni Kaspi",
   "query": "Roni Kaspi",
+  "v": 2
+ },
+ "roots limited with christian craken": {
+  "checked": "2026-12-10",
+  "query": "Roots Limited with Christian Craken",
   "v": 2
  },
  "rostiljarka live 2026": {
@@ -11560,6 +12013,11 @@
   "query": "Selofan",
   "v": 2
  },
+ "sequences w": {
+  "checked": "2026-12-10",
+  "query": "Sequences w",
+  "v": 2
+ },
  "serenity": {
   "checked": "2026-11-10",
   "query": "Serenity",
@@ -11843,6 +12301,11 @@
   "mbid": "308b979d-cee5-442b-ba07-ce322fe495e4",
   "name": "Six Feet Under",
   "query": "Six Feet Under",
+  "v": 2
+ },
+ "six pack": {
+  "checked": "2026-12-10",
+  "query": "Six Pack",
   "v": 2
  },
  "sixteen horsepower": {
@@ -12343,6 +12806,11 @@
   "query": "Stefanie Boltz 'Female'",
   "v": 2
  },
+ "stela rade live show": {
+  "checked": "2026-12-10",
+  "query": "Stela Rade LIVE SHOW",
+  "v": 2
+ },
  "step to tek": {
   "checked": "2026-12-07",
   "query": "Step To Tek",
@@ -12463,6 +12931,18 @@
  "sub bar taktilna zvocna izkusnja za gluhe in slisece": {
   "checked": "2026-11-12",
   "query": "sub_bar | Taktilna zvočna izkušnja za gluhe in slišeče",
+  "v": 2
+ },
+ "subsuelo": {
+  "checked": "2026-12-10",
+  "country": "",
+  "genre": "",
+  "links": {
+   "web": "http://www.subsueloesbuenamierda.com/"
+  },
+  "mbid": "f0b6e544-a0a1-4e20-a0fe-1f64d07e5cc8",
+  "name": "Subsuelo",
+  "query": "Subsuelo",
   "v": 2
  },
  "suede": {
@@ -12670,6 +13150,11 @@
   "query": "Tamikrest",
   "v": 2
  },
+ "tamikrest u vintageu": {
+  "checked": "2026-12-10",
+  "query": "Tamikrest u Vintageu",
+  "v": 2
+ },
  "tania giannouli": {
   "checked": "2026-11-10",
   "query": "Tania Giannouli",
@@ -12872,6 +13357,11 @@
  "telthaz nagy bogi": {
   "checked": "2026-11-10",
   "query": "TELTHÁZ! Nagy Bogi",
+  "v": 2
+ },
+ "teodora dzehverovic": {
+  "checked": "2026-12-10",
+  "query": "Teodora Džehverović",
   "v": 2
  },
  "terror": {
@@ -13077,6 +13567,11 @@
  "the erlkings beethoven": {
   "checked": "2026-11-10",
   "query": "The Erlkings 'Beethoven'",
+  "v": 2
+ },
+ "the exploited": {
+  "checked": "2026-12-10",
+  "query": "The Exploited",
   "v": 2
  },
  "the four owls": {
@@ -13436,6 +13931,11 @@
   "mbid": "07578936-dfbf-4509-aa4e-01c2d26f57e7",
   "name": "The Riven",
   "query": "The Riven",
+  "v": 2
+ },
+ "the royal gentlemen from paris": {
+  "checked": "2026-12-10",
+  "query": "The Royal Gentlemen From Paris",
   "v": 2
  },
  "the scratch": {
@@ -13883,6 +14383,16 @@
   "query": "Tramhaus",
   "v": 2
  },
+ "trance titans": {
+  "checked": "2026-12-10",
+  "query": "Trance Titans",
+  "v": 2
+ },
+ "trashaonica docek 2027": {
+  "checked": "2026-12-10",
+  "query": "Trashaonica Doček 2027",
+  "v": 2
+ },
  "trb": {
   "checked": "2026-11-10",
   "country": "",
@@ -13905,6 +14415,11 @@
   "mbid": "c70843e2-4e1e-4685-8857-526c43709405",
   "name": "Tricky D",
   "query": "Tricky D",
+  "v": 2
+ },
+ "trinity cinema": {
+  "checked": "2026-12-10",
+  "query": "Trinity Cinema",
   "v": 2
  },
  "trinix": {
@@ -14174,6 +14689,11 @@
   "query": "Vanessa Mai",
   "v": 2
  },
+ "vapors of morphine u vintageu": {
+  "checked": "2026-12-10",
+  "query": "Vapors Of Morphine u Vintageu",
+  "v": 2
+ },
  "vasko atanasovski": {
   "checked": "2026-11-16",
   "country": "SI",
@@ -14280,6 +14800,11 @@
   "query": "Vesna Nežić-Ružić i Anelidi",
   "v": 2
  },
+ "vesna pisarovic dan zaljubljenih": {
+  "checked": "2026-12-10",
+  "query": "Vesna Pisarović- Dan Zaljubljenih",
+  "v": 2
+ },
  "vhs w": {
   "checked": "2026-11-17",
   "query": "VHS w",
@@ -14327,6 +14852,11 @@
  "virsky": {
   "checked": "2026-11-10",
   "query": "VIRSKY",
+  "v": 2
+ },
+ "vive le punk fest": {
+  "checked": "2026-12-10",
+  "query": "Vive Le Punk! fest",
   "v": 2
  },
  "vizelj": {
@@ -14443,6 +14973,11 @@
  "vrijeme plesa svecani godisnji koncert ansambla lado": {
   "checked": "2026-11-08",
   "query": "vrijeme Plesa Svečani Godišnji Koncert Ansambla Lado"
+ },
+ "vuco": {
+  "checked": "2026-12-10",
+  "query": "VUCO",
+  "v": 2
  },
  "waldeck belle": {
   "checked": "2026-11-10",
@@ -14731,6 +15266,11 @@
   "query": "Z!enemi 10",
   "v": 2
  },
+ "zabranjeno pusenje": {
+  "checked": "2026-12-10",
+  "query": "Zabranjeno Pušenje",
+  "v": 2
+ },
  "zabranjeno pusenje kao neustekani": {
   "checked": "2026-11-08",
   "query": "Zabranjeno pušenje kao Neuštekani"
@@ -14810,6 +15350,11 @@
   "mbid": "b92cab37-1314-4c96-a9c8-a5619db0a4b0",
   "name": "Zelda Weber",
   "query": "Zelda Weber",
+  "v": 2
+ },
+ "zeljko bebek u rijeci": {
+  "checked": "2026-12-10",
+  "query": "Željko Bebek u Rijeci",
   "v": 2
  },
  "zeljko joksimovic": {

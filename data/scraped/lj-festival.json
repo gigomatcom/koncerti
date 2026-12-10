@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-09",
-  "time": "",
-  "title": "16. Božični koncert: Glasbeni atelje Tartini",
-  "venue": "lj-krizanke",
-  "genre": "",
-  "price": "",
-  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25180-16-bozicni-koncert-glasbeni-atelje-tartini",
-  "city": "ljubljana",
-  "source": "lj-festival"
- },
- {
   "date": "2026-12-10",
   "time": "",
   "title": "17. Božični koncert: Glasbena šola Arsem",
@@ -205,6 +194,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24508-andjela-josifoski-in-andjela-dinic",
+  "city": "ljubljana",
+  "source": "lj-festival"
+ },
+ {
+  "date": "2027-03-18",
+  "time": "",
+  "title": "Nuša Planinc, Danagul Ažikenova in Isak Batirhan",
+  "venue": "lj-krizanke",
+  "genre": "",
+  "price": "",
+  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24510-nusa-planinc-danagul-azikenova-in-isak-batirhan",
   "city": "ljubljana",
   "source": "lj-festival"
  }

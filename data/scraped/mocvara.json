@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-09",
-  "time": "12:00",
-  "title": "Čuvam ti leđa! – “Perkusije ljubavi (Ostajemo)” i “Prikrivene strukture nasilja: društveni obrasci koji oblikuju iskustva žena”",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6af300f2c919d00386ef0c32/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-10",
   "time": "20:00",
   "title": "Primijenjena i Klasična u Močvari",
@@ -117,6 +106,17 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6afb100f322483ef6520289c/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "21:00",
+  "title": "Lalalar",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6ab13169da412c9e09905dd6/",
   "city": "zagreb",
   "source": "mocvara"
  },

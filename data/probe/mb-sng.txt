@@ -1,15 +1,15 @@
 title: SNG – Slovensko narodno gledališče
 jsonld types: 
-<div class=show.active> drama Branislav Nušić Gospa ministrica 10. 12. 2026 | 20.00 | https://www.sng-mb.si/event/gospa-ministrica/
+<div class=show.active> drama Branislav Nušić Gospa ministrica 19. 1. 2027 | 19.30 | https://www.sng-mb.si/event/gospa-ministrica/
 <div class=show> drama Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa Jutra v Dženinu 14. 12. 2026 | 19.00 | https://www.sng-mb.si/event/jutra-v-dzeninu/
 <div class=show> balet Peter Iljič Čajkovski Hrestač 15. 12. 2026 | 18.00 | https://www.sng-mb.si/event/hrestac/
 <div class=show> drama Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 17. 12. 2026 | 20.00 | https://www.sng-mb.si/event/uberkrajina/
-<div class=swiper-slide.active> drama Branislav Nušić Gospa ministrica 10. 12. 2026 |
-                                20.00 | https://www.sng-mb.si/event/gospa-ministrica/
-<a class=show__list--item.p-3> drama Branislav Nušić Gospa ministrica 10. 12. 2026 |
-                                20.00 | https://www.sng-mb.si/event/gospa-ministrica/
-<div class=datetime> 10. 12. 2026 |
-                                20.00 | 
+<div class=swiper-slide.active> drama Branislav Nušić Gospa ministrica 19. 1. 2027 |
+                                19.30 | https://www.sng-mb.si/event/gospa-ministrica/
+<a class=show__list--item.p-3> drama Branislav Nušić Gospa ministrica 19. 1. 2027 |
+                                19.30 | https://www.sng-mb.si/event/gospa-ministrica/
+<div class=datetime> 19. 1. 2027 |
+                                19.30 | 
 <div class=swiper-slide> drama Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa Jutra v Dženinu 14. 12. 2026 |
                                 19.00 | https://www.sng-mb.si/event/jutra-v-dzeninu/
 <a class=show__list--item.p-3> drama Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa Jutra v Dženinu 14. 12. 2026 |
@@ -28,12 +28,14 @@ jsonld types:
                                 20.00 | https://www.sng-mb.si/event/uberkrajina/
 <div class=datetime> 17. 12. 2026 |
                                 20.00 | 
-<div class=d-flex.date-container> 10 Dec Čet Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 11.00 Mali oder Branislav Nušić Branislav Nušić Gospa ministrica 20.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/janko-in-metka/
-<div class=content__programs--date> 10 Dec Čet | 
 <div class=d-flex.date-container> 11 Dec Pet Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 11.00 Mali oder | https://www.sng-mb.si/event/janko-in-metka/
 <div class=content__programs--date> 11 Dec Pet | 
 <div class=d-flex.date-container> 12 Dec Sob Grigor Vitez Grigor Vitez Antonton 16.00 Dvorana Frana Žižka OTROŠKI GLEDALIŠKI ABONMA A Grigor Vitez Grigor Vitez Antonton 17.30 Dvorana Frana Žižka OTROŠKI GLEDALIŠKI ABONMA B | https://www.sng-mb.si/event/antonton/
 <div class=content__programs--date> 12 Dec Sob | 
+<div class=d-flex.date-container> 14 Dec Pon Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa Jutra v Dženinu 19.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/jutra-v-dzeninu/
+<div class=content__programs--date> 14 Dec Pon | 
+<div class=d-flex.date-container> 15 Dec Tor Odpade Andrej Predin Andrej Predin Mica pri babici 10.00 Komorni oder | https://www.sng-mb.si/event/mica-pri-babici-2/
+<div class=content__programs--date> 15 Dec Tor | 
 <div class=d-flex.date-container> 15 Dec Tor Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc DRUŽINSKI GLEDALIŠKI ABONMA | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 15 Dec Tor | 
 <div class=d-flex.date-container> 16 Dec Sre Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
@@ -44,12 +46,14 @@ jsonld types:
 <div class=content__programs--date> 19 Dec Sob | 
 <div class=d-flex.date-container> 20 Dec Ned Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 17.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 20 Dec Ned | 
-<div class=d-flex.date-container> 10 Dec Čet Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 11.00 Mali oder Branislav Nušić Branislav Nušić Gospa ministrica 20.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/janko-in-metka/
-<div class=content__programs--date> 10 Dec Čet | 
 <div class=d-flex.date-container> 11 Dec Pet Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 11.00 Mali oder | https://www.sng-mb.si/event/janko-in-metka/
 <div class=content__programs--date> 11 Dec Pet | 
 <div class=d-flex.date-container> 12 Dec Sob Grigor Vitez Grigor Vitez Antonton 16.00 Dvorana Frana Žižka OTROŠKI GLEDALIŠKI ABONMA A Grigor Vitez Grigor Vitez Antonton 17.30 Dvorana Frana Žižka OTROŠKI GLEDALIŠKI ABONMA B | https://www.sng-mb.si/event/antonton/
 <div class=content__programs--date> 12 Dec Sob | 
+<div class=d-flex.date-container> 14 Dec Pon Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa Jutra v Dženinu 19.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/jutra-v-dzeninu/
+<div class=content__programs--date> 14 Dec Pon | 
+<div class=d-flex.date-container> 15 Dec Tor Odpade Andrej Predin Andrej Predin Mica pri babici 10.00 Komorni oder | https://www.sng-mb.si/event/mica-pri-babici-2/
+<div class=content__programs--date> 15 Dec Tor | 
 <div class=d-flex.date-container> 15 Dec Tor Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc DRUŽINSKI GLEDALIŠKI ABONMA | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 15 Dec Tor | 
 <div class=d-flex.date-container> 16 Dec Sre Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
@@ -68,8 +72,4 @@ jsonld types:
 <a class=news-item.d-flex.flex-column> Vlado Novak prejel nagrado za najboljšega igralca v stranski vlogi Objavljeno 30. 11. 2026 | https://www.sng-mb.si/2026/11/30/[…]/
 <div class=news-content> Vlado Novak prejel nagrado za najboljšega igralca v stranski vlogi Objavljeno 30. 11. 2026 | 
 <div class=news-date> Objavljeno 30. 11. 2026 | 
-<div class=swiper-slide.hover-zoom> Uspešno gostovanje zagrebškega Gledališča Komedija z mjuziklom Radio Dubrava Objavljeno 27. 11. 2026 | https://www.sng-mb.si/2026/11/27/[…]/
-<a class=news-item.d-flex.flex-column> Uspešno gostovanje zagrebškega Gledališča Komedija z mjuziklom Radio Dubrava Objavljeno 27. 11. 2026 | https://www.sng-mb.si/2026/11/27/[…]/
-<div class=news-content> Uspešno gostovanje zagrebškega Gledališča Komedija z mjuziklom Radio Dubrava Objavljeno 27. 11. 2026 | 
-<div class=news-date> Objavljeno 27. 11. 2026 | 
-poveznice (12): https://sngmb.mojekarte.si/si/bozicno-novoletni-koncert/vstopnice-1211331.html https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/antonton/ https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/ https://www.sng-mb.si/event/gospa-ministrica/ https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/janko-in-metka/ https://www.sng-mb.si/event/jutra-v-dzeninu/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl
+poveznice (13): https://sngmb.mojekarte.si/si/bozicno-novoletni-koncert/vstopnice-1211331.html https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/antonton/ https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/ https://www.sng-mb.si/event/gospa-ministrica/ https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/janko-in-metka/ https://www.sng-mb.si/event/jutra-v-dzeninu/ https://www.sng-mb.si/event/mica-pri-babici-2/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl

@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-09",
-  "time": "20:00",
-  "title": "Cancelled: Siddhi – The First - album release concert",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/program/siddhi",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
-  "date": "2026-12-10",
-  "time": "19:45",
-  "title": "Fiúk + 6363",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/program/fiuk-hu-31442",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
   "date": "2026-12-14",
   "time": "20:00",
   "title": "The Tiger Lillies (UK)",
@@ -132,6 +110,17 @@
   "source": "bp-a38"
  },
  {
+  "date": "2027-01-16",
+  "time": "17:00",
+  "title": "Fusion Conspiracy Minifeszt: Gorg & Benzol, Salmon Footsteps + guests",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/program/fusion-conspiracy-minifeszt-gorg-benzol-salmon-footsteps",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
   "date": "2027-01-22",
   "time": "20:00",
   "title": "Lead Zeppelin",
@@ -139,6 +128,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.a38.hu/en/program/lead-zeppelin-hu-32388",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "19:00",
+  "title": "Double Deep Purple celebration - Cry Free 31 & Machine Head 55, guest: Silver Rust",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/program/cry-free-hu-32127",
   "city": "budimpesta",
   "source": "bp-a38"
  },
