@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-11",
-  "time": "19:30",
-  "title": "FKK 3: »Velika",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/fkk-3-velika",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
   "date": "2026-12-19",
   "time": "19:30",
   "title": "Vlado Kreslin: Pelji me še kdaj tja",
@@ -321,22 +310,22 @@
  {
   "date": "2027-03-16",
   "time": "",
-  "title": "Komorni orkester iz Stuttgarta",
+  "title": "Lakecia Benjamin – We Dream",
   "venue": "lj-cankarjev",
   "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/komorni-orkester-iz-stuttgarta",
+  "url": "https://www.cd-cc.si/kultura/glasba/lakecia-benjamin-we-dream",
   "city": "ljubljana",
   "source": "lj-cd"
  },
  {
   "date": "2027-03-16",
   "time": "",
-  "title": "Lakecia Benjamin – We Dream",
+  "title": "Komorni orkester iz Stuttgarta",
   "venue": "lj-cankarjev",
   "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/lakecia-benjamin-we-dream",
+  "url": "https://www.cd-cc.si/kultura/glasba/komorni-orkester-iz-stuttgarta",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -381,6 +370,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/carminho-portugalska",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-04-08",
+  "time": "",
+  "title": "Simfonični orkester Akademije za glasbo Univerze v Ljubljani",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/simfonicni-orkester-akademije-za-glasbo-univerze-v-ljubljani-4",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -458,6 +458,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/kasiva-mutua-kenija",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-05-12",
+  "time": "",
+  "title": "Koncertni atelje Društva slovenskih skladateljev: Kvartet flavt 4syrinx",
+  "venue": "lj-cankarjev",
+  "genre": "klasika",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/koncertni-atelje-drustva-slovenskih-skladateljev-kvartet-flavt-4syrinx",
   "city": "ljubljana",
   "source": "lj-cd"
  },

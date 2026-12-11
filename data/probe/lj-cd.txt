@@ -1,22 +1,26 @@
 title: Glasba | Cankarjev dom
 jsonld types: 
-<div class=hero--date> 30. dec. 18:00 | 
-<div class=carouselSingle> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
-<div class=single--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
-<div class=hero--content> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
-<div class=content--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
-<div class=hero--date> 25. maj 19:30 | 
 <div class=carouselSingle> Gledališče in ples Veličastni 21. jan. 18:00 Richard Wagner: Tannhäuser Dirigent: Simon Krečič Režiser: Frank Van Laecke Preberi več | /kultura/gledalisce-in-ples/richard-wagner-tannhauser
 <div class=single--wrapper> Gledališče in ples Veličastni 21. jan. 18:00 Richard Wagner: Tannhäuser Dirigent: Simon Krečič Režiser: Frank Van Laecke Preberi več | /kultura/gledalisce-in-ples/richard-wagner-tannhauser
 <div class=hero--content> Gledališče in ples Veličastni 21. jan. 18:00 Richard Wagner: Tannhäuser Dirigent: Simon Krečič Režiser: Frank Van Laecke Preberi več | /kultura/gledalisce-in-ples
 <div class=content--wrapper> Gledališče in ples Veličastni 21. jan. 18:00 Richard Wagner: Tannhäuser Dirigent: Simon Krečič Režiser: Frank Van Laecke Preberi več | /kultura/gledalisce-in-ples
 <div class=hero--date> 21. jan. 18:00 | 
-<div class=singleThumb> 10. in 11. dec. 2026 ob 19.30 FKK 3: »Velika« | /kultura/glasba/fkk-3-velika
-<div class=singleThumb--wrapper> 10. in 11. dec. 2026 ob 19.30 FKK 3: »Velika« | /kultura/glasba/fkk-3-velika
-<div class=content> 10. in 11. dec. 2026 ob 19.30 FKK 3: »Velika« | /kultura/glasba/fkk-3-velika
-<div class=content--wrapper> 10. in 11. dec. 2026 ob 19.30 FKK 3: »Velika« | /kultura/glasba/fkk-3-velika
-<div class=meta> 10. in 11. dec. 2026 ob 19.30 | 
-<div class=date> 10. in 11. dec. 2026 ob 19.30 | 
+<div class=hero--date> 30. dec. 18:00 | 
+<div class=carouselSingle> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
+<div class=single--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
+<div class=hero--content> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
+<div class=content--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
+<div class=hero--date> 29. dec. 18:00 | 
+<div class=carouselSingle> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film/[…]
+<div class=single--wrapper> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film/[…]
+<div class=hero--content> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film
+<div class=content--wrapper> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film
+<div class=hero--date> 22. dec. 19:00 | 
+<div class=carouselSingle> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
+<div class=single--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
+<div class=hero--content> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
+<div class=content--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
+<div class=hero--date> 25. maj 19:30 | 
 <div class=singleThumb> Prireditev drugega organizatorja 12. dec., Curawaka – prvič v Sloveniji | /kultura/[…]/curawaka-prvic-v-sloveniji
 <div class=singleThumb--wrapper> Prireditev drugega organizatorja 12. dec., Curawaka – prvič v Sloveniji | /kultura/[…]/curawaka-prvic-v-sloveniji
 <div class=content> 12. dec., Curawaka – prvič v Sloveniji | /kultura/[…]/curawaka-prvic-v-sloveniji
@@ -62,8 +66,4 @@ jsonld types:
 <div class=singleThumb> 22. dec., Don Q – Zorrov sin (Don Q – Son of Zorro) | /kultura/film/[…]
 <div class=singleThumb--wrapper> 22. dec., Don Q – Zorrov sin (Don Q – Son of Zorro) | /kultura/film/[…]
 <div class=content> 22. dec., Don Q – Zorrov sin (Don Q – Son of Zorro) | /kultura/film/[…]
-<div class=content--wrapper> 22. dec., Don Q – Zorrov sin (Don Q – Son of Zorro) | /kultura/film/[…]
-<div class=meta> 22. dec., | 
-<div class=date> 22. dec., | 
-<div class=singleThumb> Prireditev drugega organizatorja 25. dec., Helena Blagne, ekskluzivni božični koncert | /kultura/[…]/[…]
-poveznice (6): /[…] /kultura/glasba/kromatika-6-dogadin-in-christ /kultura/glasba/[…] /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…]
+poveznice (7): /[…] /kultura/glasba/[…] /kultura/glasba/kromatika-6-dogadin-in-christ /kultura/glasba/[…] /kultura/[…]/[…] /kultura/[…]/[…] /kultura/[…]/[…]

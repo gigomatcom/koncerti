@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-10",
-  "time": "19:00",
-  "title": "onQ Composers Lab presents Daniel Holzleitner",
-  "venue": "wi-porgybess",
-  "genre": "jazz",
-  "price": "",
-  "url": "https://www.porgy.at/events/stage/1/",
-  "city": "bec",
-  "source": "wi-porgy"
- },
- {
   "date": "2026-12-11",
   "time": "20:30",
   "title": "Son of the Velvet Rat 'The Red Barn Sessions' (A/USA)",
@@ -695,7 +684,7 @@
  {
   "date": "2027-02-11",
   "time": "20:30",
-  "title": "PIPPA & Friends Album Release Show 'Mein Schöner Slow Emotion Club' / support Sanna Frankie (A)",
+  "title": "Pippa & Friends Album Release Show 'Mein Schöner Slow Emotion Club' / support Sanna Frankie (A)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
@@ -794,22 +783,22 @@
  {
   "date": "2027-02-20",
   "time": "20:00",
-  "title": "Anna Anderluh (A) / Christoph Pepe Auer 'White Noise' (A)",
+  "title": "Hals / Christoph Pepe Auer 'White Noise' / Session Work Ensemble (A)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/13281/",
+  "url": "https://www.porgy.at/events/series/145/",
   "city": "bec",
   "source": "wi-porgy"
  },
  {
   "date": "2027-02-21",
   "time": "20:00",
-  "title": "Mahan Mirarab (IRN) / David Six (A)",
+  "title": "Marie Spaemann & Christian Bakanic (A) / Mahan Mirarab feat. Golnar Shahyar & Daniele Camarda (IRN/I) / Christian Bakanic’s Trio Infernal (A)(A)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/13282/",
+  "url": "https://www.porgy.at/events/series/145/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -1008,6 +997,17 @@
   "genre": "jazz",
   "price": "",
   "url": "https://www.porgy.at/events/13356/",
+  "city": "bec",
+  "source": "wi-porgy"
+ },
+ {
+  "date": "2027-03-12",
+  "time": "20:30",
+  "title": "Martin Listabarth Trio 'In Her Footsteps' (A)",
+  "venue": "wi-porgybess",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.porgy.at/events/series/79/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -1529,6 +1529,17 @@
   "source": "wi-porgy"
  },
  {
+  "date": "2027-05-08",
+  "time": "20:30",
+  "title": "Sarah Jane Morris 'The Sisterhood 2' (GB)",
+  "venue": "wi-porgybess",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.porgy.at/events/series/79/",
+  "city": "bec",
+  "source": "wi-porgy"
+ },
+ {
   "date": "2027-05-09",
   "time": "20:30",
   "title": "Omar Sosa & Yilian Cañizares 'Aguas' feat. Gustavo Ovalles (CU/F)",
@@ -1580,17 +1591,6 @@
   "genre": "jazz",
   "price": "",
   "url": "https://www.porgy.at/events/series/79/",
-  "city": "bec",
-  "source": "wi-porgy"
- },
- {
-  "date": "2027-05-16",
-  "time": "19:00",
-  "title": "Efrat Alony 'Am I a stand in - for myself?'",
-  "venue": "wi-porgybess",
-  "genre": "jazz",
-  "price": "",
-  "url": "https://www.porgy.at/events/stage/1/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -1695,12 +1695,12 @@
  },
  {
   "date": "2027-05-30",
-  "time": "20:30",
-  "title": "Mario Biondi (I)",
+  "time": "19:00",
+  "title": "Efrat Alony 'Am I a stand in - for myself?'",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
+  "url": "https://www.porgy.at/events/stage/1/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -1800,6 +1800,17 @@
   "genre": "jazz",
   "price": "",
   "url": "https://www.porgy.at/events/13392/",
+  "city": "bec",
+  "source": "wi-porgy"
+ },
+ {
+  "date": "2027-06-16",
+  "time": "20:30",
+  "title": "Ethel Merhaut 'Waltzing in the Clouds – Eine kleine Liebeserklärung an Wien' (A)",
+  "venue": "wi-porgybess",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.porgy.at/events/series/79/",
   "city": "bec",
   "source": "wi-porgy"
  },

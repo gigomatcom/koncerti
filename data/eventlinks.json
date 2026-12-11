@@ -1915,6 +1915,14 @@
    "instagram": "https://www.instagram.com/core_event/"
   }
  },
+ "https://core-event.co/events/from-the-heart-drito-ispod-35c4/": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
+  }
+ },
  "https://core-event.co/events/grad-peter-north-pole-klub-palach-7013/": {
   "checked": "2026-11-16",
   "clean": {},
@@ -3038,6 +3046,14 @@
    "instagram": "https://www.instagram.com/el_ej_ej/"
   }
  },
+ "https://core-event.co/events/the-rumjacks-regenerator-zabok-35cc/": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/zcuk_regenerator/"
+  }
+ },
  "https://core-event.co/events/timeless-2027-nye-w-valentino-kanzyani-c86d/": {
   "checked": "2026-11-17",
   "clean": {},
@@ -3172,6 +3188,14 @@
  },
  "https://dvaosam.com/event-detail/6ab4f723f11bc39a84ae5883/": {
   "checked": "2026-11-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/jabuka2.8",
+   "instagram": "https://www.instagram.com/jabuka2.8"
+  }
+ },
+ "https://dvaosam.com/event-detail/6ace024f047500f9e62b0bc9/": {
+  "checked": "2026-12-11",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/jabuka2.8",
@@ -4764,6 +4788,15 @@
    "youtube": "https://www.youtube.com/user/A38Captain"
   }
  },
+ "https://www.a38.hu/en/program/lindos-hu-32369": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
  "https://www.a38.hu/en/program/lucy-dreams-at": {
   "checked": "2026-11-10",
   "clean": {},
@@ -4856,6 +4889,15 @@
  },
  "https://www.a38.hu/en/program/psychedelic-porn-crumpets-au": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
+ "https://www.a38.hu/en/program/random-trip-hu-32788": {
+  "checked": "2026-12-11",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/a38.hajo",
@@ -5660,6 +5702,18 @@
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
+ "https://www.budapestpark.hu/jegyvasarlas/event/brains-2027-04-30": {
+  "checked": "2026-12-11",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/2frn30cyNJHth8eZrxJa3X"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/2frn30cyNJHth8eZrxJa3X",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
  "https://www.budapestpark.hu/jegyvasarlas/event/carson-coma-2027-05-14": {
   "checked": "2026-11-23",
   "clean": {
@@ -6205,6 +6259,15 @@
    "youtube": "https://www.youtube.com/user/Cankarjevdom"
   }
  },
+ "https://www.cd-cc.si/kultura/glasba/koncertni-atelje-drustva-slovenskih-skladateljev-kvartet-flavt-4syrinx": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
+   "instagram": "https://www.instagram.com/cankarjevdom/",
+   "youtube": "https://www.youtube.com/user/Cankarjevdom"
+  }
+ },
  "https://www.cd-cc.si/kultura/glasba/koroska-pesem-brez-meja-0": {
   "checked": "2026-12-07",
   "clean": {},
@@ -6432,6 +6495,15 @@
  },
  "https://www.cd-cc.si/kultura/glasba/sedimenti-postajanja-koncertni-atelje-drustva-slovenskih-skladateljev": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
+   "instagram": "https://www.instagram.com/cankarjevdom/",
+   "youtube": "https://www.youtube.com/user/Cankarjevdom"
+  }
+ },
+ "https://www.cd-cc.si/kultura/glasba/simfonicni-orkester-akademije-za-glasbo-univerze-v-ljubljani-4": {
+  "checked": "2026-12-11",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
@@ -6834,6 +6906,38 @@
    "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
   }
  },
+ "https://www.hnk.hr/hr/opera/predstave/NORMA/#18.03.19.30": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
+ "https://www.hnk.hr/hr/opera/predstave/NORMA/#20.03.18.00": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
+ "https://www.hnk.hr/hr/opera/predstave/NORMA/#23.03.19.30": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
+ "https://www.hnk.hr/hr/opera/predstave/NORMA/#25.03.19.30": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
  "https://www.hnk.hr/hr/opera/predstave/advent-s-operom-hnk-u-zagrebu/#05.12.17.30": {
   "checked": "2026-11-30",
   "clean": {},
@@ -6932,6 +7036,14 @@
  },
  "https://www.hnk.hr/hr/opera/predstave/klasika-nedjeljom-4/#21.02.11.00": {
   "checked": "2026-11-14",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
+ "https://www.hnk.hr/hr/opera/predstave/klasika-nedjeljom-5/#14.03.11.00": {
+  "checked": "2026-12-11",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/hnk.hr/",
@@ -7050,8 +7162,48 @@
    "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
   }
  },
+ "https://www.hnk.hr/hr/opera/predstave/tannhäuser/#04.03.19.30": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
+ "https://www.hnk.hr/hr/opera/predstave/tannhäuser/#06.03.18.00": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
+ "https://www.hnk.hr/hr/opera/predstave/tannhäuser/#09.03.19.30": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
+ "https://www.hnk.hr/hr/opera/predstave/tannhäuser/#10.03.19.30": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
  "https://www.hnk.hr/hr/opera/predstave/vještica-hillary-i-uvrijeđeni-kontrabas/#19.12.10.00": {
   "checked": "2026-11-19",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
+ "https://www.hnk.hr/hr/opera/predstave/vještica-hillary-i-uvrijeđeni-kontrabas/#26.02.10.30": {
+  "checked": "2026-12-11",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/hnk.hr/",
@@ -7868,6 +8020,15 @@
    "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
   }
  },
+ "https://www.lisinski.hr/hr/dogadanja/khatia-buniatishvili/": {
+  "checked": "2026-12-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
  "https://www.lisinski.hr/hr/dogadanja/koncert-108-sezone-zagrebackog-kvarteta-3/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -7906,6 +8067,15 @@
  },
  "https://www.lisinski.hr/hr/dogadanja/koncert-u-povodu-220-obljetnice-osnutka-zidovske-o/": {
   "checked": "2026-11-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/lang-lang-klavir-br-zagrebacka-filharmonija-br-daw/": {
+  "checked": "2026-12-11",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/www.lisinski.hr",
@@ -9797,6 +9967,13 @@
  },
  "https://www.porgy.at/events/series/144/": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {
+   "facebook": "http://www.facebook.com/share.php"
+  }
+ },
+ "https://www.porgy.at/events/series/145/": {
+  "checked": "2026-12-11",
   "clean": {},
   "links": {
    "facebook": "http://www.facebook.com/share.php"

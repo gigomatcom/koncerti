@@ -1,17 +1,18 @@
 {
- "run_at": "2026-12-10T20:56:03+00:00",
+ "run_at": "2026-12-11T22:00:11+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
-   "count": 131
+   "count": 130
   },
   "tvornica": {
    "ok": true,
    "count": 30
   },
   "mocvara": {
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "count": 0,
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
   },
   "dvaosam": {
    "ok": true,
@@ -26,8 +27,9 @@
    "count": 4
   },
   "vintage": {
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0,
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
   },
   "pogon": {
    "ok": true,
@@ -36,15 +38,15 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 130
+   "count": 131
   },
   "coreevent": {
    "ok": true,
-   "count": 106
+   "count": 108
   },
   "hnk-opera": {
    "ok": true,
-   "count": 46
+   "count": 55
   },
   "hnk-koncert": {
    "ok": true,
@@ -63,7 +65,7 @@
   },
   "wi-flex": {
    "ok": true,
-   "count": 10
+   "count": 9
   },
   "wi-planet": {
    "ok": true,
@@ -80,15 +82,15 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 177
+   "count": 178
   },
   "bp-akvarium": {
    "ok": true,
-   "count": 78
+   "count": 77
   },
   "bp-budapestpark": {
    "ok": true,
-   "count": 30
+   "count": 31
   },
   "bp-barbanegra": {
    "ok": true,
@@ -96,19 +98,21 @@
   },
   "bp-a38": {
    "ok": true,
-   "count": 41
+   "count": 43
   },
   "lj-festival": {
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.ljubljanafestival.si/sl/koledar-dogodkov/"
   },
   "lj-cd": {
    "ok": true,
-   "count": 48
+   "count": 49
   },
   "hangtime": {
    "ok": true,
-   "count": 13
+   "count": 0,
+   "note": "trenutno nema koncerata"
   },
   "laa": {
    "ok": true,
@@ -131,7 +135,7 @@
   },
   "mb-narodnidom": {
    "ok": true,
-   "count": 18,
+   "count": 0,
    "note": "samo proba"
   },
   "mb-stuk": {
@@ -141,21 +145,22 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 13,
+   "count": 12,
    "note": "samo proba"
   },
   "mb-mkc": {
    "ok": true,
-   "count": 13,
+   "count": 14,
    "note": "samo proba"
   },
   "pu-tz": {
    "ok": true,
-   "count": 50
+   "count": 0,
+   "note": "trenutno nema koncerata"
   },
   "pu-ink": {
    "ok": true,
-   "count": 5,
+   "count": 0,
    "note": "samo proba"
   },
   "kinosiska": {
@@ -163,8 +168,9 @@
    "count": 2
   },
   "orto": {
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "count": 0,
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
   }
  }
 }

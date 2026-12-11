@@ -1992,6 +1992,11 @@
   "query": "Bragolin",
   "v": 2
  },
+ "brains 100 drum bass": {
+  "checked": "2026-12-11",
+  "query": "Brains 100% Drum&Bass",
+  "v": 2
+ },
  "branford marsalis": {
   "checked": "2026-11-08",
   "query": "Branford Marsalis"
@@ -2063,6 +2068,11 @@
  "bsh amphitheatre pula 2027": {
   "checked": "2026-11-20",
   "query": "BSH Amphitheatre Pula 2027.",
+  "v": 2
+ },
+ "bubble bounce 360 experience": {
+  "checked": "2026-12-11",
+  "query": "Bubble Bounce 360° Experience",
   "v": 2
  },
  "buc kesidi": {
@@ -3377,6 +3387,11 @@
   "query": "Die Nacht der Filmmusik 2026",
   "v": 2
  },
+ "die nacht der filmmusik 2026 heute": {
+  "checked": "2026-12-11",
+  "query": "Die Nacht der Filmmusik 2026 Heute",
+  "v": 2
+ },
  "die nacht der filmmusik 2027": {
   "checked": "2026-11-16",
   "query": "Die Nacht der Filmmusik 2027",
@@ -3978,6 +3993,11 @@
   "query": "Ella Stern",
   "v": 2
  },
+ "elmarad": {
+  "checked": "2026-12-11",
+  "query": "Elmarad!",
+  "v": 2
+ },
  "elmarad szkym es palmyy albumbemutato": {
   "checked": "2026-11-24",
   "query": "ELMARAD! Szkym és Palmyy albumbemutato???",
@@ -4244,6 +4264,11 @@
   "mbid": "dd98ebe8-639c-4d99-9f73-122645f8deac",
   "name": "Ethan Jewell",
   "query": "Ethan Jewell",
+  "v": 2
+ },
+ "ethel merhaut waltzing in the clouds": {
+  "checked": "2026-12-11",
+  "query": "Ethel Merhaut 'Waltzing in the Clouds",
   "v": 2
  },
  "eugene tooms": {
@@ -4714,6 +4739,11 @@
   "mbid": "ed4aa69e-e049-4ac4-90c3-869aee5decac",
   "name": "Frittenbude",
   "query": "Frittenbude",
+  "v": 2
+ },
+ "from the heart": {
+  "checked": "2026-12-11",
+  "query": "From the Heart",
   "v": 2
  },
  "frytz": {
@@ -5299,6 +5329,11 @@
   "query": "Halott Penz",
   "v": 2
  },
+ "hals": {
+  "checked": "2026-12-11",
+  "query": "Hals",
+  "v": 2
+ },
  "hamatom": {
   "checked": "2026-11-09",
   "country": "DE",
@@ -5714,6 +5749,11 @@
   "checked": "2026-11-08",
   "query": "HUSH! W"
  },
+ "hvaljen isus i marijan pt 2 w": {
+  "checked": "2026-12-11",
+  "query": "Hvaljen Isus i Marijan pt. 2 w",
+  "v": 2
+ },
  "hvob live": {
   "checked": "2026-12-02",
   "query": "HVOB live",
@@ -6109,6 +6149,20 @@
  "jakob helling vienna jazz orchestra meets nils strunk": {
   "checked": "2026-11-10",
   "query": "Jakob Helling Vienna Jazz Orchestra meets Nils Strunk",
+  "v": 2
+ },
+ "jala": {
+  "checked": "2026-12-11",
+  "country": "ES",
+  "genre": "",
+  "links": {
+   "facebook": "https://www.facebook.com/@jala.dj.music",
+   "instagram": "https://www.instagram.com/jaladj/",
+   "soundcloud": "https://soundcloud.com/jaladj"
+  },
+  "mbid": "0a065724-158c-4f20-9a33-b13363cd701c",
+  "name": "Jala",
+  "query": "Jala",
   "v": 2
  },
  "jambalaya new orleans music show": {
@@ -6926,6 +6980,23 @@
   "query": "KFT Carnival",
   "v": 2
  },
+ "khatia buniatishvili": {
+  "checked": "2026-12-11",
+  "country": "GE",
+  "genre": "klasika",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/413969",
+   "facebook": "https://www.facebook.com/khatia.buniatishvili",
+   "instagram": "https://www.instagram.com/khatiabuniatishvili/",
+   "spotify": "https://open.spotify.com/artist/0bouHpX4JiuPnIfP2jFxRi",
+   "web": "http://www.khatiabuniatishvili.com/",
+   "youtube": "https://www.youtube.com/@KhatiaBuniatishVEVO"
+  },
+  "mbid": "fce26bb5-6332-4cbe-88c1-0b324301ae10",
+  "name": "Khatia Buniatishvili",
+  "query": "Khatia Buniatishvili",
+  "v": 2
+ },
  "ki klop": {
   "checked": "2026-12-10",
   "country": "HR",
@@ -7068,6 +7139,11 @@
  "klasika nedjeljom 4": {
   "checked": "2026-11-14",
   "query": "Klasika Nedjeljom 4",
+  "v": 2
+ },
+ "klasika nedjeljom 5": {
+  "checked": "2026-12-11",
+  "query": "Klasika Nedjeljom 5",
   "v": 2
  },
  "klavier": {
@@ -8569,6 +8645,24 @@
   "query": "Mari Froes I Budapest Park 2027",
   "v": 2
  },
+ "marie spaemann": {
+  "checked": "2026-12-11",
+  "country": "AT",
+  "genre": "",
+  "links": {
+   "bandcamp": "https://mariespaemann.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/7206536",
+   "facebook": "https://www.facebook.com/followMELA",
+   "instagram": "https://www.instagram.com/mariespaemann/",
+   "spotify": "https://open.spotify.com/artist/1JU9Qikf8wATTFoj36XfrY",
+   "web": "https://mariespaemann.com/",
+   "youtube": "https://www.youtube.com/channel/UCLN8ioKTXSeZNrvZKSBj7rw"
+  },
+  "mbid": "abe5134a-07be-477b-b21a-c870644c2bf0",
+  "name": "Marie Spaemann",
+  "query": "Marie Spaemann",
+  "v": 2
+ },
  "marina herlop": {
   "checked": "2026-11-09",
   "country": "ES",
@@ -8685,6 +8779,11 @@
   "mbid": "56c13a16-b4ae-4f0a-b317-2ba6f2ecc2f3",
   "name": "Martin Listabarth",
   "query": "Martin Listabarth",
+  "v": 2
+ },
+ "martin listabarth trio in her footsteps": {
+  "checked": "2026-12-11",
+  "query": "Martin Listabarth Trio 'In Her Footsteps'",
   "v": 2
  },
  "martin rutter": {
@@ -10055,6 +10154,11 @@
   "query": "Nokia Angel",
   "v": 2
  },
+ "norma": {
+  "checked": "2026-12-11",
+  "query": "Norma",
+  "v": 2
+ },
  "nostalgicin": {
   "checked": "2026-11-09",
   "query": "Nostalgicin",
@@ -11120,6 +11224,11 @@
   "checked": "2026-11-08",
   "query": "Rambo Amadeus u Saxu!"
  },
+ "random trip year opening tuesday": {
+  "checked": "2026-12-11",
+  "query": "Random Trip ‘Year-Opening Tuesday’",
+  "v": 2
+ },
  "ranking ann": {
   "checked": "2026-11-09",
   "country": "",
@@ -11763,6 +11872,11 @@
   "query": "Sarah Brightman",
   "v": 2
  },
+ "sarah jane morris the sisterhood 2": {
+  "checked": "2026-12-11",
+  "query": "Sarah Jane Morris 'The Sisterhood 2'",
+  "v": 2
+ },
  "sarahbernhardt": {
   "checked": "2026-11-09",
   "query": "SarahBernhardt",
@@ -12197,6 +12311,11 @@
   "mbid": "af6c6a4b-5ce8-4acc-8018-56e7af91fb01",
   "name": "Silke Eberhard",
   "query": "Silke Eberhard",
+  "v": 2
+ },
+ "simfonicni orkester akademije za glasbo univerze v ljubljani": {
+  "checked": "2026-12-11",
+  "query": "Simfonični orkester Akademije za glasbo Univerze v Ljubljani",
   "v": 2
  },
  "simfonicni orkester radia orf z dunaja": {
@@ -12963,6 +13082,11 @@
   "query": "SUEDE",
   "v": 2
  },
+ "sugar": {
+  "checked": "2026-12-11",
+  "query": "Sugar",
+  "v": 2
+ },
  "suicide silence": {
   "checked": "2026-11-09",
   "country": "US",
@@ -13190,6 +13314,11 @@
   "mbid": "500973d4-070c-4b00-872c-1153f401c0e9",
   "name": "Tankcsapda",
   "query": "Tankcsapda",
+  "v": 2
+ },
+ "tannhauser": {
+  "checked": "2026-12-11",
+  "query": "Tannhäuser",
   "v": 2
  },
  "tara": {
@@ -13938,6 +14067,23 @@
   "query": "The Royal Gentlemen From Paris",
   "v": 2
  },
+ "the rumjacks": {
+  "checked": "2026-12-11",
+  "country": "AU",
+  "genre": "punk",
+  "links": {
+   "bandcamp": "https://therumjacks.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/553702",
+   "facebook": "https://www.facebook.com/TheRumjacks",
+   "instagram": "https://www.instagram.com/therumjacks/",
+   "spotify": "https://open.spotify.com/artist/0w2KUuMj7dvP8dV4tzoltd",
+   "web": "https://therumjacks.com/"
+  },
+  "mbid": "aac8a458-8709-4d6b-964c-19fd9b2d7552",
+  "name": "The Rumjacks",
+  "query": "The Rumjacks",
+  "v": 2
+ },
  "the scratch": {
   "checked": "2026-11-10",
   "country": "",
@@ -13952,6 +14098,11 @@
   "mbid": "2c1f9a60-55b6-4425-8519-54e910d29820",
   "name": "The Scratch",
   "query": "The Scratch",
+  "v": 2
+ },
+ "the sisters of mercy": {
+  "checked": "2026-12-11",
+  "query": "The Sisters of Mercy",
   "v": 2
  },
  "the sons of buena vista": {
@@ -15158,6 +15309,11 @@
   "mbid": "05ac0d9e-79f3-4d10-9222-e849f9214b6e",
   "name": "Wilt",
   "query": "Wilt",
+  "v": 2
+ },
+ "window shopper district": {
+  "checked": "2026-12-11",
+  "query": "Window Shopper | District",
   "v": 2
  },
  "winterfest 2026 velesajam": {

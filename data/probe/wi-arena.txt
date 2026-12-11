@@ -1,11 +1,10 @@
 title: Arena Wien - Programm
 jsonld types: 
-bez prepoznatih datuma; html bytes=65536
+bez prepoznatih datuma; html bytes=65925
 api/json hints: 
 <div class=row> Programm: Februar 2015
 <div class=col-md-12> Programm: Februar 2015
 <div class=page-header> Programm: Februar 2015
-<ul class=dropdown-menu> alle Dezember 2026 Jänner 2027 Februar 2027 März 2027 April 2027 Mai 2027 Juni 2027 Juli 2027 August 2027 September 2027 Oktober 2027 November 2027
 <footer class=footer> © 2026 Forum Wien – ARENA Verein zur Förderung und Verwirklichung von Kultur-, Jugend- und Kommunikationszentren
 <div class=container> © 2026 Forum Wien – ARENA Verein zur Förderung und Verwirklichung von Kultur-, Jugend- und Kommunikationszentren
 <div class=row> © 2026 Forum Wien – ARENA Verein zur Förderung und Verwirklichung von Kultur-, Jugend- und Kommunikationszentren

@@ -1,41 +1,5 @@
 [
  {
-  "date": "2026-12-10",
-  "time": "21:15",
-  "title": "PEKINŠKA PATKA u Vintageu",
-  "venue": "vintage",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/pekinska-patka-u-vintageu-35457",
-  "city": "zagreb",
-  "venue_name": "Vintage Industrial Bar",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-10",
-  "time": "23:00",
-  "title": "Subsuelo",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/subsuelo-out-bunker-ilica-16-36729",
-  "city": "zagreb",
-  "venue_name": "Out Bunker",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-11",
-  "time": "20:00",
-  "title": "Lang Lang",
-  "venue": "lisinski",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/lang-lang-31842",
-  "city": "zagreb",
-  "venue_name": "KD \"Vatroslav Lisinski\"",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-11",
   "time": "20:00",
   "title": "My Way: Frank Sinatra Birthday Party",
@@ -165,6 +129,30 @@
   "url": "https://www.entrio.hr/event/sequences-w-helena-hauff-ilija-rudman-marcel-antonio-zuza-36270",
   "city": "zagreb",
   "venue_name": "Peti kupe",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "23:00",
+  "title": "Window Shopper | District",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/window-shopper-district-out-bunker-ilica-16-36733",
+  "city": "zagreb",
+  "venue_name": "Out Bunker",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "23:00",
+  "title": "Sugar",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/sugar-out-rooftop-ilica-16-36736",
+  "city": "zagreb",
+  "venue_name": "OUT Rooftop",
   "source": "ulaznice"
  },
  {
@@ -1512,6 +1500,18 @@
   "source": "ulaznice"
  },
  {
+  "date": "2027-06-26",
+  "time": "20:00",
+  "title": "The Sisters of Mercy",
+  "venue": "salata",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/the-sisters-of-mercy-36942",
+  "city": "zagreb",
+  "venue_name": "ŠRC Šalata",
+  "source": "ulaznice"
+ },
+ {
   "date": "2027-06-27",
   "time": "21:00",
   "title": "Russell Crowe's INDOOR GARDEN PARTY",
@@ -1543,6 +1543,18 @@
   "genre": "",
   "price": "",
   "url": "https://www.entrio.hr/event/bsh-amphitheatre-pula-2027-36354",
+  "city": "pula",
+  "venue_name": "Arena Pula",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-07-31",
+  "time": "20:00",
+  "title": "Jala & Buba 31.7.2027. Arena | Pula",
+  "venue": "pu-arena",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/jala-buba-3172027-arena-pula-36360",
   "city": "pula",
   "venue_name": "Arena Pula",
   "source": "ulaznice"

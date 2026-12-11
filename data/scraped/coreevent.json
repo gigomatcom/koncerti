@@ -564,6 +564,18 @@
   "source": "coreevent"
  },
  {
+  "date": "2027-01-08",
+  "time": "",
+  "title": "From the Heart - Drito Ispod",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/from-the-heart-drito-ispod-35c4/",
+  "city": "zagreb",
+  "venue_name": "Drito Ispod",
+  "source": "coreevent"
+ },
+ {
   "date": "2027-01-09",
   "time": "",
   "title": "Rebelde x RBD Party",
@@ -933,6 +945,18 @@
   "url": "https://core-event.co/events/conjurer-u-boogaloo-u-7891/",
   "city": "zagreb",
   "venue_name": "Boogaloo klub",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-03-14",
+  "time": "20:00",
+  "title": "The Rumjacks",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/the-rumjacks-regenerator-zabok-35cc/",
+  "city": "zabok",
+  "venue_name": "Regenerator",
   "source": "coreevent"
  },
  {
