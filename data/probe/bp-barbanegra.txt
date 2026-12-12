@@ -1,11 +1,7 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 11 DEC PÉN Blue Stage ALJAS KÚSZÓBAB - EPIZÓD VIII. Kapunyitás: 18:00 Lezárva Részletek | /program/aljas-kuszobab_20261211
-<div class=body> 11 DEC PÉN Blue Stage ALJAS KÚSZÓBAB - EPIZÓD VIII. Kapunyitás: 18:00 Lezárva Részletek | /program/aljas-kuszobab_20261211
-<div class=top-row> 11 DEC PÉN Blue Stage | 
-<div class=date-stamp> 11 DEC PÉN | 
-<article class=event-card> 12 DEC SZO Red Stage TANKCSAPDA Kapunyitás: 18:30 Elérhető Részletek | /program/tankcsapda_20261212
-<div class=body> 12 DEC SZO Red Stage TANKCSAPDA Kapunyitás: 18:30 Elérhető Részletek | /program/tankcsapda_20261212
+<article class=event-card> 12 DEC SZO Red Stage TANKCSAPDA Kapunyitás: 18:30 Lezárva Részletek | /program/tankcsapda_20261212
+<div class=body> 12 DEC SZO Red Stage TANKCSAPDA Kapunyitás: 18:30 Lezárva Részletek | /program/tankcsapda_20261212
 <div class=top-row> 12 DEC SZO Red Stage | 
 <div class=date-stamp> 12 DEC SZO | 
 <article class=event-card> 15 DEC KEDD Blue Stage TÝR Kapunyitás: 18:00 Elérhető Részletek | /program/tyr_20261215
@@ -40,8 +36,8 @@ jsonld types:
 <div class=body> 27 DEC VAS Red Stage VAD FRUTTIK Csak online Részletek | /program/vad-fruttik_20261227
 <div class=top-row> 27 DEC VAS Red Stage | 
 <div class=date-stamp> 27 DEC VAS | 
-<article class=event-card> 28 DEC HÉT Red Stage Kowalsky meg a Vega | ROAD Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
-<div class=body> 28 DEC HÉT Red Stage Kowalsky meg a Vega | ROAD Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
+<article class=event-card> 28 DEC HÉT Red Stage Kowalsky meg a Vega | ROAD Kapunyitás: 18:00 Sold Out Részletek | /program/[…]
+<div class=body> 28 DEC HÉT Red Stage Kowalsky meg a Vega | ROAD Kapunyitás: 18:00 Sold Out Részletek | /program/[…]
 <div class=top-row> 28 DEC HÉT Red Stage | 
 <div class=date-stamp> 28 DEC HÉT | 
 <article class=event-card> 29 DEC KEDD Red Stage MOBILMÁNIA - Vikidál Gyulával | Bajnok 75 Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
@@ -60,4 +56,8 @@ jsonld types:
 <div class=body> 25 JAN HÉT Red Stage IMMINENCE Csak online Részletek | /program/imminence_20270125
 <div class=top-row> 25 JAN HÉT Red Stage | 
 <div class=date-stamp> 25 JAN HÉT | 
-poveznice (63): /program/akcioegyseg-35_20270306 /program/aljas-kuszobab_20261211 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20261218 /program/black-veil-brides_20270206 /program/cannibal-corpse_20270927 /program/carcass_20270313 /program/[…] /program/daughtry-static-x_20270606 /program/depresszio-budapest_20261219 /program/dragonforce_20270427 /program/edda-muvek_20261220 /program/[…] /program/firkin_20270319 /program/god-save-the-queen_20270619 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907
+<article class=event-card> 27 JAN SZER Red Stage AMORPHIS Kapunyitás: 18:00 Elérhető Részletek | /program/amorphis_20270127
+<div class=body> 27 JAN SZER Red Stage AMORPHIS Kapunyitás: 18:00 Elérhető Részletek | /program/amorphis_20270127
+<div class=top-row> 27 JAN SZER Red Stage | 
+<div class=date-stamp> 27 JAN SZER | 
+poveznice (62): /program/akcioegyseg-35_20270306 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20261218 /program/black-veil-brides_20270206 /program/cannibal-corpse_20270927 /program/carcass_20270313 /program/[…] /program/daughtry-static-x_20270606 /program/depresszio-budapest_20261219 /program/dragonforce_20270427 /program/edda-muvek_20261220 /program/[…] /program/firkin_20270319 /program/god-save-the-queen_20270619 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…]

@@ -1,23 +1,23 @@
 [
  {
-  "date": "2026-12-11",
-  "time": "19:30",
-  "title": "ŠPIL LIGA: 2. večer 14. sezone",
-  "venue": "lj-kinosiska",
-  "genre": "",
-  "price": "",
-  "url": "https://www.kinosiska.si/dogodek/spil-liga-2-vecer-14-sezone/",
-  "city": "ljubljana",
-  "source": "kinosiska"
- },
- {
   "date": "2026-12-12",
   "time": "20:00",
-  "title": "Sbo Forever – Poslovilni Koncert",
+  "title": "Sbo Forever – Poslovilni Koncert i Razprodano",
   "venue": "lj-kinosiska",
   "genre": "",
   "price": "",
   "url": "https://www.kinosiska.si/dogodek/sbo-forever-poslovilni-koncert/",
+  "city": "ljubljana",
+  "source": "kinosiska"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "20:00",
+  "title": "Izštekanih 7 i Razprodano",
+  "venue": "lj-kinosiska",
+  "genre": "",
+  "price": "",
+  "url": "https://www.kinosiska.si/dogodek/izstekanih-7-2/",
   "city": "ljubljana",
   "source": "kinosiska"
  }

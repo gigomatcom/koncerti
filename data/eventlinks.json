@@ -1004,6 +1004,18 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/palya-bea-tul-a-hegyen-lemezbemutato-nagykoncert/": {
+  "checked": "2026-12-12",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/7KRmqRSdAGjiSDns2qsdQ8"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "spotify": "https://open.spotify.com/artist/7KRmqRSdAGjiSDns2qsdQ8",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/pompom-nye-26-family-rave/": {
   "checked": "2026-12-08",
   "clean": {},
@@ -2481,6 +2493,14 @@
    "instagram": "https://www.instagram.com/novaevents.cro"
   }
  },
+ "https://core-event.co/events/nova-godina-jadran-film-1c53/": {
+  "checked": "2026-12-12",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/core_event/"
+  }
+ },
  "https://core-event.co/events/nova-grinchmas-3402/": {
   "checked": "2026-11-30",
   "clean": {},
@@ -3314,6 +3334,14 @@
    "instagram": "https://www.instagram.com/jabuka2.8"
   }
  },
+ "https://dvaosam.com/event-detail/6b0565ff30308cf868aded2a/": {
+  "checked": "2026-12-12",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/jabuka2.8",
+   "instagram": "https://www.instagram.com/jabuka2.8"
+  }
+ },
  "https://dvaosam.com/event-detail/6b058d1a965933454d1e0b68/": {
   "checked": "2026-11-24",
   "clean": {},
@@ -3735,6 +3763,21 @@
    "instagram": "https://www.instagram.com/bend_nicimizazvan/",
    "spotify": "https://open.spotify.com/artist/5rrS1ihsJqdCUZn5G0e3Ot",
    "youtube": "https://www.youtube.com/channel/UClG49KISq0kGbU8rwVEpcPQ"
+  }
+ },
+ "https://hangtimeagency.com/hr/event/overkill-se-vraca-nakon-12-godina-name-it-later-tour-2027-dovodi-premijerno-forbidden-i-kryn-iz-rijeke/": {
+  "checked": "2026-12-12",
+  "clean": {
+   "facebook": "https://www.facebook.com/OverkillWreckingCrew",
+   "instagram": "https://www.instagram.com/overkillofficial/",
+   "spotify": "https://open.spotify.com/artist/0NmYchKQ8JIR9QHYJA0FRe",
+   "youtube": "https://www.youtube.com/channel/UCEiJlmQQBHYFEqo_nd9c1yA"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/OverkillWreckingCrew",
+   "instagram": "https://www.instagram.com/overkillofficial/",
+   "spotify": "https://open.spotify.com/artist/0NmYchKQ8JIR9QHYJA0FRe",
+   "youtube": "https://www.youtube.com/channel/UCEiJlmQQBHYFEqo_nd9c1yA"
   }
  },
  "https://hangtimeagency.com/hr/event/rotting-christ-u-zagrebu-grcke-metal-legende-vracaju-se-nakon-sedam-godina/": {
@@ -4299,6 +4342,15 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6b0ebbe9795ced87d371cb48/": {
+  "checked": "2026-12-12",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://mochvara.hr/event-detail/6b0ec100795ced87d381bb89/": {
   "checked": "2026-12-03",
   "clean": {
@@ -4309,6 +4361,20 @@
    "bandcamp": "https://kaparecords.bandcamp.com/album/figura",
    "facebook": "https://www.facebook.com/mochvara",
    "instagram": "https://www.instagram.com/thecanyonobserver/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b10579daa37cb2e97f64f0a/": {
+  "checked": "2026-12-12",
+  "clean": {
+   "facebook": "https://www.facebook.com/liveskullofficia",
+   "instagram": "https://instagram.com/liveskull_official",
+   "spotify": "https://open.spotify.com/artist/2AecJPGsp2GZr8HgtHGPsE"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/liveskullofficia",
+   "instagram": "https://instagram.com/liveskull_official",
+   "spotify": "https://open.spotify.com/artist/2AecJPGsp2GZr8HgtHGPsE",
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
@@ -4395,6 +4461,27 @@
   "links": {
    "facebook": "https://www.facebook.com/MitoMatija/",
    "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b186565405b60a83557d1e3/": {
+  "checked": "2026-12-12",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b196f3196704d0803f69e64/": {
+  "checked": "2026-12-12",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/602tBNQHNIZL6tsB2RHAV1"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "spotify": "https://open.spotify.com/artist/602tBNQHNIZL6tsB2RHAV1",
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
@@ -7286,6 +7373,18 @@
    "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
   }
  },
+ "https://www.kinosiska.si/dogodek/izstekanih-7-2/": {
+  "checked": "2026-12-12",
+  "clean": {
+   "bandcamp": "https://generatormuzike.bandcamp.com/album/iluzije"
+  },
+  "links": {
+   "bandcamp": "https://generatormuzike.bandcamp.com/album/iluzije",
+   "facebook": "https://www.facebook.com/kinosiska.si/",
+   "instagram": "http://www.instagram.com/kinosiska",
+   "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
+  }
+ },
  "https://www.kinosiska.si/dogodek/kino-siska-dostava-jet-black-diamonds-hangar-teatri/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -9163,6 +9262,24 @@
    "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
   }
  },
+ "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24512-kvintet-kluster-in-kvartet-aurum": {
+  "checked": "2026-12-12",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/LjubljanaFestival",
+   "instagram": "https://www.instagram.com/festival_ljubljana",
+   "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
+  }
+ },
+ "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24514-aljosa-kavcic-in-maj-spacapan": {
+  "checked": "2026-12-12",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/LjubljanaFestival",
+   "instagram": "https://www.instagram.com/festival_ljubljana",
+   "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
+  }
+ },
  "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25005-istanbulski-drzavni-simfonicni-orkester-in-solisti": {
   "checked": "2026-12-02",
   "clean": {},
@@ -9440,6 +9557,14 @@
    "instagram": "https://www.instagram.com/orto_bar_slovenija/"
   }
  },
+ "https://www.orto-bar.com/dogodki/dj/predbozicni-orto-80s-party/": {
+  "checked": "2026-12-12",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/noplacelikeorto",
+   "instagram": "https://www.instagram.com/orto_bar_slovenija/"
+  }
+ },
  "https://www.orto-bar.com/dogodki/dj/predbozicni-orto-discofunky-70s80s90s-party-4/": {
   "checked": "2026-12-04",
   "clean": {},
@@ -9511,6 +9636,14 @@
  },
  "https://www.orto-bar.com/dogodki/koncerti/dire-straits-project-dire-straits-tribute-band-3/": {
   "checked": "2026-11-21",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/noplacelikeorto",
+   "instagram": "https://www.instagram.com/orto_bar_slovenija/"
+  }
+ },
+ "https://www.orto-bar.com/dogodki/koncerti/hearts-of-stones-rolling-stones-tribute-band-2/": {
+  "checked": "2026-12-12",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/noplacelikeorto",
@@ -9687,6 +9820,14 @@
  },
  "https://www.orto-bar.com/dogodki/koncerti/the-red-hot-experience-red-hot-chili-peppers-tribute-band-brazilija/": {
   "checked": "2026-11-20",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/noplacelikeorto",
+   "instagram": "https://www.instagram.com/orto_bar_slovenija/"
+  }
+ },
+ "https://www.orto-bar.com/dogodki/koncerti/torul-one-night-in-ljubljana-2/": {
+  "checked": "2026-12-12",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/noplacelikeorto",

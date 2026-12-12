@@ -1,18 +1,17 @@
 {
- "run_at": "2026-12-11T22:00:11+00:00",
+ "run_at": "2026-12-12T20:46:48+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
-   "count": 130
+   "count": 128
   },
   "tvornica": {
    "ok": true,
    "count": 30
   },
   "mocvara": {
-   "ok": false,
-   "count": 0,
-   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
+   "ok": true,
+   "count": 18
   },
   "dvaosam": {
    "ok": true,
@@ -24,12 +23,11 @@
   },
   "attack": {
    "ok": true,
-   "count": 4
+   "count": 2
   },
   "vintage": {
-   "ok": false,
-   "count": 0,
-   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
+   "ok": true,
+   "count": 3
   },
   "pogon": {
    "ok": true,
@@ -38,15 +36,15 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 131
+   "count": 127
   },
   "coreevent": {
    "ok": true,
-   "count": 108
+   "count": 103
   },
   "hnk-opera": {
    "ok": true,
-   "count": 55
+   "count": 54
   },
   "hnk-koncert": {
    "ok": true,
@@ -65,7 +63,7 @@
   },
   "wi-flex": {
    "ok": true,
-   "count": 9
+   "count": 7
   },
   "wi-planet": {
    "ok": true,
@@ -74,7 +72,7 @@
   },
   "wi-stadthalle": {
    "ok": true,
-   "count": 143
+   "count": 141
   },
   "wi-wuk": {
    "ok": true,
@@ -82,11 +80,11 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 178
+   "count": 177
   },
   "bp-akvarium": {
    "ok": true,
-   "count": 77
+   "count": 76
   },
   "bp-budapestpark": {
    "ok": true,
@@ -94,16 +92,15 @@
   },
   "bp-barbanegra": {
    "ok": true,
-   "count": 45
+   "count": 43
   },
   "bp-a38": {
    "ok": true,
-   "count": 43
+   "count": 42
   },
   "lj-festival": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.ljubljanafestival.si/sl/koledar-dogodkov/"
+   "ok": true,
+   "count": 19
   },
   "lj-cd": {
    "ok": true,
@@ -111,12 +108,11 @@
   },
   "hangtime": {
    "ok": true,
-   "count": 0,
-   "note": "trenutno nema koncerata"
+   "count": 13
   },
   "laa": {
    "ok": true,
-   "count": 23
+   "count": 22
   },
   "lauba": {
    "ok": true,
@@ -135,7 +131,7 @@
   },
   "mb-narodnidom": {
    "ok": true,
-   "count": 0,
+   "count": 18,
    "note": "samo proba"
   },
   "mb-stuk": {
@@ -145,22 +141,21 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 12,
+   "count": 10,
    "note": "samo proba"
   },
   "mb-mkc": {
    "ok": true,
-   "count": 14,
+   "count": 13,
    "note": "samo proba"
   },
   "pu-tz": {
    "ok": true,
-   "count": 0,
-   "note": "trenutno nema koncerata"
+   "count": 46
   },
   "pu-ink": {
    "ok": true,
-   "count": 0,
+   "count": 5,
    "note": "samo proba"
   },
   "kinosiska": {
@@ -168,9 +163,8 @@
    "count": 2
   },
   "orto": {
-   "ok": false,
-   "count": 0,
-   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
+   "ok": true,
+   "count": 6
   }
  }
 }

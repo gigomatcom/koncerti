@@ -1,53 +1,5 @@
 [
  {
-  "date": "2026-12-11",
-  "time": "20:00",
-  "title": "My Way: Frank Sinatra Birthday Party",
-  "venue": "",
-  "genre": "dj",
-  "price": "",
-  "url": "https://www.entrio.hr/event/my-way-frank-sinatra-birthday-party-36055",
-  "city": "zagreb",
-  "venue_name": "Gradska Kavana",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-11",
-  "time": "23:00",
-  "title": "Božićna FRKA: Ilan Kabiljo live! + Neno Martinović, Vedran Rako",
-  "venue": "petikupe",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/bozicna-frka-ilan-kabiljo-live-neno-martinovic-vedran-rako-36576",
-  "city": "zagreb",
-  "venue_name": "Peti kupe",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-11",
-  "time": "23:00",
-  "title": "Poker Face | Re:play",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/poker-face-replay-out-bunker-ilica-16-36731",
-  "city": "zagreb",
-  "venue_name": "Out Bunker",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-11",
-  "time": "23:00",
-  "title": "Rada Manojlović",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/rada-manojlovic-club-roko-36783",
-  "city": "zagreb",
-  "venue_name": "Club Roko",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-12",
   "time": "12:12",
   "title": "Apres Ski 12.12 - Kućica Sljeme",

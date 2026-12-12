@@ -1,101 +1,5 @@
 [
  {
-  "date": "2026-12-11",
-  "time": "",
-  "title": "Božićno čudo",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/3012-bozicno-cudo-d9a2/",
-  "city": "zagreb",
-  "venue_name": "Velika dvorana",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-11",
-  "time": "",
-  "title": "48. Ri Rock Festival",
-  "venue": "ri-palach",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/48-ri-rock-festival-662e/",
-  "city": "rijeka",
-  "venue_name": "Klub Palach",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-11",
-  "time": "",
-  "title": "Dolores - Drito Ispod",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/dolores-drito-ispod-4d42/",
-  "city": "zagreb",
-  "venue_name": "Drito Ispod",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-11",
-  "time": "",
-  "title": "Silente u Sax-u!",
-  "venue": "sax",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/silente-u-sax-u-5b70/",
-  "city": "zagreb",
-  "venue_name": "SAX club",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-11",
-  "time": "21:00",
-  "title": "Buč Kesidi u Vintage-u!",
-  "venue": "vintage",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/buc-kesidi-u-vintage-u-9ab4/",
-  "city": "zagreb",
-  "venue_name": "Vintage Industrial Bar",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-11",
-  "time": "22:00",
-  "title": "PETKOM PRIJE PONOĆI: Scena Piano - Ela Katina & Ryan Smith",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/petkom-prije-ponoci-scena-piano-ela-katina-ryan-smith-4622/",
-  "city": "zagreb",
-  "venue_name": "Foaje, Scena Piano",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-11",
-  "time": "",
-  "title": "Incident",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/incident-13da/",
-  "city": "zagreb",
-  "venue_name": "Katran",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-11",
-  "time": "",
-  "title": "Taking The Trash Out",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/taking-the-trash-out-porat-club-split-d5c1/",
-  "city": "split",
-  "venue_name": "Porat Club Split",
-  "source": "coreevent"
- },
- {
   "date": "2026-12-12",
   "time": "20:00",
   "title": "When Tomorrow Comes",
@@ -180,6 +84,18 @@
   "source": "coreevent"
  },
  {
+  "date": "2026-12-16",
+  "time": "",
+  "title": "Silente u Sax-u!",
+  "venue": "sax",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/silente-u-sax-u-5b70/",
+  "city": "zagreb",
+  "venue_name": "SAX club",
+  "source": "coreevent"
+ },
+ {
   "date": "2026-12-17",
   "time": "19:00",
   "title": "Ane Paška - Salon za uljepšavanje duše",
@@ -213,6 +129,18 @@
   "url": "https://core-event.co/events/bozicni-koncert-prohaska-big-banda-e133/",
   "city": "zagreb",
   "venue_name": "KUC Travno",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "",
+  "title": "Božićno čudo",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/3012-bozicno-cudo-d9a2/",
+  "city": "zagreb",
+  "venue_name": "Velika dvorana",
   "source": "coreevent"
  },
  {
@@ -489,6 +417,18 @@
   "url": "https://core-event.co/events/docek-2027-godine-oiv-toranj-sljeme-d6a7/",
   "city": "zagreb",
   "venue_name": "OIV toranj Sljeme",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "",
+  "title": "Nova Godina Jadran Film",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/nova-godina-jadran-film-1c53/",
+  "city": "zagreb",
+  "venue_name": "Jadran Film",
   "source": "coreevent"
  },
  {

@@ -1,55 +1,11 @@
 [
  {
-  "date": "2026-12-10",
-  "time": "",
-  "title": "Master Boot Record, Fulci, Arottenbit",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/master-boot-record-fulci-arottenbit/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
-  "date": "2026-12-11",
-  "time": "",
-  "title": "Predbožični Orto DISCO,FUNKY 70’S,80’S,90’S PARTY",
-  "venue": "lj-orto",
-  "genre": "dj",
-  "price": "8–10 €",
-  "url": "https://www.orto-bar.com/dogodki/dj/predbozicni-orto-discofunky-70s80s90s-party-4/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
-  "date": "2026-12-11",
-  "time": "",
-  "title": "LED ZEPPELIN 2.0. – Led Zeppelin Tribute Band",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "12–15 €",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/led-zeppelin-2-0-led-zeppelin-tribute-band-3/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
-  "date": "2026-12-11",
-  "time": "",
-  "title": "Maxilla",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/maxilla/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
   "date": "2026-12-12",
   "time": "",
   "title": "NIRVANA IT- Nirvana Tribute Band",
   "venue": "lj-orto",
   "genre": "",
-  "price": "13–17 €",
+  "price": "17 €",
   "url": "https://www.orto-bar.com/dogodki/koncerti/nirvana-it-nirvana-tribute-band-3/",
   "city": "ljubljana",
   "source": "orto"
@@ -73,6 +29,39 @@
   "genre": "",
   "price": "10–13 €",
   "url": "https://www.orto-bar.com/dogodki/koncerti/the-nebraska-experience-jimi-hendrix-janis-joplin-tribute-band/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "",
+  "title": "TORUL – One night in Ljubljana",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "15 €",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/torul-one-night-in-ljubljana-2/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "",
+  "title": "Predbožični Orto 80’S PARTY",
+  "venue": "lj-orto",
+  "genre": "dj",
+  "price": "8–10 €",
+  "url": "https://www.orto-bar.com/dogodki/dj/predbozicni-orto-80s-party/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "",
+  "title": "HEARTS OF STONES -Rolling Stones Tribute Band",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "10–15 €",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/hearts-of-stones-rolling-stones-tribute-band-2/",
   "city": "ljubljana",
   "source": "orto"
  }

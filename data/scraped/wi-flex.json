@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-11",
-  "time": "19:00",
-  "title": "Steve ‘n’ Seagulls",
-  "venue": "wi-flex",
-  "genre": "",
-  "price": "",
-  "url": "https://flex.at/event/steve-n-seagulls/",
-  "city": "bec",
-  "source": "wi-flex"
- },
- {
-  "date": "2026-12-11",
-  "time": "23:00",
-  "title": "La Casa del Perreo",
-  "venue": "wi-flex",
-  "genre": "",
-  "price": "",
-  "url": "https://flex.at/event/la-casa-del-perreo/",
-  "city": "bec",
-  "source": "wi-flex"
- },
- {
   "date": "2026-12-12",
   "time": "17:00",
   "title": "ONLY x 808Factory pres. Torch & Toni L und Texta",

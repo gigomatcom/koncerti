@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-11",
-  "time": "22:00",
-  "title": "New Gold Dream Advent Special",
-  "venue": "dvaosam",
-  "genre": "",
-  "price": "",
-  "url": "https://dvaosam.com/event-detail/6b0032caf01fcc6e8c9ba82d/",
-  "city": "zagreb",
-  "source": "dvaosam"
- },
- {
   "date": "2026-12-12",
   "time": "20:00",
   "title": "SLAYGROUND Christmas Edittion",
@@ -62,6 +51,17 @@
   "genre": "dj",
   "price": "",
   "url": "https://dvaosam.com/event-detail/6ace024f047500f9e62b0bc9/",
+  "city": "zagreb",
+  "source": "dvaosam"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "21:00",
+  "title": "New Year's Party 2027",
+  "venue": "dvaosam",
+  "genre": "dj",
+  "price": "",
+  "url": "https://dvaosam.com/event-detail/6b0565ff30308cf868aded2a/",
   "city": "zagreb",
   "source": "dvaosam"
  }

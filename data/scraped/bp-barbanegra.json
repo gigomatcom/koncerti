@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-11",
-  "time": "18:00",
-  "title": "Aljas Kúszóbab - Epizód Viii.",
-  "venue": "bp-barbanegra",
-  "genre": "",
-  "price": "",
-  "url": "https://www.barbanegra.hu/program/aljas-kuszobab_20261211",
-  "city": "budimpesta",
-  "source": "bp-barbanegra"
- },
- {
   "date": "2026-12-12",
   "time": "18:30",
   "title": "Tankcsapda",
@@ -480,17 +469,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.barbanegra.hu/program/meshuggah_20271013",
-  "city": "budimpesta",
-  "source": "bp-barbanegra"
- },
- {
-  "date": "2026-12-11",
-  "time": "18:00",
-  "title": "Kanonenfieber - Kriegstage 2027",
-  "venue": "bp-barbanegra",
-  "genre": "",
-  "price": "",
-  "url": "https://www.barbanegra.hu/program/kanonenfieber_20271211",
   "city": "budimpesta",
   "source": "bp-barbanegra"
  }

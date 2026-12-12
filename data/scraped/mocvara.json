@@ -1,38 +1,5 @@
 [
  {
-  "date": "2026-12-10",
-  "time": "20:00",
-  "title": "Primijenjena i Klasična u Močvari",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6b16b6311a2f8a8306095edf/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
-  "date": "2026-12-11",
-  "time": "19:00",
-  "title": "Jeka",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6b180a5a96704d08039460ea/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
-  "date": "2026-12-11",
-  "time": "22:00",
-  "title": "Back to nulte",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6b12944bd67fccf808b2b033/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-12",
   "time": "22:00",
   "title": "Tim Reaper",
@@ -121,6 +88,39 @@
   "source": "mocvara"
  },
  {
+  "date": "2026-12-21",
+  "time": "20:00",
+  "title": "KUM predstavlja Učilište mladih ZKM-a — Antigona u Molenbeeku",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b05f78e965933454dd7bdee/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-22",
+  "time": "21:00",
+  "title": "Cabaret Valeska",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b0ebbe9795ced87d371cb48/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "",
+  "title": "Močvarna Nova godina – Štala by Mario Kovač",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b186565405b60a83557d1e3/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
   "date": "2026-12-30",
   "time": "",
   "title": "Cinkuši",
@@ -139,6 +139,17 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6ad79172af4ecaea5546b437/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2027-05-21",
+  "time": "",
+  "title": "Benny Page i Doktor",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b196f3196704d0803f69e64/",
   "city": "zagreb",
   "source": "mocvara"
  },
@@ -172,6 +183,17 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6b12cbd1a769e9502d0ebfb2/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2027-04-26",
+  "time": "",
+  "title": "Live Skull",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b10579daa37cb2e97f64f0a/",
   "city": "zagreb",
   "source": "mocvara"
  }

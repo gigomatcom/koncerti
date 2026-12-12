@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-10",
-  "time": "",
-  "title": "17. Božični koncert: Glasbena šola Arsem",
-  "venue": "lj-krizanke",
-  "genre": "",
-  "price": "",
-  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25181-17-bozicni-koncert-glasbena-sola-arsem",
-  "city": "ljubljana",
-  "source": "lj-festival"
- },
- {
-  "date": "2026-12-11",
-  "time": "",
-  "title": "18. Božični koncert: Glasbena šola Ljubljana Moste-Polje",
-  "venue": "lj-krizanke",
-  "genre": "",
-  "price": "",
-  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25182-18-bozicni-koncert-glasbena-sola-ljubljana-moste-polje",
-  "city": "ljubljana",
-  "source": "lj-festival"
- },
- {
   "date": "2026-12-12",
   "time": "",
   "title": "19. Božični koncert: Glasbena šola Vič Rudnik",
@@ -205,6 +183,28 @@
   "genre": "",
   "price": "",
   "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24510-nusa-planinc-danagul-azikenova-in-isak-batirhan",
+  "city": "ljubljana",
+  "source": "lj-festival"
+ },
+ {
+  "date": "2027-03-25",
+  "time": "",
+  "title": "Kvintet Kluster in Kvartet Aurum",
+  "venue": "lj-krizanke",
+  "genre": "klasika",
+  "price": "",
+  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24512-kvintet-kluster-in-kvartet-aurum",
+  "city": "ljubljana",
+  "source": "lj-festival"
+ },
+ {
+  "date": "2027-04-01",
+  "time": "",
+  "title": "Aljoša Kavčič in Maj Špacapan",
+  "venue": "lj-krizanke",
+  "genre": "",
+  "price": "",
+  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24514-aljosa-kavcic-in-maj-spacapan",
   "city": "ljubljana",
   "source": "lj-festival"
  }

@@ -1,17 +1,5 @@
 title: Planet Music & Media
 jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebPage, Person, ImageObject, Article
-<div class=pl-card> Fr., 11. Dezember 2026 Fr., 11. Dezember 2026 Hiniche Weihnachten Beginn: 20:00 Uhr Vorverkauf: 37,20 € 35 JAHRE DIE HINICHEN Hiniche Weihnachten Beginn: 20:00 Uhr Vorverkauf: 37,20 € | 
-<div class=pl-card-front.pl-pointer> Fr., 11. Dezember 2026 Fr., 11. Dezember 2026 Hiniche Weihnachten Beginn: 20:00 Uhr Vorverkauf: 37,20 € 35 JAHRE DIE HINICHEN | 
-<div class=pl-date> Fr., 11. Dezember 2026 | 
-<div class=pl-thumbnail> Fr., 11. Dezember 2026 Hiniche Weihnachten Beginn: 20:00 Uhr Vorverkauf: 37,20 € | 
-<div class=pl-thumb-desc> Fr., 11. Dezember 2026 Hiniche Weihnachten Beginn: 20:00 Uhr Vorverkauf: 37,20 € | 
-<div class=pl-date> Fr., 11. Dezember 2026 | 
-<div class=pl-card> Fr., 11. Dezember 2026 Fr., 11. Dezember 2026 Beginn: 21:00 Uhr MOR VE ÖTESI Beginn: 21:00 Uhr | 
-<div class=pl-card-front.pl-pointer> Fr., 11. Dezember 2026 Fr., 11. Dezember 2026 Beginn: 21:00 Uhr MOR VE ÖTESI | 
-<div class=pl-date> Fr., 11. Dezember 2026 | 
-<div class=pl-thumbnail> Fr., 11. Dezember 2026 Beginn: 21:00 Uhr | 
-<div class=pl-thumb-desc> Fr., 11. Dezember 2026 Beginn: 21:00 Uhr | 
-<div class=pl-date> Fr., 11. Dezember 2026 | 
 <div class=pl-card> Sa., 12. Dezember 2026 Sa., 12. Dezember 2026 Co-Headlinetour 2026 Beginn: 19:00 Uhr Vorverkauf: 44,49 € SELF DECEPTION | ANKOR Co-Headlinetour 2026 Beginn: 19:00 Uhr Vorverkauf: 44,49 € | 
 <div class=pl-card-front.pl-pointer> Sa., 12. Dezember 2026 Sa., 12. Dezember 2026 Co-Headlinetour 2026 Beginn: 19:00 Uhr Vorverkauf: 44,49 € SELF DECEPTION | ANKOR | 
 <div class=pl-date> Sa., 12. Dezember 2026 | 
@@ -30,4 +18,16 @@ jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebP
 <div class=pl-thumbnail> Sa., 12. Dezember 2026 10 Jahre Hairy Pussylovers Beginn: 20:00 Uhr Vorverkauf: 22,00 € | 
 <div class=pl-thumb-desc> Sa., 12. Dezember 2026 10 Jahre Hairy Pussylovers Beginn: 20:00 Uhr Vorverkauf: 22,00 € | 
 <div class=pl-date> Sa., 12. Dezember 2026 | 
+<div class=pl-card> Mo., 14. Dezember 2026 Mo., 14. Dezember 2026 „das schlimmste und das beste" Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 31,00 € ELLA STERN „das schlimmste und das beste" Tour 2026 Beginn: 20:00 Uhr Vorve | 
+<div class=pl-card-front.pl-pointer> Mo., 14. Dezember 2026 Mo., 14. Dezember 2026 „das schlimmste und das beste" Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 31,00 € ELLA STERN | 
+<div class=pl-date> Mo., 14. Dezember 2026 | 
+<div class=pl-thumbnail> Mo., 14. Dezember 2026 „das schlimmste und das beste" Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 31,00 € | 
+<div class=pl-thumb-desc> Mo., 14. Dezember 2026 „das schlimmste und das beste" Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 31,00 € | 
+<div class=pl-date> Mo., 14. Dezember 2026 | 
+<div class=pl-card> Do., 17. Dezember 2026 Do., 17. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 58,50 € MEHNERSMOOS Beginn: 20:00 Uhr Vorverkauf: 58,50 € | 
+<div class=pl-card-front.pl-pointer> Do., 17. Dezember 2026 Do., 17. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 58,50 € MEHNERSMOOS | 
+<div class=pl-date> Do., 17. Dezember 2026 | 
+<div class=pl-thumbnail> Do., 17. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 58,50 € | 
+<div class=pl-thumb-desc> Do., 17. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 58,50 € | 
+<div class=pl-date> Do., 17. Dezember 2026 | 
 poveznice (0): 

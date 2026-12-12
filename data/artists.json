@@ -568,6 +568,11 @@
   "query": "Aljas Kúszóbab",
   "v": 2
  },
+ "aljosa kavcic in maj spacapan": {
+  "checked": "2026-12-12",
+  "query": "Aljoša Kavčič in Maj Špacapan",
+  "v": 2
+ },
  "all out new year 2027": {
   "checked": "2026-12-10",
   "query": "All Out · New Year 2027",
@@ -1553,6 +1558,11 @@
   "query": "Ben Sims",
   "v": 2
  },
+ "benny page i doktor": {
+  "checked": "2026-12-12",
+  "query": "Benny Page i Doktor",
+  "v": 2
+ },
  "beogradski sindikat": {
   "checked": "2026-11-09",
   "country": "",
@@ -2188,6 +2198,11 @@
  "buzzcocks u tvornici kulture": {
   "checked": "2026-11-08",
   "query": "BUZZCOCKS u Tvornici Kulture"
+ },
+ "cabaret valeska": {
+  "checked": "2026-12-12",
+  "query": "Cabaret Valeska",
+  "v": 2
  },
  "caga": {
   "checked": "2026-12-10",
@@ -6122,6 +6137,11 @@
   "query": "Izštekani Leopold I.",
   "v": 2
  },
+ "izstekanih 7 i razprodano": {
+  "checked": "2026-12-12",
+  "query": "Izštekanih 7 i Razprodano",
+  "v": 2
+ },
  "izvorista dunije": {
   "checked": "2026-11-08",
   "query": "Izvorišta Dunije"
@@ -8092,6 +8112,19 @@
   "query": "Little Miss Nasty",
   "v": 2
  },
+ "live skull": {
+  "checked": "2026-12-12",
+  "country": "US",
+  "genre": "rock",
+  "links": {
+   "bandcamp": "https://liveskull.bandcamp.com/",
+   "facebook": "https://www.facebook.com/Live-Skull-1526795577587659"
+  },
+  "mbid": "cb712405-f411-4ba7-b687-f6ecafad0f65",
+  "name": "Live Skull",
+  "query": "Live Skull",
+  "v": 2
+ },
  "liz rosa": {
   "checked": "2026-11-09",
   "query": "Liz Rosa",
@@ -9342,6 +9375,11 @@
   "query": "Moby Dick | Omen",
   "v": 2
  },
+ "mocvarna nova godina": {
+  "checked": "2026-12-12",
+  "query": "Močvarna Nova godina",
+  "v": 2
+ },
  "modestep": {
   "checked": "2026-11-09",
   "country": "GB",
@@ -10182,6 +10220,11 @@
   "query": "Nouvelle Vague",
   "v": 2
  },
+ "nova godina jadran film": {
+  "checked": "2026-12-12",
+  "query": "Nova Godina Jadran Film",
+  "v": 2
+ },
  "novi val poduzetnistva powered by aestus": {
   "checked": "2026-11-08",
   "query": "Novi val poduzetništva powered by Aestus"
@@ -10538,6 +10581,25 @@
   "query": "Outlander in Concert",
   "v": 2
  },
+ "overkill": {
+  "checked": "2026-12-12",
+  "country": "US",
+  "genre": "metal",
+  "links": {
+   "bandcamp": "https://overkillmetal.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/5584",
+   "facebook": "https://www.facebook.com/OverkillWreckingCrew",
+   "instagram": "https://www.instagram.com/overkillofficial/",
+   "soundcloud": "https://soundcloud.com/overkill3",
+   "spotify": "https://open.spotify.com/artist/0NmYchKQ8JIR9QHYJA0FRe",
+   "web": "http://www.wreckingcrew.com/",
+   "youtube": "https://www.youtube.com/channel/UCvVIXZ5PNW-mNPNRLL4FCdQ"
+  },
+  "mbid": "97fa7dd1-4706-4fad-b6ff-e099a37837fc",
+  "name": "Overkill",
+  "query": "Overkill",
+  "v": 2
+ },
  "overtime": {
   "checked": "2026-12-10",
   "query": "OVERTIME",
@@ -10551,6 +10613,11 @@
  "palackposta": {
   "checked": "2026-12-03",
   "query": "Palackposta",
+  "v": 2
+ },
+ "palya bea": {
+  "checked": "2026-12-12",
+  "query": "Palya Bea",
   "v": 2
  },
  "panic room croatia": {
@@ -14504,6 +14571,22 @@
   "mbid": "d45598fa-5967-4d09-8021-e01af346832c",
   "name": "Torsten Sträter",
   "query": "Torsten Sträter",
+  "v": 2
+ },
+ "torul": {
+  "checked": "2026-12-12",
+  "country": "SI",
+  "genre": "elektro",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/1029913",
+   "facebook": "https://www.facebook.com/torul",
+   "spotify": "https://open.spotify.com/artist/56EBe1vvPPsv7Pk5rAaSck",
+   "web": "http://www.torul-recordings.net/",
+   "youtube": "https://www.youtube.com/channel/UCm-39Fuiccg9Tz_Zmpb8Evg"
+  },
+  "mbid": "9183e69d-e47a-48bf-a5bd-798391b20a8a",
+  "name": "Torul",
+  "query": "TORUL",
   "v": 2
  },
  "total dance cabrio": {

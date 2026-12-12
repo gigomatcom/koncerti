@@ -28,11 +28,11 @@ jsonld types:
                                 19.30 | https://www.sng-mb.si/event/netopir-3/
 <div class=datetime> 30. 12. 2026 |
                                 19.30 | 
-<div class=d-flex.date-container> 12 Dec Sob Grigor Vitez Grigor Vitez Antonton 16.00 Dvorana Frana Žižka OTROŠKI GLEDALIŠKI ABONMA A Grigor Vitez Grigor Vitez Antonton 17.30 Dvorana Frana Žižka OTROŠKI GLEDALIŠKI ABONMA B | https://www.sng-mb.si/event/antonton/
-<div class=content__programs--date> 12 Dec Sob | 
 <div class=d-flex.date-container> 14 Dec Pon Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa Jutra v Dženinu 19.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/jutra-v-dzeninu/
 <div class=content__programs--date> 14 Dec Pon | 
 <div class=content__programs--date> 15 Dec Tor | 
+<div class=d-flex.date-container> 16 Dec Sre Odpade Andrej Predin Andrej Predin Mica pri babici 11.00 Komorni oder | https://www.sng-mb.si/event/mica-pri-babici-2/
+<div class=content__programs--date> 16 Dec Sre | 
 <div class=d-flex.date-container> 15 Dec Tor Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc DRUŽINSKI GLEDALIŠKI ABONMA | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 15 Dec Tor | 
 <div class=d-flex.date-container> 16 Dec Sre Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
@@ -43,11 +43,11 @@ jsonld types:
 <div class=content__programs--date> 19 Dec Sob | 
 <div class=d-flex.date-container> 20 Dec Ned Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 17.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 20 Dec Ned | 
-<div class=d-flex.date-container> 12 Dec Sob Grigor Vitez Grigor Vitez Antonton 16.00 Dvorana Frana Žižka OTROŠKI GLEDALIŠKI ABONMA A Grigor Vitez Grigor Vitez Antonton 17.30 Dvorana Frana Žižka OTROŠKI GLEDALIŠKI ABONMA B | https://www.sng-mb.si/event/antonton/
-<div class=content__programs--date> 12 Dec Sob | 
 <div class=d-flex.date-container> 14 Dec Pon Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa Jutra v Dženinu 19.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/jutra-v-dzeninu/
 <div class=content__programs--date> 14 Dec Pon | 
 <div class=content__programs--date> 15 Dec Tor | 
+<div class=d-flex.date-container> 16 Dec Sre Odpade Andrej Predin Andrej Predin Mica pri babici 11.00 Komorni oder | https://www.sng-mb.si/event/mica-pri-babici-2/
+<div class=content__programs--date> 16 Dec Sre | 
 <div class=d-flex.date-container> 15 Dec Tor Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc DRUŽINSKI GLEDALIŠKI ABONMA | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 15 Dec Tor | 
 <div class=d-flex.date-container> 16 Dec Sre Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
@@ -72,4 +72,4 @@ jsonld types:
 <div class=news-date> Objavljeno 27. 11. 2026 | 
 <div class=swiper-slide.hover-zoom> Ta veseli dan kulture – brezplačno vodstvo po gledališču Objavljeno 26. 11. 2026 | https://www.sng-mb.si/2026/11/26/[…]/
 <a class=news-item.d-flex.flex-column> Ta veseli dan kulture – brezplačno vodstvo po gledališču Objavljeno 26. 11. 2026 | https://www.sng-mb.si/2026/11/26/[…]/
-poveznice (12): https://sngmb.mojekarte.si/si/bozicno-novoletni-koncert/vstopnice-1211331.html https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/antonton/ https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/ https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/jutra-v-dzeninu/ https://www.sng-mb.si/event/mica-pri-babici-2/ https://www.sng-mb.si/event/netopir-3/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl
+poveznice (12): https://sngmb.mojekarte.si/si/bozicno-novoletni-koncert/vstopnice-1211331.html https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/ https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/jutra-v-dzeninu/ https://www.sng-mb.si/event/mica-pri-babici-2/ https://www.sng-mb.si/event/netopir-3/ https://www.sng-mb.si/event/prizori-iz-zakonskega-zivljenja/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl
