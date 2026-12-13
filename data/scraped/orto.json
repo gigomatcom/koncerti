@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "time": "",
-  "title": "NIRVANA IT- Nirvana Tribute Band",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "17 €",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/nirvana-it-nirvana-tribute-band-3/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
   "date": "2026-12-13",
   "time": "",
   "title": "Pekinška Patka, Konji, Drhal – Orto bar",
@@ -62,6 +51,28 @@
   "genre": "",
   "price": "10–15 €",
   "url": "https://www.orto-bar.com/dogodki/koncerti/hearts-of-stones-rolling-stones-tribute-band-2/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "",
+  "title": "Niet & 32. Rojstni Dan Orta",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/niet-32-rojstni-dan-orta/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "",
+  "title": "Res Nullius",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/res-nullius/",
   "city": "ljubljana",
   "source": "orto"
  }

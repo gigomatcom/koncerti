@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "time": "",
-  "title": "Alternativna Elektronika: DJ Ghepard, Tuna Display & Priroda i društvo",
-  "venue": "medika",
-  "genre": "",
-  "price": "",
-  "url": "https://attack.hr/hr/alternativna-elektronika-dj-ghepard-tuna-display-priroda-i-drustvo",
-  "city": "zagreb",
-  "source": "attack"
- },
- {
   "date": "2026-12-15",
   "time": "",
   "title": "Cenotaph, Grotesque Ceremonium i Kloaka",
@@ -18,6 +7,17 @@
   "genre": "",
   "price": "",
   "url": "https://attack.hr/hr/cenotaph-grotesque-ceremonium-i-kloaka",
+  "city": "zagreb",
+  "source": "attack"
+ },
+ {
+  "date": "2027-01-14",
+  "time": "",
+  "title": "Veliki odmor | Otvoreni poziv srednjoškolskim bendvima i izvođačima/cama za nastup na festivalu Veliki odmor 2027.",
+  "venue": "medika",
+  "genre": "",
+  "price": "",
+  "url": "https://attack.hr/hr/veliki-odmor-otvoreni-poziv-srednjoskolskim-bendvima-i-izvodacima-cama-za-nastup-na-festivalu-veliki-odmor-2027",
   "city": "zagreb",
   "source": "attack"
  }

@@ -1,53 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "time": "20:00",
-  "title": "When Tomorrow Comes",
-  "venue": "sax",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/when-tomorrow-comes-1df5/",
-  "city": "zagreb",
-  "venue_name": "Klub Sax!",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-12",
-  "time": "",
-  "title": "Ružno Pače u Tvornici",
-  "venue": "tvornica",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/ruzno-pace-u-tvornici-ee19/",
-  "city": "zagreb",
-  "venue_name": "Tvornica kulture",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-12",
-  "time": "",
-  "title": "VHS w/ Camion Bazar",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/vhs-w-camion-bazar-7454/",
-  "city": "zagreb",
-  "venue_name": "Mali Barbarellas",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-12",
-  "time": "",
-  "title": "Energetica 31st Anniversary, Crkva, Rijeka",
-  "venue": "ri-crkva",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/energetica-31st-anniversary-crkva-rijeka-cac0/",
-  "city": "rijeka",
-  "venue_name": "klub Crkva",
-  "source": "coreevent"
- },
- {
   "date": "2026-12-13",
   "time": "20:00",
   "title": "Buzzcocks",

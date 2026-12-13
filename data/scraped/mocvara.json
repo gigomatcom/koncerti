@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "time": "22:00",
-  "title": "Tim Reaper",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6af5a8fb6f44c2a5708354d9/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-13",
   "time": "20:00",
   "title": "\"Slučaj Vidra: Dundo Maroje\"",
@@ -110,6 +99,17 @@
   "source": "mocvara"
  },
  {
+  "date": "2026-12-30",
+  "time": "21:00",
+  "title": "Cinkuši",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b17deec7c647bf90bf64a4a/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
   "date": "2026-12-31",
   "time": "",
   "title": "Močvarna Nova godina – Štala by Mario Kovač",
@@ -117,17 +117,6 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6b186565405b60a83557d1e3/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
-  "date": "2026-12-30",
-  "time": "",
-  "title": "Cinkuši",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6b17deec7c647bf90bf64a4a/",
   "city": "zagreb",
   "source": "mocvara"
  },

@@ -1,49 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "time": "",
-  "title": "Eugene Tooms x Jackalope",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/eugene-tooms-x-jackalope/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
-  "date": "2026-12-12",
-  "time": "",
-  "title": "Telt Ház! Indigo Live Band / Meditation",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/indigo-live-band-meditation/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
-  "date": "2026-12-12",
-  "time": "",
-  "title": "WHITE GIRL MUSIC PARTY • GirlyPOP Christmas",
-  "venue": "bp-akvariumklub",
-  "genre": "dj",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/white-girl-music-party-girlypop-christmas/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
-  "date": "2026-12-12",
-  "time": "",
-  "title": "Fasza Kis Buli / 100% Magyar",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/fasza-kis-buli-100-magyar/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
   "date": "2026-12-13",
   "time": "12:13",
   "title": "Secret Market – 12.13.",
@@ -67,6 +23,17 @@
  },
  {
   "date": "2026-12-14",
+  "time": "12:14",
+  "title": "Házaság extrákkal 12.14.",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/hazasag-extrakkal-12-14/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2026-12-14",
   "time": "",
   "title": "TELTHÁZ! ANDREA VANZO – kerekesszékes és karzat jegykategóriák",
   "venue": "bp-akvariumklub",
@@ -84,17 +51,6 @@
   "genre": "",
   "price": "",
   "url": "https://akvariumklub.hu/programok/andrea-vanzo-ultetett/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
-  "date": "2026-12-14",
-  "time": "12:14",
-  "title": "Házaság extrákkal 12.14.",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/hazasag-extrakkal-12-14/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  },

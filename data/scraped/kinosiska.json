@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "time": "20:00",
-  "title": "Sbo Forever – Poslovilni Koncert i Razprodano",
-  "venue": "lj-kinosiska",
-  "genre": "",
-  "price": "",
-  "url": "https://www.kinosiska.si/dogodek/sbo-forever-poslovilni-koncert/",
-  "city": "ljubljana",
-  "source": "kinosiska"
- },
- {
   "date": "2026-12-17",
   "time": "20:00",
   "title": "Izštekanih 7 i Razprodano",
@@ -18,6 +7,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.kinosiska.si/dogodek/izstekanih-7-2/",
+  "city": "ljubljana",
+  "source": "kinosiska"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "20:00",
+  "title": "Kino Šiška x Mladina: Bob Vylan",
+  "venue": "lj-kinosiska",
+  "genre": "",
+  "price": "",
+  "url": "https://www.kinosiska.si/dogodek/kino-siska-x-mladina-bob-vylan/",
   "city": "ljubljana",
   "source": "kinosiska"
  }

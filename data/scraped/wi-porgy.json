@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "time": "20:30",
-  "title": "The Tiger Lillies 'Songs of the Dead' (GB)",
-  "venue": "wi-porgybess",
-  "genre": "jazz",
-  "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
-  "city": "bec",
-  "source": "wi-porgy"
- },
- {
   "date": "2026-12-13",
   "time": "11:00",
   "title": "Wild but Heart – Markus Kupferblum frühstückt mit Bertl Mütter",
@@ -1250,6 +1239,17 @@
   "genre": "jazz",
   "price": "",
   "url": "https://www.porgy.at/events/series/26/",
+  "city": "bec",
+  "source": "wi-porgy"
+ },
+ {
+  "date": "2027-04-08",
+  "time": "20:30",
+  "title": "Internationaler Tag der Roma – Harri Stojka (A)",
+  "venue": "wi-porgybess",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.porgy.at/events/series/79/",
   "city": "bec",
   "source": "wi-porgy"
  },

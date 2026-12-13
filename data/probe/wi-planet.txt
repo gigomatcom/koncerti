@@ -1,23 +1,5 @@
 title: Planet Music & Media
 jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebPage, Person, ImageObject, Article
-<div class=pl-card> Sa., 12. Dezember 2026 Sa., 12. Dezember 2026 Co-Headlinetour 2026 Beginn: 19:00 Uhr Vorverkauf: 44,49 € SELF DECEPTION | ANKOR Co-Headlinetour 2026 Beginn: 19:00 Uhr Vorverkauf: 44,49 € | 
-<div class=pl-card-front.pl-pointer> Sa., 12. Dezember 2026 Sa., 12. Dezember 2026 Co-Headlinetour 2026 Beginn: 19:00 Uhr Vorverkauf: 44,49 € SELF DECEPTION | ANKOR | 
-<div class=pl-date> Sa., 12. Dezember 2026 | 
-<div class=pl-thumbnail> Sa., 12. Dezember 2026 Co-Headlinetour 2026 Beginn: 19:00 Uhr Vorverkauf: 44,49 € | 
-<div class=pl-thumb-desc> Sa., 12. Dezember 2026 Co-Headlinetour 2026 Beginn: 19:00 Uhr Vorverkauf: 44,49 € | 
-<div class=pl-date> Sa., 12. Dezember 2026 | 
-<div class=pl-card> Sa., 12. Dezember 2026 Sa., 12. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 34,99 € EHRENWORT Beginn: 20:00 Uhr Vorverkauf: 34,99 € | 
-<div class=pl-card-front.pl-pointer> Sa., 12. Dezember 2026 Sa., 12. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 34,99 € EHRENWORT | 
-<div class=pl-date> Sa., 12. Dezember 2026 | 
-<div class=pl-thumbnail> Sa., 12. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 34,99 € | 
-<div class=pl-thumb-desc> Sa., 12. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 34,99 € | 
-<div class=pl-date> Sa., 12. Dezember 2026 | 
-<div class=pl-card> Sa., 12. Dezember 2026 Sa., 12. Dezember 2026 10 Jahre Hairy Pussylovers Beginn: 20:00 Uhr Vorverkauf: 22,00 € HAIRY PUSSYLOVERS | SHAKE ME 10 Jahre Hairy Pussylovers Beginn: 20:00 Uhr Vorverkauf: 22, | 
-<div class=pl-card-front.pl-pointer> Sa., 12. Dezember 2026 Sa., 12. Dezember 2026 10 Jahre Hairy Pussylovers Beginn: 20:00 Uhr Vorverkauf: 22,00 € HAIRY PUSSYLOVERS | SHAKE ME | 
-<div class=pl-date> Sa., 12. Dezember 2026 | 
-<div class=pl-thumbnail> Sa., 12. Dezember 2026 10 Jahre Hairy Pussylovers Beginn: 20:00 Uhr Vorverkauf: 22,00 € | 
-<div class=pl-thumb-desc> Sa., 12. Dezember 2026 10 Jahre Hairy Pussylovers Beginn: 20:00 Uhr Vorverkauf: 22,00 € | 
-<div class=pl-date> Sa., 12. Dezember 2026 | 
 <div class=pl-card> Mo., 14. Dezember 2026 Mo., 14. Dezember 2026 „das schlimmste und das beste" Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 31,00 € ELLA STERN „das schlimmste und das beste" Tour 2026 Beginn: 20:00 Uhr Vorve | 
 <div class=pl-card-front.pl-pointer> Mo., 14. Dezember 2026 Mo., 14. Dezember 2026 „das schlimmste und das beste" Tour 2026 Beginn: 20:00 Uhr Vorverkauf: 31,00 € ELLA STERN | 
 <div class=pl-date> Mo., 14. Dezember 2026 | 
@@ -30,4 +12,21 @@ jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebP
 <div class=pl-thumbnail> Do., 17. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 58,50 € | 
 <div class=pl-thumb-desc> Do., 17. Dezember 2026 Beginn: 20:00 Uhr Vorverkauf: 58,50 € | 
 <div class=pl-date> Do., 17. Dezember 2026 | 
+<div class=pl-card> Fr., 18. Dezember 2026 Fr., 18. Dezember 2026 Love, Peace & Merry Christmas Beginn: 20:00 Uhr Vorverkauf: 22,00 € INZEPTION | SOUL SACRIFICE Love, Peace & Merry Christmas Beginn: 20:00 Uhr Vorverkauf: | 
+<div class=pl-card-front.pl-pointer> Fr., 18. Dezember 2026 Fr., 18. Dezember 2026 Love, Peace & Merry Christmas Beginn: 20:00 Uhr Vorverkauf: 22,00 € INZEPTION | SOUL SACRIFICE | 
+<div class=pl-date> Fr., 18. Dezember 2026 | 
+<div class=pl-thumbnail> Fr., 18. Dezember 2026 Love, Peace & Merry Christmas Beginn: 20:00 Uhr Vorverkauf: 22,00 € | 
+<div class=pl-thumb-desc> Fr., 18. Dezember 2026 Love, Peace & Merry Christmas Beginn: 20:00 Uhr Vorverkauf: 22,00 € | 
+<div class=pl-date> Fr., 18. Dezember 2026 | 
+<div class=pl-card> Fr., 18. Dezember 2026 Fr., 18. Dezember 2026 Abendkasse SOUND SYSTEM CONFERENCE Beginn: 21:00 Uhr DUB VIBRATION Abendkasse SOUND SYSTEM CONFERENCE Beginn: 21:00 Uhr | 
+<div class=pl-card-front.pl-pointer> Fr., 18. Dezember 2026 Fr., 18. Dezember 2026 Abendkasse SOUND SYSTEM CONFERENCE Beginn: 21:00 Uhr DUB VIBRATION | 
+<div class=pl-date> Fr., 18. Dezember 2026 | 
+<div class=pl-thumbnail> Fr., 18. Dezember 2026 Abendkasse SOUND SYSTEM CONFERENCE Beginn: 21:00 Uhr | 
+<div class=pl-thumb-desc> Fr., 18. Dezember 2026 Abendkasse SOUND SYSTEM CONFERENCE Beginn: 21:00 Uhr | 
+<div class=pl-date> Fr., 18. Dezember 2026 | 
+<div class=pl-card-front.pl-pointer> Sa., 19. Dezember 2026 Sa., 19. Dezember 2026 Vorweihnachtskonzert - Endlich wieder in Wien - Best Of Austropop Beginn: 20:00 Uhr Vorverkauf: 25,00 € MICHAEL KLAMMER & BAND feat. MARTIN WEISBERGER | 
+<div class=pl-date> Sa., 19. Dezember 2026 | 
+<div class=pl-thumbnail> Sa., 19. Dezember 2026 Vorweihnachtskonzert - Endlich wieder in Wien - Best Of Austropop Beginn: 20:00 Uhr Vorverkauf: 25,00 € | 
+<div class=pl-thumb-desc> Sa., 19. Dezember 2026 Vorweihnachtskonzert - Endlich wieder in Wien - Best Of Austropop Beginn: 20:00 Uhr Vorverkauf: 25,00 € | 
+<div class=pl-date> Sa., 19. Dezember 2026 | 
 poveznice (0): 

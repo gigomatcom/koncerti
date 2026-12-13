@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "time": "20:00",
-  "title": "SLAYGROUND Christmas Edittion",
-  "venue": "dvaosam",
-  "genre": "",
-  "price": "",
-  "url": "https://dvaosam.com/event-detail/6b0d3511547eb2bd3f66e6ba/",
-  "city": "zagreb",
-  "source": "dvaosam"
- },
- {
   "date": "2026-12-18",
   "time": "22:00",
   "title": "Depeche Mode Maraton 12, by Fuki",
@@ -62,6 +51,17 @@
   "genre": "dj",
   "price": "",
   "url": "https://dvaosam.com/event-detail/6b0565ff30308cf868aded2a/",
+  "city": "zagreb",
+  "source": "dvaosam"
+ },
+ {
+  "date": "2027-01-09",
+  "time": "23:00",
+  "title": "Ravestation",
+  "venue": "dvaosam",
+  "genre": "dj",
+  "price": "",
+  "url": "https://dvaosam.com/event-detail/6b0ec69a795ced87d38f6198/",
   "city": "zagreb",
   "source": "dvaosam"
  }

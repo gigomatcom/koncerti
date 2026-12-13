@@ -1616,6 +1616,23 @@
   "query": "Big Band",
   "v": 2
  },
+ "big time rush": {
+  "checked": "2026-12-13",
+  "country": "US",
+  "genre": "pop",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/877741",
+   "facebook": "https://www.facebook.com/bigtimerush",
+   "instagram": "https://www.instagram.com/bigtimerush/",
+   "spotify": "https://open.spotify.com/artist/0GWCNkPi54upO9WLlwjAHd",
+   "web": "http://www.btrband.com/",
+   "youtube": "https://www.youtube.com/channel/UCrX2OMYTBcodUKQMBLfMrJQ"
+  },
+  "mbid": "94785e0f-81be-4360-a9e1-a00df5dc8bc6",
+  "name": "Big Time Rush",
+  "query": "Big Time Rush",
+  "v": 2
+ },
  "bijelo dugme": {
   "checked": "2026-11-09",
   "country": "YU",
@@ -6038,6 +6055,11 @@
   "query": "Internal Bleeding",
   "v": 2
  },
+ "internationaler tag der roma": {
+  "checked": "2026-12-13",
+  "query": "Internationaler Tag der Roma",
+  "v": 2
+ },
  "intim torna illegal": {
   "checked": "2026-11-23",
   "country": "HU",
@@ -6183,6 +6205,11 @@
   "mbid": "0a065724-158c-4f20-9a33-b13363cd701c",
   "name": "Jala",
   "query": "Jala",
+  "v": 2
+ },
+ "jala brat i buba corell": {
+  "checked": "2026-12-13",
+  "query": "Jala Brat i Buba Corell",
   "v": 2
  },
  "jambalaya new orleans music show": {
@@ -7098,6 +7125,11 @@
   "mbid": "9c703ea7-7e3a-4986-ab0f-a6ffc8338a72",
   "name": "King No-One",
   "query": "King No-One",
+  "v": 2
+ },
+ "kino siska": {
+  "checked": "2026-12-13",
+  "query": "Kino Šiška",
   "v": 2
  },
  "kisbetus unnepnapok": {
@@ -10031,6 +10063,11 @@
   "query": "Niemand Muss Ein Promi Sein Die Live Show Zum Podcast",
   "v": 2
  },
+ "niet 32 rojstni dan orta": {
+  "checked": "2026-12-13",
+  "query": "Niet & 32. Rojstni Dan Orta",
+  "v": 2
+ },
  "nieve ella": {
   "checked": "2026-11-09",
   "country": "",
@@ -11357,6 +11394,11 @@
   "query": "RAVE ON",
   "v": 2
  },
+ "ravestation": {
+  "checked": "2026-12-13",
+  "query": "Ravestation",
+  "v": 2
+ },
  "razgovori karmelicanki": {
   "checked": "2026-11-10",
   "query": "Razgovori karmelićanki",
@@ -11457,6 +11499,16 @@
  "repetitor u tvornici kulture": {
   "checked": "2026-11-08",
   "query": "REPETITOR u Tvornici kulture"
+ },
+ "res nullius": {
+  "checked": "2026-12-13",
+  "country": "SI",
+  "genre": "",
+  "links": {},
+  "mbid": "d1ad058f-1421-43b2-89ff-8899684afaf3",
+  "name": "Res Nullius",
+  "query": "Res Nullius",
+  "v": 2
  },
  "resident evil": {
   "checked": "2026-11-10",

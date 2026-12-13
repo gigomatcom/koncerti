@@ -3358,6 +3358,14 @@
    "instagram": "https://www.instagram.com/jabuka2.8"
   }
  },
+ "https://dvaosam.com/event-detail/6b0ec69a795ced87d38f6198/": {
+  "checked": "2026-12-13",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/jabuka2.8",
+   "instagram": "https://www.instagram.com/jabuka2.8"
+  }
+ },
  "https://flex.at/event/5nizza/": {
   "checked": "2026-12-01",
   "clean": {},
@@ -7394,6 +7402,15 @@
    "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
   }
  },
+ "https://www.kinosiska.si/dogodek/kino-siska-x-mladina-bob-vylan/": {
+  "checked": "2026-12-13",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/kinosiska.si/",
+   "instagram": "http://www.instagram.com/kinosiska",
+   "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
+  }
+ },
  "https://www.kinosiska.si/dogodek/nipplepeople/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -9738,6 +9755,14 @@
    "youtube": "https://www.youtube.com/@MetropolisRocknrollBand"
   }
  },
+ "https://www.orto-bar.com/dogodki/koncerti/niet-32-rojstni-dan-orta/": {
+  "checked": "2026-12-13",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/noplacelikeorto",
+   "instagram": "https://www.instagram.com/orto_bar_slovenija/"
+  }
+ },
  "https://www.orto-bar.com/dogodki/koncerti/nile-intrepid-redsphere-orecus/": {
   "checked": "2026-11-28",
   "clean": {},
@@ -9764,6 +9789,14 @@
  },
  "https://www.orto-bar.com/dogodki/koncerti/plateauranr/": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/noplacelikeorto",
+   "instagram": "https://www.instagram.com/orto_bar_slovenija/"
+  }
+ },
+ "https://www.orto-bar.com/dogodki/koncerti/res-nullius/": {
+  "checked": "2026-12-13",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/noplacelikeorto",

@@ -1,10 +1,10 @@
 title: Kino Šiška – Center urbane kulture
 jsonld types: 
-<tr class=> 12. 12. / 20:00 dvorana Katedrala SBO FOREVER – POSLOVILNI KONCERT I RAZPRODANO Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/sbo-forever-poslovilni-koncert/
 <tr class=> 14. 12. / 19:00 Galerija Kamera BIENALE NEODVISNIH: Druge zgodbe Vizualna umetnost vstop prost | https://www.kinosiska.si/dogodek/bienale-neodvisnih-druge-zgodbe/
 <tr class=> 15. 12. / 16:00 dvorana Komuna 69. LJUBLJANSKI BAZAR STRIPOV Vizualna umetnost vstop prost | https://www.kinosiska.si/dogodek/69-ljubljanski-bazar-stripov/
 <tr class=> 15. 12. / 20:00 dvorana Komuna RAZLITA TINTA | Stripovski kviz in risarsko tekmovanje Vizualna umetnost vstop prost | https://www.kinosiska.si/dogodek/[…]/
 <tr class=> 17. 12. / 20:00 dvorana Katedrala IZŠTEKANIH 7 I RAZPRODANO Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/izstekanih-7-2/
+<tr class=> 18. 12. / 20:00 dvorana Katedrala KINO ŠIŠKA X MLADINA: BOB VYLAN Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/kino-siska-x-mladina-bob-vylan/
 <a class=no-hover> Glasba 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | https://www.kinosiska.si/dogodek/ment-ljubljana-2027/
 <div class=card-event-full-width> Glasba 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | 
 <div class=header> Glasba 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | 
@@ -60,4 +60,4 @@ jsonld types:
 <div class=container.text-shadow.pointer-events-disable> 19. 01. / tor  / 17:00 CIKCAK KONCERTI: Alo!Stari cikel koncertov za mlada ušesa Nakup vstopnice | 
 <div class=row> 19. 01. / tor  / 17:00 CIKCAK KONCERTI: Alo!Stari cikel koncertov za mlada ušesa Nakup vstopnice | 
 <div class=col-md-12> 19. 01. / tor  / 17:00 CIKCAK KONCERTI: Alo!Stari cikel koncertov za mlada ušesa Nakup vstopnice | 
-poveznice (6): https://www.eventim.si/event/19972932/?affiliate=VC1 https://www.kinosiska.si/dogodek/cikcak-koncerti-alostari/ https://www.kinosiska.si/dogodek/cikcak-koncerti-masayah/ https://www.kinosiska.si/dogodek/sbo-forever-poslovilni-koncert/ https://www.kinosiska.si/[…]/ https://www.kinosiska.si/[…]/
+poveznice (5): https://www.eventim.si/event/19972932/?affiliate=VC1 https://www.kinosiska.si/dogodek/cikcak-koncerti-alostari/ https://www.kinosiska.si/dogodek/cikcak-koncerti-masayah/ https://www.kinosiska.si/[…]/ https://www.kinosiska.si/[…]/
