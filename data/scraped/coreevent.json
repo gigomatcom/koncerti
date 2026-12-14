@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-13",
-  "time": "20:00",
-  "title": "Buzzcocks",
-  "venue": "tvornica",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/buzzcocks-u-tvornici-kulture-5a29/",
-  "city": "zagreb",
-  "venue_name": "TVORNICA KULTURE",
-  "source": "coreevent"
- },
- {
   "date": "2026-12-16",
   "time": "19:00",
   "title": "Tomislav Goluban i gosti",
@@ -528,6 +516,18 @@
   "source": "coreevent"
  },
  {
+  "date": "2027-01-22",
+  "time": "21:00",
+  "title": "Tibor u Sax-u!",
+  "venue": "sax",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/tibor-u-sax-u-467d/",
+  "city": "zagreb",
+  "venue_name": "Sax club",
+  "source": "coreevent"
+ },
+ {
   "date": "2027-01-29",
   "time": "20:00",
   "title": "Chui",
@@ -561,6 +561,18 @@
   "url": "https://core-event.co/events/zivo-blato-u-tvornici-kulture-cc00/",
   "city": "zagreb",
   "venue_name": "TVORNICA KULTURE",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-01-30",
+  "time": "16:00",
+  "title": "Mask&ball",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/maskball-e2b6/",
+  "city": "zagreb",
+  "venue_name": "360° Sljeme, Toranj Sljeme",
   "source": "coreevent"
  },
  {
@@ -645,6 +657,18 @@
   "url": "https://core-event.co/events/ajmo-na-sve-jedna-ulaznica-za-4-koncertna-vikenda-u-regeneratoru-ed07/",
   "city": "zabok",
   "venue_name": "Regenerator",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-02-07",
+  "time": "",
+  "title": "Carnival Party W/ Ten Walls",
+  "venue": "ri-crkva",
+  "genre": "dj",
+  "price": "",
+  "url": "https://core-event.co/events/carnival-party-w-ten-walls-8d2f/",
+  "city": "rijeka",
+  "venue_name": "klub Crkva",
   "source": "coreevent"
  },
  {
@@ -770,7 +794,7 @@
  {
   "date": "2027-02-26",
   "time": "",
-  "title": "Kukus u Tvornici",
+  "title": "Kukus",
   "venue": "tvornica",
   "genre": "",
   "price": "",
@@ -871,6 +895,18 @@
   "genre": "",
   "price": "",
   "url": "https://core-event.co/events/the-rasmus-weirdo-tour-36f5/",
+  "city": "zagreb",
+  "venue_name": "Tvornica kulture",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-03-19",
+  "time": "",
+  "title": "Sjena",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/sjena-u-tvornici-9b4a/",
   "city": "zagreb",
   "venue_name": "Tvornica kulture",
   "source": "coreevent"
@@ -1183,6 +1219,18 @@
   "genre": "",
   "price": "",
   "url": "https://core-event.co/events/stereo-m-cs-u-tvornici-kulture-e538/",
+  "city": "zagreb",
+  "venue_name": "TVORNICA KULTURE",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-10-28",
+  "time": "20:00",
+  "title": "Scouting For Girls",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/scouting-for-girls-u-tvornici-kulture-e78f/",
   "city": "zagreb",
   "venue_name": "TVORNICA KULTURE",
   "source": "coreevent"

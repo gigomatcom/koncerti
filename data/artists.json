@@ -1254,6 +1254,20 @@
   "query": "Aws",
   "v": 2
  },
+ "axiom": {
+  "checked": "2026-12-14",
+  "country": "FR",
+  "genre": "hiphop",
+  "links": {
+   "spotify": "https://open.spotify.com/artist/76n5v6R1q993SAL6mTMmv1",
+   "web": "http://www.axiomfirst.com/",
+   "youtube": "https://www.youtube.com/watch?v=GPJ6Q2OWRY4"
+  },
+  "mbid": "e73e1ef4-4fe3-4ca3-8187-a2ae91a2c642",
+  "name": "Axiom",
+  "query": "Axiom",
+  "v": 2
+ },
  "axiom dejana terzica": {
   "checked": "2026-11-11",
   "query": "Axiom Dejana Terzića",
@@ -4863,6 +4877,16 @@
   "query": "GAB & 4ma",
   "v": 2
  },
+ "gabriel iglesias": {
+  "checked": "2026-12-14",
+  "country": "US",
+  "genre": "",
+  "links": {},
+  "mbid": "8fea59f2-ffee-450f-9757-def553b73b19",
+  "name": "Gabriel Iglesias",
+  "query": "Gabriel Iglesias",
+  "v": 2
+ },
  "galleries": {
   "checked": "2026-12-04",
   "country": "",
@@ -5855,6 +5879,16 @@
  "idu hobiti": {
   "checked": "2026-11-08",
   "query": "Idu Hobiti"
+ },
+ "iggy pop": {
+  "checked": "2026-12-14",
+  "country": "US",
+  "genre": "",
+  "links": {},
+  "mbid": "f37b3f31-b1f8-4b88-8cb5-b34f709b17d7",
+  "name": "Iggy Pop",
+  "query": "Iggy Pop",
+  "v": 2
  },
  "igorrr": {
   "checked": "2026-11-11",
@@ -7320,6 +7354,11 @@
   "query": "Koncert za Kraj Vremena",
   "v": 2
  },
+ "koncertni atelje dss": {
+  "checked": "2026-12-14",
+  "query": "Koncertni atelje DSS",
+  "v": 2
+ },
  "konstantinos argiros": {
   "checked": "2026-11-09",
   "query": "Konstantinos Argiros",
@@ -7803,6 +7842,11 @@
  "lara mitrakovic": {
   "checked": "2026-11-27",
   "query": "Lara Mitraković",
+  "v": 2
+ },
+ "laszlo des free sounds quartet": {
+  "checked": "2026-12-14",
+  "query": "László Dés Free Sounds Quartet",
   "v": 2
  },
  "laura pausini": {
@@ -8591,6 +8635,11 @@
   "query": "Maite Kelly Live mit Band",
   "v": 2
  },
+ "malady lane": {
+  "checked": "2026-12-14",
+  "query": "Malady Lane",
+  "v": 2
+ },
  "malte marten": {
   "checked": "2026-11-09",
   "country": "DE",
@@ -8889,6 +8938,11 @@
   "query": "Mašinko",
   "v": 2
  },
+ "mask ball": {
+  "checked": "2026-12-14",
+  "query": "Mask&ball",
+  "v": 2
+ },
  "mass of the fermenting dregs": {
   "checked": "2026-12-01",
   "country": "JP",
@@ -9015,6 +9069,23 @@
  "maxilla": {
   "checked": "2026-12-05",
   "query": "Maxilla",
+  "v": 2
+ },
+ "mayberian sanskulotts": {
+  "checked": "2026-12-14",
+  "country": "HU",
+  "genre": "",
+  "links": {
+   "bandcamp": "https://mayberian.bandcamp.com/",
+   "facebook": "https://www.facebook.com/mayberian",
+   "instagram": "https://www.instagram.com/mayberiansanskulotts/",
+   "spotify": "https://open.spotify.com/artist/76NgT67VLqbEyGy4HKBhqy",
+   "web": "https://mayberian.wordpress.com/",
+   "youtube": "https://www.youtube.com/user/mayberiansanskulotts"
+  },
+  "mbid": "e5d5f00f-9f3a-4fc5-b082-07e65278fdfb",
+  "name": "Mayberian Sanskülotts",
+  "query": "Mayberian Sanskülotts",
   "v": 2
  },
  "mcnd": {
@@ -12170,6 +12241,23 @@
   "checked": "2026-11-08",
   "query": "SCORPIONS with very special guests EUROPE"
  },
+ "scouting for girls": {
+  "checked": "2026-12-14",
+  "country": "GB",
+  "genre": "alt",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/16939",
+   "facebook": "https://www.facebook.com/ScoutingForGirls",
+   "instagram": "https://www.instagram.com/scoutingforgirls/",
+   "spotify": "https://open.spotify.com/artist/2wpJOPmf1TIOzrB9mzHifd",
+   "web": "http://www.scoutingforgirls.com/",
+   "youtube": "https://www.youtube.com/channel/UCb3TcM3fUfd-Xg2OXSQpOUA"
+  },
+  "mbid": "854b0687-f9fc-4109-b59f-dbe84ebc5de6",
+  "name": "Scouting for Girls",
+  "query": "Scouting For Girls",
+  "v": 2
+ },
  "search eternal": {
   "checked": "2026-11-11",
   "query": "Search Eternal",
@@ -12553,6 +12641,18 @@
  "sixteen horsepower u tvornici kulture": {
   "checked": "2026-11-08",
   "query": "SIXTEEN HORSEPOWER u Tvornici kulture"
+ },
+ "sjena": {
+  "checked": "2026-12-14",
+  "country": "HR",
+  "genre": "",
+  "links": {
+   "spotify": "https://open.spotify.com/artist/6FSByu2zH2tUEfEM24r15n"
+  },
+  "mbid": "8cf81c97-fd32-46fe-8dda-4507586981ab",
+  "name": "Sjena",
+  "query": "Sjena",
+  "v": 2
  },
  "skeler": {
   "checked": "2026-11-09",
@@ -14407,6 +14507,11 @@
   "query": "Thundermother",
   "v": 2
  },
+ "tibor u sax u": {
+  "checked": "2026-12-14",
+  "query": "Tibor u Sax-u!",
+  "v": 2
+ },
  "till lindemann": {
   "checked": "2026-11-11",
   "country": "DE",
@@ -14848,6 +14953,19 @@
   "mbid": "169fd68d-761f-4d71-8e76-338582bbb796",
   "name": "Ulli Bäer",
   "query": "Ulli Bäer",
+  "v": 2
+ },
+ "umor": {
+  "checked": "2026-12-14",
+  "country": "",
+  "genre": "metal",
+  "links": {
+   "bandcamp": "https://umor.bandcamp.com/",
+   "facebook": "https://www.facebook.com/umordoom"
+  },
+  "mbid": "26f4466f-5152-44f3-b85a-a23d330234fa",
+  "name": "Umor",
+  "query": "UMOR",
   "v": 2
  },
  "unheilig": {

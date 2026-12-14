@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-13",
-  "time": "20:00",
-  "title": "Buzzcocks",
-  "venue": "tvornica",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/buzzcocks-u-tvornici-kulture-5a29",
-  "city": "zagreb",
-  "source": "tvornica"
- },
- {
   "date": "2026-12-19",
   "time": "20:00",
   "title": "80s vs '90s – Live koncerti FIT / ANJA RUPEL – VIDEOSEX + DJ Musikfantastique / Predbožićni party",
@@ -29,6 +18,17 @@
   "genre": "",
   "price": "",
   "url": "https://core-event.co/events/repetitor-u-tvornici-kulture-07d0",
+  "city": "zagreb",
+  "source": "tvornica"
+ },
+ {
+  "date": "2027-02-11",
+  "time": "20:00",
+  "title": "Seun Kuti & Egypt 80",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/seun-kuti-egypt-80-u-tvornici-kulture-0028",
   "city": "zagreb",
   "source": "tvornica"
  },
@@ -132,17 +132,6 @@
   "source": "tvornica"
  },
  {
-  "date": "2027-02-11",
-  "time": "20:00",
-  "title": "Seun Kuti & Egypt 80",
-  "venue": "tvornica",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/seun-kuti-egypt-80-u-tvornici-kulture-0028",
-  "city": "zagreb",
-  "source": "tvornica"
- },
- {
   "date": "2027-02-12",
   "time": "21:00",
   "title": "Luzeri",
@@ -194,6 +183,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.tvornicakulture.com/2026/10/the-rasmus-u-tvornici-kulture/",
+  "city": "zagreb",
+  "source": "tvornica"
+ },
+ {
+  "date": "2027-03-19",
+  "time": "20:30",
+  "title": "Sjena",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/sjena-u-tvornici-9b4a",
   "city": "zagreb",
   "source": "tvornica"
  },

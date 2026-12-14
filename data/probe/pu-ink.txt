@@ -1,11 +1,11 @@
 title: Istarsko narodno kazalište Gradsko kazalište Pula
 jsonld types: WebPage, ReadAction, BreadcrumbList, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
-<div class=swiper-slide> 12. 12. 2026. u 19:00 VEČER TRADICIJSKE GLAZBE I PLESA VIŠE O PROGRAMU KUPI ULAZNICU | https://www.ink.hr/repertoire/[…]/
-<div class=slide-content> 12. 12. 2026. u 19:00 VEČER TRADICIJSKE GLAZBE I PLESA VIŠE O PROGRAMU KUPI ULAZNICU | https://www.ink.hr/repertoire/[…]/
-<div class=performance-grid-item.anim-up> 14. prosinca 2026. 20:00 h P. I. Čajkovski ORAŠAR Više o predstavi | https://www.ink.hr/repertoire/orasar-8/
-<div class=performance-item-schedule> 14. prosinca 2026. 20:00 h | 
-<div class=performance-grid-item.anim-up> 15. prosinca 2026. 20:00 h P. I. Čajkovski ORAŠAR Više o predstavi | https://www.ink.hr/repertoire/orasar-8/
-<div class=performance-item-schedule> 15. prosinca 2026. 20:00 h | 
+<div class=swiper-slide> 14. i 15.12. 2026. u 20:00 ORAŠAR VIŠE O PROGRAMU KUPI ULAZNICU | https://www.ink.hr/repertoire/orasar-8/
+<div class=slide-content> 14. i 15.12. 2026. u 20:00 ORAŠAR VIŠE O PROGRAMU KUPI ULAZNICU | https://www.ink.hr/repertoire/orasar-8/
 <div class=performance-grid-item.anim-up> 16. prosinca 2026. 19:30 h Glazben škola Ivana Matetića-Ronjgova Pula BOŽIĆNI KONCERT Više o predstavi | https://www.ink.hr/repertoire/bozicni-koncert/
 <div class=performance-item-schedule> 16. prosinca 2026. 19:30 h | 
-poveznice (1): https://www.ink.hr/repertoire/bozicni-koncert/
+<div class=performance-grid-item.anim-up> 17. prosinca 2026. 20:00 h Grupa Magazin BOŽIĆ U INK Više o predstavi | https://www.ink.hr/repertoire/bozic-u-ink/
+<div class=performance-item-schedule> 17. prosinca 2026. 20:00 h | 
+<div class=performance-grid-item.anim-up> 18. prosinca 2026. 20:00 h Puhački orkestar grada Pule BLAGDANSKI KONCERT Više o predstavi | https://www.ink.hr/repertoire/blagdanski-koncert/
+<div class=performance-item-schedule> 18. prosinca 2026. 20:00 h | 
+poveznice (3): https://www.ink.hr/[…]/ https://www.ink.hr/repertoire/blagdanski-koncert/ https://www.ink.hr/repertoire/bozicni-koncert/

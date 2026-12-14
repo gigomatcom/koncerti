@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-13",
-  "time": "",
-  "title": "20. Božični koncert: Glasbena šola Vič Rudnik",
-  "venue": "lj-krizanke",
-  "genre": "",
-  "price": "",
-  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25188-20-bozicni-koncert-glasbena-sola-vic-rudnik",
-  "city": "ljubljana",
-  "source": "lj-festival"
- },
- {
   "date": "2026-12-14",
   "time": "",
   "title": "21. Božični koncert: Glasbena šola Ljubljana Moste-Polje",
@@ -194,6 +183,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/24514-aljosa-kavcic-in-maj-spacapan",
+  "city": "ljubljana",
+  "source": "lj-festival"
+ },
+ {
+  "date": "2027-04-03",
+  "time": "",
+  "title": "Koncertni atelje DSS",
+  "venue": "lj-krizanke",
+  "genre": "",
+  "price": "",
+  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25386-koncertni-atelje-dss",
   "city": "ljubljana",
   "source": "lj-festival"
  }

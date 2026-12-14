@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-13",
-  "time": "12:13",
-  "title": "Secret Market – 12.13.",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/secret-market-12-13/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
-  "date": "2026-12-13",
-  "time": "",
-  "title": "Apollo Brown x Skyzoo: The Easy Luxury Tour.",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/apollo-brown-x-skyzoo/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
   "date": "2026-12-14",
   "time": "12:14",
   "title": "Házaság extrákkal 12.14.",
@@ -464,6 +442,17 @@
  {
   "date": "2027-01-11",
   "time": "",
+  "title": "TECHNO YOGA // Season Opening",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/techno-yoga-season-opening-0111/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2027-01-11",
+  "time": "",
   "title": "És megfőttek a vízilovak... – Jack Kerouac és William S. Burroughs azonos című regényének ihletésére",
   "venue": "bp-akvariumklub",
   "genre": "",
@@ -634,6 +623,17 @@
   "genre": "",
   "price": "",
   "url": "https://akvariumklub.hu/programok/deep-forest/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2027-03-05",
+  "time": "",
+  "title": "Mayberian Sanskülotts",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/mayberian-sanskulotts/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  },

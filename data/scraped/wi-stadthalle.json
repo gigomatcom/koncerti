@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "time": "",
-  "title": "The Music of Queen - Live",
-  "venue": "wi-stadthalle",
-  "genre": "",
-  "price": "",
-  "url": "https://www.stadthalle.com/de/events/alle-events/51058/The-Music-of-Queen-Live",
-  "city": "bec",
-  "source": "wi-stadthalle"
- },
- {
-  "date": "2026-12-14",
-  "time": "",
-  "title": "Bonez MC & Raf Camora",
-  "venue": "wi-stadthalle",
-  "genre": "",
-  "price": "",
-  "url": "https://www.stadthalle.com/de/events/alle-events/51466/BONEZ-MC-amp-RAF-CAMORA",
-  "city": "bec",
-  "source": "wi-stadthalle"
- },
- {
   "date": "2026-12-15",
   "time": "",
   "title": "Resident Evil",
@@ -854,6 +832,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.stadthalle.com/de/events/alle-events/51498/SOMBR-You-Are-The-Reason-Tour-VIENNA",
+  "city": "bec",
+  "source": "wi-stadthalle"
+ },
+ {
+  "date": "2027-06-09",
+  "time": "",
+  "title": "Gabriel Iglesias",
+  "venue": "wi-stadthalle",
+  "genre": "",
+  "price": "",
+  "url": "https://www.stadthalle.com/de/events/alle-events/51660/Gabriel-Iglesias",
   "city": "bec",
   "source": "wi-stadthalle"
  },

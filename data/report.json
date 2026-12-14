@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-13T19:58:31+00:00",
+ "run_at": "2026-12-14T22:44:43+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
-   "count": 126
+   "count": 125
   },
   "tvornica": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "mocvara": {
    "ok": true,
-   "count": 17
+   "count": 16
   },
   "dvaosam": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "kset": {
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "attack": {
    "ok": true,
-   "count": 2
+   "count": 3
   },
   "vintage": {
    "ok": true,
@@ -36,15 +36,15 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 117
+   "count": 118
   },
   "coreevent": {
    "ok": true,
-   "count": 99
+   "count": 103
   },
   "hnk-opera": {
    "ok": true,
-   "count": 53
+   "count": 52
   },
   "hnk-koncert": {
    "ok": true,
@@ -63,7 +63,7 @@
   },
   "wi-flex": {
    "ok": true,
-   "count": 5
+   "count": 4
   },
   "wi-planet": {
    "ok": true,
@@ -72,7 +72,7 @@
   },
   "wi-stadthalle": {
    "ok": true,
-   "count": 141
+   "count": 140
   },
   "wi-wuk": {
    "ok": true,
@@ -80,7 +80,7 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 177
+   "count": 176
   },
   "bp-akvarium": {
    "ok": true,
@@ -88,15 +88,15 @@
   },
   "bp-budapestpark": {
    "ok": true,
-   "count": 31
+   "count": 32
   },
   "bp-barbanegra": {
    "ok": true,
-   "count": 42
+   "count": 43
   },
   "bp-a38": {
    "ok": true,
-   "count": 42
+   "count": 40
   },
   "lj-festival": {
    "ok": true,
@@ -151,11 +151,11 @@
   },
   "pu-tz": {
    "ok": true,
-   "count": 46
+   "count": 48
   },
   "pu-ink": {
    "ok": true,
-   "count": 4,
+   "count": 5,
    "note": "samo proba"
   },
   "kinosiska": {

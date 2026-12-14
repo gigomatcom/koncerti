@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-13",
-  "time": "19:00",
-  "title": "Rezidenti Muza Ivan Petrović-poljak, Glasovir",
-  "venue": "lisM",
-  "genre": "klasika",
-  "price": "10 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/rezidenti-muza-br-ivan-petrovic-poljak-glasovir/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
   "date": "2026-12-15",
   "time": "19:30",
   "title": "Koncert 108. Sezone Zagrebačkog Kvarteta",
@@ -82,7 +71,7 @@
   "title": "Vlatko Stefanovski & Prijatelji – Acoustic Night",
   "venue": "lisV",
   "genre": "",
-  "price": "37–50 €",
+  "price": "rasprodano",
   "url": "https://www.lisinski.hr/hr/dogadanja/vlatko-stefanovski-prijatelji-br-acoustic-night/",
   "city": "zagreb",
   "source": "lisinski"
@@ -203,7 +192,7 @@
   "title": "73. Koncertna Sezona Zagrebačkih Solista Petrit Çeku, Gitara Guy Braunstein, Koncertni Majstor",
   "venue": "lisM",
   "genre": "",
-  "price": "18 €",
+  "price": "rasprodano",
   "url": "https://www.lisinski.hr/hr/dogadanja/73-koncertna-sezona-zagrebackih-solista-br-petrit-/",
   "city": "zagreb",
   "source": "lisinski"

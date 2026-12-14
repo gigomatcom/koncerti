@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "time": "20:00",
-  "title": "The Tiger Lillies (UK)",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/program/the-tiger-lillies-uk-32186",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
   "date": "2026-12-17",
   "time": "20:00",
   "title": "Shantel & Bucovina Club Soundsystem (DE)",
@@ -95,17 +84,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.a38.hu/en/program/zuboly-hu-32383",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
-  "date": "2027-01-15",
-  "time": "19:30",
-  "title": "Keep Floyding: brAIn damage",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/program/keep-floyding-hu-29785",
   "city": "budimpesta",
   "source": "bp-a38"
  },
@@ -418,6 +396,17 @@
   "source": "bp-a38"
  },
  {
+  "date": "2027-07-22",
+  "time": "20:00",
+  "title": "Richie Kotzen (US)",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/program/richie-kotzen-us-32659",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
   "date": "2027-07-27",
   "time": "19:30",
   "title": "Six Feet Under (US)",
@@ -447,17 +436,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.a38.hu/en/picture-gallery/szebenyi-daniel-lemezbemutato-live-bluesbaltica",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
-  "date": "2027-10-23",
-  "time": "",
-  "title": "Fink (Live Band, UK), Angela A...",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/picture-gallery/fink-live-band-uk-angela-autumn-us",
   "city": "budimpesta",
   "source": "bp-a38"
  }

@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-13",
-  "time": "",
-  "title": "Pekinška Patka, Konji, Drhal – Orto bar",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/pekinska-patka-konji-drhal-orto-bar/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
   "date": "2026-12-17",
   "time": "",
   "title": "THE NEBRASKA EXPERIENCE – Jimi Hendrix & Janis Joplin Tribute Band",
@@ -73,6 +62,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.orto-bar.com/dogodki/koncerti/res-nullius/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "",
+  "title": "PSYCHO-SYS- System Of A Down Tribute Band",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "10–13 €",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/psycho-sys-system-of-a-down-tribute-band-2/",
   "city": "ljubljana",
   "source": "orto"
  }

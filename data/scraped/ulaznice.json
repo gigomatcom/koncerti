@@ -1,41 +1,5 @@
 [
  {
-  "date": "2026-12-13",
-  "time": "19:00",
-  "title": "Kruder & Dorfmeister",
-  "venue": "boogaloo",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/kruder-dorfmeister-35546",
-  "city": "zagreb",
-  "venue_name": "Klub Boogaloo",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-13",
-  "time": "20:00",
-  "title": "Alexander Gadjiev, klavir",
-  "venue": "",
-  "genre": "klasika",
-  "price": "",
-  "url": "https://www.entrio.hr/event/alexander-gadjiev-klavir-35984",
-  "city": "zagreb",
-  "venue_name": "Hrvatski državni arhiv",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-14",
-  "time": "20:00",
-  "title": "Audiovizualni performans Nulti horizont",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/audiovizualni-performans-nulti-horizont-36382",
-  "city": "zagreb",
-  "venue_name": "KONTEJNER",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-15",
   "time": "21:00",
   "title": "Bilal, Apollo Brown & Skyzoo",
@@ -45,6 +9,18 @@
   "url": "https://www.entrio.hr/event/bilal-apollo-brown-skyzoo-33940",
   "city": "zagreb",
   "venue_name": "Klub Boogaloo",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "23:00",
+  "title": "Severina Afterparty",
+  "venue": "",
+  "genre": "dj",
+  "price": "",
+  "url": "https://www.entrio.hr/event/severina-afterparty-out-bunker-ilica-16-36738",
+  "city": "zagreb",
+  "venue_name": "Out Bunker",
   "source": "ulaznice"
  },
  {
@@ -188,7 +164,7 @@
   "price": "",
   "url": "https://www.entrio.hr/event/roots-limited-with-christian-craken-36815",
   "city": "split",
-  "venue_name": "Limit The Club",
+  "venue_name": "Uvala Baluni 2",
   "source": "ulaznice"
  },
  {
@@ -213,6 +189,18 @@
   "url": "https://www.entrio.hr/event/david-elefson-hard-place-33080",
   "city": "zagreb",
   "venue_name": "Hard Place",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "20:05",
+  "title": "BSH 14th birthday - Afterparty at HNK with Silvie Loto",
+  "venue": "hnk",
+  "genre": "dj",
+  "price": "",
+  "url": "https://www.entrio.hr/event/bsh-14th-birthday-afterparty-at-hnk-with-silvie-loto-36953",
+  "city": "zagreb",
+  "venue_name": "HNK Zagreb",
   "source": "ulaznice"
  },
  {
@@ -588,6 +576,18 @@
   "source": "ulaznice"
  },
  {
+  "date": "2027-01-06",
+  "time": "21:15",
+  "title": "Malady Lane / Tight Grips u Vintageu",
+  "venue": "vintage",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/malady-lane-tight-grips-u-vintageu-36988",
+  "city": "zagreb",
+  "venue_name": "Vintage Industrial Bar",
+  "source": "ulaznice"
+ },
+ {
   "date": "2027-01-07",
   "time": "21:15",
   "title": "FLESH / KAMENOLOM u Vintageu",
@@ -645,6 +645,18 @@
   "url": "https://www.entrio.hr/event/made-in-iron-ft-tasos-lazaris-20-godina-porat-36811",
   "city": "split",
   "venue_name": "Porat Club Split",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-01-13",
+  "time": "21:15",
+  "title": "UMOR / VOLUMEHEAD u Vintageu",
+  "venue": "vintage",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/umor-volumehead-u-vintageu-36987",
+  "city": "zagreb",
+  "venue_name": "Vintage Industrial Bar",
   "source": "ulaznice"
  },
  {
