@@ -1662,6 +1662,14 @@
    "instagram": "https://www.instagram.com/core_event/"
   }
  },
+ "https://core-event.co/events/azra-tribute-by-matori-pogon-rijeka-f24c/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/core_event/"
+  }
+ },
  "https://core-event.co/events/ba-bu-la-bum-improvizacijski-glazbeno-plesni-koncerti-za-bebe-a0b0/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -9907,6 +9915,15 @@
    "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
   }
  },
+ "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25389-sirom-in-simfoniki-rtv-slovenija": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/LjubljanaFestival",
+   "instagram": "https://www.instagram.com/festival_ljubljana",
+   "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
+  }
+ },
  "https://www.orto-bar.com/dogodki/dj/indie-rock-pop-vecer-indieoktrinacija/": {
   "checked": "2026-11-21",
   "clean": {},
@@ -11592,6 +11609,14 @@
  },
  "https://www.wuk.at/programm/trinix/": {
   "checked": "2026-11-21",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/wukvienna/",
+   "instagram": "http://instagram.com/wukvienna"
+  }
+ },
+ "https://www.wuk.at/programm/tx2/": {
+  "checked": "2026-12-16",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/wukvienna/",

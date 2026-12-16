@@ -1,18 +1,6 @@
 [
  {
   "date": "2026-12-16",
-  "time": "19:00",
-  "title": "KHOLO: Last Mid Week Party Ritual of the Year",
-  "venue": "petikupe",
-  "genre": "dj",
-  "price": "",
-  "url": "https://www.entrio.hr/event/kholo-last-mid-week-party-ritual-of-the-year-36450",
-  "city": "zagreb",
-  "venue_name": "Peti kupe",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-16",
   "time": "20:00",
   "title": "Dancing Queen - ABBA Tribute Band",
   "venue": "boogaloo",
@@ -158,6 +146,18 @@
  {
   "date": "2026-12-18",
   "time": "23:00",
+  "title": "Sorry For Party Rocking | Re:play",
+  "venue": "",
+  "genre": "dj",
+  "price": "",
+  "url": "https://www.entrio.hr/event/sorry-for-party-rocking-replay-out-bunker-ilica-16-36732",
+  "city": "zagreb",
+  "venue_name": "Out Bunker",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "23:00",
   "title": "Roots Limited with Christian Craken",
   "venue": "",
   "genre": "",
@@ -249,6 +249,30 @@
   "url": "https://www.entrio.hr/event/guzva-katran-zagreb-36529",
   "city": "zagreb",
   "venue_name": "Katran",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "23:00",
+  "title": "Good Girl Gone Bad | District",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/good-girl-gone-bad-district-out-bunker-ilica-16-36734",
+  "city": "zagreb",
+  "venue_name": "Out Bunker",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "23:00",
+  "title": "Sugar",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/sugar-out-rooftop-ilica-16-36737",
+  "city": "zagreb",
+  "venue_name": "OUT Rooftop",
   "source": "ulaznice"
  },
  {

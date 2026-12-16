@@ -1,21 +1,14 @@
 title: SNG – Slovensko narodno gledališče
 jsonld types: 
-<div class=show.active> balet Peter Iljič Čajkovski Hrestač 16. 12. 2026 | 18.00 | https://www.sng-mb.si/event/hrestac/
-<div class=show> drama Ingmar Bergman Prizori iz zakonskega življenja 16. 12. 2026 | 20.00 | https://www.sng-mb.si/event/prizori-iz-zakonskega-zivljenja/
+<div class=show.active> balet Peter Iljič Čajkovski Hrestač 19. 12. 2026 | 18.00 | https://www.sng-mb.si/event/hrestac/
 <div class=show> drama Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 17. 12. 2026 | 20.00 | https://www.sng-mb.si/event/uberkrajina/
 <div class=show> opera Johann Strauss ml. Netopir 30. 12. 2026 | 19.30 | https://www.sng-mb.si/event/netopir-3/
-<div class=swiper-slide.active> balet Peter Iljič Čajkovski Hrestač 16. 12. 2026 |
+<div class=swiper-slide.active> balet Peter Iljič Čajkovski Hrestač 19. 12. 2026 |
                                 18.00 | https://www.sng-mb.si/event/hrestac/
-<a class=show__list--item.p-3> balet Peter Iljič Čajkovski Hrestač 16. 12. 2026 |
+<a class=show__list--item.p-3> balet Peter Iljič Čajkovski Hrestač 19. 12. 2026 |
                                 18.00 | https://www.sng-mb.si/event/hrestac/
-<div class=datetime> 16. 12. 2026 |
+<div class=datetime> 19. 12. 2026 |
                                 18.00 | 
-<div class=swiper-slide> drama Ingmar Bergman Prizori iz zakonskega življenja 16. 12. 2026 |
-                                20.00 | https://www.sng-mb.si/event/prizori-iz-zakonskega-zivljenja/
-<a class=show__list--item.p-3> drama Ingmar Bergman Prizori iz zakonskega življenja 16. 12. 2026 |
-                                20.00 | https://www.sng-mb.si/event/prizori-iz-zakonskega-zivljenja/
-<div class=datetime> 16. 12. 2026 |
-                                20.00 | 
 <div class=swiper-slide> drama Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 17. 12. 2026 |
                                 20.00 | https://www.sng-mb.si/event/uberkrajina/
 <a class=show__list--item.p-3> drama Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 17. 12. 2026 |
@@ -28,13 +21,12 @@ jsonld types:
                                 19.30 | https://www.sng-mb.si/event/netopir-3/
 <div class=datetime> 30. 12. 2026 |
                                 19.30 | 
-<div class=content__programs--date> 16 Dec Sre | 
 <div class=d-flex.date-container> 17 Dec Čet Andrej Predin Andrej Predin Mica pri babici 11.00 Komorni oder Nina Ramšak Marković in Milan Ramšak Marković Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 20.00 Dvorana Frana Ži | https://www.sng-mb.si/event/mica-pri-babici-2/
 <div class=content__programs--date> 17 Dec Čet | 
 <div class=d-flex.date-container> 18 Dec Pet Andrej Predin Andrej Predin Mica pri babici 11.00 Komorni oder | https://www.sng-mb.si/event/mica-pri-babici-2/
 <div class=content__programs--date> 18 Dec Pet | 
-<div class=d-flex.date-container> 16 Dec Sre Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
-<div class=content__programs--date> 16 Dec Sre | 
+<div class=d-flex.date-container> 19 Dec Sob Andrej Predin Andrej Predin Mica pri babici 10.00 Komorni oder Nina Ramšak Marković in Milan Ramšak Marković Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 20.00 Dvorana Frana Ži | https://www.sng-mb.si/event/mica-pri-babici-2/
+<div class=content__programs--date> 19 Dec Sob | 
 <div class=d-flex.date-container> 18 Dec Pet Božično-novoletni koncert 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/
 <div class=content__programs--date> 18 Dec Pet | 
 <div class=d-flex.date-container> 19 Dec Sob Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
@@ -43,13 +35,14 @@ jsonld types:
 <div class=content__programs--date> 20 Dec Ned | 
 <div class=d-flex.date-container> 22 Dec Tor Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 11.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 22 Dec Tor | 
-<div class=content__programs--date> 16 Dec Sre | 
+<div class=d-flex.date-container> 23 Dec Sre Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
+<div class=content__programs--date> 23 Dec Sre | 
 <div class=d-flex.date-container> 17 Dec Čet Andrej Predin Andrej Predin Mica pri babici 11.00 Komorni oder Nina Ramšak Marković in Milan Ramšak Marković Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 20.00 Dvorana Frana Ži | https://www.sng-mb.si/event/mica-pri-babici-2/
 <div class=content__programs--date> 17 Dec Čet | 
 <div class=d-flex.date-container> 18 Dec Pet Andrej Predin Andrej Predin Mica pri babici 11.00 Komorni oder | https://www.sng-mb.si/event/mica-pri-babici-2/
 <div class=content__programs--date> 18 Dec Pet | 
-<div class=d-flex.date-container> 16 Dec Sre Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
-<div class=content__programs--date> 16 Dec Sre | 
+<div class=d-flex.date-container> 19 Dec Sob Andrej Predin Andrej Predin Mica pri babici 10.00 Komorni oder Nina Ramšak Marković in Milan Ramšak Marković Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 20.00 Dvorana Frana Ži | https://www.sng-mb.si/event/mica-pri-babici-2/
+<div class=content__programs--date> 19 Dec Sob | 
 <div class=d-flex.date-container> 18 Dec Pet Božično-novoletni koncert 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/
 <div class=content__programs--date> 18 Dec Pet | 
 <div class=d-flex.date-container> 19 Dec Sob Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
@@ -58,6 +51,8 @@ jsonld types:
 <div class=content__programs--date> 20 Dec Ned | 
 <div class=d-flex.date-container> 22 Dec Tor Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 11.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 22 Dec Tor | 
+<div class=d-flex.date-container> 23 Dec Sre Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
+<div class=content__programs--date> 23 Dec Sre | 
 <div class=swiper-slide.hover-zoom> Odpoved predstav Jutra v Dženinu 14., 15. in 16. decembra Objavljeno 14. 12. 2026 | https://www.sng-mb.si/2026/12/14/[…]/
 <a class=news-item.d-flex.flex-column> Odpoved predstav Jutra v Dženinu 14., 15. in 16. decembra Objavljeno 14. 12. 2026 | https://www.sng-mb.si/2026/12/14/[…]/
 <div class=news-content> Odpoved predstav Jutra v Dženinu 14., 15. in 16. decembra Objavljeno 14. 12. 2026 | 
@@ -72,4 +67,6 @@ jsonld types:
 <div class=news-date> Objavljeno 30. 11. 2026 | 
 <div class=swiper-slide.hover-zoom> Uspešno gostovanje zagrebškega Gledališča Komedija z mjuziklom Radio Dubrava Objavljeno 27. 11. 2026 | https://www.sng-mb.si/2026/11/27/[…]/
 <a class=news-item.d-flex.flex-column> Uspešno gostovanje zagrebškega Gledališča Komedija z mjuziklom Radio Dubrava Objavljeno 27. 11. 2026 | https://www.sng-mb.si/2026/11/27/[…]/
-poveznice (12): https://sngmb.mojekarte.si/si/bozicno-novoletni-koncert/vstopnice-1211331.html https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/ https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/jutra-v-dzeninu/ https://www.sng-mb.si/event/mica-pri-babici-2/ https://www.sng-mb.si/event/netopir-3/ https://www.sng-mb.si/event/prizori-iz-zakonskega-zivljenja/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl
+<div class=news-content> Uspešno gostovanje zagrebškega Gledališča Komedija z mjuziklom Radio Dubrava Objavljeno 27. 11. 2026 | 
+<div class=news-date> Objavljeno 27. 11. 2026 | 
+poveznice (11): https://sngmb.mojekarte.si/si/bozicno-novoletni-koncert/vstopnice-1211331.html https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/ https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/mica-pri-babici-2/ https://www.sng-mb.si/event/netopir-3/ https://www.sng-mb.si/event/prizori-iz-zakonskega-zivljenja/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl

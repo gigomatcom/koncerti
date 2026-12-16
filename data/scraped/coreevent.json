@@ -24,18 +24,6 @@
   "source": "coreevent"
  },
  {
-  "date": "2026-12-16",
-  "time": "",
-  "title": "Silente u Sax-u!",
-  "venue": "sax",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/silente-u-sax-u-5b70/",
-  "city": "zagreb",
-  "venue_name": "SAX club",
-  "source": "coreevent"
- },
- {
   "date": "2026-12-17",
   "time": "19:00",
   "title": "Ane Paška - Salon za uljepšavanje duše",
@@ -69,6 +57,18 @@
   "url": "https://core-event.co/events/bozicni-koncert-prohaska-big-banda-e133/",
   "city": "zagreb",
   "venue_name": "KUC Travno",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "21:00",
+  "title": "Silente u Sax-u!",
+  "venue": "sax",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/silente-u-sax-u-5b70/",
+  "city": "zagreb",
+  "venue_name": "SAX club",
   "source": "coreevent"
  },
  {
@@ -621,6 +621,18 @@
   "url": "https://core-event.co/events/repetitor-u-tvornici-kulture-07d0/",
   "city": "zagreb",
   "venue_name": "TVORNICA KULTURE",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-01-30",
+  "time": "21:00",
+  "title": "Azra Tribute By Matori",
+  "venue": "ri-pogon",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/azra-tribute-by-matori-pogon-rijeka-f24c/",
+  "city": "rijeka",
+  "venue_name": "POGON",
   "source": "coreevent"
  },
  {

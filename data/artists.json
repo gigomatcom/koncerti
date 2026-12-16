@@ -5182,6 +5182,11 @@
   "query": "Giuliano",
   "v": 2
  },
+ "giuseppe ottaviani": {
+  "checked": "2026-12-16",
+  "query": "Giuseppe Ottaviani",
+  "v": 2
+ },
  "glaive": {
   "checked": "2026-11-10",
   "country": "",
@@ -5239,6 +5244,11 @@
  "goldi geri": {
   "checked": "2026-11-10",
   "query": "Goldi Geri",
+  "v": 2
+ },
+ "good girl gone bad district": {
+  "checked": "2026-12-16",
+  "query": "Good Girl Gone Bad | District",
   "v": 2
  },
  "good news radio quartet": {
@@ -12850,6 +12860,11 @@
   "query": "Sir' Oliver Mally",
   "v": 2
  },
+ "sirom in simfoniki rtv slovenija": {
+  "checked": "2026-12-16",
+  "query": "Širom in Simfoniki RTV Slovenija",
+  "v": 2
+ },
  "sismis": {
   "checked": "2026-11-10",
   "query": "Šišmiš",
@@ -15159,6 +15174,24 @@
  "tvoja snaga": {
   "checked": "2026-11-21",
   "query": "Tvoja snaga",
+  "v": 2
+ },
+ "tx2": {
+  "checked": "2026-12-16",
+  "country": "",
+  "genre": "punk",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/10738018",
+   "facebook": "https://www.facebook.com/tx2official",
+   "instagram": "https://www.instagram.com/tx2official/",
+   "soundcloud": "https://soundcloud.com/tx-2",
+   "spotify": "https://open.spotify.com/artist/1QQ0zBYrjIUnXvHf5iiV5H",
+   "web": "https://www.officialtx2.com/",
+   "youtube": "https://www.youtube.com/user/theotheret"
+  },
+  "mbid": "6093443d-d1fd-4bf0-b058-63840f11c0cd",
+  "name": "TX2",
+  "query": "TX2",
   "v": 2
  },
  "tyr": {

@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-16",
-  "time": "20:00",
-  "title": "Shantel Bucovina Club Soundsystem 2026",
-  "venue": "wi-werkstattenkulturhau",
-  "genre": "",
-  "price": "",
-  "url": "https://www.wuk.at/programm/shantel-bucovina-club-soundsystem-2026/",
-  "city": "bec",
-  "source": "wi-wuk"
- },
- {
-  "date": "2026-12-16",
-  "time": "20:00",
-  "title": "Shantel & Bucovina Club Soundsystem",
-  "venue": "wi-werkstattenkulturhau",
-  "genre": "",
-  "price": "",
-  "url": "https://www.wuk.at/programm/shantel-bucovina-club-soundsystem-2026/",
-  "city": "bec",
-  "source": "wi-wuk"
- },
- {
   "date": "2026-12-18",
   "time": "20:00",
   "title": "Hidden Gemz",
@@ -73,6 +51,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.wuk.at/programm/get-well-soon-2027/",
+  "city": "bec",
+  "source": "wi-wuk"
+ },
+ {
+  "date": "2027-02-23",
+  "time": "20:00",
+  "title": "TX2",
+  "venue": "wi-werkstattenkulturhau",
+  "genre": "",
+  "price": "",
+  "url": "https://www.wuk.at/programm/tx2/",
   "city": "bec",
   "source": "wi-wuk"
  }

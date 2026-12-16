@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-16",
-  "time": "",
-  "title": "23. Božični koncert: Glasbena šola Franca Šturma",
-  "venue": "lj-krizanke",
-  "genre": "",
-  "price": "",
-  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25236-23-bozicni-koncert-glasbena-sola-franca-sturma",
-  "city": "ljubljana",
-  "source": "lj-festival"
- },
- {
   "date": "2026-12-17",
   "time": "",
   "title": "24. Božični koncert: Pevska šola Glasbene matice Ljubljana",
@@ -194,6 +183,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25388-muzikoloski-simpozij",
+  "city": "ljubljana",
+  "source": "lj-festival"
+ },
+ {
+  "date": "2027-04-05",
+  "time": "",
+  "title": "Širom in Simfoniki RTV Slovenija",
+  "venue": "lj-filharmonija",
+  "genre": "",
+  "price": "",
+  "url": "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25389-sirom-in-simfoniki-rtv-slovenija",
   "city": "ljubljana",
   "source": "lj-festival"
  }

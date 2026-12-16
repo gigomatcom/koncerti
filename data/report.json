@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T16:00:12+00:00",
+ "run_at": "2026-12-16T23:26:48+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -36,11 +36,11 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 127
+   "count": 129
   },
   "coreevent": {
    "ok": true,
-   "count": 111
+   "count": 112
   },
   "hnk-opera": {
    "ok": true,
@@ -75,7 +75,7 @@
   },
   "wi-wuk": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "wi-porgy": {
    "ok": true,
@@ -140,7 +140,7 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 12,
+   "count": 10,
    "note": "samo proba"
   },
   "mb-mkc": {
