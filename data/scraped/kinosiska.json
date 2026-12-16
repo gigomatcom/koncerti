@@ -20,5 +20,38 @@
   "url": "https://www.kinosiska.si/dogodek/kino-siska-x-mladina-bob-vylan/",
   "city": "ljubljana",
   "source": "kinosiska"
+ },
+ {
+  "date": "2027-01-19",
+  "time": "17:00",
+  "title": "Cikcak Koncerti: Alo!stari",
+  "venue": "lj-kinosiska",
+  "genre": "",
+  "price": "",
+  "url": "https://www.kinosiska.si/dogodek/cikcak-koncerti-alostari/",
+  "city": "ljubljana",
+  "source": "kinosiska"
+ },
+ {
+  "date": "2027-01-21",
+  "time": "20:00",
+  "title": "The Canyon Observer: Objekt",
+  "venue": "lj-kinosiska",
+  "genre": "",
+  "price": "",
+  "url": "https://www.kinosiska.si/dogodek/the-canyon-observer-objekt/",
+  "city": "ljubljana",
+  "source": "kinosiska"
+ },
+ {
+  "date": "2027-01-24",
+  "time": "11:00",
+  "title": "Bone Winter Groove 2027",
+  "venue": "lj-kinosiska",
+  "genre": "",
+  "price": "",
+  "url": "https://www.kinosiska.si/dogodek/bone-winter-groove-2027/",
+  "city": "ljubljana",
+  "source": "kinosiska"
  }
 ]

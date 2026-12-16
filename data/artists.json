@@ -1005,6 +1005,11 @@
   "checked": "2026-11-08",
   "query": "Ante Balen u Zagrebu"
  },
+ "antigona u molenbeeku": {
+  "checked": "2026-12-16",
+  "query": "Antigona u Molenbeeku",
+  "v": 2
+ },
  "antimatter": {
   "checked": "2026-11-09",
   "country": "GB",
@@ -1370,6 +1375,11 @@
  "balaton az akvariumban": {
   "checked": "2026-11-25",
   "query": "Balaton az Akváriumban",
+  "v": 2
+ },
+ "balkan bunker": {
+  "checked": "2026-12-16",
+  "query": "Balkan Bunker",
   "v": 2
  },
  "balkan rock": {
@@ -1917,6 +1927,11 @@
   "mbid": "5a5644f8-b1f6-4b36-a9cf-e5dcbfc6a905",
   "name": "Bomb Shell",
   "query": "Bomb Shell",
+  "v": 2
+ },
+ "bone winter groove 2027": {
+  "checked": "2026-12-16",
+  "query": "Bone Winter Groove 2027",
   "v": 2
  },
  "bonez mc": {
@@ -2698,6 +2713,11 @@
   "mbid": "1fc54353-dcd0-47b1-bb59-7bd2974df829",
   "name": "Clan of Xymox",
   "query": "Clan of Xymox",
+  "v": 2
+ },
+ "clara vetter trio": {
+  "checked": "2026-12-16",
+  "query": "Clara Vetter Trio",
   "v": 2
  },
  "climax blues band": {
@@ -3504,6 +3524,11 @@
   "query": "Dikka",
   "v": 2
  },
+ "dilinyo eloszilveszter": {
+  "checked": "2026-12-16",
+  "query": "Dilinyó Előszilveszter",
+  "v": 2
+ },
  "direkt u glavu": {
   "checked": "2026-11-08",
   "query": "Direkt u Glavu"
@@ -3842,6 +3867,11 @@
   "query": "Dunjaluk",
   "v": 2
  },
+ "dunkhel": {
+  "checked": "2026-12-16",
+  "query": "Dunkhel",
+  "v": 2
+ },
  "duo kumpare vesligaj": {
   "checked": "2026-12-10",
   "query": "Duo Kumpare–Vešligaj",
@@ -4019,6 +4049,11 @@
  "elemental u pogonu": {
   "checked": "2026-11-09",
   "query": "Elemental u Pogonu!",
+  "v": 2
+ },
+ "elena arbonies jauregui a speech about speechlessness": {
+  "checked": "2026-12-16",
+  "query": "Elena Arbonies Jauregui 'A Speech About Speechlessness'",
   "v": 2
  },
  "eli": {
@@ -7780,6 +7815,11 @@
   "query": "Laibach",
   "v": 2
  },
+ "lajos dudas the free spirits of the clarinet": {
+  "checked": "2026-12-16",
+  "query": "Lajos Dudas 'The free spirits of the clarinet'",
+  "v": 2
+ },
  "lakecia benjamin": {
   "checked": "2026-12-09",
   "country": "US",
@@ -8019,6 +8059,11 @@
  "lexington": {
   "checked": "2026-11-08",
   "query": "Lexington"
+ },
+ "lidocain night evzaro buli 100 magyar alter": {
+  "checked": "2026-12-16",
+  "query": "Lidocain Night Évzáró Buli. 100% Magyar Alter",
+  "v": 2
  },
  "liederabend": {
   "checked": "2026-12-06",
@@ -9780,6 +9825,11 @@
   "query": "MusiCity acoustic duo",
   "v": 2
  },
+ "muzikoloski simpozij": {
+  "checked": "2026-12-16",
+  "query": "Muzikološki simpozij",
+  "v": 2
+ },
  "my new band believe": {
   "checked": "2026-11-09",
   "country": "GB",
@@ -9942,6 +9992,11 @@
   "query": "Napalm Death",
   "v": 2
  },
+ "napustena kuca": {
+  "checked": "2026-12-16",
+  "query": "Napuštena kuća",
+  "v": 2
+ },
  "natali dizdar": {
   "checked": "2026-11-09",
   "country": "",
@@ -10038,6 +10093,25 @@
   "mbid": "3df071f1-e903-4c14-82b6-86dcc59a31d4",
   "name": "Neunundneunzig",
   "query": "Neunundneunzig",
+  "v": 2
+ },
+ "neurosis": {
+  "checked": "2026-12-16",
+  "country": "US",
+  "genre": "metal",
+  "links": {
+   "bandcamp": "https://neurosis.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/2981",
+   "facebook": "https://www.facebook.com/officialneurosis",
+   "instagram": "https://www.instagram.com/neurosisoakland/",
+   "soundcloud": "https://soundcloud.com/neurosis-official",
+   "spotify": "https://open.spotify.com/artist/1KHydwFySZY3YcWyo2q2dF",
+   "web": "http://www.neurosis.com/",
+   "youtube": "https://music.youtube.com/channel/UCObiEsLgHY9dbcf5XxkQn2Q"
+  },
+  "mbid": "a9416fb3-4d28-4575-abae-f0d160be83ed",
+  "name": "Neurosis",
+  "query": "Neurosis",
   "v": 2
  },
  "new date": {
@@ -10258,6 +10332,11 @@
   "query": "Nimo",
   "v": 2
  },
+ "nimo neuer termin": {
+  "checked": "2026-12-16",
+  "query": "Nimo Neuer Termin",
+  "v": 2
+ },
  "nipplepeople": {
   "checked": "2026-11-09",
   "country": "HR",
@@ -10280,6 +10359,11 @@
  "noc mracnog cirkusa 10": {
   "checked": "2026-11-28",
   "query": "Noć mračnog cirkusa 10",
+  "v": 2
+ },
+ "noc slovenskih skladateljev": {
+  "checked": "2026-12-16",
+  "query": "Noč slovenskih skladateljev",
   "v": 2
  },
  "nocturne gathering": {
@@ -10733,6 +10817,11 @@
   "query": "Panic Room Croatia",
   "v": 2
  },
+ "parasoul patch": {
+  "checked": "2026-12-16",
+  "query": "Parasoul Patch",
+  "v": 2
+ },
  "paris texas": {
   "checked": "2026-11-09",
   "country": "US",
@@ -11123,6 +11212,16 @@
   "mbid": "3599a39e-4e10-4cb5-90d4-c8a015ebc73b",
   "name": "Portugal. The Man",
   "query": "Portugal. The Man",
+  "v": 2
+ },
+ "power chords": {
+  "checked": "2026-12-16",
+  "country": "",
+  "genre": "",
+  "links": {},
+  "mbid": "f01bf4f9-dbe1-4f26-847b-0c939d3014af",
+  "name": "The Power-Chords",
+  "query": "Power Chords",
   "v": 2
  },
  "powerwolf": {
@@ -11707,6 +11806,11 @@
   "query": "Rise",
   "v": 2
  },
+ "ritamania one man show azura club": {
+  "checked": "2026-12-16",
+  "query": "Ritamania · One Man Show · Azura Club",
+  "v": 2
+ },
  "riverdance 30": {
   "checked": "2026-11-10",
   "query": "Riverdance 30",
@@ -11750,6 +11854,18 @@
  "rocknroll docek nove godine": {
   "checked": "2026-12-10",
   "query": "Rock'n'roll Doček Nove Godine",
+  "v": 2
+ },
+ "rockstars not dead": {
+  "checked": "2026-12-16",
+  "country": "HU",
+  "genre": "metal",
+  "links": {
+   "facebook": "https://www.facebook.com/tributeto80s"
+  },
+  "mbid": "f54584cd-bb66-449a-9c02-5dfa0bded47b",
+  "name": "Rockstars Not Dead",
+  "query": "Rockstars Not Dead",
   "v": 2
  },
  "rod stewart": {
@@ -12530,6 +12646,11 @@
   "query": "Simfonični orkester radia ORF z Dunaja",
   "v": 2
  },
+ "simon mayer": {
+  "checked": "2026-12-16",
+  "query": "Simon Mayer",
+  "v": 2
+ },
  "simone kopmajer": {
   "checked": "2026-11-09",
   "country": "AT",
@@ -12887,6 +13008,11 @@
   "mbid": "5f976464-4a48-4c0e-aee4-bb70afaf7a8b",
   "name": "Sólstafir",
   "query": "Sólstafir",
+  "v": 2
+ },
+ "soma new years wake": {
+  "checked": "2026-12-16",
+  "query": "Soma New Year's Wake",
   "v": 2
  },
  "sombr": {
@@ -14661,6 +14787,21 @@
  "toma": {
   "checked": "2026-11-08",
   "query": "Toma"
+ },
+ "tomas novak duo": {
+  "checked": "2026-12-16",
+  "query": "Tomáš Novák Duo",
+  "v": 2
+ },
+ "tomas novak solo": {
+  "checked": "2026-12-16",
+  "query": "Tomáš Novák Solo",
+  "v": 2
+ },
+ "tomas novak trio": {
+  "checked": "2026-12-16",
+  "query": "Tomáš Novák Trio",
+  "v": 2
  },
  "tomislav bralic i klapa intrade": {
   "checked": "2026-11-08",

@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-15",
-  "time": "18:00",
-  "title": "TÝR",
-  "venue": "bp-barbanegra",
-  "genre": "",
-  "price": "",
-  "url": "https://www.barbanegra.hu/program/tyr_20261215",
-  "city": "budimpesta",
-  "source": "bp-barbanegra"
- },
- {
   "date": "2026-12-18",
   "time": "18:30",
   "title": "BIKINI - Karácsonyi Nagykoncert",
@@ -18,17 +7,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.barbanegra.hu/program/bikini_20261218",
-  "city": "budimpesta",
-  "source": "bp-barbanegra"
- },
- {
-  "date": "2026-12-18",
-  "time": "19:00",
-  "title": "STARDUST | Rockstars Not Dead",
-  "venue": "bp-barbanegra",
-  "genre": "",
-  "price": "",
-  "url": "https://www.barbanegra.hu/program/stardust_rockstars-not-dead_20261218",
   "city": "budimpesta",
   "source": "bp-barbanegra"
  },
@@ -178,17 +156,6 @@
  {
   "date": "2027-02-03",
   "time": "19:00",
-  "title": "HOLLYWOOD UNDEAD - Balcony Ticket",
-  "venue": "bp-barbanegra",
-  "genre": "",
-  "price": "",
-  "url": "https://www.barbanegra.hu/program/hollywood-undead_20270203-balcony",
-  "city": "budimpesta",
-  "source": "bp-barbanegra"
- },
- {
-  "date": "2027-02-03",
-  "time": "19:00",
   "title": "Hollywood Undead",
   "venue": "bp-barbanegra",
   "genre": "",
@@ -227,6 +194,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.barbanegra.hu/program/udo_20270207",
+  "city": "budimpesta",
+  "source": "bp-barbanegra"
+ },
+ {
+  "date": "2027-02-12",
+  "time": "19:00",
+  "title": "Rockstars Not Dead",
+  "venue": "bp-barbanegra",
+  "genre": "",
+  "price": "",
+  "url": "https://www.barbanegra.hu/program/rockstars-not-dead_20270212",
   "city": "budimpesta",
   "source": "bp-barbanegra"
  },

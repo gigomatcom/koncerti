@@ -1,29 +1,5 @@
 [
  {
-  "date": "2026-12-15",
-  "time": "21:00",
-  "title": "Bilal, Apollo Brown & Skyzoo",
-  "venue": "boogaloo",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/bilal-apollo-brown-skyzoo-33940",
-  "city": "zagreb",
-  "venue_name": "Klub Boogaloo",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-15",
-  "time": "23:00",
-  "title": "Severina Afterparty",
-  "venue": "",
-  "genre": "dj",
-  "price": "",
-  "url": "https://www.entrio.hr/event/severina-afterparty-out-bunker-ilica-16-36738",
-  "city": "zagreb",
-  "venue_name": "Out Bunker",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-16",
   "time": "19:00",
   "title": "KHOLO: Last Mid Week Party Ritual of the Year",
@@ -60,6 +36,18 @@
   "source": "ulaznice"
  },
  {
+  "date": "2026-12-16",
+  "time": "23:00",
+  "title": "Balkan Bunker",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/balkan-bunker-out-bunker-ilica-16-36727",
+  "city": "zagreb",
+  "venue_name": "Out Bunker",
+  "source": "ulaznice"
+ },
+ {
   "date": "2026-12-17",
   "time": "21:15",
   "title": "Lika Kolorado",
@@ -81,6 +69,18 @@
   "url": "https://www.entrio.hr/event/overtime-christmas-edition-36636",
   "city": "zagreb",
   "venue_name": "EX club",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "23:00",
+  "title": "Subsuelo",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/subsuelo-out-bunker-ilica-16-36730",
+  "city": "zagreb",
+  "venue_name": "Out Bunker",
   "source": "ulaznice"
  },
  {
@@ -252,6 +252,18 @@
   "source": "ulaznice"
  },
  {
+  "date": "2026-12-19",
+  "time": "23:00",
+  "title": "Ritamania · One Man Show · Azura Club",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/ritamania-one-man-show-azura-club-36997",
+  "city": "rijeka",
+  "venue_name": "Azura Lounge-Eat-Club",
+  "source": "ulaznice"
+ },
+ {
   "date": "2026-12-20",
   "time": "20:00",
   "title": "Lalalar — Istanbulska Psihodelija",
@@ -403,6 +415,18 @@
   "genre": "",
   "price": "",
   "url": "https://www.entrio.hr/event/klub-30-zabava-za-30-generaciju-2712-dodatni-termin-36762",
+  "city": "zagreb",
+  "venue_name": "OUT Prvi kat",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "18:00",
+  "title": "Klub 30+ | Zabava za 30+ Generaciju - 28.12. (dodatni Termin)",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/klub-30-zabava-za-30-generaciju-2812-dodatni-termin-36996",
   "city": "zagreb",
   "venue_name": "OUT Prvi kat",
   "source": "ulaznice"
@@ -729,6 +753,18 @@
   "url": "https://www.entrio.hr/event/croatia-goes-hardstyle-16-1-2027-36090",
   "city": "rijeka",
   "venue_name": "Klub Crkva",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-01-22",
+  "time": "21:15",
+  "title": "Red Hot Chili Peppers Real Tribute u Vintageu",
+  "venue": "vintage",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/red-hot-chili-peppers-real-tribute-u-vintageu-37020",
+  "city": "zagreb",
+  "venue_name": "Vintage Industrial Bar",
   "source": "ulaznice"
  },
  {

@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-15",
-  "time": "",
-  "title": "Resident Evil",
-  "venue": "wi-stadthalle",
-  "genre": "",
-  "price": "",
-  "url": "https://www.stadthalle.com/de/events/alle-events/51302/Resident-Evil",
-  "city": "bec",
-  "source": "wi-stadthalle"
- },
- {
   "date": "2026-12-19",
   "time": "",
   "title": "Wanda 2026",
@@ -975,6 +964,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.stadthalle.com/de/events/alle-events/51348/Max-Raabe-amp-Palast-Orchester",
+  "city": "bec",
+  "source": "wi-stadthalle"
+ },
+ {
+  "date": "2027-09-26",
+  "time": "",
+  "title": "Nimo Neuer Termin",
+  "venue": "wi-stadthalle",
+  "genre": "",
+  "price": "",
+  "url": "https://www.stadthalle.com/de/events/alle-events/51160/Nimo",
   "city": "bec",
   "source": "wi-stadthalle"
  },

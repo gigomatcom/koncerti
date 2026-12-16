@@ -287,6 +287,15 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/dilinyo-eloszilveszter-borgore-il-gatter-yankee/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/don1ka-houseparty-akvarium-powered-by-project-808/": {
   "checked": "2026-11-30",
   "clean": {},
@@ -776,6 +785,15 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/lidocain-night-1229/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/lithium-night-classic/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -971,6 +989,18 @@
    "facebook": "https://www.facebook.com/akvariumklub/",
    "instagram": "https://www.instagram.com/akvariumklub/",
    "spotify": "https://open.spotify.com/artist/0KTP3GQtxCTbDadp9GVPWM",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
+ "https://akvariumklub.hu/programok/neurosis/": {
+  "checked": "2026-12-16",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/1KHydwFySZY3YcWyo2q2dF"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "spotify": "https://open.spotify.com/artist/1KHydwFySZY3YcWyo2q2dF",
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
@@ -2935,6 +2965,16 @@
    "instagram": "https://www.instagram.com/slickparty/"
   }
  },
+ "https://core-event.co/events/soma-new-years-wake-d845/": {
+  "checked": "2026-12-16",
+  "clean": {
+   "instagram": "https://www.instagram.com/somasexuality"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/somasexuality"
+  }
+ },
  "https://core-event.co/events/soul-legacy-kino-sc-zagreb-109d/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -4449,6 +4489,18 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6b11c63bd67fccf808d3f02a/": {
+  "checked": "2026-12-16",
+  "clean": {
+   "bandcamp": "https://karlbjora.bandcamp.com/album/power-chords"
+  },
+  "links": {
+   "bandcamp": "https://karlbjora.bandcamp.com/album/power-chords",
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://mochvara.hr/event-detail/6b12944bd67fccf808b2b033/": {
   "checked": "2026-12-04",
   "clean": {},
@@ -4553,6 +4605,29 @@
    "facebook": "https://www.facebook.com/mochvara",
    "instagram": "https://www.instagram.com/mochvara/",
    "spotify": "https://open.spotify.com/artist/602tBNQHNIZL6tsB2RHAV1",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b1bd533852561b292cbd2d2/": {
+  "checked": "2026-12-16",
+  "clean": {
+   "bandcamp": "https://entropistum.bandcamp.com/album/entropist-2",
+   "facebook": "https://www.facebook.com/entropistum/",
+   "instagram": "https://www.instagram.com/parasoul_patch/"
+  },
+  "links": {
+   "bandcamp": "https://entropistum.bandcamp.com/album/entropist-2",
+   "facebook": "https://www.facebook.com/entropistum/",
+   "instagram": "https://www.instagram.com/parasoul_patch/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b21b9d15c77453a329e8998/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
@@ -5650,6 +5725,15 @@
  },
  "https://www.barbanegra.hu/program/pokolgep_20261230": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
+   "instagram": "https://www.instagram.com/barbanegrahungary",
+   "youtube": "https://www.youtube.com/@barbanegrahungary1929"
+  }
+ },
+ "https://www.barbanegra.hu/program/rockstars-not-dead_20270212": {
+  "checked": "2026-12-16",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
@@ -7422,6 +7506,24 @@
    "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
   }
  },
+ "https://www.kinosiska.si/dogodek/bone-winter-groove-2027/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/kinosiska.si/",
+   "instagram": "http://www.instagram.com/kinosiska",
+   "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
+  }
+ },
+ "https://www.kinosiska.si/dogodek/cikcak-koncerti-alostari/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/kinosiska.si/",
+   "instagram": "http://www.instagram.com/kinosiska",
+   "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
+  }
+ },
  "https://www.kinosiska.si/dogodek/cikcak-koncerti-mrfy/": {
   "checked": "2026-11-25",
   "clean": {},
@@ -7546,6 +7648,18 @@
   "checked": "2026-11-12",
   "clean": {},
   "links": {
+   "facebook": "https://www.facebook.com/kinosiska.si/",
+   "instagram": "http://www.instagram.com/kinosiska",
+   "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
+  }
+ },
+ "https://www.kinosiska.si/dogodek/the-canyon-observer-objekt/": {
+  "checked": "2026-12-16",
+  "clean": {
+   "bandcamp": "https://kompostwrks.bandcamp.com/album/objekt"
+  },
+  "links": {
+   "bandcamp": "https://kompostwrks.bandcamp.com/album/objekt",
    "facebook": "https://www.facebook.com/kinosiska.si/",
    "instagram": "http://www.instagram.com/kinosiska",
    "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
@@ -9628,6 +9742,24 @@
  },
  "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25386-koncertni-atelje-dss": {
   "checked": "2026-12-14",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/LjubljanaFestival",
+   "instagram": "https://www.instagram.com/festival_ljubljana",
+   "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
+  }
+ },
+ "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25387-noc-slovenskih-skladateljev": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/LjubljanaFestival",
+   "instagram": "https://www.instagram.com/festival_ljubljana",
+   "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
+  }
+ },
+ "https://www.ljubljanafestival.si/sl/koledar-dogodkov/25388-muzikoloski-simpozij": {
+  "checked": "2026-12-16",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/LjubljanaFestival",

@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-15",
-  "time": "19:30",
-  "title": "Koncert 108. Sezone Zagrebačkog Kvarteta",
-  "venue": "lisM",
-  "genre": "klasika",
-  "price": "15 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/koncert-108-sezone-zagrebackog-kvarteta-3/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
   "date": "2026-12-17",
   "time": "11:00",
   "title": "SLUŠAJ OVO!, glazbeno-scenski program za mlade",
@@ -167,22 +156,22 @@
  {
   "date": "2026-12-31",
   "time": "23:59",
-  "title": "Dječji Božićni Paket: Zalutali u Bajci, Čudnovata Dama Trema, Učimo O Glazbi uz Zagrebačke Soliste",
-  "venue": "lisM",
-  "genre": "djeca",
-  "price": "18 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/djecji-bozicni-paket-br-zalutali-u-bajci-br-cudnov/",
+  "title": "Premium Božićni Paket: Švedski Komorni Orkestar, Marko Tolja, Labuđe Jezero",
+  "venue": "lisV",
+  "genre": "klasika",
+  "price": "85–114 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/premium-bozicni-paket-br-svedski-komorni-orkestar-/",
   "city": "zagreb",
   "source": "lisinski"
  },
  {
   "date": "2026-12-31",
   "time": "23:59",
-  "title": "Premium Božićni Paket: Švedski Komorni Orkestar, Marko Tolja, Labuđe Jezero",
-  "venue": "lisV",
-  "genre": "klasika",
-  "price": "85–114 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/premium-bozicni-paket-br-svedski-komorni-orkestar-/",
+  "title": "Dječji Božićni Paket: Zalutali u Bajci, Čudnovata Dama Trema, Učimo O Glazbi uz Zagrebačke Soliste",
+  "venue": "lisM",
+  "genre": "djeca",
+  "price": "18 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/djecji-bozicni-paket-br-zalutali-u-bajci-br-cudnov/",
   "city": "zagreb",
   "source": "lisinski"
  },

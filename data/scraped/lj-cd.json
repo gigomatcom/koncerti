@@ -1,16 +1,5 @@
 [
  {
-  "date": "2027-03-15",
-  "time": "19:30",
-  "title": "Jeff Mills: Tomorrow Comes the Harvest",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
   "date": "2026-12-19",
   "time": "19:30",
   "title": "Vlado Kreslin: Pelji me še kdaj tja",
@@ -304,6 +293,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/gulzoda-uzbekistan",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-03-15",
+  "time": "",
+  "title": "Jeff Mills: Tomorrow Comes the Harvest",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
   "city": "ljubljana",
   "source": "lj-cd"
  },

@@ -1,60 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "time": "12:14",
-  "title": "Házaság extrákkal 12.14.",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/hazasag-extrakkal-12-14/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
-  "date": "2026-12-14",
-  "time": "",
-  "title": "TELTHÁZ! ANDREA VANZO – kerekesszékes és karzat jegykategóriák",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/andrea-vanzo/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
-  "date": "2026-12-14",
-  "time": "",
-  "title": "TELTHÁZ! ANDREA VANZO – normál jegykategória",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/andrea-vanzo-ultetett/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
-  "date": "2026-12-15",
-  "time": "",
-  "title": "Sztárban Sztár All Stars",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/sztarban-sztar-all-stars/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
-  "date": "2026-12-15",
-  "time": "",
-  "title": "bazsa – MÉGIS FÉNY adventi koncert",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/bazsa-megis-feny-adventi-koncert/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
   "date": "2026-12-18",
   "time": "",
   "title": "Budapest Open Mic 2026 Döntő",
@@ -255,22 +200,22 @@
  {
   "date": "2026-12-27",
   "time": "",
-  "title": "Molnár Tamás ✶ December 27",
+  "title": "TEETH MARKS vendégek: Wasted Struggle, Kazal, Stall",
   "venue": "bp-akvariumklub",
   "genre": "",
   "price": "",
-  "url": "https://akvariumklub.hu/programok/molnar-tamas-nagyhall/",
+  "url": "https://akvariumklub.hu/programok/teeth-marks/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  },
  {
   "date": "2026-12-27",
   "time": "",
-  "title": "TEETH MARKS vendégek: Wasted Struggle, Kazal, Stall",
+  "title": "Molnár Tamás ✶ December 27",
   "venue": "bp-akvariumklub",
   "genre": "",
   "price": "",
-  "url": "https://akvariumklub.hu/programok/teeth-marks/",
+  "url": "https://akvariumklub.hu/programok/molnar-tamas-nagyhall/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  },
@@ -341,6 +286,17 @@
   "source": "bp-akvarium"
  },
  {
+  "date": "2026-12-29",
+  "time": "",
+  "title": "Lidocain Night Évzáró Buli. 100% Magyar Alter",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/lidocain-night-1229/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
   "date": "2026-12-30",
   "time": "",
   "title": "Edm 2010 × Avicii Forever Party // Pre-new Year Party!",
@@ -370,6 +326,17 @@
   "genre": "",
   "price": "",
   "url": "https://akvariumklub.hu/programok/wellwex-pres-udg-pre-n-y-e-2027/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "",
+  "title": "Dilinyó Előszilveszter – BORGORE (IL), GATTER YANKEE",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/dilinyo-eloszilveszter-borgore-il-gatter-yankee/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  },
@@ -766,6 +733,17 @@
   "genre": "",
   "price": "",
   "url": "https://akvariumklub.hu/programok/the-interrupters-us-support-the-suicide-machines-us/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2027-06-25",
+  "time": "",
+  "title": "Neurosis",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/neurosis/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  },

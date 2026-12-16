@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-14T22:44:43+00:00",
+ "run_at": "2026-12-16T01:15:27+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
-   "count": 125
+   "count": 124
   },
   "tvornica": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "mocvara": {
    "ok": true,
-   "count": 16
+   "count": 18
   },
   "dvaosam": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "attack": {
    "ok": true,
-   "count": 3
+   "count": 1
   },
   "vintage": {
    "ok": true,
@@ -36,15 +36,15 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 118
+   "count": 121
   },
   "coreevent": {
    "ok": true,
-   "count": 103
+   "count": 104
   },
   "hnk-opera": {
    "ok": true,
-   "count": 52
+   "count": 50
   },
   "hnk-koncert": {
    "ok": true,
@@ -63,7 +63,7 @@
   },
   "wi-flex": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "wi-planet": {
    "ok": true,
@@ -80,11 +80,11 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 176
+   "count": 175
   },
   "bp-akvarium": {
    "ok": true,
-   "count": 72
+   "count": 70
   },
   "bp-budapestpark": {
    "ok": true,
@@ -92,7 +92,7 @@
   },
   "bp-barbanegra": {
    "ok": true,
-   "count": 43
+   "count": 41
   },
   "bp-a38": {
    "ok": true,
@@ -108,7 +108,7 @@
   },
   "hangtime": {
    "ok": true,
-   "count": 13
+   "count": 12
   },
   "laa": {
    "ok": true,
@@ -116,12 +116,12 @@
   },
   "lauba": {
    "ok": true,
-   "count": 0,
+   "count": 1,
    "note": "samo proba"
   },
   "sax": {
    "ok": true,
-   "count": 2,
+   "count": 6,
    "note": "samo proba"
   },
   "sczg": {
@@ -131,7 +131,7 @@
   },
   "mb-narodnidom": {
    "ok": true,
-   "count": 17,
+   "count": 18,
    "note": "samo proba"
   },
   "mb-stuk": {
@@ -141,12 +141,12 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 10,
+   "count": 12,
    "note": "samo proba"
   },
   "mb-mkc": {
    "ok": true,
-   "count": 15,
+   "count": 14,
    "note": "samo proba"
   },
   "pu-tz": {
@@ -155,12 +155,12 @@
   },
   "pu-ink": {
    "ok": true,
-   "count": 5,
+   "count": 4,
    "note": "samo proba"
   },
   "kinosiska": {
    "ok": true,
-   "count": 2
+   "count": 5
   },
   "orto": {
    "ok": true,

@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "time": "19:00",
-  "title": "Merzouga & Filippa Gojo 'Peatland Paradise – Lieder aus dem Moor'",
-  "venue": "wi-porgybess",
-  "genre": "jazz",
-  "price": "",
-  "url": "https://www.porgy.at/events/stage/1/",
-  "city": "bec",
-  "source": "wi-porgy"
- },
- {
-  "date": "2026-12-15",
-  "time": "20:30",
-  "title": "Waldeck 'Belle & Pop' (A)",
-  "venue": "wi-porgybess",
-  "genre": "jazz",
-  "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
-  "city": "bec",
-  "source": "wi-porgy"
- },
- {
   "date": "2026-12-16",
   "time": "20:30",
   "title": "Ole Mathisen / Sofia Labropoulou / Kenji Herbert 'Unbounded Sounds' (N/GR/J/A)",
@@ -540,12 +518,12 @@
  },
  {
   "date": "2027-02-01",
-  "time": "20:30",
-  "title": "Anna Maurer Quartet 'On her mind' (A)",
+  "time": "19:00",
+  "title": "Dunkhel",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
+  "url": "https://www.porgy.at/events/stage/1/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -573,34 +551,34 @@
  },
  {
   "date": "2027-02-04",
-  "time": "20:30",
-  "title": "Tini Trampler & Playbackdolls 'Steh auf' (A)",
+  "time": "19:00",
+  "title": "Tomáš Novák Solo",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
+  "url": "https://www.porgy.at/events/stage/1/",
   "city": "bec",
   "source": "wi-porgy"
  },
  {
   "date": "2027-02-05",
-  "time": "20:30",
-  "title": "Avec 'The Theatre Tour' (A)",
+  "time": "19:00",
+  "title": "Tomáš Novák Duo",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
+  "url": "https://www.porgy.at/events/stage/1/",
   "city": "bec",
   "source": "wi-porgy"
  },
  {
   "date": "2027-02-06",
-  "time": "20:30",
-  "title": "Driss El Maloumi Trio (MAR)",
+  "time": "19:00",
+  "title": "Tomáš Novák Trio",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/13034/",
+  "url": "https://www.porgy.at/events/stage/1/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -617,12 +595,12 @@
  },
  {
   "date": "2027-02-08",
-  "time": "20:30",
-  "title": "Jorge Rossy Vibes Quartet w/ Milena Casado, Robert Landfermann & Cornelia Nilsson (ESP/D/S)",
+  "time": "19:00",
+  "title": "Elena Arbonies Jauregui 'A Speech About Speechlessness'",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
+  "url": "https://www.porgy.at/events/stage/1/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -694,12 +672,12 @@
  },
  {
   "date": "2027-02-15",
-  "time": "20:30",
-  "title": "Jasper van’t Hof & Reto Weber Duo (NL/CH)",
+  "time": "19:00",
+  "title": "Clara Vetter Trio",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
+  "url": "https://www.porgy.at/events/stage/1/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -711,6 +689,17 @@
   "genre": "jazz",
   "price": "",
   "url": "https://www.porgy.at/events/series/26/",
+  "city": "bec",
+  "source": "wi-porgy"
+ },
+ {
+  "date": "2027-02-17",
+  "time": "19:00",
+  "title": "Simon Mayer & Vincent Pongracz",
+  "venue": "wi-porgybess",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.porgy.at/events/stage/1/",
   "city": "bec",
   "source": "wi-porgy"
  },
@@ -782,12 +771,12 @@
  },
  {
   "date": "2027-02-24",
-  "time": "20:30",
-  "title": "Preinfalk / Vogel / Jardim 'GeoGeMa' (A/BRA)",
+  "time": "19:00",
+  "title": "Lajos Dudas 'The free spirits of the clarinet'",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
+  "url": "https://www.porgy.at/events/stage/1/",
   "city": "bec",
   "source": "wi-porgy"
  },
