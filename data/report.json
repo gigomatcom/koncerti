@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-16T01:15:27+00:00",
+ "run_at": "2026-12-16T16:00:12+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
-   "count": 124
+   "count": 125
   },
   "tvornica": {
    "ok": true,
@@ -36,20 +36,19 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 121
+   "count": 127
   },
   "coreevent": {
    "ok": true,
-   "count": 104
+   "count": 111
   },
   "hnk-opera": {
    "ok": true,
-   "count": 50
+   "count": 52
   },
   "hnk-koncert": {
    "ok": true,
-   "count": 0,
-   "note": "trenutno nema koncerata"
+   "count": 1
   },
   "visitrijeka": {
    "ok": false,
@@ -88,7 +87,7 @@
   },
   "bp-budapestpark": {
    "ok": true,
-   "count": 32
+   "count": 35
   },
   "bp-barbanegra": {
    "ok": true,
@@ -96,7 +95,7 @@
   },
   "bp-a38": {
    "ok": true,
-   "count": 40
+   "count": 41
   },
   "lj-festival": {
    "ok": true,
@@ -155,7 +154,7 @@
   },
   "pu-ink": {
    "ok": true,
-   "count": 4,
+   "count": 5,
    "note": "samo proba"
   },
   "kinosiska": {

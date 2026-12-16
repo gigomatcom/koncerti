@@ -31,6 +31,8 @@ jsonld types:
 <div class=content__programs--date> 16 Dec Sre | 
 <div class=d-flex.date-container> 17 Dec Čet Andrej Predin Andrej Predin Mica pri babici 11.00 Komorni oder Nina Ramšak Marković in Milan Ramšak Marković Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 20.00 Dvorana Frana Ži | https://www.sng-mb.si/event/mica-pri-babici-2/
 <div class=content__programs--date> 17 Dec Čet | 
+<div class=d-flex.date-container> 18 Dec Pet Andrej Predin Andrej Predin Mica pri babici 11.00 Komorni oder | https://www.sng-mb.si/event/mica-pri-babici-2/
+<div class=content__programs--date> 18 Dec Pet | 
 <div class=d-flex.date-container> 16 Dec Sre Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 16 Dec Sre | 
 <div class=d-flex.date-container> 18 Dec Pet Božično-novoletni koncert 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/
@@ -44,6 +46,8 @@ jsonld types:
 <div class=content__programs--date> 16 Dec Sre | 
 <div class=d-flex.date-container> 17 Dec Čet Andrej Predin Andrej Predin Mica pri babici 11.00 Komorni oder Nina Ramšak Marković in Milan Ramšak Marković Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 20.00 Dvorana Frana Ži | https://www.sng-mb.si/event/mica-pri-babici-2/
 <div class=content__programs--date> 17 Dec Čet | 
+<div class=d-flex.date-container> 18 Dec Pet Andrej Predin Andrej Predin Mica pri babici 11.00 Komorni oder | https://www.sng-mb.si/event/mica-pri-babici-2/
+<div class=content__programs--date> 18 Dec Pet | 
 <div class=d-flex.date-container> 16 Dec Sre Peter Iljič Čajkovski Peter Iljič Čajkovski Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 16 Dec Sre | 
 <div class=d-flex.date-container> 18 Dec Pet Božično-novoletni koncert 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/
@@ -68,8 +72,4 @@ jsonld types:
 <div class=news-date> Objavljeno 30. 11. 2026 | 
 <div class=swiper-slide.hover-zoom> Uspešno gostovanje zagrebškega Gledališča Komedija z mjuziklom Radio Dubrava Objavljeno 27. 11. 2026 | https://www.sng-mb.si/2026/11/27/[…]/
 <a class=news-item.d-flex.flex-column> Uspešno gostovanje zagrebškega Gledališča Komedija z mjuziklom Radio Dubrava Objavljeno 27. 11. 2026 | https://www.sng-mb.si/2026/11/27/[…]/
-<div class=news-content> Uspešno gostovanje zagrebškega Gledališča Komedija z mjuziklom Radio Dubrava Objavljeno 27. 11. 2026 | 
-<div class=news-date> Objavljeno 27. 11. 2026 | 
-<div class=swiper-slide.hover-zoom> Ta veseli dan kulture – brezplačno vodstvo po gledališču Objavljeno 26. 11. 2026 | https://www.sng-mb.si/2026/11/26/[…]/
-<a class=news-item.d-flex.flex-column> Ta veseli dan kulture – brezplačno vodstvo po gledališču Objavljeno 26. 11. 2026 | https://www.sng-mb.si/2026/11/26/[…]/
 poveznice (12): https://sngmb.mojekarte.si/si/bozicno-novoletni-koncert/vstopnice-1211331.html https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/ https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/jutra-v-dzeninu/ https://www.sng-mb.si/event/mica-pri-babici-2/ https://www.sng-mb.si/event/netopir-3/ https://www.sng-mb.si/event/prizori-iz-zakonskega-zivljenja/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl

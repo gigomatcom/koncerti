@@ -265,14 +265,14 @@
  },
  {
   "date": "2026-12-20",
-  "time": "20:00",
-  "title": "Lalalar — Istanbulska Psihodelija",
-  "venue": "mocvara",
+  "time": "01:30",
+  "title": "BSH 14th birthday - After the After at Maredo",
+  "venue": "",
   "genre": "",
   "price": "",
-  "url": "https://www.entrio.hr/event/lalalar-istanbulska-psihodelija-34603",
+  "url": "https://www.entrio.hr/event/bsh-14th-birthday-after-the-after-at-maredo-37019",
   "city": "zagreb",
-  "venue_name": "Klub Močvara",
+  "venue_name": "Maredo Zagreb",
   "source": "ulaznice"
  },
  {
@@ -1032,6 +1032,30 @@
   "source": "ulaznice"
  },
  {
+  "date": "2027-02-22",
+  "time": "20:00",
+  "title": "Lalalar — Istanbulska Psihodelija",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/lalalar-istanbulska-psihodelija-34603",
+  "city": "zagreb",
+  "venue_name": "Klub Močvara",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-02-26",
+  "time": "20:00",
+  "title": "Rock Massacre Festival - Nick Cave Vs. Cranberries",
+  "venue": "hardplace",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/rock-massacre-festival-nick-cave-vs-cranberries-37022",
+  "city": "zagreb",
+  "venue_name": "Hard Place",
+  "source": "ulaznice"
+ },
+ {
   "date": "2027-02-26",
   "time": "21:15",
   "title": "Six Pack: 30 God. Albuma Fabrička Greška",
@@ -1053,6 +1077,18 @@
   "url": "https://www.entrio.hr/event/k-pop-mania-vol2-36345",
   "city": "zagreb",
   "venue_name": "Kino SC",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-02-27",
+  "time": "20:00",
+  "title": "Rock Massacre Festival - Iron Maiden Vs. Manowar",
+  "venue": "hardplace",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/rock-massacre-festival-iron-maiden-vs-manowar-37021",
+  "city": "zagreb",
+  "venue_name": "Hard Place",
   "source": "ulaznice"
  },
  {
@@ -1164,6 +1200,18 @@
   "source": "ulaznice"
  },
  {
+  "date": "2027-03-12",
+  "time": "22:00",
+  "title": "Giuseppe Ottaviani & Ruben de Ronde",
+  "venue": "boogaloo",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/giuseppe-ottaviani-ruben-de-ronde-boogaloo-37015",
+  "city": "zagreb",
+  "venue_name": "Klub Boogaloo",
+  "source": "ulaznice"
+ },
+ {
   "date": "2027-03-13",
   "time": "20:00",
   "title": "Bunt. - In the Albumround",
@@ -1231,6 +1279,18 @@
   "genre": "",
   "price": "",
   "url": "https://www.entrio.hr/event/future-scope-w-daria-kolosova-36847",
+  "city": "zagreb",
+  "venue_name": "Klub Boogaloo",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-04-03",
+  "time": "23:00",
+  "title": "The Shapeshifters",
+  "venue": "boogaloo",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/the-shapeshifters-37023",
   "city": "zagreb",
   "venue_name": "Klub Boogaloo",
   "source": "ulaznice"
@@ -1413,6 +1473,18 @@
   "url": "https://www.entrio.hr/event/metal-church-36877",
   "city": "zagreb",
   "venue_name": "Klub Boogaloo",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-06-29",
+  "time": "21:00",
+  "title": "Iggy Pop u Areni Pula",
+  "venue": "pu-arena",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/iggy-pop-u-areni-pula-36951",
+  "city": "pula",
+  "venue_name": "Arena Pula",
   "source": "ulaznice"
  },
  {

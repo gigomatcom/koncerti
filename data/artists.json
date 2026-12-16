@@ -2121,6 +2121,11 @@
   "checked": "2026-11-08",
   "query": "brzeguze w"
  },
+ "bsh 14th birthday": {
+  "checked": "2026-12-16",
+  "query": "BSH 14th birthday",
+  "v": 2
+ },
  "bsh amphitheatre pula 2027": {
   "checked": "2026-11-20",
   "query": "BSH Amphitheatre Pula 2027.",
@@ -2221,6 +2226,11 @@
  "bunt": {
   "checked": "2026-12-10",
   "query": "Bunt.",
+  "v": 2
+ },
+ "buntai u vintageu": {
+  "checked": "2026-12-16",
+  "query": "Buntai u Vintageu",
   "v": 2
  },
  "buzzcocks": {
@@ -3821,6 +3831,25 @@
   "checked": "2026-11-08",
   "query": "Drugi Plan"
  },
+ "dubioza kolektiv": {
+  "checked": "2026-12-16",
+  "country": "BA",
+  "genre": "",
+  "links": {
+   "bandcamp": "https://dubiozakolektiv.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/334496",
+   "facebook": "https://www.facebook.com/dubioza",
+   "instagram": "https://www.instagram.com/dubiozagram/",
+   "soundcloud": "https://soundcloud.com/dubioza-kolektiv",
+   "spotify": "https://open.spotify.com/artist/02IFYoziC7CpQRK8fbehUY",
+   "web": "https://dubioza.org/",
+   "youtube": "https://www.youtube.com/dubiozatv"
+  },
+  "mbid": "8ba46d6a-ed97-4e05-b946-85a8ef93e688",
+  "name": "Dubioza Kolektiv",
+  "query": "Dubioza Kolektiv",
+  "v": 2
+ },
  "dubstep is dead w proove": {
   "checked": "2026-11-28",
   "query": "Dubstep is Dead W Proove",
@@ -4839,6 +4868,16 @@
   "mbid": "6ceec05f-3ba8-4128-a578-c7a87d622070",
   "name": "frytz",
   "query": "frytz",
+  "v": 2
+ },
+ "fujcinela bojs": {
+  "checked": "2026-12-16",
+  "country": "RS",
+  "genre": "",
+  "links": {},
+  "mbid": "e14bd188-cc39-487e-9a81-1d8c88511abe",
+  "name": "FUJČINELA BOJS",
+  "query": "Fujčinela Bojs",
   "v": 2
  },
  "funky town": {
@@ -5909,6 +5948,21 @@
  "ich war noch niemals in new york": {
   "checked": "2026-11-27",
   "query": "Ich war noch niemals in New York",
+  "v": 2
+ },
+ "idem": {
+  "checked": "2026-12-16",
+  "country": "HR",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/201846157",
+   "instagram": "https://www.instagram.com/antunidem/",
+   "spotify": "https://open.spotify.com/artist/4HYEur8TGJLnEirRq06oon",
+   "youtube": "https://www.youtube.com/channel/UCR34N9vY-khUVBe76_R_IoQ"
+  },
+  "mbid": "9771c5c2-9db5-4434-9840-bbdf9022adbf",
+  "name": "IDEM",
+  "query": "Idem",
   "v": 2
  },
  "idu hobiti": {
@@ -7379,6 +7433,11 @@
   "query": "koncert",
   "v": 2
  },
+ "koncert mire vlahovic": {
+  "checked": "2026-12-16",
+  "query": "Koncert Mire Vlahović",
+  "v": 2
+ },
  "koncert orkestra greenhill club big band": {
   "checked": "2026-11-11",
   "query": "Koncert orkestra Greenhill Club big band",
@@ -7740,6 +7799,11 @@
   "query": "Kytes",
   "v": 2
  },
+ "kza": {
+  "checked": "2026-12-16",
+  "query": "Kza",
+  "v": 2
+ },
  "la boheme": {
   "checked": "2026-11-10",
   "country": "ES",
@@ -8054,6 +8118,11 @@
  "lets dance heute": {
   "checked": "2026-12-07",
   "query": "Let's Dance Heute",
+  "v": 2
+ },
+ "letu stuke u sax u": {
+  "checked": "2026-12-16",
+  "query": "Letu Štuke u Sax-u!",
   "v": 2
  },
  "lexington": {
@@ -8524,6 +8593,11 @@
  "lunar midnight": {
   "checked": "2026-11-21",
   "query": "Lunar Midnight",
+  "v": 2
+ },
+ "lunarni dadadisko": {
+  "checked": "2026-12-16",
+  "query": "Lunarni DaDaDisko",
   "v": 2
  },
  "lungau big band": {
@@ -9088,6 +9162,11 @@
   "mbid": "875aedb2-c6f7-40c9-b5d6-a5957046253d",
   "name": "Mavi Phoenix",
   "query": "Mavi Phoenix",
+  "v": 2
+ },
+ "mavid": {
+  "checked": "2026-12-16",
+  "query": "Mavid",
   "v": 2
  },
  "max raabe": {
@@ -10438,6 +10517,11 @@
   "query": "NTO",
   "v": 2
  },
+ "nu metal mish mash 5 2 2027 klub palach": {
+  "checked": "2026-12-16",
+  "query": "Nu Metal Mish Mash | 5. 2. 2027. | Klub Palach",
+  "v": 2
+ },
  "nusa planinc": {
   "checked": "2026-12-10",
   "query": "Nuša Planinc",
@@ -10758,6 +10842,11 @@
   "query": "Ossian",
   "v": 2
  },
+ "other": {
+  "checked": "2026-12-16",
+  "query": "other",
+  "v": 2
+ },
  "otvoreni poziv za kratke stripove za 9 izdanje ohohozina": {
   "checked": "2026-11-15",
   "query": "Otvoreni poziv za kratke stripove za 9. izdanje OHOHOzina",
@@ -10815,6 +10904,11 @@
  "panic room croatia": {
   "checked": "2026-12-10",
   "query": "Panic Room Croatia",
+  "v": 2
+ },
+ "parade remember": {
+  "checked": "2026-12-16",
+  "query": "Parádé Remember",
   "v": 2
  },
  "parasoul patch": {
@@ -11399,6 +11493,22 @@
   "query": "PulaP Reggae Station",
   "v": 2
  },
+ "punnany massif": {
+  "checked": "2026-12-16",
+  "country": "HU",
+  "genre": "",
+  "links": {
+   "facebook": "https://www.facebook.com/PunnanyMassif",
+   "instagram": "https://www.instagram.com/punnanymassif/",
+   "spotify": "https://open.spotify.com/artist/6cOn5jBriFvJ1qy817VmMD",
+   "web": "http://www.punnanymassif.hu/",
+   "youtube": "https://www.youtube.com/channel/UCP8gTiU_oZpR_E4dGmojK0g"
+  },
+  "mbid": "28939452-1af8-46d6-94be-88187af6a7ee",
+  "name": "Punnany Massif",
+  "query": "Punnany Massif",
+  "v": 2
+ },
  "purpendicular ian paice 20th anniversary tour 2027": {
   "checked": "2026-11-11",
   "query": "Purpendicular*Ian Paice '20th Anniversary Tour 2027'",
@@ -11614,6 +11724,11 @@
  "rebellia 1991": {
   "checked": "2026-11-10",
   "query": "Rebellia [1991",
+  "v": 2
+ },
+ "recital tomislava jukica": {
+  "checked": "2026-12-16",
+  "query": "Recital Tomislava Jukića",
   "v": 2
  },
  "reckoning dead dog summer my own enemy dead end buried": {
@@ -14445,6 +14560,23 @@
   "query": "The Scratch",
   "v": 2
  },
+ "the shapeshifters": {
+  "checked": "2026-12-16",
+  "country": "GB",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/71005",
+   "facebook": "https://www.facebook.com/theshapeshifters",
+   "instagram": "https://www.instagram.com/theshapeshifters/",
+   "spotify": "https://open.spotify.com/artist/60FV7KyxIH9FH1uq7u8inP",
+   "web": "http://www.shapeshifters.co.uk/",
+   "youtube": "https://www.youtube.com/channel/UCt3TpvfIYjPqlA_DbWHwJrg"
+  },
+  "mbid": "f43b00ef-66cd-4c60-9c81-2c55236b5006",
+  "name": "The Shapeshifters",
+  "query": "The Shapeshifters",
+  "v": 2
+ },
  "the sisters of mercy": {
   "checked": "2026-12-11",
   "query": "The Sisters of Mercy",
@@ -15556,6 +15688,11 @@
   "mbid": "d9fccd7c-a14c-4c1a-8a3b-17d05b2f549c",
   "name": "Warhaus",
   "query": "Warhaus",
+  "v": 2
+ },
+ "wayfarer": {
+  "checked": "2026-12-16",
+  "query": "Wayfarer",
   "v": 2
  },
  "wednesday night prayer orchestra": {

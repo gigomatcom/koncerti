@@ -1744,6 +1744,14 @@
    "instagram": "https://www.instagram.com/el_ej_ej/"
   }
  },
+ "https://core-event.co/events/buntai-u-vintageu-5-godina-geneze-5655/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
+  }
+ },
  "https://core-event.co/events/buzzcocks-u-tvornici-kulture-5a29": {
   "checked": "2026-11-10",
   "clean": {},
@@ -1994,6 +2002,14 @@
    "instagram": "https://www.instagram.com/yemhr/"
   }
  },
+ "https://core-event.co/events/fujcinela-bojs-vintage-industrial-7e46/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
+  }
+ },
  "https://core-event.co/events/grad-peter-north-pole-klub-palach-7013/": {
   "checked": "2026-11-16",
   "clean": {},
@@ -2056,6 +2072,14 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/tvornicakulture/"
+  }
+ },
+ "https://core-event.co/events/idem-regenerator-zabok-4f7c/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/zcuk_regenerator/"
   }
  },
  "https://core-event.co/events/incident-13da/": {
@@ -2298,6 +2322,14 @@
    "instagram": "https://www.instagram.com/pogonkulturerijeka/"
   }
  },
+ "https://core-event.co/events/kza-x-venok-x-vekac-x-faberge-u-vintageu-9f29/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
+  }
+ },
  "https://core-event.co/events/lady-gaga-mother-monster-all-night-f8dc/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -2320,6 +2352,14 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/core_event/"
+  }
+ },
+ "https://core-event.co/events/letu-stuke-u-sax-u-19032027-68d5/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/el_ej_ej/"
   }
  },
  "https://core-event.co/events/los-caballeros-mariachi-ae1a/": {
@@ -2406,6 +2446,14 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/betterconnection._/"
+  }
+ },
+ "https://core-event.co/events/mavid-vintage-industrial-c18d/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
   }
  },
  "https://core-event.co/events/metaklapa-10-godina-a-cappella-metala-a613/": {
@@ -2584,6 +2632,14 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/novaevents.cro"
+  }
+ },
+ "https://core-event.co/events/nu-metal-mish-mash-5-2-2027-klub-palach-4c5b/": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/core_event/"
   }
  },
  "https://core-event.co/events/ocean-of-another-u-zagrebu-5ab4/": {
@@ -5300,6 +5356,15 @@
    "youtube": "https://www.youtube.com/user/A38Captain"
   }
  },
+ "https://www.a38.hu/en/program/wayfarer-us-1": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
  "https://www.a38.hu/en/program/zanzibar-hu-30575": {
   "checked": "2026-11-10",
   "clean": {},
@@ -6001,6 +6066,18 @@
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
+ "https://www.budapestpark.hu/jegyvasarlas/event/dubioza-kolektiv-2027-06-24": {
+  "checked": "2026-12-16",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/02IFYoziC7CpQRK8fbehUY"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/02IFYoziC7CpQRK8fbehUY",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
  "https://www.budapestpark.hu/jegyvasarlas/event/enter-shikari-2027-06-06": {
   "checked": "2026-12-09",
   "clean": {
@@ -6157,6 +6234,27 @@
    "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
    "instagram": "https://www.instagram.com/budapestpark/",
    "spotify": "https://open.spotify.com/artist/0kefKIzkoDXLQ4qmn72pu7",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
+ "https://www.budapestpark.hu/jegyvasarlas/event/parade-remember-2027-08-28": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
+ "https://www.budapestpark.hu/jegyvasarlas/event/punnany-massif-2027-04-22": {
+  "checked": "2026-12-16",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/6cOn5jBriFvJ1qy817VmMD"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/6cOn5jBriFvJ1qy817VmMD",
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
@@ -7145,6 +7243,14 @@
    "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
   }
  },
+ "https://www.hnk.hr/hr/koncert/predstave/evo-mene-srce-moje/#14.02.18.00": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
  "https://www.hnk.hr/hr/koncert/predstave/haydn-mozart-i-sax/#22.11.11.00": {
   "checked": "2026-11-10",
   "clean": {},
@@ -7297,6 +7403,14 @@
    "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
   }
  },
+ "https://www.hnk.hr/hr/opera/predstave/koncert-mire-vlahović/#24.01.18.00": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
  "https://www.hnk.hr/hr/opera/predstave/la-bohème/#12.12.18.00": {
   "checked": "2026-11-10",
   "clean": {},
@@ -7441,6 +7555,14 @@
    "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
   }
  },
+ "https://www.hnk.hr/hr/opera/predstave/tomislav-jukić-recital-ljubav-i-more-glazbeno-putovanje-od-sjevera-prema-jugu/#10.01.18.00": {
+  "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
  "https://www.hnk.hr/hr/opera/predstave/vještica-hillary-i-uvrijeđeni-kontrabas/#19.12.10.00": {
   "checked": "2026-11-19",
   "clean": {},
@@ -7526,6 +7648,15 @@
  },
  "https://www.kinosiska.si/dogodek/cikcak-koncerti-mrfy/": {
   "checked": "2026-11-25",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/kinosiska.si/",
+   "instagram": "http://www.instagram.com/kinosiska",
+   "youtube": "https://www.youtube.com/channel/UCw3zJE1u5h8IMdewKB8I3UA"
+  }
+ },
+ "https://www.kinosiska.si/dogodek/dada-disko/": {
+  "checked": "2026-12-16",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/kinosiska.si/",
@@ -7879,6 +8010,15 @@
  },
  "https://www.lisinski.hr/hr/dogadanja/beethoven-9-kanconijer-br-zbor-i-simfonijski-orkes/": {
   "checked": "2026-11-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet-3/": {
+  "checked": "2026-12-16",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/www.lisinski.hr",

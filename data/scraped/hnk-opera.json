@@ -55,6 +55,17 @@
   "source": "hnk-opera"
  },
  {
+  "date": "2027-01-10",
+  "time": "18:00",
+  "title": "Recital Tomislava Jukića: Ljubav i more – glazbeno putovanje od sjevera prema jugu",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/opera/predstave/tomislav-jukić-recital-ljubav-i-more-glazbeno-putovanje-od-sjevera-prema-jugu/#10.01.18.00",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
   "date": "2027-01-11",
   "time": "19:30",
   "title": "Aida",
@@ -117,6 +128,17 @@
   "genre": "opera",
   "price": "",
   "url": "https://www.hnk.hr/hr/opera/predstave/nikola-šubić-zrinjski/#21.01.19.30",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-01-24",
+  "time": "18:00",
+  "title": "Koncert Mire Vlahović",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/opera/predstave/koncert-mire-vlahović/#24.01.18.00",
   "city": "zagreb",
   "source": "hnk-opera"
  },

@@ -4,7 +4,7 @@ jsonld types:
 <tr class=> 18. 12. / 20:00 dvorana Katedrala KINO ŠIŠKA X MLADINA: BOB VYLAN Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/kino-siska-x-mladina-bob-vylan/
 <tr class=> 19. 01. / 17:00 dvorana Katedrala CIKCAK KONCERTI: Alo!Stari Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/cikcak-koncerti-alostari/
 <tr class=> 21. 01. / 20:00 dvorana Katedrala THE CANYON OBSERVER: Objekt Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/the-canyon-observer-objekt/
-<tr class=> 24. 01. / 11:00 dvorana Komuna BONE WINTER GROOVE 2027 Glasba vstop prost | https://www.kinosiska.si/dogodek/bone-winter-groove-2027/
+<tr class=> 23. 01. / 10:00 dvorana Katedrala Lunarni DaDaDisko Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/dada-disko/
 <a class=no-hover> Glasba 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | https://www.kinosiska.si/dogodek/ment-ljubljana-2027/
 <div class=card-event-full-width> Glasba 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | 
 <div class=header> Glasba 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | 
@@ -33,10 +33,10 @@ jsonld types:
 <a class=no-hover> Glasba 17. 12. / čet  / 20:00 IZŠTEKANIH 7 I RAZPRODANO koncert | https://www.kinosiska.si/dogodek/izstekanih-7-2/
 <article class=card-event-small> Glasba 17. 12. / čet  / 20:00 IZŠTEKANIH 7 I RAZPRODANO koncert | 
 <div class=content.pass-on-hover> 17. 12. / čet  / 20:00 IZŠTEKANIH 7 I RAZPRODANO koncert | 
-<div class=col-md-4.mt-1> Glasba 24. 01. / ned  / 11:00 BONE WINTER GROOVE 2027 predstavitveni dogodek | https://www.kinosiska.si/dogodek/bone-winter-groove-2027/
-<a class=no-hover> Glasba 24. 01. / ned  / 11:00 BONE WINTER GROOVE 2027 predstavitveni dogodek | https://www.kinosiska.si/dogodek/bone-winter-groove-2027/
-<article class=card-event-small> Glasba 24. 01. / ned  / 11:00 BONE WINTER GROOVE 2027 predstavitveni dogodek | 
-<div class=content.pass-on-hover> 24. 01. / ned  / 11:00 BONE WINTER GROOVE 2027 predstavitveni dogodek | 
+<div class=col-md-4.mt-1> Glasba 23. 01. / sob  / 10:00 družinski clubbing Lunarni DaDaDisko ples in delavnice | https://www.kinosiska.si/dogodek/dada-disko/
+<a class=no-hover> Glasba 23. 01. / sob  / 10:00 družinski clubbing Lunarni DaDaDisko ples in delavnice | https://www.kinosiska.si/dogodek/dada-disko/
+<article class=card-event-small> Glasba 23. 01. / sob  / 10:00 družinski clubbing Lunarni DaDaDisko ples in delavnice | 
+<div class=content.pass-on-hover> 23. 01. / sob  / 10:00 družinski clubbing Lunarni DaDaDisko ples in delavnice | 
 <div class=col-md-8.mt-1> Vizualna umetnost 01. 10.                                    - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | https://www.kinosiska.si/dogodek/dogodki-v-dobrivagi/
 <a class=no-hover> Vizualna umetnost 01. 10.                                    - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | https://www.kinosiska.si/dogodek/dogodki-v-dobrivagi/
 <div class=card-event-featured> Vizualna umetnost 01. 10.                                    - 31. 12. DOGODKI V DOBRIVAGI razstave, delavnice, pogovori, predavanja... | 
