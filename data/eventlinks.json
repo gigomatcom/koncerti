@@ -2382,6 +2382,14 @@
    "instagram": "https://www.instagram.com/el_ej_ej/"
   }
  },
+ "https://core-event.co/events/lil-zoo-drito-ispod-5df1/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
+  }
+ },
  "https://core-event.co/events/los-caballeros-mariachi-ae1a/": {
   "checked": "2026-11-18",
   "clean": {
@@ -2485,6 +2493,14 @@
   "links": {
    "facebook": "https://www.facebook.com/metaklapa",
    "instagram": "https://www.instagram.com/metaklapa"
+  }
+ },
+ "https://core-event.co/events/miriiam-drito-ispod-d1c8/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
   }
  },
  "https://core-event.co/events/mmv-2026-herme-sensemble-traces-7f7e/": {
@@ -2742,6 +2758,14 @@
    "instagram": "https://www.instagram.com/scenaribnjak/"
   }
  },
+ "https://core-event.co/events/petkom-prije-ponoci-scena-piano-mary-may-hrvoje-galler-7322/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/scenaribnjak/"
+  }
+ },
  "https://core-event.co/events/petkom-prije-ponoci-scena-piano-ricardo-luque-i-zlatan-doslic-d909/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -2885,6 +2909,14 @@
    "instagram": "https://www.instagram.com/abba.ring/"
   }
  },
+ "https://core-event.co/events/rouzi-drito-ispod-0ba6/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
+  }
+ },
  "https://core-event.co/events/ruzno-pace-u-tvornici-ee19": {
   "checked": "2026-11-10",
   "clean": {},
@@ -3007,6 +3039,14 @@
  },
  "https://core-event.co/events/sjena-u-tvornici-9b4a": {
   "checked": "2026-12-14",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
+  }
+ },
+ "https://core-event.co/events/skywalkeri-drito-ispod-49a0/": {
+  "checked": "2026-12-17",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/share.php",
@@ -3539,6 +3579,14 @@
  },
  "https://dvaosam.com/event-detail/6b0ec69a795ced87d38f6198/": {
   "checked": "2026-12-13",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/jabuka2.8",
+   "instagram": "https://www.instagram.com/jabuka2.8"
+  }
+ },
+ "https://dvaosam.com/event-detail/6b23fbb62a48277ae2b092ac/": {
+  "checked": "2026-12-17",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/jabuka2.8",
@@ -4919,6 +4967,15 @@
    "youtube": "https://www.youtube.com/user/A38Captain"
   }
  },
+ "https://www.a38.hu/en/program/fanna-fi-allah": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
  "https://www.a38.hu/en/program/fish-32486": {
   "checked": "2026-11-11",
   "clean": {},
@@ -6273,6 +6330,15 @@
  },
  "https://www.budapestpark.hu/jegyvasarlas/event/parade-remember-2027-08-28": {
   "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
+ "https://www.budapestpark.hu/jegyvasarlas/event/parade-remember-after-2027-08-28": {
+  "checked": "2026-12-17",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
@@ -8043,6 +8109,24 @@
   }
  },
  "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-br-beethoven-full/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-za-ciklus-beetho-2/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-za-ciklus-beethove/": {
   "checked": "2026-12-17",
   "clean": {},
   "links": {

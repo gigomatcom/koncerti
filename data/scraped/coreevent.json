@@ -2,18 +2,6 @@
  {
   "date": "2026-12-17",
   "time": "19:00",
-  "title": "Ane Paška - Salon za uljepšavanje duše",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/salon-za-uljepsavanje-duse-b34e/",
-  "city": "zagreb",
-  "venue_name": "Velika dvorana",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-17",
-  "time": "19:00",
   "title": "Avatar",
   "venue": "boogaloo",
   "genre": "",
@@ -21,30 +9,6 @@
   "url": "https://core-event.co/events/avatar-u-zagrebu-4d53/",
   "city": "zagreb",
   "venue_name": "Boogaloo",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-17",
-  "time": "20:00",
-  "title": "Božićni Koncert Prohaska Big Banda",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/bozicni-koncert-prohaska-big-banda-e133/",
-  "city": "zagreb",
-  "venue_name": "KUC Travno",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-17",
-  "time": "21:00",
-  "title": "Silente u Sax-u!",
-  "venue": "sax",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/silente-u-sax-u-5b70/",
-  "city": "zagreb",
-  "venue_name": "SAX club",
   "source": "coreevent"
  },
  {
@@ -468,6 +432,30 @@
   "source": "coreevent"
  },
  {
+  "date": "2027-01-15",
+  "time": "",
+  "title": "Rouzi - Drito Ispod",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/rouzi-drito-ispod-0ba6/",
+  "city": "zagreb",
+  "venue_name": "Drito Ispod",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-01-15",
+  "time": "22:00",
+  "title": "PETKOM PRIJE PONOĆI: Scena Piano - Mary May & Hrvoje Galler",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/petkom-prije-ponoci-scena-piano-mary-may-hrvoje-galler-7322/",
+  "city": "zagreb",
+  "venue_name": "Foaje, Scena Piano",
+  "source": "coreevent"
+ },
+ {
   "date": "2027-01-16",
   "time": "20:00",
   "title": "Axiom Dejana Terzića",
@@ -576,6 +564,18 @@
   "source": "coreevent"
  },
  {
+  "date": "2027-01-29",
+  "time": "",
+  "title": "Lil Zoo - Drito Ispod",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/lil-zoo-drito-ispod-5df1/",
+  "city": "zagreb",
+  "venue_name": "Drito Ispod",
+  "source": "coreevent"
+ },
+ {
   "date": "2027-01-30",
   "time": "16:00",
   "title": "Mask&ball",
@@ -669,6 +669,18 @@
   "url": "https://core-event.co/events/nu-metal-mish-mash-5-2-2027-klub-palach-4c5b/",
   "city": "rijeka",
   "venue_name": "Klub Palach",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-02-05",
+  "time": "",
+  "title": "Miriiam - Drito Ispod",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/miriiam-drito-ispod-d1c8/",
+  "city": "zagreb",
+  "venue_name": "Drito Ispod",
   "source": "coreevent"
  },
  {
@@ -813,6 +825,18 @@
   "url": "https://core-event.co/events/abop-future-retro-boogaloo-zagreb-96a7/",
   "city": "zagreb",
   "venue_name": "Boogaloo",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-02-19",
+  "time": "",
+  "title": "Skywalkeri - Drito Ispod",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/skywalkeri-drito-ispod-49a0/",
+  "city": "zagreb",
+  "venue_name": "Drito Ispod",
   "source": "coreevent"
  },
  {
@@ -1317,6 +1341,18 @@
   "url": "https://core-event.co/events/scouting-for-girls-u-tvornici-kulture-e78f/",
   "city": "zagreb",
   "venue_name": "TVORNICA KULTURE",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "19:00",
+  "title": "Ane Paška - Salon za uljepšavanje duše",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/salon-za-uljepsavanje-duse-b34e/",
+  "city": "zagreb",
+  "venue_name": "Velika dvorana",
   "source": "coreevent"
  }
 ]

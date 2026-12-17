@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-17",
-  "time": "20:00",
-  "title": "Shantel & Bucovina Club Soundsystem (DE)",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/program/shantel-bucovina-club-soundsystem-de-31120",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
   "date": "2026-12-18",
   "time": "19:40",
   "title": "FISH! - Kockásinges évzáró + Mirror 10",
@@ -67,7 +56,7 @@
  },
  {
   "date": "2026-12-30",
-  "time": "20:00",
+  "time": "19:30",
   "title": "Anima Sound System: 30 years of Hungarian Astronaut",
   "venue": "bp-a38shipa38",
   "genre": "dj",
@@ -90,7 +79,7 @@
  {
   "date": "2027-01-16",
   "time": "17:00",
-  "title": "Fusion Conspiracy Minifeszt: Gorg & Benzol, Salmon Footsteps + guests",
+  "title": "Fusion Conspiracy Minifeszt: Gorg & Benzol, Salmon Footsteps, Plesni, The Gangtet, Hidroliq",
   "venue": "bp-a38shipa38",
   "genre": "",
   "price": "",
@@ -319,17 +308,6 @@
   "source": "bp-a38"
  },
  {
-  "date": "2027-04-10",
-  "time": "19:00",
-  "title": "Tramhaus (NL)",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/program/tramhaus-nl-31934",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
   "date": "2027-04-15",
   "time": "19:00",
   "title": "Dressed Like Boys (BE)",
@@ -436,6 +414,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.a38.hu/en/program/prong-us",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-09-17",
+  "time": "20:00",
+  "title": "Music of the Mystics: Sufi Qawwali Night with Fanna-Fi-Allah",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/program/fanna-fi-allah",
   "city": "budimpesta",
   "source": "bp-a38"
  },

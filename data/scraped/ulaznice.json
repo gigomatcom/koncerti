@@ -1,41 +1,5 @@
 [
  {
-  "date": "2026-12-16",
-  "time": "20:00",
-  "title": "Dancing Queen - ABBA Tribute Band",
-  "venue": "boogaloo",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/dancing-queen-abba-tribute-band-35515",
-  "city": "zagreb",
-  "venue_name": "Klub Boogaloo",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-16",
-  "time": "22:00",
-  "title": "Džejla Ramović",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/dzejla-ramovic-mint-club-36579",
-  "city": "zagreb",
-  "venue_name": "Club Mint",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-16",
-  "time": "23:00",
-  "title": "Balkan Bunker",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/balkan-bunker-out-bunker-ilica-16-36727",
-  "city": "zagreb",
-  "venue_name": "Out Bunker",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-17",
   "time": "21:15",
   "title": "Lika Kolorado",

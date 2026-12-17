@@ -3104,6 +3104,11 @@
   "query": "Danielle Nicole",
   "v": 2
  },
+ "danse macabre w": {
+  "checked": "2026-12-17",
+  "query": "Danse Macabre w",
+  "v": 2
+ },
  "dartagnan": {
   "checked": "2026-11-09",
   "country": "DE",
@@ -3283,6 +3288,24 @@
   "mbid": "67468e38-0c90-4318-b2d2-0c18b7b1e144",
   "name": "Deep Forest",
   "query": "Deep Forest",
+  "v": 2
+ },
+ "deep purple": {
+  "checked": "2026-12-17",
+  "country": "GB",
+  "genre": "rock",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/864",
+   "facebook": "https://www.facebook.com/officialdeeppurple",
+   "instagram": "https://www.instagram.com/deeppurple_official/",
+   "soundcloud": "https://soundcloud.com/deeppurple",
+   "spotify": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf",
+   "web": "https://deeppurple.com/",
+   "youtube": "https://www.youtube.com/channel/UC3SF_Sa_dVWQ09m88nvsXrg"
+  },
+  "mbid": "79491354-3d83-40e3-9d8e-7592d58d790a",
+  "name": "Deep Purple",
+  "query": "Deep Purple",
   "v": 2
  },
  "deluxe": {
@@ -8203,6 +8226,11 @@
   "query": "Lil Frakk",
   "v": 2
  },
+ "lil zoo": {
+  "checked": "2026-12-17",
+  "query": "Lil Zoo",
+  "v": 2
+ },
  "lima len": {
   "checked": "2026-11-11",
   "query": "Lima Len",
@@ -9564,6 +9592,11 @@
   "query": "Mireille Mathieu",
   "v": 2
  },
+ "miriiam": {
+  "checked": "2026-12-17",
+  "query": "Miriiam",
+  "v": 2
+ },
  "miroslav ilic": {
   "checked": "2026-11-09",
   "country": "RS",
@@ -9937,6 +9970,11 @@
  "muriel grossmann quartet": {
   "checked": "2026-11-10",
   "query": "Muriel Grossmann Quartet",
+  "v": 2
+ },
+ "music of the mystics": {
+  "checked": "2026-12-17",
+  "query": "Music of the Mystics",
   "v": 2
  },
  "musicity acoustic duo": {
@@ -12136,6 +12174,16 @@
   "query": "ROTTING CHRIST",
   "v": 2
  },
+ "rouzi": {
+  "checked": "2026-12-17",
+  "country": "RS",
+  "genre": "",
+  "links": {},
+  "mbid": "40aa8ae7-e393-4051-a29e-01b718a8c69f",
+  "name": "Rouzi",
+  "query": "Rouzi",
+  "v": 2
+ },
  "roy bianco": {
   "checked": "2026-11-11",
   "query": "Roy Bianco",
@@ -12998,6 +13046,11 @@
  "skolski sat s ladom": {
   "checked": "2026-11-08",
   "query": "Školski Sat s Ladom"
+ },
+ "skywalkeri": {
+  "checked": "2026-12-17",
+  "query": "Skywalkeri",
+  "v": 2
  },
  "slajd dejting event": {
   "checked": "2026-11-08",

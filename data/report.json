@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-17T11:42:58+00:00",
+ "run_at": "2026-12-17T21:15:59+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -35,13 +35,12 @@
    "note": "trenutno nema koncerata"
   },
   "ulaznice": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.ulaznice.hr/web/category/1"
+   "ok": true,
+   "count": 126
   },
   "coreevent": {
    "ok": true,
-   "count": 110
+   "count": 113
   },
   "hnk-opera": {
    "ok": true,
@@ -88,7 +87,7 @@
   },
   "bp-budapestpark": {
    "ok": true,
-   "count": 35
+   "count": 36
   },
   "bp-barbanegra": {
    "ok": true,
@@ -96,7 +95,7 @@
   },
   "bp-a38": {
    "ok": true,
-   "count": 41
+   "count": 40
   },
   "lj-festival": {
    "ok": true,
@@ -151,7 +150,7 @@
   },
   "pu-tz": {
    "ok": true,
-   "count": 47
+   "count": 48
   },
   "pu-ink": {
    "ok": true,

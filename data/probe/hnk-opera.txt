@@ -1,6 +1,6 @@
 title: HNK - Opera
 jsonld types: 
-bez prepoznatih datuma; html bytes=459669
+bez prepoznatih datuma; html bytes=459821
 api/json hints: /hr/raspored/, /hr/raspored/?predstava=NORMA, /hr/raspored/?predstava=aida-nova, /hr/raspored/?predstava=cabaret, /hr/raspored/?predstava=godine, /hr/raspored/?predstava=gospoda-glembajevi, /hr/raspored/?predstava=idealan-muž, /hr/raspored/?predstava=iza-kulisa, /hr/raspored/?predstava=kazimirs-colours-rossini-cards, /hr/raspored/?predstava=la-bohème, /hr/raspored/?predstava=maria-stuart, /hr/raspored/?predstava=[…], /hr/raspored/?predstava=nikola-šubić-zrinjski, /hr/raspored/?predstava=orašarr2025, /hr/raspored/?predstava=osam-sati-ne-čini-dan
 <select class=third.filter-select> Sve kategorije Opera Drama Balet Koncert Ostalo ZAGREBAČKI OPERNI FESTIVAL HNK2 HNK2EU
 <div class=item.keep-img-ratio> Pet 18 Opera Giacomo Puccini La Bohème Glavna pozornica HNK 19:30 Glavna pozornica HNK Pretplata 8 Ulaznice u slobodnoj prodaji Rasprodano
