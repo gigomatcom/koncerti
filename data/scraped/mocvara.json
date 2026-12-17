@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-16",
-  "time": "20:00",
-  "title": "Dragstvo i jedinstvo x Kefirno nebo x Sjemenište",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6aedb55538551ff50fbda0bd/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-17",
   "time": "21:00",
   "title": "The Canyon Observer, Umiru",
@@ -128,6 +117,17 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6b11c63bd67fccf808d3f02a/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2027-01-21",
+  "time": "21:00",
+  "title": "Kaery Ann, Cold Venus Revisited",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b1144f0aa37cb2e972551f8/",
   "city": "zagreb",
   "source": "mocvara"
  },

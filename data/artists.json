@@ -1531,6 +1531,11 @@
   "query": "Bed by 10PM",
   "v": 2
  },
+ "beethoven 200 paket ulaznica": {
+  "checked": "2026-12-17",
+  "query": "Beethoven 200 Paket Ulaznica",
+  "v": 2
+ },
  "belano": {
   "checked": "2026-11-10",
   "country": "HU",
@@ -3504,6 +3509,11 @@
  "die schlagernacht des jahres 2026 heute": {
   "checked": "2026-12-05",
   "query": "Die Schlagernacht des Jahres 2026 Heute",
+  "v": 2
+ },
+ "die schlagernacht des jahres 2027": {
+  "checked": "2026-12-17",
+  "query": "Die Schlagernacht des Jahres 2027",
   "v": 2
  },
  "die strottern": {
@@ -6858,6 +6868,11 @@
   "query": "K-pop Mania Vol.2",
   "v": 2
  },
+ "kaery ann": {
+  "checked": "2026-12-17",
+  "query": "Kaery Ann",
+  "v": 2
+ },
  "kafansko vece 2026": {
   "checked": "2026-12-10",
   "query": "Kafansko Veče 2026",
@@ -8817,6 +8832,16 @@
   "query": "Mammoth",
   "v": 2
  },
+ "mangroove": {
+  "checked": "2026-12-17",
+  "country": "HR",
+  "genre": "",
+  "links": {},
+  "mbid": "3e5e94c9-f76f-4ea1-a521-e17c335f79e6",
+  "name": "Mangroove",
+  "query": "Mangroove",
+  "v": 2
+ },
  "mangroove u vintageu": {
   "checked": "2026-12-10",
   "query": "MANGROOVE u Vintageu",
@@ -9615,6 +9640,11 @@
  "mocvarna nova godina": {
   "checked": "2026-12-12",
   "query": "Močvarna Nova godina",
+  "v": 2
+ },
+ "moderne drustvene igre": {
+  "checked": "2026-12-17",
+  "query": "Moderne Društvene Igre",
   "v": 2
  },
  "modestep": {
@@ -11524,6 +11554,11 @@
   "query": "Purpendicular*Ian Paice '20th Anniversary Tour 2027'",
   "v": 2
  },
+ "pustaj nulte": {
+  "checked": "2026-12-17",
+  "query": "Puštaj Nulte!",
+  "v": 2
+ },
  "pynzenyk": {
   "checked": "2026-11-10",
   "query": "Pynzenyk",
@@ -12832,6 +12867,16 @@
   "query": "Sinatra",
   "v": 2
  },
+ "singrlice": {
+  "checked": "2026-12-17",
+  "country": "",
+  "genre": "",
+  "links": {},
+  "mbid": "4ef9ce8a-0a7b-4803-9198-f15ac413651d",
+  "name": "Singrlice",
+  "query": "Singrlice",
+  "v": 2
+ },
  "sinisa tamamovic": {
   "checked": "2026-11-09",
   "country": "",
@@ -13388,6 +13433,11 @@
  "sretno i veselo": {
   "checked": "2026-12-09",
   "query": "Sretno i veselo",
+  "v": 2
+ },
+ "stand up show special": {
+  "checked": "2026-12-17",
+  "query": "Stand Up Show Special",
   "v": 2
  },
  "stardust rockstars not dead": {
@@ -15687,6 +15737,11 @@
  "vuco": {
   "checked": "2026-12-10",
   "query": "VUCO",
+  "v": 2
+ },
+ "wake up 1230 koncert": {
+  "checked": "2026-12-17",
+  "query": "Wake Up 1230 koncert",
   "v": 2
  },
  "waldeck belle": {

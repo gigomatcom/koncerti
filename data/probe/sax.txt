@@ -3,7 +3,7 @@ jsonld types: Organization, ImageObject, WebSite, SearchAction, EntryPoint
 <article class=event-card.reveal> 26.11., 27.11., 2.12, 3.12., 4.12., 10.12., 11.12., 16.12., 17.12. Silente Koncert Silente se vraća u Sax odraditi čak osam koncerata! Kupi ulaznicu online Dostupno i na blagajni kluba Silente | https://core-event.co/en/events/silente-u-sax-u-5b70/
 <div class=event-card-date> 26.11., 27.11., 2.12, 3.12., 4.12., 10.12., 11.12., 16.12., 17.12. | 
 <div class=event-card-date> nedjelja, 20.12. | 
-<article class=event-card.reveal> petak, 19.1 Šajeta u Saxu! Koncert Zimski, a neki bi rekli i novogodišnji, Šajo sprema se u subotu, 16. siječnja prirediti još jednu nezaboravnu veselicu u Saxu Kupi ulaznicu online Šajeta u Saxu! | https://tickets.hangtimeagency.com/event-detail-hr/6ab5f2cb67139d9d81e6fc35/
+<article class=event-card.reveal> subota, 16.1 Šajeta u Saxu! Koncert Zimski, a neki bi rekli i novogodišnji, Šajo sprema se u subotu, 16. siječnja prirediti još jednu nezaboravnu veselicu u Saxu Kupi ulaznicu online Šajeta u Saxu! | https://tickets.hangtimeagency.com/event-detail-hr/6ab5f2cb67139d9d81e6fc35/
 <div class=event-card-body> Šajeta u Saxu! Koncert Zimski, a neki bi rekli i novogodišnji, Šajo sprema se u subotu, 16. siječnja prirediti još jednu nezaboravnu veselicu u Saxu Kupi ulaznicu online | https://tickets.hangtimeagency.com/event-detail-hr/6ab5f2cb67139d9d81e6fc35/
 <article class=event-card.reveal> petak, 29.1. Podočnjaci koncert Vrijem je da Podočnjaci ponovno naprave najjači party za najjače fanove u najjačem gradu! Kupi ulaznicu online Dostupno i na blagajni kluba Podočnjaci | https://core-event.co/events/podocnjaci-0b88/
 <div class=event-card-date> petak, 29.1. | 
@@ -11,4 +11,4 @@ jsonld types: Organization, ImageObject, WebSite, SearchAction, EntryPoint
 <div class=event-card-date> Subota, 20.2. | 
 <div class=event-card-date> petak, 5.3. | 
 <div class=event-card-date> subota, 10.4. | 
-poveznice (5): https://core-event.co/en/events/silente-u-sax-u-5b70/ https://core-event.co/events/podocnjaci-0b88/ https://core-event.co/events/[…]/ https://hangtimeagency.com/hr/event/[…]/?fbclid=[…]#tickets https://tickets.hangtimeagency.com/event-detail-hr/6ab5f2cb67139d9d81e6fc35/
+poveznice (6): https://core-event.co/en/events/silente-u-sax-u-5b70/ https://core-event.co/events/podocnjaci-0b88/ https://core-event.co/events/tibor-u-sax-u-467d/ https://core-event.co/events/[…]/ https://hangtimeagency.com/hr/event/[…]/?fbclid=[…]#tickets https://tickets.hangtimeagency.com/event-detail-hr/6ab5f2cb67139d9d81e6fc35/

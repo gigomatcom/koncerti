@@ -156,22 +156,22 @@
  {
   "date": "2026-12-31",
   "time": "23:59",
-  "title": "Dječji Božićni Paket: Zalutali u Bajci, Čudnovata Dama Trema, Učimo O Glazbi uz Zagrebačke Soliste",
-  "venue": "lisM",
-  "genre": "djeca",
-  "price": "18 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/djecji-bozicni-paket-br-zalutali-u-bajci-br-cudnov/",
+  "title": "Premium Božićni Paket: Švedski Komorni Orkestar, Marko Tolja, Labuđe Jezero",
+  "venue": "lisV",
+  "genre": "klasika",
+  "price": "85–114 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/premium-bozicni-paket-br-svedski-komorni-orkestar-/",
   "city": "zagreb",
   "source": "lisinski"
  },
  {
   "date": "2026-12-31",
   "time": "23:59",
-  "title": "Premium Božićni Paket: Švedski Komorni Orkestar, Marko Tolja, Labuđe Jezero",
-  "venue": "lisV",
-  "genre": "klasika",
-  "price": "85–114 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/premium-bozicni-paket-br-svedski-komorni-orkestar-/",
+  "title": "Dječji Božićni Paket: Zalutali u Bajci, Čudnovata Dama Trema, Učimo O Glazbi uz Zagrebačke Soliste",
+  "venue": "lisM",
+  "genre": "djeca",
+  "price": "18 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/djecji-bozicni-paket-br-zalutali-u-bajci-br-cudnov/",
   "city": "zagreb",
   "source": "lisinski"
  },
@@ -288,6 +288,17 @@
  {
   "date": "2027-01-30",
   "time": "19:30",
+  "title": "Beethoven 200 Paket Ulaznica – Beethoven Full",
+  "venue": "lisinski",
+  "genre": "",
+  "price": "233–259 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-br-beethoven-full/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-01-30",
+  "time": "19:30",
   "title": "LISINSKI SUBOTOM ŠVEDSKI KOMORNI ORKESTAR MARTIN FRÖST, klarinet i umjetničko vodstvo",
   "venue": "lisV",
   "genre": "klasika",
@@ -315,6 +326,39 @@
   "genre": "",
   "price": "30–50 €",
   "url": "https://www.lisinski.hr/hr/dogadanja/goran-karan-br-30-za-30-br-30-godina-moje-glazbe-i/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-02-03",
+  "time": "19:00",
+  "title": "Beethoven 200 Paket Ulaznica za Ciklus Beethoven 32",
+  "venue": "lisM",
+  "genre": "",
+  "price": "85 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-za-ciklus-beetho-2/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-02-03",
+  "time": "19:00",
+  "title": "Beethoven 200 Paket Ulaznica za Cikluse Beethoven u Podne i Beethoven 32",
+  "venue": "lisM",
+  "genre": "",
+  "price": "142 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-za-cikluse-beethov/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-02-03",
+  "time": "19:00",
+  "title": "Beethoven 32 Arsen Dalibaltayan, Glasovir",
+  "venue": "lisM",
+  "genre": "klasika",
+  "price": "20 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-32-br-arsen-dalibaltayan-glasovir/",
   "city": "zagreb",
   "source": "lisinski"
  },
@@ -660,6 +704,17 @@
   "source": "lisinski"
  },
  {
+  "date": "2027-03-03",
+  "time": "19:00",
+  "title": "Beethoven 32 Aljoša Jurinić, Glasovir",
+  "venue": "lisM",
+  "genre": "klasika",
+  "price": "30 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-32-br-aljosa-jurinic-glasovir/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
   "date": "2027-03-04",
   "time": "19:30",
   "title": "Majstorski Ciklus SO HRT-a Vrtlog Plesa, Vihor Rata Ana María Patiño-osorio, Dirigentica Ziyang Zhao, Violončelo",
@@ -788,6 +843,28 @@
   "genre": "klasika",
   "price": "40–60 €",
   "url": "https://www.lisinski.hr/hr/dogadanja/lisinski-subotom-br-orkestar-nacionalne-akademije-/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-03-14",
+  "time": "12:00",
+  "title": "Beethoven 200 Paket Ulaznica za Ciklus Beethoven u Podne",
+  "venue": "lisM",
+  "genre": "",
+  "price": "66 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-za-ciklus-beethove/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-03-14",
+  "time": "12:00",
+  "title": "Beethoven u Podne Hrvatski Gudački Kvartet",
+  "venue": "lisM",
+  "genre": "klasika",
+  "price": "13 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet/",
   "city": "zagreb",
   "source": "lisinski"
  },
@@ -1023,6 +1100,17 @@
   "source": "lisinski"
  },
  {
+  "date": "2027-04-11",
+  "time": "12:00",
+  "title": "Beethoven u Podne Hrvatski Gudački Kvartet",
+  "venue": "lisM",
+  "genre": "klasika",
+  "price": "13 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet-2/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
   "date": "2027-04-13",
   "time": "20:00",
   "title": "Indie Ikone Tindersticks",
@@ -1118,6 +1206,17 @@
   "genre": "djeca",
   "price": "15 €",
   "url": "https://www.lisinski.hr/hr/dogadanja/zagrebacka-filharmonija-br-minimini-ciklus-br-na-6/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-05-05",
+  "time": "19:00",
+  "title": "BEETHOVEN 32 IVAN KRPAN, glasovir",
+  "venue": "lisM",
+  "genre": "klasika",
+  "price": "20 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-32-br-ivan-krpan-glasovir/",
   "city": "zagreb",
   "source": "lisinski"
  },
@@ -1353,6 +1452,17 @@
   "source": "lisinski"
  },
  {
+  "date": "2027-06-09",
+  "time": "19:00",
+  "title": "Beethoven 32 Lovre Marušić, Glasovir",
+  "venue": "lisM",
+  "genre": "klasika",
+  "price": "30 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-32-br-lovre-marusic-glasovir/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
   "date": "2027-06-12",
   "time": "19:30",
   "title": "Zagrebačka Filharmonija Plavi Ciklus Dawid Runtz, Dirigent Fazil Say, Klavir",
@@ -1371,6 +1481,39 @@
   "genre": "klasika",
   "price": "18 €",
   "url": "https://www.lisinski.hr/hr/dogadanja/73-koncertna-sezona-zagrebackih-solista-br-ilya-gr/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-10-03",
+  "time": "12:00",
+  "title": "Beethoven u Podne Hrvatski Gudački Kvartet",
+  "venue": "lisM",
+  "genre": "klasika",
+  "price": "13 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet-4/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-11-28",
+  "time": "12:00",
+  "title": "Beethoven u Podne Hrvatski Gudački Kvartet",
+  "venue": "lisM",
+  "genre": "klasika",
+  "price": "13 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet-5/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-12-19",
+  "time": "12:00",
+  "title": "Beethoven u Podne Hrvatski Gudački Kvartet",
+  "venue": "lisM",
+  "genre": "klasika",
+  "price": "13 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet-6/",
   "city": "zagreb",
   "source": "lisinski"
  }

@@ -442,7 +442,7 @@
  {
   "date": "2027-01-15",
   "time": "",
-  "title": "A Várhegyutca bemutatja: MAXIHESSZ",
+  "title": "A Várhegyutca bemutatja: MAXIHESSZ Vendég: Obadu, Baraka Tribe",
   "venue": "bp-akvariumklub",
   "genre": "",
   "price": "",
@@ -678,6 +678,17 @@
   "genre": "",
   "price": "",
   "url": "https://akvariumklub.hu/programok/corneus-eskuvo-gyalon/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2027-03-26",
+  "time": "",
+  "title": "Wake Up 1230 koncert // Let her dance tour",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/wake-up-1230-koncert-let-her-dance-tour/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  },

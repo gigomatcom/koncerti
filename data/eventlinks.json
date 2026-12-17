@@ -1349,6 +1349,18 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/wake-up-1230-koncert-let-her-dance-tour/": {
+  "checked": "2026-12-17",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/0dhS6P8rOzsZZGOd7gplaM"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "spotify": "https://open.spotify.com/artist/0dhS6P8rOzsZZGOd7gplaM",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/wannabe-best-of-90s-00s-11-21/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -4550,6 +4562,20 @@
    "facebook": "https://www.facebook.com/liveskullofficia",
    "instagram": "https://instagram.com/liveskull_official",
    "spotify": "https://open.spotify.com/artist/2AecJPGsp2GZr8HgtHGPsE",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b1144f0aa37cb2e972551f8/": {
+  "checked": "2026-12-17",
+  "clean": {
+   "facebook": "https://www.facebook.com/kaeryann/",
+   "instagram": "https://www.instagram.com/kaery.ann/",
+   "spotify": "https://open.spotify.com/artist/5fyWgPHjsdMY9xcNciixy2"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/kaeryann/",
+   "instagram": "https://www.instagram.com/kaery.ann/",
+   "spotify": "https://open.spotify.com/artist/5fyWgPHjsdMY9xcNciixy2",
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
@@ -8016,6 +8042,51 @@
    "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
   }
  },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-br-beethoven-full/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-32-br-aljosa-jurinic-glasovir/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-32-br-arsen-dalibaltayan-glasovir/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-32-br-ivan-krpan-glasovir/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-32-br-lovre-marusic-glasovir/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
  "https://www.lisinski.hr/hr/dogadanja/beethoven-9-kanconijer-br-zbor-i-simfonijski-orkes/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -8025,8 +8096,53 @@
    "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
   }
  },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet-2/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
  "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet-3/": {
   "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet-4/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet-5/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet-6/": {
+  "checked": "2026-12-17",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet/": {
+  "checked": "2026-12-17",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/www.lisinski.hr",
@@ -11434,6 +11550,11 @@
  },
  "https://www.stadthalle.com/de/events/alle-events/51660/Gabriel-Iglesias": {
   "checked": "2026-12-14",
+  "clean": {},
+  "links": {}
+ },
+ "https://www.stadthalle.com/de/events/alle-events/51662/Die-Schlagernacht-des-Jahres-2027": {
+  "checked": "2026-12-17",
   "clean": {},
   "links": {}
  },
