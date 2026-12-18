@@ -1,7 +1,5 @@
 title: Program dogodkov Narodni dom Maribor - Narodni dom Maribor
 jsonld types: 
-<div class=event-row> čet 17 dec 2026 18:00 Priporočamo Mladi za mlade: Praznični koncert mladih jazz glasbenikov Koncert Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/[…]/
-<div class=flag> čet 17 dec 2026 18:00 | 
 <div class=event-row> pet 18 dec 2026 17:00 Priporočamo Bajka o koščeni piščali Predstava Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/bajka-o-kosceni-piscali/
 <div class=flag> pet 18 dec 2026 17:00 | 
 <div class=event-row> sob 19 dec 2026 10:00 Priporočamo Kdo prezimuje na Vilinskem vrtu? Zelena nit Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/kdo-prezimuje-na-vilinskem-vrtu/
@@ -41,7 +39,9 @@ jsonld types:
 <div class=flag> čet 7 jan 2027 20:30 | 
 <div class=event-row> pet 8 jan 2027 19:00 TV Poper v živo Komedija 22 € - 24 € e-nakup Preberite več | https://nd-mb.si/dogodek/tv-poper-v-zivo/
 <div class=flag> pet 8 jan 2027 19:00 | 
-<div class=event-row> tor 12 jan 2027 17:30 tor 12 jan 2027 20:30 Prireditev drugega organizatorja Janezi 3 Komedija 40 € - 30 € e-nakup Preberite več | https://nd-mb.si/dogodek/janezi-3-2/
+<div class=event-row> sre 27 jan 2027 20:30 sre 27 jan 2027 17:30 tor 12 jan 2027 17:30 tor 12 jan 2027 20:30 Prireditev drugega organizatorja Janezi 3 Komedija 40 € - 30 € e-nakup Preberite več | https://nd-mb.si/dogodek/janezi-3-2/
+<div class=flag> sre 27 jan 2027 20:30 | 
+<div class=flag> sre 27 jan 2027 17:30 | 
 <div class=flag> tor 12 jan 2027 17:30 | 
 <div class=flag> tor 12 jan 2027 20:30 | 
 <div class=event-row> sre 13 jan 2027 11:00 čet 14 jan 2027 11:00 čet 14 jan 2027 15:00 Zvonki odmevi: Metalofon Mladinski cikel Komentirani koncert Za šole - Za šole e-nakup Preberite več | https://nd-mb.si/dogodek/zvonki-odmevi-metalofon/
@@ -55,9 +55,9 @@ jsonld types:
 <div class=event-row> čet 14 jan 2027 20:00 sob 16 jan 2027 20:00 Na ženskah svet stoji Gledališče 7 €  - 10 € e-nakup Preberite več | https://nd-mb.si/dogodek/ziz-na-zenskah-svet-stoji/
 <div class=flag> čet 14 jan 2027 20:00 | 
 <div class=flag> sob 16 jan 2027 20:00 | 
-<div class=event-row> pet 15 jan 2027 20:00 pon 15 feb 2027 20:00 PERICA 2.0 Pro Max Abonma Komedija 2026/2027 22 € - 24 € e-nakup Preberite več | https://nd-mb.si/dogodek/perica-2-0-pro-max/
+<div class=event-row> pet 15 jan 2027 20:00 pon 15 feb 2027 20:00 Razprodano PERICA 2.0 Pro Max Abonma Komedija 2026/2027 22 € - 24 € e-nakup Preberite več | https://nd-mb.si/dogodek/perica-2-0-pro-max/
 <div class=flag> pet 15 jan 2027 20:00 | 
 <div class=flag> pon 15 feb 2027 20:00 | 
 <div class=event-row> ned 17 jan 2027 11:00 O kravi, ki je lajala v luno Abonma Kekec 8 € - 8 € e-nakup Preberite več | https://nd-mb.si/dogodek/o-kravi-ki-je-lajala-v-luno/
 <div class=flag> ned 17 jan 2027 11:00 | 
-poveznice (29): /narodni-dom-maribor/programski-sklopi/festivali/ https://nd-mb.mojekarte.si/si/koncert-stirih/vstopnice-1239035.html https://nd-mb.si/dogodek/[…]/ https://nd-mb.si/dogodek/[…]/ https://nd-mb.si/narodni-dom-maribor/o-narodnem-domu-maribor/koncertna-poslovalnica/ https://nd-mb.si/narodni-dom-maribor/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/abomna-kekec/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/abonma-komedija/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/art-kamp/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festival-lent/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festival-maribor/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festivali/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/jazz-v-narodnem-domu/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/komorni-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/kulturni-dnevnik/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/lastna-produkcija/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/mladinski-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/orkestrski-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/promenadni-koncerti/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/vetrinjski-dvor/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/vilinsko-mesto/ https://nd-mb.si/tag/komentirani-koncert/
+poveznice (28): /narodni-dom-maribor/programski-sklopi/festivali/ https://nd-mb.mojekarte.si/si/koncert-stirih/vstopnice-1239035.html https://nd-mb.si/dogodek/[…]/ https://nd-mb.si/narodni-dom-maribor/o-narodnem-domu-maribor/koncertna-poslovalnica/ https://nd-mb.si/narodni-dom-maribor/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/abomna-kekec/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/abonma-komedija/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/art-kamp/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festival-lent/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festival-maribor/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festivali/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/jazz-v-narodnem-domu/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/komorni-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/kulturni-dnevnik/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/lastna-produkcija/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/mladinski-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/orkestrski-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/promenadni-koncerti/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/vetrinjski-dvor/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/vilinsko-mesto/ https://nd-mb.si/tag/komentirani-koncert/ https://nd-mb.si/tag/koncert/

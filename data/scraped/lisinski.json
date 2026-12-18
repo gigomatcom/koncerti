@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-17",
-  "time": "11:00",
-  "title": "SLUŠAJ OVO!, glazbeno-scenski program za mlade",
-  "venue": "lisV",
-  "genre": "",
-  "price": "10 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/slusaj-ovo-br-glazbeno-scenski-program-za-mlade-2/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
   "date": "2026-12-18",
   "time": "19:30",
   "title": "Zagrebačka Filharmonija Crveni Ciklus Lionel Meunier, Dirigent Antiphonus Ansambl Solisti",
@@ -332,17 +321,6 @@
  {
   "date": "2027-02-03",
   "time": "19:00",
-  "title": "Beethoven 200 Paket Ulaznica za Cikluse Beethoven u Podne i Beethoven 32",
-  "venue": "lisM",
-  "genre": "",
-  "price": "142 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-za-cikluse-beethov/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
-  "date": "2027-02-03",
-  "time": "19:00",
   "title": "Beethoven 32 Arsen Dalibaltayan, Glasovir",
   "venue": "lisM",
   "genre": "klasika",
@@ -359,6 +337,17 @@
   "genre": "",
   "price": "85 €",
   "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-za-ciklus-beetho-2/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-02-03",
+  "time": "19:00",
+  "title": "Beethoven 200 Paket Ulaznica za Cikluse Beethoven u Podne i Beethoven 32",
+  "venue": "lisM",
+  "genre": "",
+  "price": "142 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-za-cikluse-beethov/",
   "city": "zagreb",
   "source": "lisinski"
  },
@@ -607,22 +596,22 @@
  {
   "date": "2027-02-23",
   "time": "20:00",
-  "title": "Ima Neka Tajna Veza",
-  "venue": "lisV",
-  "genre": "",
-  "price": "32–55 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/ima-neka-tajna-veza/",
+  "title": "Glazbeni Umjetnici Zagrebu Goran Filipec, Klavir",
+  "venue": "lisM",
+  "genre": "klasika",
+  "price": "15 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/glazbeni-umjetnici-zagrebu-br-goran-filipec-klavir/",
   "city": "zagreb",
   "source": "lisinski"
  },
  {
   "date": "2027-02-23",
   "time": "20:00",
-  "title": "Glazbeni Umjetnici Zagrebu Goran Filipec, Klavir",
-  "venue": "lisM",
-  "genre": "klasika",
-  "price": "15 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/glazbeni-umjetnici-zagrebu-br-goran-filipec-klavir/",
+  "title": "Ima Neka Tajna Veza",
+  "venue": "lisV",
+  "genre": "",
+  "price": "32–55 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/ima-neka-tajna-veza/",
   "city": "zagreb",
   "source": "lisinski"
  },
@@ -849,22 +838,22 @@
  {
   "date": "2027-03-14",
   "time": "12:00",
-  "title": "Beethoven u Podne Hrvatski Gudački Kvartet",
+  "title": "Beethoven 200 Paket Ulaznica za Ciklus Beethoven u Podne",
   "venue": "lisM",
-  "genre": "klasika",
-  "price": "13 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet/",
+  "genre": "",
+  "price": "66 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-za-ciklus-beethove/",
   "city": "zagreb",
   "source": "lisinski"
  },
  {
   "date": "2027-03-14",
   "time": "12:00",
-  "title": "Beethoven 200 Paket Ulaznica za Ciklus Beethoven u Podne",
+  "title": "Beethoven u Podne Hrvatski Gudački Kvartet",
   "venue": "lisM",
-  "genre": "",
-  "price": "66 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-za-ciklus-beethove/",
+  "genre": "klasika",
+  "price": "13 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet/",
   "city": "zagreb",
   "source": "lisinski"
  },

@@ -1,44 +1,22 @@
 [
  {
-  "date": "2026-12-17",
-  "time": "",
-  "title": "THE NEBRASKA EXPERIENCE – Jimi Hendrix & Janis Joplin Tribute Band",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "13 €",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/the-nebraska-experience-jimi-hendrix-janis-joplin-tribute-band/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
-  "date": "2026-12-17",
-  "time": "",
-  "title": "TORUL – One night in Ljubljana",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "15 €",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/torul-one-night-in-ljubljana-2/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
   "date": "2026-12-18",
   "time": "",
   "title": "Predbožični Orto 80’S PARTY",
   "venue": "lj-orto",
   "genre": "dj",
-  "price": "8–10 €",
+  "price": "",
   "url": "https://www.orto-bar.com/dogodki/dj/predbozicni-orto-80s-party/",
   "city": "ljubljana",
   "source": "orto"
  },
  {
-  "date": "2026-12-18",
+  "date": "2027-01-21",
   "time": "",
   "title": "HEARTS OF STONES -Rolling Stones Tribute Band",
   "venue": "lj-orto",
   "genre": "",
-  "price": "10–15 €",
+  "price": "",
   "url": "https://www.orto-bar.com/dogodki/koncerti/hearts-of-stones-rolling-stones-tribute-band-2/",
   "city": "ljubljana",
   "source": "orto"
@@ -73,6 +51,28 @@
   "genre": "",
   "price": "10–13 €",
   "url": "https://www.orto-bar.com/dogodki/koncerti/psycho-sys-system-of-a-down-tribute-band-2/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "",
+  "title": "Orto Razpaljotka",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "20 €",
+  "url": "https://www.orto-bar.com/dogodki/dj/orto-razpaljotka/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2027-01-02",
+  "time": "",
+  "title": "GREEN IDIOT- Green Day Tribute Band",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "12–16 €",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/green-idiot-green-day-tribute-band-2/",
   "city": "ljubljana",
   "source": "orto"
  }

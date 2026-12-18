@@ -1,41 +1,5 @@
 [
  {
-  "date": "2026-12-17",
-  "time": "21:15",
-  "title": "Lika Kolorado",
-  "venue": "vintage",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/lika-kolorado-34973",
-  "city": "zagreb",
-  "venue_name": "Vintage Industrial Bar",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-17",
-  "time": "23:00",
-  "title": "OVERTIME - Christmas Edition",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/overtime-christmas-edition-36636",
-  "city": "zagreb",
-  "venue_name": "EX club",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-17",
-  "time": "23:00",
-  "title": "Subsuelo",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/subsuelo-out-bunker-ilica-16-36730",
-  "city": "zagreb",
-  "venue_name": "Out Bunker",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-18",
   "time": "21:00",
   "title": "Alen Vitasović & Šajeta: Exportdrvo Rijeka",

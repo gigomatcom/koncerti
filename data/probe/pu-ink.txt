@@ -1,9 +1,9 @@
 title: Istarsko narodno kazalište Gradsko kazalište Pula
 jsonld types: WebPage, ReadAction, BreadcrumbList, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
-<div class=performance-grid-item.anim-up> 17. prosinca 2026. 20:00 h Grupa Magazin BOŽIĆ U INK Više o predstavi | https://www.ink.hr/repertoire/bozic-u-ink/
-<div class=performance-item-schedule> 17. prosinca 2026. 20:00 h | 
 <div class=performance-grid-item.anim-up> 18. prosinca 2026. 20:00 h Puhački orkestar grada Pule BLAGDANSKI KONCERT Više o predstavi | https://www.ink.hr/repertoire/blagdanski-koncert/
 <div class=performance-item-schedule> 18. prosinca 2026. 20:00 h | 
 <div class=performance-grid-item.anim-up> 19. prosinca 2026. 19:00 h Studio ZARO TRADICIONALNI BOŽIĆNI KONCERT Više o predstavi | https://www.ink.hr/repertoire/tradicionalni-bozicni-koncert/
 <div class=performance-item-schedule> 19. prosinca 2026. 19:00 h | 
+<div class=performance-grid-item.anim-up> 21. prosinca 2026. 19:00 h Art Dance BOŽIĆNA PLESNA PRODUKCIJA Više o predstavi | https://www.ink.hr/repertoire/bozicna-plesna-produkcija/
+<div class=performance-item-schedule> 21. prosinca 2026. 19:00 h | 
 poveznice (4): https://www.ink.hr/[…]/ https://www.ink.hr/[…]/ https://www.ink.hr/repertoire/blagdanski-koncert/ https://www.ink.hr/repertoire/tradicionalni-bozicni-koncert/

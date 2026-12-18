@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-17",
-  "time": "19:00",
-  "title": "Avatar",
-  "venue": "boogaloo",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/avatar-u-zagrebu-4d53/",
-  "city": "zagreb",
-  "venue_name": "Boogaloo",
-  "source": "coreevent"
- },
- {
   "date": "2026-12-18",
   "time": "",
   "title": "Božićno čudo",
@@ -1107,12 +1095,12 @@
   "date": "2027-04-19",
   "time": "",
   "title": "Morad // Eu/uk Tour 2027 // Zagreb",
-  "venue": "tvornica",
+  "venue": "bocarski",
   "genre": "",
   "price": "",
   "url": "https://core-event.co/events/morad-euuk-tour-2027-zagreb-2856/",
   "city": "zagreb",
-  "venue_name": "Tvornica Kulture",
+  "venue_name": "Boćarski Dom",
   "source": "coreevent"
  },
  {
@@ -1341,18 +1329,6 @@
   "url": "https://core-event.co/events/scouting-for-girls-u-tvornici-kulture-e78f/",
   "city": "zagreb",
   "venue_name": "TVORNICA KULTURE",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-17",
-  "time": "19:00",
-  "title": "Ane Paška - Salon za uljepšavanje duše",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/salon-za-uljepsavanje-duse-b34e/",
-  "city": "zagreb",
-  "venue_name": "Velika dvorana",
   "source": "coreevent"
  }
 ]
