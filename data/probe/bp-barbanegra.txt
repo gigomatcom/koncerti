@@ -1,11 +1,11 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 18 DEC PÉN Red Stage BIKINI - Karácsonyi Nagykoncert Kapunyitás: 18:30 Elérhető Részletek | /program/bikini_20261218
-<div class=body> 18 DEC PÉN Red Stage BIKINI - Karácsonyi Nagykoncert Kapunyitás: 18:30 Elérhető Részletek | /program/bikini_20261218
+<article class=event-card> 18 DEC PÉN Red Stage BIKINI - Karácsonyi Nagykoncert Kapunyitás: 18:30 Lezárva Részletek | /program/bikini_20261218
+<div class=body> 18 DEC PÉN Red Stage BIKINI - Karácsonyi Nagykoncert Kapunyitás: 18:30 Lezárva Részletek | /program/bikini_20261218
 <div class=top-row> 18 DEC PÉN Red Stage | 
 <div class=date-stamp> 18 DEC PÉN | 
-<article class=event-card> 18 DEC PÉN Red Stage PARADICE FESTIVAL Kapunyitás: 23:00 Csak online Részletek | /program/paradice-festival_20261218
-<div class=body> 18 DEC PÉN Red Stage PARADICE FESTIVAL Kapunyitás: 23:00 Csak online Részletek | /program/paradice-festival_20261218
+<article class=event-card> 18 DEC PÉN Red Stage PARADICE FESTIVAL Kapunyitás: 23:00 Lezárva Részletek | /program/paradice-festival_20261218
+<div class=body> 18 DEC PÉN Red Stage PARADICE FESTIVAL Kapunyitás: 23:00 Lezárva Részletek | /program/paradice-festival_20261218
 <div class=top-row> 18 DEC PÉN Red Stage | 
 <div class=date-stamp> 18 DEC PÉN | 
 <article class=event-card> 19 DEC SZO Red Stage DEPRESSZIÓ - Budapest Kapunyitás: 19:30 Elérhető Részletek | /program/depresszio-budapest_20261219
@@ -60,4 +60,4 @@ jsonld types:
 <div class=body> 03 FEB SZER Red Stage HOLLYWOOD UNDEAD Programkezdés: 19:00 Sold Out Részletek | /program/hollywood-undead_20270203
 <div class=top-row> 03 FEB SZER Red Stage | 
 <div class=date-stamp> 03 FEB SZER | 
-poveznice (62): /program/akcioegyseg-35_20270306 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20261218 /program/black-veil-brides_20270206 /program/cannibal-corpse_20270927 /program/carcass_20270313 /program/[…] /program/daughtry-static-x_20270606 /program/depresszio-budapest_20261219 /program/dragonforce_20270427 /program/edda-muvek_20261220 /program/[…] /program/firkin_20270319 /program/god-save-the-queen_20270619 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…]
+poveznice (63): /program/akcioegyseg-35_20270306 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20261218 /program/black-veil-brides_20270206 /program/cannibal-corpse_20270927 /program/carcass_20270313 /program/[…] /program/daughtry-static-x_20270606 /program/depresszio-budapest_20261219 /program/dragonforce_20270427 /program/edda-muvek_20261220 /program/[…] /program/firkin_20270319 /program/god-save-the-queen_20270619 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…]

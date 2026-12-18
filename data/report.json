@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-18T11:22:48+00:00",
+ "run_at": "2026-12-18T21:09:57+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -36,7 +36,7 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 123
+   "count": 124
   },
   "coreevent": {
    "ok": true,
@@ -71,7 +71,7 @@
   },
   "wi-stadthalle": {
    "ok": true,
-   "count": 142
+   "count": 143
   },
   "wi-wuk": {
    "ok": true,
@@ -87,7 +87,7 @@
   },
   "bp-budapestpark": {
    "ok": true,
-   "count": 36
+   "count": 38
   },
   "bp-barbanegra": {
    "ok": true,
@@ -95,7 +95,7 @@
   },
   "bp-a38": {
    "ok": true,
-   "count": 41
+   "count": 40
   },
   "lj-festival": {
    "ok": true,
@@ -159,7 +159,7 @@
   },
   "kinosiska": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "orto": {
    "ok": true,

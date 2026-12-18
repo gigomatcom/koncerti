@@ -5089,6 +5089,15 @@
    "youtube": "https://www.youtube.com/user/A38Captain"
   }
  },
+ "https://www.a38.hu/en/program/hybrid-night-hu-32287": {
+  "checked": "2026-12-18",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
  "https://www.a38.hu/en/program/intim-torna-illegal-32651": {
   "checked": "2026-11-23",
   "clean": {},
@@ -6393,6 +6402,18 @@
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
+ "https://www.budapestpark.hu/jegyvasarlas/event/pogany-indulo-2027-04-24": {
+  "checked": "2026-12-18",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/7JOS2dpikWR1qxVZfLbKju"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/7JOS2dpikWR1qxVZfLbKju",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
  "https://www.budapestpark.hu/jegyvasarlas/event/punnany-massif-2027-04-22": {
   "checked": "2026-12-16",
   "clean": {
@@ -6402,6 +6423,18 @@
    "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
    "instagram": "https://www.instagram.com/budapestpark/",
    "spotify": "https://open.spotify.com/artist/6cOn5jBriFvJ1qy817VmMD",
+   "youtube": "https://www.youtube.com/user/Aparkofficial"
+  }
+ },
+ "https://www.budapestpark.hu/jegyvasarlas/event/quimby-2027-05-28": {
+  "checked": "2026-12-18",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/3ZPq4IH5ZDJKwx5dBQQhBO"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/mozduljunkki.letsgoout",
+   "instagram": "https://www.instagram.com/budapestpark/",
+   "spotify": "https://open.spotify.com/artist/3ZPq4IH5ZDJKwx5dBQQhBO",
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
  },
@@ -7712,6 +7745,14 @@
  },
  "https://www.hnk.hr/hr/opera/predstave/vještica-hillary-i-uvrijeđeni-kontrabas/#19.12.10.00": {
   "checked": "2026-11-19",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/hnk.hr/",
+   "instagram": "https://www.instagram.com/hrvatskonarodnokazalistezagreb/"
+  }
+ },
+ "https://www.hnk.hr/hr/opera/predstave/vještica-hillary-i-uvrijeđeni-kontrabas/#19.12.10.30": {
+  "checked": "2026-12-18",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/hnk.hr/",
@@ -11715,6 +11756,11 @@
   "links": {}
  },
  "https://www.stadthalle.com/de/events/alle-events/51664/MINISTRY-OF-SOUND-CLASSICAL": {
+  "checked": "2026-12-18",
+  "clean": {},
+  "links": {}
+ },
+ "https://www.stadthalle.com/de/events/alle-events/51666/Wanda-2027": {
   "checked": "2026-12-18",
   "clean": {},
   "links": {}

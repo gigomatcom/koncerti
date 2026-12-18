@@ -34,8 +34,6 @@ jsonld types:
 <div class=content__programs--date> 21 Dec Pon | 
 <div class=d-flex.date-container> 22 Dec Tor Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 10.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/janko-in-metka/
 <div class=content__programs--date> 22 Dec Tor | 
-<div class=d-flex.date-container> 18 Dec Pet Božično-novoletni koncert 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/
-<div class=content__programs--date> 18 Dec Pet | 
 <div class=d-flex.date-container> 19 Dec Sob Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 19 Dec Sob | 
 <div class=d-flex.date-container> 20 Dec Ned Hrestač 17.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
@@ -44,14 +42,14 @@ jsonld types:
 <div class=content__programs--date> 22 Dec Tor | 
 <div class=d-flex.date-container> 23 Dec Sre Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 23 Dec Sre | 
+<div class=d-flex.date-container> 26 Dec Sob Hrestač 11.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
+<div class=content__programs--date> 26 Dec Sob | 
 <div class=d-flex.date-container> 19 Dec Sob Andrej Predin Andrej Predin Mica pri babici 10.00 Komorni oder Nina Ramšak Marković in Milan Ramšak Marković Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 20.00 Dvorana Frana Ži | https://www.sng-mb.si/event/mica-pri-babici-2/
 <div class=content__programs--date> 19 Dec Sob | 
 <div class=d-flex.date-container> 21 Dec Pon Cvetka Sokolov, Maja Borin Cvetka Sokolov, Maja Borin Kot noč in dan 10.00 Komorni oder Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 11.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/kot-noc-in-dan/
 <div class=content__programs--date> 21 Dec Pon | 
 <div class=d-flex.date-container> 22 Dec Tor Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 10.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/janko-in-metka/
 <div class=content__programs--date> 22 Dec Tor | 
-<div class=d-flex.date-container> 18 Dec Pet Božično-novoletni koncert 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/
-<div class=content__programs--date> 18 Dec Pet | 
 <div class=d-flex.date-container> 19 Dec Sob Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 19 Dec Sob | 
 <div class=d-flex.date-container> 20 Dec Ned Hrestač 17.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
@@ -60,6 +58,8 @@ jsonld types:
 <div class=content__programs--date> 22 Dec Tor | 
 <div class=d-flex.date-container> 23 Dec Sre Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 23 Dec Sre | 
+<div class=d-flex.date-container> 26 Dec Sob Hrestač 11.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
+<div class=content__programs--date> 26 Dec Sob | 
 <div class=swiper-slide.hover-zoom> Božično-novoletni koncert Simfoničnega orkestra in Zbora Opere SNG Maribor Objavljeno 17. 12. 2026 | https://www.sng-mb.si/2026/12/17/[…]/
 <a class=news-item.d-flex.flex-column> Božično-novoletni koncert Simfoničnega orkestra in Zbora Opere SNG Maribor Objavljeno 17. 12. 2026 | https://www.sng-mb.si/2026/12/17/[…]/
 <div class=news-content> Božično-novoletni koncert Simfoničnega orkestra in Zbora Opere SNG Maribor Objavljeno 17. 12. 2026 | 
@@ -72,4 +72,4 @@ jsonld types:
 <a class=news-item.d-flex.flex-column> Izjava solidarnosti z Narodno opero v Kijevu Objavljeno 3. 12. 2026 | https://www.sng-mb.si/2026/12/03/[…]/
 <div class=news-content> Izjava solidarnosti z Narodno opero v Kijevu Objavljeno 3. 12. 2026 | 
 <div class=news-date> Objavljeno 3. 12. 2026 | 
-poveznice (14): https://sngmb.mojekarte.si/si/bozicno-novoletni-koncert/vstopnice-1211331.html https://www.sng-mb.si/2026/12/17/[…]/ https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/bozicno-novoletni-koncert-5/ https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/janko-in-metka/ https://www.sng-mb.si/event/kot-noc-in-dan/ https://www.sng-mb.si/event/lav-iz-in-di-er/ https://www.sng-mb.si/event/mica-pri-babici-2/ https://www.sng-mb.si/event/netopir-3/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl
+poveznice (12): https://www.sng-mb.si/2026/12/17/[…]/ https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/janko-in-metka/ https://www.sng-mb.si/event/kot-noc-in-dan/ https://www.sng-mb.si/event/lav-iz-in-di-er/ https://www.sng-mb.si/event/mica-pri-babici-2/ https://www.sng-mb.si/event/netopir-3/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl

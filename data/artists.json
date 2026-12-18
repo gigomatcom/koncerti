@@ -5942,6 +5942,11 @@
   "query": "HVOB live",
   "v": 2
  },
+ "hybrid night special system of a down vs korn": {
+  "checked": "2026-12-18",
+  "query": "Hybrid Night Special → System of a Down vs Korn",
+  "v": 2
+ },
  "i am from austria": {
   "checked": "2026-11-10",
   "query": "I am from Austria",
@@ -8588,6 +8593,11 @@
   "mbid": "0a44ed13-158c-427a-bb4d-25ad9bcf8b4d",
   "name": "Louis Philippson",
   "query": "Louis Philippson",
+  "v": 2
+ },
+ "love spells w": {
+  "checked": "2026-12-18",
+  "query": "Love Spells w",
   "v": 2
  },
  "lucy": {
@@ -11309,6 +11319,21 @@
   "checked": "2026-11-08",
   "query": "Podrži scenu!"
  },
+ "pogany indulo": {
+  "checked": "2026-12-18",
+  "country": "HU",
+  "genre": "punk",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/162188472",
+   "instagram": "https://www.instagram.com/kistetu_/",
+   "spotify": "https://open.spotify.com/artist/7JOS2dpikWR1qxVZfLbKju",
+   "youtube": "https://music.youtube.com/channel/UCtkhBOT0yt3VGyZXk-cmpAg"
+  },
+  "mbid": "e14decaf-824e-4bc9-8fa3-54ff61c3f1d0",
+  "name": "Pogány Induló",
+  "query": "Pogány Induló",
+  "v": 2
+ },
  "poker face re": {
   "checked": "2026-12-10",
   "query": "Poker Face | Re",
@@ -11639,6 +11664,23 @@
  "queer momenti": {
   "checked": "2026-11-08",
   "query": "QUEER MOMENTI"
+ },
+ "quimby": {
+  "checked": "2026-12-18",
+  "country": "HU",
+  "genre": "rock",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/2177",
+   "facebook": "https://www.facebook.com/Quimby.hu",
+   "instagram": "https://www.instagram.com/quimby_band/",
+   "spotify": "https://open.spotify.com/artist/3ZPq4IH5ZDJKwx5dBQQhBO",
+   "web": "http://quimby.hu/hu",
+   "youtube": "https://www.youtube.com/channel/UChGaantO4yway9m0fC8peJw"
+  },
+  "mbid": "077bfa11-1d31-4467-bcfa-dd90c9d76f80",
+  "name": "Quimby",
+  "query": "Quimby",
+  "v": 2
  },
  "quixotic": {
   "checked": "2026-11-09",
@@ -15820,6 +15862,11 @@
  "wanda 2026": {
   "checked": "2026-11-10",
   "query": "Wanda 2026",
+  "v": 2
+ },
+ "wanda 2027": {
+  "checked": "2026-12-18",
+  "query": "Wanda 2027",
   "v": 2
  },
  "wannabe": {

@@ -1,18 +1,6 @@
 [
  {
   "date": "2026-12-18",
-  "time": "",
-  "title": "Božićno čudo",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/3012-bozicno-cudo-d9a2/",
-  "city": "zagreb",
-  "venue_name": "Velika dvorana",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-18",
   "time": "21:00",
   "title": "Savršeni Marginalci u Boogaloo-u!",
   "venue": "boogaloo",
@@ -81,6 +69,18 @@
   "url": "https://core-event.co/events/seksi-bandra-pietas-julia-88fd/",
   "city": "pula",
   "venue_name": "club Pietas Julia",
+  "source": "coreevent"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "16:00",
+  "title": "Božićno čudo",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/3012-bozicno-cudo-d9a2/",
+  "city": "zagreb",
+  "venue_name": "Velika dvorana",
   "source": "coreevent"
  },
  {
@@ -482,7 +482,7 @@
  {
   "date": "2027-01-21",
   "time": "",
-  "title": "Kza x Venok x Vekac x Faberge u Vintageu",
+  "title": "Kza x Venok x Vekac x Faberge / Vintage Industrial",
   "venue": "vintage",
   "genre": "",
   "price": "",
