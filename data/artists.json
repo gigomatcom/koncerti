@@ -3949,6 +3949,11 @@
   "query": "Duo Kumpare–Vešligaj",
   "v": 2
  },
+ "duo marina poleukhina": {
+  "checked": "2026-12-19",
+  "query": "Duo Marina Poleukhina",
+  "v": 2
+ },
  "dzejla ramovic": {
   "checked": "2026-12-10",
   "country": "BA",
@@ -6040,6 +6045,11 @@
   "mbid": "f37b3f31-b1f8-4b88-8cb5-b34f709b17d7",
   "name": "Iggy Pop",
   "query": "Iggy Pop",
+  "v": 2
+ },
+ "iggy pop u areni pula": {
+  "checked": "2026-12-19",
+  "query": "Iggy Pop u Areni Pula",
   "v": 2
  },
  "igorrr": {
@@ -13853,6 +13863,19 @@
   "mbid": "618a16a1-0e99-4325-a356-657ec70dc6c2",
   "name": "Switch",
   "query": "Switch!",
+  "v": 2
+ },
+ "synesthetic4": {
+  "checked": "2026-12-19",
+  "country": "",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/110267422",
+   "spotify": "https://open.spotify.com/artist/6uF6t5uez7ux9lZGhgNPV9"
+  },
+  "mbid": "efbfbd83-9537-4485-b85c-7a75df61ad79",
+  "name": "Synesthetic4",
+  "query": "Synesthetic4",
   "v": 2
  },
  "szebenyi daniel": {

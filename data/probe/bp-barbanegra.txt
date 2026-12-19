@@ -1,7 +1,7 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 19 DEC SZO Red Stage DEPRESSZIÓ - Budapest Kapunyitás: 19:30 Elérhető Részletek | /program/depresszio-budapest_20261219
-<div class=body> 19 DEC SZO Red Stage DEPRESSZIÓ - Budapest Kapunyitás: 19:30 Elérhető Részletek | /program/depresszio-budapest_20261219
+<article class=event-card> 19 DEC SZO Red Stage DEPRESSZIÓ - Budapest Kapunyitás: 19:30 Lezárva Részletek | /program/depresszio-budapest_20261219
+<div class=body> 19 DEC SZO Red Stage DEPRESSZIÓ - Budapest Kapunyitás: 19:30 Lezárva Részletek | /program/depresszio-budapest_20261219
 <div class=top-row> 19 DEC SZO Red Stage | 
 <div class=date-stamp> 19 DEC SZO | 
 <article class=event-card> 20 DEC VAS Red Stage EDDA Művek Kapunyitás: 18:00 Elérhető Részletek | /program/edda-muvek_20261220

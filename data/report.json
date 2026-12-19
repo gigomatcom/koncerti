@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T10:48:36+00:00",
+ "run_at": "2026-12-19T15:55:35+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -10,8 +10,9 @@
    "count": 31
   },
   "mocvara": {
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "count": 0,
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
   },
   "dvaosam": {
    "ok": true,
@@ -28,12 +29,12 @@
   "vintage": {
    "ok": false,
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='vintageindustrial-bar.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='vintageindustrial-bar.com', port=443) at 0x7f7919ce3440>, 'Connection to vintageindustrial-bar.com timed out. (connect timeout=25)')"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='vintageindustrial-bar.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='vintageindustrial-bar.com', port=443) at 0x7fbedfb40fe0>, 'Connection to vintageindustrial-bar.com timed out. (connect timeout=25)')"
   },
   "pogon": {
    "ok": false,
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pogon.hr', port=443): Max retries exceeded with url: /program/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pogon.hr', port=443) at 0x7f7919c84740>, 'Connection to www.pogon.hr timed out. (connect timeout=25)'))"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pogon.hr', port=443): Max retries exceeded with url: /program/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pogon.hr', port=443) at 0x7fbedfb422a0>, 'Connection to www.pogon.hr timed out. (connect timeout=25)'))"
   },
   "ulaznice": {
    "ok": true,
@@ -73,7 +74,7 @@
   "wi-stadthalle": {
    "ok": false,
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.stadthalle.com', port=443): Max retries exceeded with url: /de/schauen/events (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.stadthalle.com', port=443) at 0x7f791a1402c0>, 'Connection to www.stadthalle.com timed out. (connect timeout=25)'))"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.stadthalle.com', port=443): Max retries exceeded with url: /de/schauen/events (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.stadthalle.com', port=443) at 0x7fbedfbe7710>, 'Connection to www.stadthalle.com timed out. (connect timeout=25)'))"
   },
   "wi-wuk": {
    "ok": true,
@@ -81,7 +82,7 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 173
+   "count": 174
   },
   "bp-akvarium": {
    "ok": true,
@@ -100,8 +101,9 @@
    "count": 40
   },
   "lj-festival": {
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "count": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ljubljanafestival.si', port=443): Max retries exceeded with url: /sl/koledar-dogodkov/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ljubljanafestival.si', port=443) at 0x7fbee05cb2f0>, 'Connection to www.ljubljanafestival.si timed out. (conn"
   },
   "lj-cd": {
    "ok": true,
@@ -109,7 +111,8 @@
   },
   "hangtime": {
    "ok": true,
-   "count": 13
+   "count": 0,
+   "note": "trenutno nema koncerata"
   },
   "laa": {
    "ok": true,
@@ -117,7 +120,7 @@
   },
   "lauba": {
    "ok": true,
-   "count": 1,
+   "count": 0,
    "note": "samo proba"
   },
   "sax": {
@@ -131,9 +134,9 @@
    "note": "samo proba"
   },
   "mb-narodnidom": {
-   "ok": true,
-   "count": 18,
-   "note": "samo proba"
+   "ok": false,
+   "count": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='nd-mb.si', port=443): Max retries exceeded with url: /narodni-dom-maribor/program-dogodkov-narodni-dom-maribor/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='nd-mb.si', port=443) at 0x7fbee016fb90>, 'Connection to nd-mb.si timed out. (connect timeout"
   },
   "mb-stuk": {
    "ok": true,
@@ -152,20 +155,22 @@
   },
   "pu-tz": {
    "ok": true,
-   "count": 44
+   "count": 0,
+   "note": "trenutno nema koncerata"
   },
   "pu-ink": {
    "ok": false,
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ink.hr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ink.hr', port=443) at 0x7f791ab19400>, 'Connection to www.ink.hr timed out. (connect timeout=25)'))"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ink.hr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ink.hr', port=443) at 0x7fbee0170740>, 'Connection to www.ink.hr timed out. (connect timeout=25)'))"
   },
   "kinosiska": {
    "ok": true,
    "count": 2
   },
   "orto": {
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "count": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.orto-bar.com', port=443): Max retries exceeded with url: /shop/?jsf=woocommerce-archive&tax=product_cat%3A194%2C226&sort=orderby%3Ameta_value%3Border%3AASC%3Bmeta_key%3Adatum-eventa (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.orto-bar.com',"
   }
  }
 }
