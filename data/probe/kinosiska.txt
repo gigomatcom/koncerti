@@ -1,10 +1,10 @@
 title: Kino Šiška – Center urbane kulture
 jsonld types: 
-<tr class=> 18. 12. / 20:00 dvorana Katedrala KINO ŠIŠKA X MLADINA: BOB VYLAN Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/kino-siska-x-mladina-bob-vylan/
 <tr class=> 09. 01. / 10:30 Kino Šiška Bienale neodvisnih: Spremljevalni program razstave Druge zgodbe Delavnice vstop prost | https://www.kinosiska.si/dogodek/[…]/
 <tr class=> 13. 01. / 19:00 dvorana Katedrala Best of BOFF Film Nakup vstopnice | https://www.kinosiska.si/dogodek/best-of-boff-4/
 <tr class=> 18. 01. / 19:00 Galerija Kamera Marlen Ban: Mouth Full of Blood Vizualna umetnost vstop prost | https://www.kinosiska.si/dogodek/marlen-ban-mouth-full-of-blood/
 <tr class=> 19. 01. / 17:00 dvorana Katedrala CIKCAK KONCERTI: Alo!Stari Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/cikcak-koncerti-alostari/
+<tr class=> 21. 01. / 20:00 dvorana Katedrala THE CANYON OBSERVER: Objekt Glasba Nakup vstopnice | https://www.kinosiska.si/dogodek/the-canyon-observer-objekt/
 <a class=no-hover> Glasba 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | https://www.kinosiska.si/dogodek/ment-ljubljana-2027/
 <div class=card-event-full-width> Glasba 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | 
 <div class=header> Glasba 17. 02. / sre  / 19:00 MENT Ljubljana 2027 festival in konferenca glasbenih odkritij Nakup vstopnice | 

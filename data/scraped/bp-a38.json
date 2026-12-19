@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-18",
-  "time": "23:30",
-  "title": "Hybrid Night Special → System of a Down vs Korn",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/program/hybrid-night-hu-32287",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
   "date": "2026-12-19",
   "time": "19:45",
   "title": "4S Street, No Sugar",
@@ -161,6 +150,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.a38.hu/en/program/kft-hu-32531",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-02-06",
+  "time": "20:00",
+  "title": "Heavy Mountain Olympia, Kal's Penny (HR)",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/program/heavy-mountain-olympia",
   "city": "budimpesta",
   "source": "bp-a38"
  },

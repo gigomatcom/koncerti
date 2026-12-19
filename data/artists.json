@@ -5675,6 +5675,11 @@
   "query": "Heather Nova",
   "v": 2
  },
+ "heavy mountain olympia": {
+  "checked": "2026-12-19",
+  "query": "Heavy Mountain Olympia",
+  "v": 2
+ },
  "heilung": {
   "checked": "2026-11-26",
   "country": "DK",
@@ -9454,6 +9459,11 @@
  "metal farsang": {
   "checked": "2026-11-30",
   "query": "Metal Farsang",
+  "v": 2
+ },
+ "metalrock academy koncert": {
+  "checked": "2026-12-19",
+  "query": "MetalRock Academy Koncert",
   "v": 2
  },
  "metrik": {

@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-12-18",
-  "time": "21:00",
-  "title": "Savršeni Marginalci u Boogaloo-u!",
-  "venue": "boogaloo",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/savrseni-marginalci-u-boogaloo-u-ad2b/",
-  "city": "zagreb",
-  "venue_name": "Boogaloo",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-18",
-  "time": "21:00",
-  "title": "Baby Lasagna",
-  "venue": "ri-pogon",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/baby-lasagna-u-rijeci-fe14/",
-  "city": "rijeka",
-  "venue_name": "Pogon Kulture",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-18",
-  "time": "21:00",
-  "title": "Grad + Peter North Pole",
-  "venue": "ri-palach",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/grad-peter-north-pole-klub-palach-7013/",
-  "city": "rijeka",
-  "venue_name": "Klub Palach",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-18",
-  "time": "",
-  "title": "FLUX - sintetizirane 80-e ft. Sjemenište kolektiv",
-  "venue": "boogaloo",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/flux-sintetizirane-80-e-ft-sjemeniste-kolektiv-64ab/",
-  "city": "zagreb",
-  "venue_name": "Boogaloo",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-18",
-  "time": "",
-  "title": "New Frequency",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/new-frequency-mali-barbarellas-1adc/",
-  "city": "zagreb",
-  "venue_name": "Mali Barbarellas",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-18",
-  "time": "",
-  "title": "Seksi & Bandra",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/seksi-bandra-pietas-julia-88fd/",
-  "city": "pula",
-  "venue_name": "club Pietas Julia",
-  "source": "coreevent"
- },
- {
   "date": "2026-12-19",
   "time": "16:00",
   "title": "Božićno čudo",
@@ -441,6 +369,18 @@
   "url": "https://core-event.co/events/petkom-prije-ponoci-scena-piano-mary-may-hrvoje-galler-7322/",
   "city": "zagreb",
   "venue_name": "Foaje, Scena Piano",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-01-15",
+  "time": "",
+  "title": "Karma Party",
+  "venue": "ri-crkva",
+  "genre": "dj",
+  "price": "",
+  "url": "https://core-event.co/events/karma-party-klub-crkva-rijeka-5ac4/",
+  "city": "rijeka",
+  "venue_name": "klub Crkva",
   "source": "coreevent"
  },
  {

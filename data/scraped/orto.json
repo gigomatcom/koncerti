@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-18",
-  "time": "",
-  "title": "Predbožični Orto 80’S PARTY",
-  "venue": "lj-orto",
-  "genre": "dj",
-  "price": "",
-  "url": "https://www.orto-bar.com/dogodki/dj/predbozicni-orto-80s-party/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
-  "date": "2027-01-21",
-  "time": "",
-  "title": "HEARTS OF STONES -Rolling Stones Tribute Band",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/hearts-of-stones-rolling-stones-tribute-band-2/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
   "date": "2026-12-19",
   "time": "",
   "title": "Niet & 32. Rojstni Dan Orta",
@@ -73,6 +51,28 @@
   "genre": "",
   "price": "12–16 €",
   "url": "https://www.orto-bar.com/dogodki/koncerti/green-idiot-green-day-tribute-band-2/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2027-01-07",
+  "time": "",
+  "title": "MetalRock Academy Koncert",
+  "venue": "lj-orto",
+  "genre": "metal",
+  "price": "",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/metalrock-academy-koncert-2/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2027-01-08",
+  "time": "",
+  "title": "Elvis Presley’s 92ND Birthday Party",
+  "venue": "lj-orto",
+  "genre": "dj",
+  "price": "20–25 €",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/elvis-presleys-92nd-birthday-party/",
   "city": "ljubljana",
   "source": "orto"
  }

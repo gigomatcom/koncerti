@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-18",
-  "time": "20:00",
-  "title": "Hidden Gemz",
-  "venue": "wi-werkstattenkulturhau",
-  "genre": "",
-  "price": "",
-  "url": "https://www.wuk.at/programm/hidden-gemz/",
-  "city": "bec",
-  "source": "wi-wuk"
- },
- {
   "date": "2027-01-20",
   "time": "20:00",
   "title": "Young Gun Silver Fox",
@@ -62,6 +51,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.wuk.at/programm/tx2/",
+  "city": "bec",
+  "source": "wi-wuk"
+ },
+ {
+  "date": "2027-02-25",
+  "time": "20:00",
+  "title": "Jugo Ürdens",
+  "venue": "wi-werkstattenkulturhau",
+  "genre": "",
+  "price": "",
+  "url": "https://www.wuk.at/programm/jugo-uerdens-2027/",
   "city": "bec",
   "source": "wi-wuk"
  }

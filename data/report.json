@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-18T21:09:57+00:00",
+ "run_at": "2026-12-19T10:48:36+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
-   "count": 137
+   "count": 136
   },
   "tvornica": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "mocvara": {
    "ok": true,
-   "count": 18
+   "count": 17
   },
   "dvaosam": {
    "ok": true,
@@ -19,32 +19,33 @@
   },
   "kset": {
    "ok": true,
-   "count": 2
+   "count": 1
   },
   "attack": {
    "ok": true,
    "count": 2
   },
   "vintage": {
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "count": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='vintageindustrial-bar.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='vintageindustrial-bar.com', port=443) at 0x7f7919ce3440>, 'Connection to vintageindustrial-bar.com timed out. (connect timeout=25)')"
   },
   "pogon": {
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "note": "trenutno nema koncerata"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pogon.hr', port=443): Max retries exceeded with url: /program/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pogon.hr', port=443) at 0x7f7919c84740>, 'Connection to www.pogon.hr timed out. (connect timeout=25)'))"
   },
   "ulaznice": {
    "ok": true,
-   "count": 124
+   "count": 116
   },
   "coreevent": {
    "ok": true,
-   "count": 111
+   "count": 106
   },
   "hnk-opera": {
    "ok": true,
-   "count": 52
+   "count": 51
   },
   "hnk-koncert": {
    "ok": true,
@@ -66,12 +67,13 @@
   },
   "wi-planet": {
    "ok": true,
-   "count": 5,
+   "count": 4,
    "note": "samo proba"
   },
   "wi-stadthalle": {
-   "ok": true,
-   "count": 143
+   "ok": false,
+   "count": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.stadthalle.com', port=443): Max retries exceeded with url: /de/schauen/events (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.stadthalle.com', port=443) at 0x7f791a1402c0>, 'Connection to www.stadthalle.com timed out. (connect timeout=25)'))"
   },
   "wi-wuk": {
    "ok": true,
@@ -79,11 +81,11 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 174
+   "count": 173
   },
   "bp-akvarium": {
    "ok": true,
-   "count": 71
+   "count": 67
   },
   "bp-budapestpark": {
    "ok": true,
@@ -91,7 +93,7 @@
   },
   "bp-barbanegra": {
    "ok": true,
-   "count": 41
+   "count": 39
   },
   "bp-a38": {
    "ok": true,
@@ -111,7 +113,7 @@
   },
   "laa": {
    "ok": true,
-   "count": 20
+   "count": 19
   },
   "lauba": {
    "ok": true,
@@ -150,12 +152,12 @@
   },
   "pu-tz": {
    "ok": true,
-   "count": 46
+   "count": 44
   },
   "pu-ink": {
-   "ok": true,
-   "count": 4,
-   "note": "samo proba"
+   "ok": false,
+   "count": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ink.hr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ink.hr', port=443) at 0x7f791ab19400>, 'Connection to www.ink.hr timed out. (connect timeout=25)'))"
   },
   "kinosiska": {
    "ok": true,

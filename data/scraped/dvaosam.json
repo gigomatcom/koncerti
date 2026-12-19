@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-18",
-  "time": "22:00",
-  "title": "Depeche Mode Maraton 12, by Fuki",
-  "venue": "dvaosam",
-  "genre": "",
-  "price": "",
-  "url": "https://dvaosam.com/event-detail/6aec53f562511be23541cbd1/",
-  "city": "zagreb",
-  "source": "dvaosam"
- },
- {
   "date": "2026-12-19",
   "time": "21:00",
   "title": "Kranks, promocija vinila 'Babin kut' + gosti: The Detroit Manifest",
@@ -62,6 +51,17 @@
   "genre": "",
   "price": "",
   "url": "https://dvaosam.com/event-detail/6b23fbb62a48277ae2b092ac/",
+  "city": "zagreb",
+  "source": "dvaosam"
+ },
+ {
+  "date": "2027-01-09",
+  "time": "23:00",
+  "title": "Ravestation",
+  "venue": "dvaosam",
+  "genre": "dj",
+  "price": "",
+  "url": "https://dvaosam.com/event-detail/6b0ec69a795ced87d38f6198/",
   "city": "zagreb",
   "source": "dvaosam"
  }
