@@ -2816,6 +2816,17 @@
    "instagram": "https://www.instagram.com/el_ej_ej/"
   }
  },
+ "https://core-event.co/events/playlista-mog-djetinjstva-zvjezdan-ruzic-u-suradnji-sa-zborom-izvor-910f": {
+  "checked": "2026-12-19",
+  "clean": {
+   "facebook": "https://www.facebook.com/zvjezdanruzicofficial/",
+   "instagram": "https://www.instagram.com/zvjezdan_ruzic/"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/zvjezdanruzicofficial/",
+   "instagram": "https://www.instagram.com/zvjezdan_ruzic/"
+  }
+ },
  "https://core-event.co/events/podocnjaci-0b88/": {
   "checked": "2026-11-26",
   "clean": {
@@ -6307,6 +6318,11 @@
    "spotify": "https://open.spotify.com/artist/2SNzxY1OsSCHBLVi77mpPQ",
    "youtube": "https://www.youtube.com/user/Aparkofficial"
   }
+ },
+ "https://www.budapestpark.hu/jegyvasarlas/event/kispal-es-a-borz-40-2027-10-02": {
+  "checked": "2026-12-19",
+  "clean": {},
+  "links": {}
  },
  "https://www.budapestpark.hu/jegyvasarlas/event/kuplung-2027-08-05": {
   "checked": "2026-11-12",

@@ -1,18 +1,6 @@
 [
  {
   "date": "2026-12-19",
-  "time": "16:00",
-  "title": "Božićno čudo",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/3012-bozicno-cudo-d9a2/",
-  "city": "zagreb",
-  "venue_name": "Velika dvorana",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-19",
   "time": "",
   "title": "Porto Morto u Rijeci",
   "venue": "ri-palach",
@@ -729,6 +717,18 @@
   "url": "https://core-event.co/events/mavid-vintage-industrial-c18d/",
   "city": "zagreb",
   "venue_name": "Vintage Industrial Bar",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-02-19",
+  "time": "20:00",
+  "title": "Playlista Mog Djetinjstva Zvjezdan Ružić u Suradnji sa Zborom Izvor",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/playlista-mog-djetinjstva-zvjezdan-ruzic-u-suradnji-sa-zborom-izvor-910f/",
+  "city": "zagreb",
+  "venue_name": "Tvornica Kulture",
   "source": "coreevent"
  },
  {

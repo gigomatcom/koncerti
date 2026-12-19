@@ -1,23 +1,12 @@
 [
  {
-  "date": "2026-12-19",
+  "date": "2027-01-30",
   "time": "20:00",
   "title": "Tvornica kulture Zagreb – koncerti, partyji i događaji",
   "venue": "tvornica",
   "genre": "dj",
   "price": "",
   "url": "https://www.tvornicakulture.com/eu-projekt/",
-  "city": "zagreb",
-  "source": "tvornica"
- },
- {
-  "date": "2026-12-19",
-  "time": "20:00",
-  "title": "80s vs '90s – Live koncerti FIT / ANJA RUPEL – VIDEOSEX + DJ Musikfantastique / Predbožićni party",
-  "venue": "tvornica",
-  "genre": "dj",
-  "price": "",
-  "url": "https://core-event.co/events/80-s-vs-90-s-live-koncerti-fit-anja-rupel-videosex-dj-musikfantastique-predbozicni-party-14d3",
   "city": "zagreb",
   "source": "tvornica"
  },
@@ -40,6 +29,17 @@
   "genre": "",
   "price": "",
   "url": "https://core-event.co/events/seun-kuti-egypt-80-u-tvornici-kulture-0028",
+  "city": "zagreb",
+  "source": "tvornica"
+ },
+ {
+  "date": "2027-04-18",
+  "time": "20:00",
+  "title": "Ian Paice (deep Purple) Purpendicular",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/ian-paice-deep-purple-purpendicular-2574",
   "city": "zagreb",
   "source": "tvornica"
  },
@@ -154,6 +154,17 @@
   "source": "tvornica"
  },
  {
+  "date": "2027-02-19",
+  "time": "20:00",
+  "title": "Playlista Mog Djetinjstva Zvjezdan Ružić u Suradnji sa Zborom Izvor",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/playlista-mog-djetinjstva-zvjezdan-ruzic-u-suradnji-sa-zborom-izvor-910f",
+  "city": "zagreb",
+  "source": "tvornica"
+ },
+ {
   "date": "2027-02-26",
   "time": "20:00",
   "title": "Kukus u Tvornici",
@@ -216,17 +227,6 @@
   "genre": "",
   "price": "",
   "url": "https://core-event.co/events/luky-tvornica-kulture-zagreb-4d0a",
-  "city": "zagreb",
-  "source": "tvornica"
- },
- {
-  "date": "2027-04-18",
-  "time": "20:00",
-  "title": "Ian Paice (deep Purple) Purpendicular",
-  "venue": "tvornica",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/ian-paice-deep-purple-purpendicular-2574",
   "city": "zagreb",
   "source": "tvornica"
  },

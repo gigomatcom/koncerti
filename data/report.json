@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T15:55:35+00:00",
+ "run_at": "2026-12-19T20:17:32+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -10,9 +10,8 @@
    "count": 31
   },
   "mocvara": {
-   "ok": false,
-   "count": 0,
-   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
+   "ok": true,
+   "count": 17
   },
   "dvaosam": {
    "ok": true,
@@ -27,14 +26,13 @@
    "count": 2
   },
   "vintage": {
-   "ok": false,
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='vintageindustrial-bar.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='vintageindustrial-bar.com', port=443) at 0x7fbedfb40fe0>, 'Connection to vintageindustrial-bar.com timed out. (connect timeout=25)')"
+   "ok": true,
+   "count": 7
   },
   "pogon": {
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pogon.hr', port=443): Max retries exceeded with url: /program/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pogon.hr', port=443) at 0x7fbedfb422a0>, 'Connection to www.pogon.hr timed out. (connect timeout=25)'))"
+   "note": "trenutno nema koncerata"
   },
   "ulaznice": {
    "ok": true,
@@ -72,9 +70,8 @@
    "note": "samo proba"
   },
   "wi-stadthalle": {
-   "ok": false,
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.stadthalle.com', port=443): Max retries exceeded with url: /de/schauen/events (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.stadthalle.com', port=443) at 0x7fbedfbe7710>, 'Connection to www.stadthalle.com timed out. (connect timeout=25)'))"
+   "ok": true,
+   "count": 143
   },
   "wi-wuk": {
    "ok": true,
@@ -90,7 +87,7 @@
   },
   "bp-budapestpark": {
    "ok": true,
-   "count": 38
+   "count": 39
   },
   "bp-barbanegra": {
    "ok": true,
@@ -101,9 +98,8 @@
    "count": 40
   },
   "lj-festival": {
-   "ok": false,
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ljubljanafestival.si', port=443): Max retries exceeded with url: /sl/koledar-dogodkov/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ljubljanafestival.si', port=443) at 0x7fbee05cb2f0>, 'Connection to www.ljubljanafestival.si timed out. (conn"
+   "ok": true,
+   "count": 17
   },
   "lj-cd": {
    "ok": true,
@@ -111,8 +107,7 @@
   },
   "hangtime": {
    "ok": true,
-   "count": 0,
-   "note": "trenutno nema koncerata"
+   "count": 13
   },
   "laa": {
    "ok": true,
@@ -120,7 +115,7 @@
   },
   "lauba": {
    "ok": true,
-   "count": 0,
+   "count": 1,
    "note": "samo proba"
   },
   "sax": {
@@ -134,9 +129,9 @@
    "note": "samo proba"
   },
   "mb-narodnidom": {
-   "ok": false,
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='nd-mb.si', port=443): Max retries exceeded with url: /narodni-dom-maribor/program-dogodkov-narodni-dom-maribor/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='nd-mb.si', port=443) at 0x7fbee016fb90>, 'Connection to nd-mb.si timed out. (connect timeout"
+   "ok": true,
+   "count": 18,
+   "note": "samo proba"
   },
   "mb-stuk": {
    "ok": true,
@@ -145,7 +140,7 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 12,
+   "count": 13,
    "note": "samo proba"
   },
   "mb-mkc": {
@@ -155,22 +150,20 @@
   },
   "pu-tz": {
    "ok": true,
-   "count": 0,
-   "note": "trenutno nema koncerata"
+   "count": 44
   },
   "pu-ink": {
-   "ok": false,
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ink.hr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ink.hr', port=443) at 0x7fbee0170740>, 'Connection to www.ink.hr timed out. (connect timeout=25)'))"
+   "ok": true,
+   "count": 4,
+   "note": "samo proba"
   },
   "kinosiska": {
    "ok": true,
    "count": 2
   },
   "orto": {
-   "ok": false,
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.orto-bar.com', port=443): Max retries exceeded with url: /shop/?jsf=woocommerce-archive&tax=product_cat%3A194%2C226&sort=orderby%3Ameta_value%3Border%3AASC%3Bmeta_key%3Adatum-eventa (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.orto-bar.com',"
+   "ok": true,
+   "count": 7
   }
  }
 }
