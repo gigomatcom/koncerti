@@ -1600,6 +1600,14 @@
    "instagram": "https://www.instagram.com/yemhr/"
   }
  },
+ "https://core-event.co/events/adhd-island-na-pulskoj-jazzbini-667d/": {
+  "checked": "2026-12-20",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/core_event/"
+  }
+ },
  "https://core-event.co/events/after-work-hangouts-pilot-9004/": {
   "checked": "2026-11-09",
   "clean": {
@@ -3328,6 +3336,16 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/zcuk_regenerator/"
+  }
+ },
+ "https://core-event.co/events/the-voice-academy-zagreb-koncert-9628/": {
+  "checked": "2026-12-20",
+  "clean": {
+   "instagram": "https://www.instagram.com/thevoiceacademyzagreb"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/thevoiceacademyzagreb"
   }
  },
  "https://core-event.co/events/tibor-u-sax-u-467d/": {
@@ -5282,6 +5300,15 @@
  },
  "https://www.a38.hu/en/program/leo-middea-br": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/a38.hajo",
+   "instagram": "https://www.instagram.com/a38ship/",
+   "youtube": "https://www.youtube.com/user/A38Captain"
+  }
+ },
+ "https://www.a38.hu/en/program/lil-404-hu": {
+  "checked": "2026-12-20",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/a38.hajo",

@@ -1,22 +1,26 @@
 title: Glasba | Cankarjev dom
 jsonld types: 
+<div class=carouselSingle> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film/[…]
+<div class=single--wrapper> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film/[…]
+<div class=hero--content> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film
+<div class=content--wrapper> Film Praznični december 22. dec. 19:00 Don Q – Zorrov sin (Don Q – Son of Zorro) Nemi film z glasbo v živo Režija:  Donald Crisp, ZDA, 1925, 108' Glasba: Andrej Goričar Preberi več | /kultura/film
+<div class=hero--date> 22. dec. 19:00 | 
 <div class=carouselSingle> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba/[…]
 <div class=single--wrapper> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba/[…]
 <div class=hero--content> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba
 <div class=content--wrapper> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba
 <div class=hero--date> 1. jan. 18:00 | 
-<div class=hero--date> 30. dec. 18:00 | 
 <div class=carouselSingle> Za mlade in šole Abonma Ivan 31. jan. 18:00 (N)orkester Koncert (ne)resne glasbe Preberi več | /kultura/za-mlade-in-sole/norkester
 <div class=single--wrapper> Za mlade in šole Abonma Ivan 31. jan. 18:00 (N)orkester Koncert (ne)resne glasbe Preberi več | /kultura/za-mlade-in-sole/norkester
 <div class=hero--content> Za mlade in šole Abonma Ivan 31. jan. 18:00 (N)orkester Koncert (ne)resne glasbe Preberi več | /kultura/za-mlade-in-sole
 <div class=content--wrapper> Za mlade in šole Abonma Ivan 31. jan. 18:00 (N)orkester Koncert (ne)resne glasbe Preberi več | /kultura/za-mlade-in-sole
 <div class=hero--date> 31. jan. 18:00 | 
-<div class=singleThumb> 20. dec., Božična fantazija | /kultura/glasba/bozicna-fantazija
-<div class=singleThumb--wrapper> 20. dec., Božična fantazija | /kultura/glasba/bozicna-fantazija
-<div class=content> 20. dec., Božična fantazija | /kultura/glasba/bozicna-fantazija
-<div class=content--wrapper> 20. dec., Božična fantazija | /kultura/glasba/bozicna-fantazija
-<div class=meta> 20. dec., | 
-<div class=date> 20. dec., | 
+<div class=hero--date> 30. dec. 18:00 | 
+<div class=carouselSingle> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
+<div class=single--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
+<div class=hero--content> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
+<div class=content--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
+<div class=hero--date> 25. maj 19:30 | 
 <div class=singleThumb> Prireditev drugega organizatorja 21. dec 2026 in 21. maj 2027 Luka Šulič – Road to Joy Tour | /kultura/[…]/luka-sulic-road-joy-tour
 <div class=singleThumb--wrapper> Prireditev drugega organizatorja 21. dec 2026 in 21. maj 2027 Luka Šulič – Road to Joy Tour | /kultura/[…]/luka-sulic-road-joy-tour
 <div class=content> 21. dec 2026 in 21. maj 2027 Luka Šulič – Road to Joy Tour | /kultura/[…]/luka-sulic-road-joy-tour
@@ -65,13 +69,4 @@ jsonld types:
 30. dec., Piaf, Edith Piaf  - dodatna predstava | /kultura/gledalisce-in-ples/[…]
 <div class=content> 29. dec., 
 30. dec., Piaf, Edith Piaf  - dodatna predstava | /kultura/gledalisce-in-ples/[…]
-<div class=content--wrapper> 29. dec., 
-30. dec., Piaf, Edith Piaf  - dodatna predstava | /kultura/gledalisce-in-ples/[…]
-<div class=meta> 29. dec., 
-30. dec., | 
-<div class=date> 29. dec., 
-30. dec., | 
-<div class=singleThumb> 29. dec., 
-30. dec., 
-31. dec., Klasični Artač | /kultura/gledalisce-in-ples/klasicni-artac-0
 poveznice (6): /[…] /kultura/glasba/[…] /kultura/glasba/kromatika-6-dogadin-in-christ /kultura/glasba/[…] /kultura/[…]/[…] /kultura/[…]/[…]

@@ -350,6 +350,11 @@
   "query": "Adezija",
   "v": 2
  },
+ "adhd": {
+  "checked": "2026-12-20",
+  "query": "ADHD",
+  "v": 2
+ },
  "adi sose": {
   "checked": "2026-11-09",
   "country": "",
@@ -8260,6 +8265,11 @@
   "query": "Lika Kolordo",
   "v": 2
  },
+ "lil 404": {
+  "checked": "2026-12-20",
+  "query": "Lil 404",
+  "v": 2
+ },
  "lil frakk": {
   "checked": "2026-11-28",
   "country": "HU",
@@ -14893,6 +14903,11 @@
   "mbid": "c3bf5aee-646e-4030-9ab4-d1fbd4947a97",
   "name": "The Veils",
   "query": "The Veils",
+  "v": 2
+ },
+ "the voice academy zagreb koncert": {
+  "checked": "2026-12-20",
+  "query": "The Voice Academy Zagreb Koncert",
   "v": 2
  },
  "the witch of konotop": {
