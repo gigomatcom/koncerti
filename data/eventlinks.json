@@ -1584,6 +1584,14 @@
    "instagram": "https://www.instagram.com/rtl_hr/"
   }
  },
+ "https://core-event.co/events/abracadabra-bozicni-specijal-e50e": {
+  "checked": "2026-12-20",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/rtl_hr/"
+  }
+ },
  "https://core-event.co/events/adezija-u-drito-ispod-fceb/": {
   "checked": "2026-11-17",
   "clean": {},
@@ -4441,6 +4449,20 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6aec950062511be235b171fe/": {
+  "checked": "2026-12-20",
+  "clean": {
+   "facebook": "https://www.facebook.com/dopepurple/",
+   "instagram": "https://www.instagram.com/dope_purple_band/",
+   "spotify": "https://open.spotify.com/artist/19Af5bcueXbkVeW2HY4Xaj"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/dopepurple/",
+   "instagram": "https://www.instagram.com/dope_purple_band/",
+   "spotify": "https://open.spotify.com/artist/19Af5bcueXbkVeW2HY4Xaj",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://mochvara.hr/event-detail/6aedb55538551ff50fbda0bd/": {
   "checked": "2026-12-03",
   "clean": {
@@ -4737,6 +4759,22 @@
   "links": {
    "facebook": "https://www.facebook.com/undergangktdm",
    "instagram": "https://www.instagram.com/undergang_official/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b1697311a2f8a83068b299b/": {
+  "checked": "2026-12-20",
+  "clean": {
+   "bandcamp": "https://holymotorsband.bandcamp.com/music",
+   "facebook": "https://www.facebook.com/holymotorsband/",
+   "instagram": "https://www.instagram.com/holy.motors/",
+   "spotify": "https://open.spotify.com/artist/5iYU8FJ5aU8X4A77hA76st"
+  },
+  "links": {
+   "bandcamp": "https://holymotorsband.bandcamp.com/music",
+   "facebook": "https://www.facebook.com/holymotorsband/",
+   "instagram": "https://www.instagram.com/holy.motors/",
+   "spotify": "https://open.spotify.com/artist/5iYU8FJ5aU8X4A77hA76st",
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
@@ -10549,6 +10587,14 @@
  },
  "https://www.orto-bar.com/dogodki/koncerti/sausages-34-let/": {
   "checked": "2026-11-22",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/noplacelikeorto",
+   "instagram": "https://www.instagram.com/orto_bar_slovenija/"
+  }
+ },
+ "https://www.orto-bar.com/dogodki/koncerti/slauc-in-band-v-zivo/": {
+  "checked": "2026-12-20",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/noplacelikeorto",

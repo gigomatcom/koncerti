@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-19",
-  "time": "",
-  "title": "Niet & 32. Rojstni Dan Orta",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/niet-32-rojstni-dan-orta/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
   "date": "2026-12-25",
   "time": "",
   "title": "Res Nullius",
@@ -73,6 +62,17 @@
   "genre": "dj",
   "price": "20–25 €",
   "url": "https://www.orto-bar.com/dogodki/koncerti/elvis-presleys-92nd-birthday-party/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2027-01-08",
+  "time": "",
+  "title": "Slauc In Band – V Živo!",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "10–13 €",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/slauc-in-band-v-zivo/",
   "city": "ljubljana",
   "source": "orto"
  }

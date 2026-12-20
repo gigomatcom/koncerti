@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-19",
-  "time": "22:00",
-  "title": "Balkan rock",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6afb100f322483ef6520289c/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-20",
   "time": "21:00",
   "title": "Lalalar",
@@ -117,6 +106,28 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6b0ecce404408f28f9a320c9/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2027-02-04",
+  "time": "21:00",
+  "title": "Holy Motors, Antarktik",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b1697311a2f8a83068b299b/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2027-02-08",
+  "time": "21:00",
+  "title": "Dope Purple",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6aec950062511be235b171fe/",
   "city": "zagreb",
   "source": "mocvara"
  },

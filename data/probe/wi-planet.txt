@@ -1,10 +1,5 @@
 title: Planet Music & Media
 jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebPage, Person, ImageObject, Article
-<div class=pl-card-front.pl-pointer> Sa., 19. Dezember 2026 Sa., 19. Dezember 2026 Verschoben Vorweihnachtskonzert - Endlich wieder in Wien - Best Of Austropop Beginn: 20:00 Uhr MICHAEL KLAMMER & BAND feat. MARTIN WEISBERGER | 
-<div class=pl-date> Sa., 19. Dezember 2026 | 
-<div class=pl-thumbnail> Sa., 19. Dezember 2026 Verschoben Vorweihnachtskonzert - Endlich wieder in Wien - Best Of Austropop Beginn: 20:00 Uhr | 
-<div class=pl-thumb-desc> Sa., 19. Dezember 2026 Verschoben Vorweihnachtskonzert - Endlich wieder in Wien - Best Of Austropop Beginn: 20:00 Uhr | 
-<div class=pl-date> Sa., 19. Dezember 2026 | 
 <div class=pl-card> So., 20. Dezember 2026 So., 20. Dezember 2026 Ausverkauft Keine Angst Tour 2026 Beginn: 20:00 Uhr DANGER DAN Ausverkauft Keine Angst Tour 2026 Beginn: 20:00 Uhr | 
 <div class=pl-card-front.pl-pointer> So., 20. Dezember 2026 So., 20. Dezember 2026 Ausverkauft Keine Angst Tour 2026 Beginn: 20:00 Uhr DANGER DAN | 
 <div class=pl-date> So., 20. Dezember 2026 | 
@@ -29,4 +24,10 @@ jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebP
 <div class=pl-thumbnail> So., 10. Januar 2027 Tageskasse Beginn: 10:00 Uhr | 
 <div class=pl-thumb-desc> So., 10. Januar 2027 Tageskasse Beginn: 10:00 Uhr | 
 <div class=pl-date> So., 10. Januar 2027 | 
+<div class=pl-card> Fr., 15. Januar 2027 Fr., 15. Januar 2027 Beginn: 19:00 Uhr Vorverkauf: 18,00 € PLANET FESTIVAL TOUR 2026 - Playoff #1 Beginn: 19:00 Uhr Vorverkauf: 18,00 € | 
+<div class=pl-card-front.pl-pointer> Fr., 15. Januar 2027 Fr., 15. Januar 2027 Beginn: 19:00 Uhr Vorverkauf: 18,00 € PLANET FESTIVAL TOUR 2026 - Playoff #1 | 
+<div class=pl-date> Fr., 15. Januar 2027 | 
+<div class=pl-thumbnail> Fr., 15. Januar 2027 Beginn: 19:00 Uhr Vorverkauf: 18,00 € | 
+<div class=pl-thumb-desc> Fr., 15. Januar 2027 Beginn: 19:00 Uhr Vorverkauf: 18,00 € | 
+<div class=pl-date> Fr., 15. Januar 2027 | 
 poveznice (0): 
