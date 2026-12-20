@@ -220,6 +220,17 @@
   "source": "bp-barbanegra"
  },
  {
+  "date": "2027-02-20",
+  "time": "19:00",
+  "title": "BIKINI - Farsangi Bál",
+  "venue": "bp-barbanegra",
+  "genre": "",
+  "price": "",
+  "url": "https://www.barbanegra.hu/program/bikini_20270220",
+  "city": "budimpesta",
+  "source": "bp-barbanegra"
+ },
+ {
   "date": "2027-02-25",
   "time": "19:00",
   "title": "Ugly Kid Joe",
@@ -337,6 +348,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.barbanegra.hu/program/thundermother_20270324",
+  "city": "budimpesta",
+  "source": "bp-barbanegra"
+ },
+ {
+  "date": "2027-05-14",
+  "time": "18:00",
+  "title": "TRIÁSZ - Lemezbemutató Koncert",
+  "venue": "bp-barbanegra",
+  "genre": "",
+  "price": "",
+  "url": "https://www.barbanegra.hu/program/triasz_20270514",
   "city": "budimpesta",
   "source": "bp-barbanegra"
  },
