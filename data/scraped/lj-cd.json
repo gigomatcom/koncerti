@@ -1,23 +1,34 @@
 [
  {
-  "date": "2027-01-01",
-  "time": "18:00",
-  "title": "Novoletni koncert Orkestra Slovenske filharmonije",
+  "date": "2027-03-15",
+  "time": "19:30",
+  "title": "Jeff Mills: Tomorrow Comes the Harvest",
   "venue": "lj-cankarjev",
-  "genre": "klasika",
+  "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0",
+  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
   "city": "ljubljana",
   "source": "lj-cd"
  },
  {
   "date": "2026-12-31",
-  "time": "",
+  "time": "19:00",
   "title": "Isimangaliso",
   "venue": "lj-cankarjev",
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/isimangaliso",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "",
+  "title": "Novoletni koncert Orkestra Slovenske filharmonije",
+  "venue": "lj-cankarjev",
+  "genre": "klasika",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -176,6 +187,17 @@
   "source": "lj-cd"
  },
  {
+  "date": "2027-02-16",
+  "time": "",
+  "title": "Milena Casado Quartet",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/milena-casado-quartet",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
   "date": "2027-02-23",
   "time": "",
   "title": "Ana Lua Caiano",
@@ -275,13 +297,13 @@
   "source": "lj-cd"
  },
  {
-  "date": "2027-03-15",
+  "date": "2027-03-16",
   "time": "",
-  "title": "Jeff Mills: Tomorrow Comes the Harvest",
+  "title": "Komorni orkester iz Stuttgarta",
   "venue": "lj-cankarjev",
   "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
+  "url": "https://www.cd-cc.si/kultura/glasba/komorni-orkester-iz-stuttgarta",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -293,17 +315,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/lakecia-benjamin-we-dream",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
-  "date": "2027-03-16",
-  "time": "",
-  "title": "Komorni orkester iz Stuttgarta",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/komorni-orkester-iz-stuttgarta",
   "city": "ljubljana",
   "source": "lj-cd"
  },

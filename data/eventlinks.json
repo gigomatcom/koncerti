@@ -551,6 +551,18 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/groovehouse-nagykoncert-2027/": {
+  "checked": "2026-12-21",
+  "clean": {
+   "spotify": "https://open.spotify.com/artist/0KTP3GQtxCTbDadp9GVPWM"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "spotify": "https://open.spotify.com/artist/0KTP3GQtxCTbDadp9GVPWM",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/gulu-gulu-x-zuzmo-x-rtificialred-hr/": {
   "checked": "2026-11-10",
   "clean": {},
@@ -2072,6 +2084,16 @@
    "instagram": "https://www.instagram.com/greenlight.collective/"
   }
  },
+ "https://core-event.co/events/heat-is-calling-ada8/": {
+  "checked": "2026-12-21",
+  "clean": {
+   "instagram": "https://www.instagram.com/heat.cro"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/heat.cro"
+  }
+ },
  "https://core-event.co/events/hocu-sport-humanitarni-koncert-tvornica-kulutre-7a96": {
   "checked": "2026-12-07",
   "clean": {
@@ -3176,6 +3198,14 @@
    "instagram": "https://www.instagram.com/no.jazz.festival/"
   }
  },
+ "https://core-event.co/events/spiro-i-tej-u-tvornici-kulture-4b45": {
+  "checked": "2026-12-21",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
+  }
+ },
  "https://core-event.co/events/sretno-i-veselo-koncert-orkestra-greenhill-club-big-band-2d4a/": {
   "checked": "2026-12-09",
   "clean": {},
@@ -3656,6 +3686,14 @@
    "instagram": "https://www.instagram.com/jabuka2.8"
   }
  },
+ "https://dvaosam.com/event-detail/6b28fa847053a76c6a8676ae/": {
+  "checked": "2026-12-21",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/jabuka2.8",
+   "instagram": "https://www.instagram.com/jabuka2.8"
+  }
+ },
  "https://flex.at/event/5nizza/": {
   "checked": "2026-12-01",
   "clean": {},
@@ -4032,6 +4070,19 @@
    "instagram": "https://www.instagram.com/kamelotofficial",
    "spotify": "https://open.spotify.com/artist/7gTbq5nTZGQIUgjEGXQpOS",
    "youtube": "https://www.youtube.com/channel/UCZ8tFz25t-9RsGCZKhwML0A"
+  }
+ },
+ "https://hangtimeagency.com/hr/event/kranksvester-na-salati-ovo-je-otislo-predaleko/": {
+  "checked": "2026-12-21",
+  "clean": {
+   "facebook": "https://www.facebook.com/krankshvester",
+   "instagram": "https://www.instagram.com/krankshvester",
+   "youtube": "https://www.youtube.com/@KRANKVESTER"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/krankshvester",
+   "instagram": "https://www.instagram.com/krankshvester",
+   "youtube": "https://www.youtube.com/@KRANKVESTER"
   }
  },
  "https://hangtimeagency.com/hr/event/moonspell-se-vraca-u-zagreb-kao-headliner-uz-iotunn-i-todomal/": {
@@ -4883,6 +4934,15 @@
  },
  "https://mochvara.hr/event-detail/6b21b9d15c77453a329e8998/": {
   "checked": "2026-12-16",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b29203ac3256823a025ad7b/": {
+  "checked": "2026-12-21",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/mochvara",
@@ -7072,6 +7132,15 @@
  },
  "https://www.cd-cc.si/kultura/glasba/mihael-hrustelj-in-bowrain-dvojni-solo-koncert": {
   "checked": "2026-12-04",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
+   "instagram": "https://www.instagram.com/cankarjevdom/",
+   "youtube": "https://www.youtube.com/user/Cankarjevdom"
+  }
+ },
+ "https://www.cd-cc.si/kultura/glasba/milena-casado-quartet": {
+  "checked": "2026-12-21",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
@@ -10345,6 +10414,15 @@
    "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
   }
  },
+ "https://www.ljubljanafestival.si/sl/koledar-dogodkov/28047-koncert-glasbe-za-violoncelo": {
+  "checked": "2026-12-21",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/LjubljanaFestival",
+   "instagram": "https://www.instagram.com/festival_ljubljana",
+   "youtube": "https://www.youtube.com/@TheFestivalLjubljana"
+  }
+ },
  "https://www.orto-bar.com/dogodki/dj/indie-rock-pop-vecer-indieoktrinacija/": {
   "checked": "2026-11-21",
   "clean": {},
@@ -11910,6 +11988,11 @@
  },
  "https://www.stadthalle.com/de/events/alle-events/51666/Wanda-2027": {
   "checked": "2026-12-18",
+  "clean": {},
+  "links": {}
+ },
+ "https://www.stadthalle.com/de/events/alle-events/51668/The-Rock-Symphony-Orchestra": {
+  "checked": "2026-12-21",
   "clean": {},
   "links": {}
  },

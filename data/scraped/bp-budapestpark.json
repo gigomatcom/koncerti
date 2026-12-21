@@ -11,6 +11,28 @@
   "source": "bp-budapestpark"
  },
  {
+  "date": "2027-10-02",
+  "time": "",
+  "title": "Kispál és a Borz Happy Borzday 40",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/kispal-es-a-borz-40-2027-10-02",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-04-24",
+  "time": "",
+  "title": "Pogány Induló",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/pogany-indulo-2027-04-24",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
   "date": "2027-05-28",
   "time": "",
   "title": "Quimby",
@@ -33,17 +55,6 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-06-06",
-  "time": "",
-  "title": "Enter Shikari",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/enter-shikari-2027-06-06",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
   "date": "2027-05-21",
   "time": "",
   "title": "Bagossy Brothers Company",
@@ -51,17 +62,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.budapestpark.hu/jegyvasarlas/event/bagossy-brothers-company-2027-05-21",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
-  "date": "2027-04-30",
-  "time": "",
-  "title": "Brains 100% Drum&Bass",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/brains-2027-04-30",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
@@ -77,24 +77,13 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-07-21",
+  "date": "2027-06-04",
   "time": "",
-  "title": "101 Voices - Depeche Mode Special Tribute",
+  "title": "Wellhello",
   "venue": "bp-budapestpark",
   "genre": "",
   "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/101-hang-2027-07-21",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
-  "date": "2027-05-15",
-  "time": "",
-  "title": "Neked a divat mondja meg, hogy ki vagy - A Neurotic-revü",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/neurotic40-revu-2027-05-15",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/wellhello-2027-06-04",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
@@ -110,17 +99,6 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-06-04",
-  "time": "",
-  "title": "Wellhello",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/wellhello-2027-06-04",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
   "date": "2027-05-14",
   "time": "",
   "title": "A Káprázatos Carson Coma Cirkusz Show! ★ Porondmester: Thuróczy Szabolcs",
@@ -132,35 +110,46 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-07-31",
+  "date": "2027-06-06",
   "time": "",
-  "title": "Follow The Flow",
+  "title": "Enter Shikari",
   "venue": "bp-budapestpark",
   "genre": "",
   "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/follow-the-flow-2027-07-31",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/enter-shikari-2027-06-06",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-07-02",
+  "date": "2027-07-21",
   "time": "",
-  "title": "Horváth Tamás",
+  "title": "101 Voices - Depeche Mode Special Tribute",
   "venue": "bp-budapestpark",
   "genre": "",
   "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/horvath-tamas-2027-07-02",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/101-hang-2027-07-21",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-06-23",
+  "date": "2027-04-30",
   "time": "",
-  "title": "alt-J",
+  "title": "Brains 100% Drum&Bass",
   "venue": "bp-budapestpark",
   "genre": "",
   "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/alt-j-2027-06-23",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/brains-2027-04-30",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-05-15",
+  "time": "",
+  "title": "Neked a divat mondja meg, hogy ki vagy - A Neurotic-revü",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/neurotic40-revu-2027-05-15",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
@@ -172,17 +161,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.budapestpark.hu/jegyvasarlas/event/punnany-massif-2027-04-22",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
-  "date": "2027-04-24",
-  "time": "",
-  "title": "Pogány Induló",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/pogany-indulo-2027-04-24",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },
@@ -242,6 +220,28 @@
   "source": "bp-budapestpark"
  },
  {
+  "date": "2027-07-02",
+  "time": "",
+  "title": "Horváth Tamás",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/horvath-tamas-2027-07-02",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-07-31",
+  "time": "",
+  "title": "Follow The Flow",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/follow-the-flow-2027-07-31",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
   "date": "2027-08-05",
   "time": "",
   "title": "Kuplung",
@@ -275,17 +275,6 @@
   "source": "bp-budapestpark"
  },
  {
-  "date": "2027-10-02",
-  "time": "",
-  "title": "Kispál és a Borz Happy Borzday 40",
-  "venue": "bp-budapestpark",
-  "genre": "",
-  "price": "",
-  "url": "https://www.budapestpark.hu/jegyvasarlas/event/kispal-es-a-borz-40-2027-10-02",
-  "city": "budimpesta",
-  "source": "bp-budapestpark"
- },
- {
   "date": "2027-05-29",
   "time": "",
   "title": "Total Dance Cabrio",
@@ -315,6 +304,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.budapestpark.hu/jegyvasarlas/event/motionless-in-white-20270613",
+  "city": "budimpesta",
+  "source": "bp-budapestpark"
+ },
+ {
+  "date": "2027-06-23",
+  "time": "",
+  "title": "alt-J",
+  "venue": "bp-budapestpark",
+  "genre": "",
+  "price": "",
+  "url": "https://www.budapestpark.hu/jegyvasarlas/event/alt-j-2027-06-23",
   "city": "budimpesta",
   "source": "bp-budapestpark"
  },

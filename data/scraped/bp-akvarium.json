@@ -1,38 +1,5 @@
 [
  {
-  "date": "2026-12-20",
-  "time": "12:20",
-  "title": "Secret Market – 12.20.",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/secret-market-12-20/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
-  "date": "2026-12-20",
-  "time": "",
-  "title": "Goldi Geri – Karácsonyi Koncert",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/goldi-geri-karacsonyi-koncert/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
-  "date": "2026-12-20",
-  "time": "",
-  "title": "Ghostface Killah",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/ghostface-killah/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
   "date": "2026-12-21",
   "time": "",
   "title": "TECHNO PILATES / XMAS & Season Closing powered by TECHNO YOGA",
@@ -656,6 +623,17 @@
   "genre": "metal",
   "price": "",
   "url": "https://akvariumklub.hu/programok/metal-church/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2027-10-02",
+  "time": "",
+  "title": "Groovehouse Nagykoncert",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/groovehouse-nagykoncert-2027/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  },

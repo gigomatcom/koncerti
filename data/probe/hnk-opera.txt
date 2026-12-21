@@ -1,6 +1,6 @@
 title: HNK - Opera
 jsonld types: 
-bez prepoznatih datuma; html bytes=457747
+bez prepoznatih datuma; html bytes=457595
 api/json hints: /hr/raspored/, /hr/raspored/?predstava=NORMA, /hr/raspored/?predstava=aida-nova, /hr/raspored/?predstava=cabaret, /hr/raspored/?predstava=godine, /hr/raspored/?predstava=gospoda-glembajevi, /hr/raspored/?predstava=idealan-muž, /hr/raspored/?predstava=iza-kulisa, /hr/raspored/?predstava=kazimirs-colours-rossini-cards, /hr/raspored/?predstava=maria-stuart, /hr/raspored/?predstava=[…], /hr/raspored/?predstava=nikola-šubić-zrinjski, /hr/raspored/?predstava=orašarr2025, /hr/raspored/?predstava=osam-sati-ne-čini-dan, /hr/raspored/?predstava=raseljene
 <select class=third.filter-select> Sve kategorije Opera Drama Balet Koncert Ostalo ZAGREBAČKI OPERNI FESTIVAL HNK2 HNK2EU
 <div class=item.keep-img-ratio> Pon 21 Opera Johann Strauss ml. Šišmiš Glavna pozornica HNK 19:30 Glavna pozornica HNK Ulaznice u slobodnoj prodaji Rasprodano
@@ -50,10 +50,10 @@ api/json hints: /hr/raspored/, /hr/raspored/?predstava=NORMA, /hr/raspored/?pred
 <h4 class=date> Ned 24
 <div class=content-wrapper> Opera Ciklus doajena Opere HNK-a u Zagrebu Koncert Mire Vlahović Foaje HNK 18:00 Foaje HNK Ulaznice u slobodnoj prodaji Kupi ulaznice
 <div class=tickets> Foaje HNK 18:00 Foaje HNK Ulaznice u slobodnoj prodaji Kupi ulaznice
-<div class=item.keep-img-ratio> Sub 30 Opera Ivan pl. Zajc Nikola Šubić Zrinjski Glavna pozornica HNK 18:00 Glavna pozornica HNK Ulaznice u slobodnoj prodaji Kupi ulaznice
+<div class=item.keep-img-ratio> Sub 30 Opera Ivan pl. Zajc Nikola Šubić Zrinjski Glavna pozornica HNK 18:00 Glavna pozornica HNK Ulaznice u slobodnoj prodaji Rasprodano
 <h4 class=date> Sub 30
-<div class=content-wrapper> Opera Ivan pl. Zajc Nikola Šubić Zrinjski Glavna pozornica HNK 18:00 Glavna pozornica HNK Ulaznice u slobodnoj prodaji Kupi ulaznice
-<div class=tickets> Glavna pozornica HNK 18:00 Glavna pozornica HNK Ulaznice u slobodnoj prodaji Kupi ulaznice
+<div class=content-wrapper> Opera Ivan pl. Zajc Nikola Šubić Zrinjski Glavna pozornica HNK 18:00 Glavna pozornica HNK Ulaznice u slobodnoj prodaji Rasprodano
+<div class=tickets> Glavna pozornica HNK 18:00 Glavna pozornica HNK Ulaznice u slobodnoj prodaji Rasprodano
 <div class=item.keep-img-ratio> Pet 05 Opera P Premijera Richard Strauss Saloma Glavna pozornica HNK 19:30 Glavna pozornica HNK Pretplata 0 Ulaznice nisu u prodaji
 <h4 class=date> Pet 05
 <div class=content-wrapper> Opera P Premijera Richard Strauss Saloma Glavna pozornica HNK 19:30 Glavna pozornica HNK Pretplata 0 Ulaznice nisu u prodaji

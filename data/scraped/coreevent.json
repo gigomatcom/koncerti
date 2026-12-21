@@ -384,6 +384,18 @@
   "source": "coreevent"
  },
  {
+  "date": "2027-01-23",
+  "time": "",
+  "title": "Heat Is Calling",
+  "venue": "boogaloo",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/heat-is-calling-ada8/",
+  "city": "zagreb",
+  "venue_name": "Boogaloo",
+  "source": "coreevent"
+ },
+ {
   "date": "2027-01-27",
   "time": "",
   "title": "Buntai u Vintageu (5 Godina Geneze)",
@@ -741,6 +753,18 @@
   "url": "https://core-event.co/events/masinko-ignor-picke-vriste-regenerator-zabok-d682/",
   "city": "zabok",
   "venue_name": "Regenerator",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-02-20",
+  "time": "",
+  "title": "Špiro i Tej",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/spiro-i-tej-u-tvornici-kulture-4b45/",
+  "city": "zagreb",
+  "venue_name": "Tvornica kulture",
   "source": "coreevent"
  },
  {

@@ -154,6 +154,17 @@
   "source": "tvornica"
  },
  {
+  "date": "2027-02-20",
+  "time": "00:00",
+  "title": "Špiro i Tej",
+  "venue": "tvornica",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/spiro-i-tej-u-tvornici-kulture-4b45",
+  "city": "zagreb",
+  "source": "tvornica"
+ },
+ {
   "date": "2027-02-26",
   "time": "20:00",
   "title": "Kukus u Tvornici",
@@ -337,17 +348,6 @@
   "genre": "",
   "price": "",
   "url": "https://core-event.co/events/stereo-m-cs-u-tvornici-kulture-e538",
-  "city": "zagreb",
-  "source": "tvornica"
- },
- {
-  "date": "2027-10-28",
-  "time": "20:00",
-  "title": "Scouting For Girls",
-  "venue": "tvornica",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/scouting-for-girls-u-tvornici-kulture-e78f",
   "city": "zagreb",
   "source": "tvornica"
  }

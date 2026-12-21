@@ -1,11 +1,5 @@
 title: Planet Music & Media
 jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebPage, Person, ImageObject, Article
-<div class=pl-card> So., 20. Dezember 2026 So., 20. Dezember 2026 Ausverkauft Keine Angst Tour 2026 Beginn: 20:00 Uhr DANGER DAN Ausverkauft Keine Angst Tour 2026 Beginn: 20:00 Uhr | 
-<div class=pl-card-front.pl-pointer> So., 20. Dezember 2026 So., 20. Dezember 2026 Ausverkauft Keine Angst Tour 2026 Beginn: 20:00 Uhr DANGER DAN | 
-<div class=pl-date> So., 20. Dezember 2026 | 
-<div class=pl-thumbnail> So., 20. Dezember 2026 Ausverkauft Keine Angst Tour 2026 Beginn: 20:00 Uhr | 
-<div class=pl-thumb-desc> So., 20. Dezember 2026 Ausverkauft Keine Angst Tour 2026 Beginn: 20:00 Uhr | 
-<div class=pl-date> So., 20. Dezember 2026 | 
 <div class=pl-card> Sa., 9. Januar 2027 Sa., 9. Januar 2027 Verlegt 20 Jahre VIRUS - Die Jubiläumstour 2026/2027 Beginn: 19:30 Uhr LaFee Verlegt 20 Jahre VIRUS - Die Jubiläumstour 2026/2027 Beginn: 19:30 Uhr | 
 <div class=pl-card-front.pl-pointer> Sa., 9. Januar 2027 Sa., 9. Januar 2027 Verlegt 20 Jahre VIRUS - Die Jubiläumstour 2026/2027 Beginn: 19:30 Uhr LaFee | 
 <div class=pl-date> Sa., 9. Januar 2027 | 
@@ -30,4 +24,10 @@ jsonld types: ImageObject, ImageObject, WebSite, SearchAction, ImageObject, WebP
 <div class=pl-thumbnail> Fr., 15. Januar 2027 Beginn: 19:00 Uhr Vorverkauf: 18,00 € | 
 <div class=pl-thumb-desc> Fr., 15. Januar 2027 Beginn: 19:00 Uhr Vorverkauf: 18,00 € | 
 <div class=pl-date> Fr., 15. Januar 2027 | 
+<div class=pl-card> Sa., 16. Januar 2027 Sa., 16. Januar 2027 Beginn: 20:00 Uhr Vorverkauf: 39,40 € HALLUCINATION COMPANY spielt HANSI LANG Beginn: 20:00 Uhr Vorverkauf: 39,40 € | 
+<div class=pl-card-front.pl-pointer> Sa., 16. Januar 2027 Sa., 16. Januar 2027 Beginn: 20:00 Uhr Vorverkauf: 39,40 € HALLUCINATION COMPANY spielt HANSI LANG | 
+<div class=pl-date> Sa., 16. Januar 2027 | 
+<div class=pl-thumbnail> Sa., 16. Januar 2027 Beginn: 20:00 Uhr Vorverkauf: 39,40 € | 
+<div class=pl-thumb-desc> Sa., 16. Januar 2027 Beginn: 20:00 Uhr Vorverkauf: 39,40 € | 
+<div class=pl-date> Sa., 16. Januar 2027 | 
 poveznice (0): 

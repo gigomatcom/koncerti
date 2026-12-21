@@ -1,7 +1,5 @@
 title: Events - A38 Ship
 jsonld types: 
-<div class=flex.flex-col.md:flex-row> Sunday Dec 20. 20:00 · Concert hall Budapest Bár Christmas Get in the mood for a cool, cheerful, and happy Christmas with Budapest Bár! Aznapi jegy 14 900 HUF Buy tickets | https://www.a38.hu/en/program/budapest-bar-hu-32378
-<div class=md:min-w-40> Sunday Dec 20. | 
 <div class=md:min-w-40> Sunday Dec 27. | 
 <div class=md:min-w-40> Monday Dec 28. | 
 <div class=md:min-w-40> Tuesday Dec 29. | 
@@ -54,10 +52,12 @@ jsonld types:
 <div class=flex.flex-col.md:flex-row> Friday Jul 30. 19:00 · Concert hall Prong (US) Supporting act Normál jegy 12 420 HUF Buy tickets | https://www.a38.hu/en/program/prong-us
 <div class=md:min-w-40> Friday Jul 30. | 
 <div class=md:min-w-40> Friday Sep 17. | 
+<li class=glide__slide> Budapest Bár Karácsony 2026 Dec 20. | https://www.a38.hu/en/picture-gallery/budapest-bar-karacsony
+<a class=hover-zoom-container.block.cursor-pointer> Budapest Bár Karácsony 2026 Dec 20. | https://www.a38.hu/en/picture-gallery/budapest-bar-karacsony
+<div class=bg-red-2/50.flex.flex-col> Budapest Bár Karácsony 2026 Dec 20. | 
+<div class=card-content.text-left> Budapest Bár Karácsony 2026 Dec 20. | 
 <li class=glide__slide> The Tiger Lillies (UK) 2026 Dec 14. | https://www.a38.hu/en/picture-gallery/tiger-lillies-uk
 <a class=hover-zoom-container.block.cursor-pointer> The Tiger Lillies (UK) 2026 Dec 14. | https://www.a38.hu/en/picture-gallery/tiger-lillies-uk
-<div class=bg-red-2/50.flex.flex-col> The Tiger Lillies (UK) 2026 Dec 14. | 
+<div class=bg-blue-4/50.flex.flex-col> The Tiger Lillies (UK) 2026 Dec 14. | 
 <div class=card-content.text-left> The Tiger Lillies (UK) 2026 Dec 14. | 
-<li class=glide__slide> Lucy Dreams (AT), Larsovitch (... 2026 Dec 12. | https://www.a38.hu/en/picture-gallery/[…]
-<a class=hover-zoom-container.block.cursor-pointer> Lucy Dreams (AT), Larsovitch (... 2026 Dec 12. | https://www.a38.hu/en/picture-gallery/[…]
-poveznice (112): https://ec.europa.eu/programmes/creative-europe/ https://www.a38.hu/en/event-organizing https://www.a38.hu/en/ical/programs https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/program/allah-las-us-32318 https://www.a38.hu/en/program/allah-las-us-32318?#!checkout https://www.a38.hu/en/program/anima-sound-system-32105 https://www.a38.hu/en/program/anima-sound-system-32105?#!checkout https://www.a38.hu/en/program/aranyakkord-hu-32647 https://www.a38.hu/en/program/aranyakkord-hu-32647?#!checkout https://www.a38.hu/en/program/bed-by-10pm-uk https://www.a38.hu/en/program/bed-by-10pm-uk?#!checkout https://www.a38.hu/en/program/budapest-bar-hu-32378 https://www.a38.hu/en/program/budapest-bar-hu-32378?#!checkout https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385 https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385?#!checkout https://www.a38.hu/en/program/cry-free-hu-32127 https://www.a38.hu/en/program/cry-free-hu-32127?#!checkout https://www.a38.hu/en/program/deluxe-fr-32756 https://www.a38.hu/en/program/deluxe-fr-32756?#!checkout https://www.a38.hu/en/program/dressed-like-boys-be https://www.a38.hu/en/program/dressed-like-boys-be?#!checkout https://www.a38.hu/en/program/duckshell-hu-32597 https://www.a38.hu/en/program/duckshell-hu-32597?#!checkout
+poveznice (110): https://ec.europa.eu/programmes/creative-europe/ https://www.a38.hu/en/event-organizing https://www.a38.hu/en/ical/programs https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/program/allah-las-us-32318 https://www.a38.hu/en/program/allah-las-us-32318?#!checkout https://www.a38.hu/en/program/anima-sound-system-32105 https://www.a38.hu/en/program/anima-sound-system-32105?#!checkout https://www.a38.hu/en/program/aranyakkord-hu-32647 https://www.a38.hu/en/program/aranyakkord-hu-32647?#!checkout https://www.a38.hu/en/program/bed-by-10pm-uk https://www.a38.hu/en/program/bed-by-10pm-uk?#!checkout https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385 https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385?#!checkout https://www.a38.hu/en/program/cry-free-hu-32127 https://www.a38.hu/en/program/cry-free-hu-32127?#!checkout https://www.a38.hu/en/program/deluxe-fr-32756 https://www.a38.hu/en/program/deluxe-fr-32756?#!checkout https://www.a38.hu/en/program/dressed-like-boys-be https://www.a38.hu/en/program/dressed-like-boys-be?#!checkout https://www.a38.hu/en/program/duckshell-hu-32597 https://www.a38.hu/en/program/duckshell-hu-32597?#!checkout https://www.a38.hu/en/program/fanna-fi-allah https://www.a38.hu/en/program/fanna-fi-allah?#!checkout

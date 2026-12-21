@@ -1,9 +1,5 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 20 DEC VAS Red Stage EDDA Művek Kapunyitás: 18:00 Lezárva Részletek | /program/edda-muvek_20261220
-<div class=body> 20 DEC VAS Red Stage EDDA Művek Kapunyitás: 18:00 Lezárva Részletek | /program/edda-muvek_20261220
-<div class=top-row> 20 DEC VAS Red Stage | 
-<div class=date-stamp> 20 DEC VAS | 
 <article class=event-card> 27 DEC VAS Blue Stage Ős-P.BOX és Varga Miklós | Új Babylon Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
 <div class=body> 27 DEC VAS Blue Stage Ős-P.BOX és Varga Miklós | Új Babylon Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
 <div class=top-row> 27 DEC VAS Blue Stage | 
@@ -60,4 +56,8 @@ jsonld types:
 <div class=body> 07 FEB VAS Red Stage U.D.O. Kapunyitás: 19:00 Elérhető Részletek | /program/udo_20270207
 <div class=top-row> 07 FEB VAS Red Stage | 
 <div class=date-stamp> 07 FEB VAS | 
-poveznice (62): /program/akcioegyseg-35_20270306 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20270220 /program/black-veil-brides_20270206 /program/cannibal-corpse_20270927 /program/carcass_20270313 /program/[…] /program/daughtry-static-x_20270606 /program/dragonforce_20270427 /program/edda-muvek_20261220 /program/[…] /program/firkin_20270319 /program/god-save-the-queen_20270619 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…] /program/lamb-of-god_20270131
+<article class=event-card> 12 FEB PÉN Blue Stage Rockstars Not Dead Kapunyitás: 19:00 Elérhető Részletek | /program/rockstars-not-dead_20270212
+<div class=body> 12 FEB PÉN Blue Stage Rockstars Not Dead Kapunyitás: 19:00 Elérhető Részletek | /program/rockstars-not-dead_20270212
+<div class=top-row> 12 FEB PÉN Blue Stage | 
+<div class=date-stamp> 12 FEB PÉN | 
+poveznice (61): /program/akcioegyseg-35_20270306 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20270220 /program/black-veil-brides_20270206 /program/cannibal-corpse_20270927 /program/carcass_20270313 /program/[…] /program/daughtry-static-x_20270606 /program/dragonforce_20270427 /program/[…] /program/firkin_20270319 /program/god-save-the-queen_20270619 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…] /program/lamb-of-god_20270131 /program/lorna-shore_20270614

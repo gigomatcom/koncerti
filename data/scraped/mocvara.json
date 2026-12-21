@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-20",
-  "time": "21:00",
-  "title": "Lalalar",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6ab13169da412c9e09905dd6/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-21",
   "time": "20:00",
   "title": "Antigona u Molenbeeku",
@@ -73,6 +62,17 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6b1bd533852561b292cbd2d2/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2027-01-15",
+  "time": "22:00",
+  "title": "Balkan rock",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b29203ac3256823a025ad7b/",
   "city": "zagreb",
   "source": "mocvara"
  },

@@ -1176,6 +1176,11 @@
   "query": "As i Lay Dying",
   "v": 2
  },
+ "atb": {
+  "checked": "2026-12-21",
+  "query": "ATB",
+  "v": 2
+ },
  "atje audio records with sven nalis and andrea ljekaj": {
   "checked": "2026-11-28",
   "query": "ATJE AUDIO Records with Sven Nalis and Andrea Ljekaj",
@@ -2701,6 +2706,11 @@
   "query": "Ciara Moser 'The Rose of Battle'",
   "v": 2
  },
+ "ciher": {
+  "checked": "2026-12-21",
+  "query": "Ciher",
+  "v": 2
+ },
  "cikcak koncerti": {
   "checked": "2026-11-25",
   "query": "CikCak koncerti",
@@ -3594,6 +3604,11 @@
  "discoton w": {
   "checked": "2026-12-10",
   "query": "Discoton w",
+  "v": 2
+ },
+ "diskodelikt": {
+  "checked": "2026-12-21",
+  "query": "Diskodelikt",
   "v": 2
  },
  "diskoteka 70s 80s hits": {
@@ -5407,6 +5422,11 @@
   "query": "Griff",
   "v": 2
  },
+ "groovehouse nagykoncert": {
+  "checked": "2026-12-21",
+  "query": "Groovehouse Nagykoncert",
+  "v": 2
+ },
  "gulu gulu": {
   "checked": "2026-11-10",
   "query": "GULU GULU",
@@ -5671,6 +5691,11 @@
   "mbid": "8a6a2280-8264-4fed-b2e1-8a1f7bba1db9",
   "name": "Hazel Brugger",
   "query": "Hazel Brugger",
+  "v": 2
+ },
+ "heat is calling": {
+  "checked": "2026-12-21",
+  "query": "Heat Is Calling",
   "v": 2
  },
  "heather nova": {
@@ -7531,6 +7556,11 @@
   "query": "koncert",
   "v": 2
  },
+ "koncert glasbe za violoncelo": {
+  "checked": "2026-12-21",
+  "query": "Koncert glasbe za violončelo",
+  "v": 2
+ },
  "koncert mire vlahovic": {
   "checked": "2026-12-16",
   "query": "Koncert Mire Vlahović",
@@ -7726,6 +7756,11 @@
   "mbid": "76f5bfc3-e049-4ed7-b33c-6011ba085af3",
   "name": "Kranks",
   "query": "Kranks",
+  "v": 2
+ },
+ "kranksvester": {
+  "checked": "2026-12-21",
+  "query": "Krankšvester",
   "v": 2
  },
  "kreator": {
@@ -9607,6 +9642,11 @@
  "mike love": {
   "checked": "2026-12-03",
   "query": "Mike Love",
+  "v": 2
+ },
+ "milena casado quartet": {
+  "checked": "2026-12-21",
+  "query": "Milena Casado Quartet",
   "v": 2
  },
  "mili": {
@@ -13558,6 +13598,11 @@
   "query": "SPIRITUALITÄT",
   "v": 2
  },
+ "spiro i tej": {
+  "checked": "2026-12-21",
+  "query": "Špiro i Tej",
+  "v": 2
+ },
  "spitting ibex live album release show": {
   "checked": "2026-11-10",
   "query": "Spitting Ibex 'Live Album Release Show'",
@@ -14768,6 +14813,20 @@
   "mbid": "07578936-dfbf-4509-aa4e-01c2d26f57e7",
   "name": "The Riven",
   "query": "The Riven",
+  "v": 2
+ },
+ "the rock symphony orchestra": {
+  "checked": "2026-12-21",
+  "country": "UA",
+  "genre": "",
+  "links": {
+   "facebook": "https://www.facebook.com/rocksymphony",
+   "instagram": "https://www.instagram.com/_rocksymphony_/",
+   "web": "https://rock-symphony.com/en/"
+  },
+  "mbid": "49522549-8be8-4158-893b-3c0be3875319",
+  "name": "The Rock Symphony Orchestra",
+  "query": "The Rock Symphony Orchestra",
   "v": 2
  },
  "the royal gentlemen from paris": {
