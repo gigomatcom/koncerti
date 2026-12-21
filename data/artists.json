@@ -7080,6 +7080,11 @@
   "query": "Karl Ritter",
   "v": 2
  },
+ "karnevalska zabava u exportdrvu": {
+  "checked": "2026-12-21",
+  "query": "Karnevalska zabava u Exportdrvu",
+  "v": 2
+ },
  "karpatia": {
   "checked": "2026-11-10",
   "country": "HU",
@@ -12030,6 +12035,11 @@
   "query": "Resident Evil",
   "v": 2
  },
+ "retro karnevalska zabava u exportdrvu": {
+  "checked": "2026-12-21",
+  "query": "Retro Karnevalska zabava u Exportdrvu",
+  "v": 2
+ },
  "retro nova godina by slusaonica tilcika": {
   "checked": "2026-11-23",
   "query": "RETRO NOVA GODINA by Slušaonica Tilčika",
@@ -12495,6 +12505,22 @@
  "sam svoj majstor": {
   "checked": "2026-12-04",
   "query": "Sam svoj majstor",
+  "v": 2
+ },
+ "sandra afrika": {
+  "checked": "2026-12-21",
+  "country": "",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/5170846",
+   "facebook": "https://www.facebook.com/sandraafrikaofficial",
+   "instagram": "https://www.instagram.com/sandraafrika/",
+   "spotify": "https://open.spotify.com/artist/5KmIMLx7aMUWKgeny53Tlf",
+   "youtube": "https://www.youtube.com/channel/UCbDtHG5e0FqIug6N6QWWf0w"
+  },
+  "mbid": "907182ba-6093-46d5-a3b2-bebfc7f1fec7",
+  "name": "Sandra Afrika",
+  "query": "Sandra Afrika",
   "v": 2
  },
  "santiano": {
@@ -16354,6 +16380,11 @@
   "mbid": "f5d23d72-8f81-49b6-9593-7db96d33b0c1",
   "name": "Zanzibar",
   "query": "Zanzibar",
+  "v": 2
+ },
+ "zbigniew": {
+  "checked": "2026-12-21",
+  "query": "Zbigniew",
   "v": 2
  },
  "zebrahead": {

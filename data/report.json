@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-21T13:02:47+00:00",
+ "run_at": "2026-12-21T23:36:44+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 107
+   "count": 110
   },
   "coreevent": {
    "ok": true,
@@ -80,7 +80,7 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 173
+   "count": 172
   },
   "bp-akvarium": {
    "ok": true,
@@ -151,7 +151,7 @@
   },
   "pu-tz": {
    "ok": true,
-   "count": 40
+   "count": 41
   },
   "pu-ink": {
    "ok": true,

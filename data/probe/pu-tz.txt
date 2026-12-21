@@ -1,6 +1,6 @@
 title: Arhiva Concerts - Tourism Office Pula
 jsonld types: CollectionPage, ImageObject, BreadcrumbList, ListItem, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
-bez prepoznatih datuma; html bytes=194944
+bez prepoznatih datuma; html bytes=197504
 api/json hints: //fonts.googleapis.com
 <div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula 29/11/2026 - 06/01/2027 Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
 <article class=list-article.post-9371.pula-events> Advent in Pula 29/11/2026 - 06/01/2027 Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
@@ -30,6 +30,9 @@ api/json hints: //fonts.googleapis.com
 <div class=carousel-caption> Advent in Pula MusiCity acoustic duo Forum, 24/12/2026
 <div class=thumbcaption> Advent in Pula MusiCity acoustic duo Forum, 24/12/2026
 <div class=color-caption> MusiCity acoustic duo Event type Concerts Location Forum Date 24/12/2026 Time 11:00 Full info
+<div class=carousel-caption> Advent u Puli LUTKE NA KONCU tribute bend KUD Idijota ispred Arene, 24/12/2026
+<div class=thumbcaption> Advent u Puli LUTKE NA KONCU tribute bend KUD Idijota ispred Arene, 24/12/2026
+<div class=color-caption> LUTKE NA KONCU tribute bend KUD Idijota Event type Concerts Location ispred Arene Date 24/12/2026 Time 20:30 Full info
 <div class=carousel-caption> Advent in Pula Funky Town & Ivana Kindl ispred Arene, 25/12/2026
 <div class=thumbcaption> Advent in Pula Funky Town & Ivana Kindl ispred Arene, 25/12/2026
 <div class=color-caption> Funky Town & Ivana Kindl Event type Concerts Location ispred Arene Date 25/12/2026 Time 20:30 Full info
@@ -59,7 +62,4 @@ api/json hints: //fonts.googleapis.com
 <div class=thumbcaption> Advent u Puli New Year’s Eve Celebration: Bajaga & Instruktori Forum, 31/12/2026
 <div class=color-caption> New Year’s Eve Celebration: Bajaga & Instruktori Event type Concerts Location Forum Date 31/12/2026 Full info
 <div class=carousel-caption> Advent u Puli New Year’s Eve at Noon: Gustafi ispred Arene, 31/12/2026
-<div class=thumbcaption> Advent u Puli New Year’s Eve at Noon: Gustafi ispred Arene, 31/12/2026
-<div class=color-caption> New Year’s Eve at Noon: Gustafi Event type Concerts Location ispred Arene Date 31/12/2026 Full info
-<div class=carousel-caption> Advent in Pula Vesna Nežić-Ružić i Anelidi Tržnica, 31/12/2026
-poveznice (48): https://pulainfo.hr/de/events-type/konzerte/ https://pulainfo.hr/events-type/concerts/ https://pulainfo.hr/events-type/other-events/ https://pulainfo.hr/events-type/theatre/ https://pulainfo.hr/events/ https://pulainfo.hr/hr/events-type/koncerti/ https://pulainfo.hr/it/events-type/concerti/ https://pulainfo.hr/pula-events/advent-in-pula/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/atomsko-skloniste/ https://pulainfo.hr/pula-events/axiom/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/big-band-2/ https://pulainfo.hr/pula-events/big-time-rush/ https://pulainfo.hr/pula-events/billy-idol/ https://pulainfo.hr/pula-events/bsh-amphitheatre-pula-2027/ https://pulainfo.hr/pula-events/cherry-bombz/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/deep-purple/ https://pulainfo.hr/pula-events/dj-livak-i-dj-coil/ https://pulainfo.hr/pula-events/dj-pez/ https://pulainfo.hr/pula-events/dj-plexy/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/duo-kumpare-vesligaj-2/
+poveznice (49): https://pulainfo.hr/de/events-type/konzerte/ https://pulainfo.hr/events-type/concerts/ https://pulainfo.hr/events-type/other-events/ https://pulainfo.hr/events-type/theatre/ https://pulainfo.hr/events/ https://pulainfo.hr/hr/events-type/koncerti/ https://pulainfo.hr/it/events-type/concerti/ https://pulainfo.hr/pula-events/advent-in-pula/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/atomsko-skloniste/ https://pulainfo.hr/pula-events/axiom/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/big-band-2/ https://pulainfo.hr/pula-events/big-time-rush/ https://pulainfo.hr/pula-events/billy-idol/ https://pulainfo.hr/pula-events/bsh-amphitheatre-pula-2027/ https://pulainfo.hr/pula-events/cherry-bombz/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/deep-purple/ https://pulainfo.hr/pula-events/dj-livak-i-dj-coil/ https://pulainfo.hr/pula-events/dj-pez/ https://pulainfo.hr/pula-events/dj-plexy/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/duo-kumpare-vesligaj-2/

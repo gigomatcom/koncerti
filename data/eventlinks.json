@@ -4950,6 +4950,22 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6b297a6df86374b40e844199/": {
+  "checked": "2026-12-21",
+  "clean": {
+   "bandcamp": "https://zbigniewchojnackisolo.bandcamp.com/album/basic-man",
+   "facebook": "https://www.facebook.com/zbigniewchojnackisolo",
+   "instagram": "https://www.instagram.com/zbigniewchojnacki_solo/",
+   "spotify": "https://open.spotify.com/artist/7azz5QWJIiOL0ORdZ3UouN"
+  },
+  "links": {
+   "bandcamp": "https://zbigniewchojnackisolo.bandcamp.com/album/basic-man",
+   "facebook": "https://www.facebook.com/zbigniewchojnackisolo",
+   "instagram": "https://www.instagram.com/zbigniewchojnacki_solo/",
+   "spotify": "https://open.spotify.com/artist/7azz5QWJIiOL0ORdZ3UouN",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://pulainfo.hr/events-type/concerts/": {
   "checked": "2026-11-11",
   "clean": {

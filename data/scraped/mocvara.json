@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-21",
-  "time": "20:00",
-  "title": "Antigona u Molenbeeku",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6b05f78e965933454dd7bdee/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-22",
   "time": "20:00",
   "title": "Cabaret Valeska",
@@ -95,6 +84,17 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6b1144f0aa37cb2e972551f8/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2027-01-27",
+  "time": "21:00",
+  "title": "Zbigniew",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b297a6df86374b40e844199/",
   "city": "zagreb",
   "source": "mocvara"
  },

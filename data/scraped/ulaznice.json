@@ -324,6 +324,18 @@
   "source": "ulaznice"
  },
  {
+  "date": "2027-01-02",
+  "time": "22:00",
+  "title": "Sandra Afrika",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/sandra-afrika-mint-club-37116",
+  "city": "zagreb",
+  "venue_name": "Club Mint",
+  "source": "ulaznice"
+ },
+ {
   "date": "2027-01-06",
   "time": "21:15",
   "title": "Malady Lane / Tight Grips u Vintageu",
@@ -565,6 +577,18 @@
  },
  {
   "date": "2027-01-23",
+  "time": "20:00",
+  "title": "Karnevalska zabava u Exportdrvu - Dalmatino",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/karnevalska-zabava-u-exportdrvu-dalmatino-37075",
+  "city": "rijeka",
+  "venue_name": "Export drvo",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-01-23",
   "time": "21:00",
   "title": "Opća Opasnost",
   "venue": "boogaloo",
@@ -669,6 +693,18 @@
   "url": "https://www.entrio.hr/event/vive-le-punk-fest-peter-the-test-tube-babies-36412",
   "city": "zagreb",
   "venue_name": "Klub Boogaloo",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-01-30",
+  "time": "20:00",
+  "title": "Retro Karnevalska zabava u Exportdrvu - DJ Luca Montecchi & DJ Zdrave",
+  "venue": "",
+  "genre": "dj",
+  "price": "",
+  "url": "https://www.entrio.hr/event/retro-karnevalska-zabava-u-exportdrvu-dj-luca-montecchi-dj-zdrave-37089",
+  "city": "rijeka",
+  "venue_name": "Export drvo",
   "source": "ulaznice"
  },
  {
