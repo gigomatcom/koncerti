@@ -1,29 +1,7 @@
 [
  {
-  "date": "2027-02-13",
-  "time": "20:00",
-  "title": "Izštekani freekind.",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/izstekani-freekind",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
-  "date": "2026-12-31",
-  "time": "",
-  "title": "Isimangaliso",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/isimangaliso",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
   "date": "2027-01-01",
-  "time": "",
+  "time": "18:00",
   "title": "Novoletni koncert Orkestra Slovenske filharmonije",
   "venue": "lj-cankarjev",
   "genre": "klasika",
@@ -34,12 +12,34 @@
  },
  {
   "date": "2027-01-05",
-  "time": "",
+  "time": "19:30",
   "title": "Lolita & Jure Pukl",
   "venue": "lj-cankarjev",
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/lolita-jure-pukl",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-02-05",
+  "time": "19:30",
+  "title": "Alexander Gadjiev, klavir",
+  "venue": "lj-cankarjev",
+  "genre": "klasika",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/alexander-gadjiev-klavir-0",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "19:00",
+  "title": "Isimangaliso",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/isimangaliso",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -154,13 +154,13 @@
   "source": "lj-cd"
  },
  {
-  "date": "2027-02-05",
+  "date": "2027-02-13",
   "time": "",
-  "title": "Alexander Gadjiev, klavir",
+  "title": "Izštekani freekind.",
   "venue": "lj-cankarjev",
-  "genre": "klasika",
+  "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/alexander-gadjiev-klavir-0",
+  "url": "https://www.cd-cc.si/kultura/glasba/izstekani-freekind",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -260,6 +260,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/kromatika-5-kontrabas",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-03-13",
+  "time": "",
+  "title": "Translinear Light – glasba Alice Coltrane: Ravi Coltrane s posebno gostjo Brandee Younger",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/translinear-light-glasba-alice-coltrane-ravi-coltrane-s-posebno-gostjo-brandee",
   "city": "ljubljana",
   "source": "lj-cd"
  },

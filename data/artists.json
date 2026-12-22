@@ -5905,6 +5905,11 @@
   "query": "Homage Collective plays Christmas Special",
   "v": 2
  },
+ "homonyik sandor es zenekara": {
+  "checked": "2026-12-22",
+  "query": "Homonyik Sándor és Zenekara",
+  "v": 2
+ },
  "hood vibes night": {
   "checked": "2026-11-08",
   "query": "Hood Vibes Night"
@@ -8553,6 +8558,24 @@
  "loose cannon": {
   "checked": "2026-11-14",
   "query": "Loose Cannon",
+  "v": 2
+ },
+ "lordi": {
+  "checked": "2026-12-22",
+  "country": "FI",
+  "genre": "rock",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/3085",
+   "facebook": "https://www.facebook.com/LordiOfficial",
+   "instagram": "https://www.instagram.com/lordiofficial/",
+   "soundcloud": "https://soundcloud.com/lordi-official",
+   "spotify": "https://open.spotify.com/artist/14SgKNlOCKAI0PfRD1HnWh",
+   "web": "https://www.lordi.fi/",
+   "youtube": "https://www.youtube.com/user/Lordiofficial"
+  },
+  "mbid": "b5b4ba6e-6e34-4669-a33b-0d813b4c3d83",
+  "name": "Lordi",
+  "query": "Lordi",
   "v": 2
  },
  "lords of the sound": {
@@ -15405,6 +15428,11 @@
   "query": "Trance Titans",
   "v": 2
  },
+ "translinear light": {
+  "checked": "2026-12-22",
+  "query": "Translinear Light",
+  "v": 2
+ },
  "trashaonica docek 2027": {
   "checked": "2026-12-10",
   "query": "Trashaonica Doček 2027",
@@ -15507,6 +15535,11 @@
  "trygve seim quartet": {
   "checked": "2026-11-11",
   "query": "Trygve Seim Quartet",
+  "v": 2
+ },
+ "tuesday madness winter clubbing peter makto": {
+  "checked": "2026-12-22",
+  "query": "Tuesday Madness • Winter Clubbing • Peter Makto",
   "v": 2
  },
  "tvar": {

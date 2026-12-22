@@ -1361,6 +1361,15 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://akvariumklub.hu/programok/tuesday-madness-winter-clubbing/": {
+  "checked": "2026-12-22",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akvariumklub/",
+   "instagram": "https://www.instagram.com/akvariumklub/",
+   "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
+  }
+ },
  "https://akvariumklub.hu/programok/wake-up-1230-koncert-let-her-dance-tour/": {
   "checked": "2026-12-17",
   "clean": {
@@ -3486,6 +3495,14 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/core_event/"
+  }
+ },
+ "https://core-event.co/events/yem-takes-over-katran-291-a535/": {
+  "checked": "2026-12-22",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
   }
  },
  "https://core-event.co/events/yem-takes-over-katran-fdf6/": {
@@ -5941,6 +5958,15 @@
    "youtube": "https://www.youtube.com/@barbanegrahungary1929"
   }
  },
+ "https://www.barbanegra.hu/program/homonyik-sandor-es-zenekara_20270305": {
+  "checked": "2026-12-22",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
+   "instagram": "https://www.instagram.com/barbanegrahungary",
+   "youtube": "https://www.youtube.com/@barbanegrahungary1929"
+  }
+ },
  "https://www.barbanegra.hu/program/hooligans_20270319": {
   "checked": "2026-11-28",
   "clean": {},
@@ -6042,6 +6068,15 @@
  },
  "https://www.barbanegra.hu/program/little-big_20261118": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
+   "instagram": "https://www.instagram.com/barbanegrahungary",
+   "youtube": "https://www.youtube.com/@barbanegrahungary1929"
+  }
+ },
+ "https://www.barbanegra.hu/program/lordi_20271015": {
+  "checked": "2026-12-22",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
@@ -7328,6 +7363,15 @@
  },
  "https://www.cd-cc.si/kultura/glasba/tom-skinner": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
+   "instagram": "https://www.instagram.com/cankarjevdom/",
+   "youtube": "https://www.youtube.com/user/Cankarjevdom"
+  }
+ },
+ "https://www.cd-cc.si/kultura/glasba/translinear-light-glasba-alice-coltrane-ravi-coltrane-s-posebno-gostjo-brandee": {
+  "checked": "2026-12-22",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
@@ -11069,6 +11113,13 @@
  },
  "https://www.porgy.at/events/13416/": {
   "checked": "2026-12-03",
+  "clean": {},
+  "links": {
+   "facebook": "http://www.facebook.com/share.php"
+  }
+ },
+ "https://www.porgy.at/events/13442/": {
+  "checked": "2026-12-22",
   "clean": {},
   "links": {
    "facebook": "http://www.facebook.com/share.php"

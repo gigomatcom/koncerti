@@ -242,6 +242,17 @@
   "source": "bp-barbanegra"
  },
  {
+  "date": "2027-03-05",
+  "time": "18:00",
+  "title": "Homonyik Sándor és Zenekara",
+  "venue": "bp-barbanegra",
+  "genre": "",
+  "price": "",
+  "url": "https://www.barbanegra.hu/program/homonyik-sandor-es-zenekara_20270305",
+  "city": "budimpesta",
+  "source": "bp-barbanegra"
+ },
+ {
   "date": "2027-03-06",
   "time": "18:00",
   "title": "Akcióegység 35",
@@ -425,6 +436,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.barbanegra.hu/program/meshuggah_20271013",
+  "city": "budimpesta",
+  "source": "bp-barbanegra"
+ },
+ {
+  "date": "2027-10-15",
+  "time": "19:00",
+  "title": "Lordi",
+  "venue": "bp-barbanegra",
+  "genre": "",
+  "price": "",
+  "url": "https://www.barbanegra.hu/program/lordi_20271015",
   "city": "budimpesta",
   "source": "bp-barbanegra"
  }

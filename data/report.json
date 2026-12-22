@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-22T12:44:06+00:00",
+ "run_at": "2026-12-22T22:00:26+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -31,9 +31,9 @@
    "count": 5
   },
   "pogon": {
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "note": "trenutno nema koncerata"
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.pogon.hr', port=443): Read timed out. (read timeout=25)"
   },
   "ulaznice": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "coreevent": {
    "ok": true,
-   "count": 107
+   "count": 108
   },
   "hnk-opera": {
    "ok": true,
@@ -84,7 +84,7 @@
   },
   "bp-akvarium": {
    "ok": true,
-   "count": 58
+   "count": 59
   },
   "bp-budapestpark": {
    "ok": true,
@@ -92,7 +92,7 @@
   },
   "bp-barbanegra": {
    "ok": true,
-   "count": 39
+   "count": 41
   },
   "bp-a38": {
    "ok": true,
@@ -104,7 +104,7 @@
   },
   "lj-cd": {
    "ok": true,
-   "count": 48
+   "count": 49
   },
   "hangtime": {
    "ok": true,
@@ -146,7 +146,7 @@
   },
   "mb-mkc": {
    "ok": true,
-   "count": 13,
+   "count": 14,
    "note": "samo proba"
   },
   "pu-tz": {

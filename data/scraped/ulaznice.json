@@ -912,18 +912,6 @@
   "source": "ulaznice"
  },
  {
-  "date": "2027-02-27",
-  "time": "21:00",
-  "title": "18. Zagreb Jazz festival: Mica Millar",
-  "venue": "petikupe",
-  "genre": "jazz",
-  "price": "",
-  "url": "https://www.entrio.hr/event/18-zagreb-jazz-festival-mica-millar-36975",
-  "city": "zagreb",
-  "venue_name": "Peti kupe",
-  "source": "ulaznice"
- },
- {
   "date": "2027-02-28",
   "time": "20:00",
   "title": "Soyuz In Zagreb",
@@ -945,6 +933,18 @@
   "url": "https://www.entrio.hr/event/clock-dva-grey-scenario-35988",
   "city": "zagreb",
   "venue_name": "Klub Boogaloo",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-02-28",
+  "time": "21:00",
+  "title": "18. Zagreb Jazz festival: Mica Millar",
+  "venue": "petikupe",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.entrio.hr/event/18-zagreb-jazz-festival-mica-millar-36975",
+  "city": "zagreb",
+  "venue_name": "Peti kupe",
   "source": "ulaznice"
  },
  {
