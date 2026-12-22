@@ -783,22 +783,22 @@
  {
   "date": "2027-03-14",
   "time": "12:00",
-  "title": "Beethoven 200 Paket Ulaznica za Ciklus Beethoven u Podne",
+  "title": "Beethoven u Podne Hrvatski Gudački Kvartet",
   "venue": "lisM",
-  "genre": "",
-  "price": "66 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-za-ciklus-beethove/",
+  "genre": "klasika",
+  "price": "13 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet/",
   "city": "zagreb",
   "source": "lisinski"
  },
  {
   "date": "2027-03-14",
   "time": "12:00",
-  "title": "Beethoven u Podne Hrvatski Gudački Kvartet",
+  "title": "Beethoven 200 Paket Ulaznica za Ciklus Beethoven u Podne",
   "venue": "lisM",
-  "genre": "klasika",
-  "price": "13 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-u-podne-br-hrvatski-gudacki-kvartet/",
+  "genre": "",
+  "price": "66 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/beethoven-200-br-paket-ulaznica-za-ciklus-beethove/",
   "city": "zagreb",
   "source": "lisinski"
  },
@@ -942,6 +942,17 @@
   "genre": "klasika",
   "price": "10 €",
   "url": "https://www.lisinski.hr/hr/dogadanja/rezidenti-muza-br-dane-franolic-udaraljke/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2027-04-05",
+  "time": "12:00",
+  "title": "Školski Sat s Ladom",
+  "venue": "lisV",
+  "genre": "trad",
+  "price": "8 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/skolski-sat-s-ladom-6/",
   "city": "zagreb",
   "source": "lisinski"
  },

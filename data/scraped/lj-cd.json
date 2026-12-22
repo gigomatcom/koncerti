@@ -1,12 +1,12 @@
 [
  {
-  "date": "2027-03-15",
-  "time": "19:30",
-  "title": "Jeff Mills: Tomorrow Comes the Harvest",
+  "date": "2027-02-13",
+  "time": "20:00",
+  "title": "Izštekani freekind.",
   "venue": "lj-cankarjev",
   "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
+  "url": "https://www.cd-cc.si/kultura/glasba/izstekani-freekind",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -165,17 +165,6 @@
   "source": "lj-cd"
  },
  {
-  "date": "2027-02-13",
-  "time": "",
-  "title": "Izštekani freekind.",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/izstekani-freekind",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
   "date": "2027-02-14",
   "time": "",
   "title": "Vasko Atanasovski – 30 let glasbe",
@@ -293,6 +282,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/gulzoda-uzbekistan",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-03-15",
+  "time": "",
+  "title": "Jeff Mills: Tomorrow Comes the Harvest",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
   "city": "ljubljana",
   "source": "lj-cd"
  },

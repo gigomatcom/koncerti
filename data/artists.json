@@ -3501,6 +3501,11 @@
   "query": "Die Hausers",
   "v": 2
  },
+ "die lit events": {
+  "checked": "2026-12-22",
+  "query": "Die Lit Events",
+  "v": 2
+ },
  "die monche des shaolin kung fu": {
   "checked": "2026-11-11",
   "query": "Die Mönche des Shaolin Kung Fu",
@@ -3664,6 +3669,11 @@
  "django drom super group": {
   "checked": "2026-11-10",
   "query": "Django Drom Super Group",
+  "v": 2
+ },
+ "dobar house legends vol 2": {
+  "checked": "2026-12-22",
+  "query": "Dobar House Legends Vol. 2",
   "v": 2
  },
  "dobrotvorni koncert srce u srcu zagreba": {
@@ -13582,6 +13592,11 @@
   "mbid": "e039010e-ae1f-42d1-884a-13b2091a8aa4",
   "name": "Spencer Hill Magic Band",
   "query": "Spencer Hill Magic Band",
+  "v": 2
+ },
+ "spic": {
+  "checked": "2026-12-22",
+  "query": "ŠPIC",
   "v": 2
  },
  "spike": {

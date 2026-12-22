@@ -122,11 +122,11 @@
  {
   "date": "2026-12-26",
   "time": "22:00",
-  "title": "Pop Vs Trap",
+  "title": "Die Lit Events: Pop Vs Trap",
   "venue": "boogaloo",
   "genre": "hiphop",
   "price": "",
-  "url": "https://www.entrio.hr/event/pop-vs-trap-36420",
+  "url": "https://www.entrio.hr/event/die-lit-events-pop-vs-trap-36420",
   "city": "zagreb",
   "venue_name": "Klub Boogaloo",
   "source": "ulaznice"
@@ -732,6 +732,18 @@
   "source": "ulaznice"
  },
  {
+  "date": "2027-01-30",
+  "time": "23:00",
+  "title": "Dobar House Legends Vol. 2",
+  "venue": "petikupe",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/dobar-house-legends-vol-2-37114",
+  "city": "zagreb",
+  "venue_name": "Peti kupe",
+  "source": "ulaznice"
+ },
+ {
   "date": "2027-02-04",
   "time": "20:00",
   "title": "Remi - Gola Live",
@@ -765,6 +777,18 @@
   "url": "https://www.entrio.hr/event/bob-marley-82nd-birthday-party-brain-holidays-36314",
   "city": "zagreb",
   "venue_name": "Klub Boogaloo",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-02-09",
+  "time": "21:00",
+  "title": "18. Zagreb Jazz festival: Marc Ribot Quartet",
+  "venue": "petikupe",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.entrio.hr/event/18-zagreb-jazz-festival-marc-ribot-quartet-36876",
+  "city": "zagreb",
+  "venue_name": "Peti kupe",
   "source": "ulaznice"
  },
  {
@@ -885,6 +909,18 @@
   "url": "https://www.entrio.hr/event/rock-massacre-festival-iron-maiden-vs-manowar-37021",
   "city": "zagreb",
   "venue_name": "Hard Place",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-02-27",
+  "time": "21:00",
+  "title": "18. Zagreb Jazz festival: Mica Millar",
+  "venue": "petikupe",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.entrio.hr/event/18-zagreb-jazz-festival-mica-millar-36975",
+  "city": "zagreb",
+  "venue_name": "Peti kupe",
   "source": "ulaznice"
  },
  {
@@ -1080,6 +1116,18 @@
   "source": "ulaznice"
  },
  {
+  "date": "2027-03-31",
+  "time": "21:00",
+  "title": "18. Zagreb Jazz festival: Matthew Whitaker Quartet",
+  "venue": "petikupe",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.entrio.hr/event/18-zagreb-jazz-festival-matthew-whitaker-quartet-36977",
+  "city": "zagreb",
+  "venue_name": "Peti kupe",
+  "source": "ulaznice"
+ },
+ {
   "date": "2027-04-03",
   "time": "23:00",
   "title": "The Shapeshifters",
@@ -1137,6 +1185,30 @@
   "url": "https://www.entrio.hr/event/vapors-of-morphine-u-vintageu-36440",
   "city": "zagreb",
   "venue_name": "Vintage Industrial Bar",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-04-27",
+  "time": "21:00",
+  "title": "18. Zagreb Jazz festival: Lionel Loueke Trio",
+  "venue": "petikupe",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.entrio.hr/event/18-zagreb-jazz-festival-lionel-loueke-trio-36978",
+  "city": "zagreb",
+  "venue_name": "Peti kupe",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-04-28",
+  "time": "21:00",
+  "title": "18. Zagreb Jazz festival: Ben Williams Quintet",
+  "venue": "petikupe",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.entrio.hr/event/18-zagreb-jazz-festival-ben-williams-quintet-36979",
+  "city": "zagreb",
+  "venue_name": "Peti kupe",
   "source": "ulaznice"
  },
  {

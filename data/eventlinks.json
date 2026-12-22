@@ -2814,6 +2814,14 @@
    "instagram": "https://www.instagram.com/scenaribnjak/"
   }
  },
+ "https://core-event.co/events/petkom-prije-ponoci-scena-piano-mario-huljev-jurica-leikauff-ivica-ywek-premelc-8f8a/": {
+  "checked": "2026-12-22",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/scenaribnjak/"
+  }
+ },
  "https://core-event.co/events/petkom-prije-ponoci-scena-piano-mary-may-hrvoje-galler-7322/": {
   "checked": "2026-12-17",
   "clean": {},
@@ -3180,6 +3188,16 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/core_event/"
+  }
+ },
+ "https://core-event.co/events/spic-tons-grey-noise-i-10-kre-u-vintage-industrial-baru-b990/": {
+  "checked": "2026-12-22",
+  "clean": {
+   "instagram": "https://www.instagram.com/spic_fest/"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/spic_fest/"
   }
  },
  "https://core-event.co/events/spike-and-the-gimme-gimmes-u-zagrebu-55b2/": {
@@ -9613,6 +9631,15 @@
  },
  "https://www.lisinski.hr/hr/dogadanja/skolski-sat-s-ladom-4/": {
   "checked": "2026-11-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/skolski-sat-s-ladom-6/": {
+  "checked": "2026-12-22",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/www.lisinski.hr",

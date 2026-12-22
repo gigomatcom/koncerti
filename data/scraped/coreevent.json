@@ -384,6 +384,18 @@
   "source": "coreevent"
  },
  {
+  "date": "2027-01-22",
+  "time": "22:00",
+  "title": "PETKOM PRIJE PONOĆI: Scena Piano - Mario Huljev, Jurica Leikauff & Ivica Ywek Premelč",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/petkom-prije-ponoci-scena-piano-mario-huljev-jurica-leikauff-ivica-ywek-premelc-8f8a/",
+  "city": "zagreb",
+  "venue_name": "Foaje, Scena Piano",
+  "source": "coreevent"
+ },
+ {
   "date": "2027-01-23",
   "time": "",
   "title": "Heat Is Calling",
@@ -1005,6 +1017,18 @@
   "url": "https://core-event.co/events/katatonia-u-boogaloo-u-4318/",
   "city": "zagreb",
   "venue_name": "Boogaloo klub",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-04-15",
+  "time": "",
+  "title": "ŠPIC: Tons, GreyNoise i 10kre u Vintage Industrial Baru",
+  "venue": "vintage",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/spic-tons-grey-noise-i-10-kre-u-vintage-industrial-baru-b990/",
+  "city": "zagreb",
+  "venue_name": "Vintage Industrial Bar",
   "source": "coreevent"
  },
  {
