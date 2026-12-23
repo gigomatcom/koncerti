@@ -8163,6 +8163,23 @@
   "query": "Lead Zeppelin",
   "v": 2
  },
+ "leander kills": {
+  "checked": "2026-12-23",
+  "country": "HU",
+  "genre": "metal",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/9280404",
+   "facebook": "https://www.facebook.com/1466928330302445",
+   "instagram": "https://www.instagram.com/leander_koteles/",
+   "spotify": "https://open.spotify.com/artist/6n5H1tB4XabSOpWtIbtnzv",
+   "web": "https://www.leanderkills.hu/",
+   "youtube": "https://www.youtube.com/channel/UC1wwiySdgYR9N2JLQpFPC6A"
+  },
+  "mbid": "69cc3b74-425d-4972-b3b0-4e4a34d2e21f",
+  "name": "Leander Kills",
+  "query": "Leander Kills",
+  "v": 2
+ },
  "leap": {
   "checked": "2026-11-09",
   "query": "Leap",
@@ -11734,6 +11751,11 @@
   "query": "Psychedelic Porn Crumpets",
   "v": 2
  },
+ "public reading w": {
+  "checked": "2026-12-23",
+  "query": "Public Reading w",
+  "v": 2
+ },
  "pulap reggae station": {
   "checked": "2026-11-28",
   "query": "PulaP Reggae Station",
@@ -11792,6 +11814,11 @@
  "queer momenti": {
   "checked": "2026-11-08",
   "query": "QUEER MOMENTI"
+ },
+ "queer new year": {
+  "checked": "2026-12-23",
+  "query": "Queer New Year",
+  "v": 2
  },
  "quimby": {
   "checked": "2026-12-18",
@@ -15448,6 +15475,11 @@
   "query": "Trb",
   "v": 2
  },
+ "tresulja": {
+  "checked": "2026-12-23",
+  "query": "Trešulja",
+  "v": 2
+ },
  "tri prascica": {
   "checked": "2026-11-08",
   "query": "Tri Praščića"
@@ -15488,6 +15520,11 @@
   "mbid": "5a691568-a34e-4fd8-b031-01e4c9e36070",
   "name": "Trinix",
   "query": "Trinix",
+  "v": 2
+ },
+ "trio del ferro": {
+  "checked": "2026-12-23",
+  "query": "Trio Del Ferro",
   "v": 2
  },
  "trivium": {
@@ -16603,6 +16640,11 @@
  "zvokotok v cd": {
   "checked": "2026-11-10",
   "query": "Zvokotok v CD",
+  "v": 2
+ },
+ "zvoncki in trobentice": {
+  "checked": "2026-12-23",
+  "query": "Zvončki in trobentice",
   "v": 2
  }
 }

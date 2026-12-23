@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-22",
-  "time": "20:00",
-  "title": "Homage Collective plays Christmas Special",
-  "venue": "petikupe",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/homage-collective-plays-christmas-special-36867",
-  "city": "zagreb",
-  "venue_name": "Peti kupe",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-23",
   "time": "21:00",
   "title": "20 GODINA SINGRLICA u Vintageu",
@@ -684,6 +672,18 @@
   "source": "ulaznice"
  },
  {
+  "date": "2027-01-29",
+  "time": "23:00",
+  "title": "Trešulja",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/tresulja-porat-37135",
+  "city": "split",
+  "venue_name": "Porat Club Split",
+  "source": "ulaznice"
+ },
+ {
   "date": "2027-01-30",
   "time": "20:00",
   "title": "Vive Le Punk! fest - Peter & The Test Tube Babies",
@@ -837,6 +837,18 @@
   "url": "https://www.entrio.hr/event/zeljko-bebek-u-rijeci-36504",
   "city": "rijeka",
   "venue_name": "Export drvo",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-02-19",
+  "time": "21:15",
+  "title": "Dino Dvornik Tribute Band u Vintageu",
+  "venue": "vintage",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/dino-dvornik-tribute-band-u-vintageu-37145",
+  "city": "zagreb",
+  "venue_name": "Vintage Industrial Bar",
   "source": "ulaznice"
  },
  {

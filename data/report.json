@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-22T22:00:26+00:00",
+ "run_at": "2026-12-23T12:21:58+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
-   "count": 133
+   "count": 132
   },
   "tvornica": {
    "ok": true,
@@ -31,13 +31,13 @@
    "count": 5
   },
   "pogon": {
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.pogon.hr', port=443): Read timed out. (read timeout=25)"
+   "note": "trenutno nema koncerata"
   },
   "ulaznice": {
    "ok": true,
-   "count": 116
+   "count": 117
   },
   "coreevent": {
    "ok": true,
@@ -45,7 +45,7 @@
   },
   "hnk-opera": {
    "ok": true,
-   "count": 48
+   "count": 47
   },
   "hnk-koncert": {
    "ok": true,
@@ -72,7 +72,7 @@
   },
   "wi-stadthalle": {
    "ok": true,
-   "count": 143
+   "count": 142
   },
   "wi-wuk": {
    "ok": true,
@@ -84,7 +84,7 @@
   },
   "bp-akvarium": {
    "ok": true,
-   "count": 59
+   "count": 56
   },
   "bp-budapestpark": {
    "ok": true,
@@ -92,11 +92,11 @@
   },
   "bp-barbanegra": {
    "ok": true,
-   "count": 41
+   "count": 42
   },
   "bp-a38": {
    "ok": true,
-   "count": 38
+   "count": 37
   },
   "lj-festival": {
    "ok": true,
@@ -116,7 +116,7 @@
   },
   "lauba": {
    "ok": true,
-   "count": 1,
+   "count": 0,
    "note": "samo proba"
   },
   "sax": {
@@ -146,7 +146,7 @@
   },
   "mb-mkc": {
    "ok": true,
-   "count": 14,
+   "count": 13,
    "note": "samo proba"
   },
   "pu-tz": {

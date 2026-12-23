@@ -4976,6 +4976,20 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6b2908227053a76c6aa251c5/": {
+  "checked": "2026-12-23",
+  "clean": {
+   "facebook": "https://www.facebook.com/softriot/",
+   "instagram": "https://www.instagram.com/softriot/",
+   "spotify": "https://open.spotify.com/artist/6J5T7Sf9rnAJlFgm4M5w4c"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/softriot/",
+   "instagram": "https://www.instagram.com/softriot/",
+   "spotify": "https://open.spotify.com/artist/6J5T7Sf9rnAJlFgm4M5w4c",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://mochvara.hr/event-detail/6b29203ac3256823a025ad7b/": {
   "checked": "2026-12-21",
   "clean": {},
@@ -6059,6 +6073,15 @@
  },
  "https://www.barbanegra.hu/program/lamb-of-god_20270131": {
   "checked": "2026-11-11",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
+   "instagram": "https://www.instagram.com/barbanegrahungary",
+   "youtube": "https://www.youtube.com/@barbanegrahungary1929"
+  }
+ },
+ "https://www.barbanegra.hu/program/leander-kills_20270611": {
+  "checked": "2026-12-23",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/BARBA.NEGRA.HUNGARY",
@@ -7426,6 +7449,15 @@
  },
  "https://www.cd-cc.si/kultura/glasba/zvokotok-v-cd-gravitacija-tisine": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
+   "instagram": "https://www.instagram.com/cankarjevdom/",
+   "youtube": "https://www.youtube.com/user/Cankarjevdom"
+  }
+ },
+ "https://www.cd-cc.si/kultura/glasba/zvoncki-in-trobentice-5": {
+  "checked": "2026-12-23",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
@@ -9702,6 +9734,15 @@
  },
  "https://www.lisinski.hr/hr/dogadanja/slusaj-ovo-br-glazbeno-scenski-program-za-mlade-2/": {
   "checked": "2026-11-09",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
+ "https://www.lisinski.hr/hr/dogadanja/slusaj-ovo-br-glazbeno-scenski-program-za-mlade-3/": {
+  "checked": "2026-12-23",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/www.lisinski.hr",
