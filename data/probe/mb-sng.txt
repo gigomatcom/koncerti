@@ -1,64 +1,60 @@
 title: SNG – Slovensko narodno gledališče
 jsonld types: 
-<div class=show.active> balet Hrestač 23. 12. 2026 | 18.00 | https://www.sng-mb.si/event/hrestac/
+<div class=show.active> balet Hrestač 26. 12. 2026 | 11.00 | https://www.sng-mb.si/event/hrestac/
 <div class=show> drama Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 31. 12. 2026 | 18.00 | https://www.sng-mb.si/event/uberkrajina/
-<div class=show> drama Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 23. 12. 2026 | 20.00 | https://www.sng-mb.si/event/lav-iz-in-di-er/
+<div class=show> drama Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 6. 1. 2027 | 10.00 | https://www.sng-mb.si/event/lav-iz-in-di-er/
 <div class=show> opera Johann Strauss ml. Netopir 30. 12. 2026 | 19.30 | https://www.sng-mb.si/event/netopir-3/
-<div class=swiper-slide.active> balet Hrestač 23. 12. 2026 |
-                                18.00 | https://www.sng-mb.si/event/hrestac/
-<a class=show__list--item.p-3> balet Hrestač 23. 12. 2026 |
-                                18.00 | https://www.sng-mb.si/event/hrestac/
-<div class=datetime> 23. 12. 2026 |
-                                18.00 | 
+<div class=swiper-slide.active> balet Hrestač 26. 12. 2026 |
+                                11.00 | https://www.sng-mb.si/event/hrestac/
+<a class=show__list--item.p-3> balet Hrestač 26. 12. 2026 |
+                                11.00 | https://www.sng-mb.si/event/hrestac/
+<div class=datetime> 26. 12. 2026 |
+                                11.00 | 
 <div class=swiper-slide> drama Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 31. 12. 2026 |
                                 18.00 | https://www.sng-mb.si/event/uberkrajina/
 <a class=show__list--item.p-3> drama Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 31. 12. 2026 |
                                 18.00 | https://www.sng-mb.si/event/uberkrajina/
 <div class=datetime> 31. 12. 2026 |
                                 18.00 | 
-<div class=swiper-slide> drama Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 23. 12. 2026 |
-                                20.00 | https://www.sng-mb.si/event/lav-iz-in-di-er/
-<a class=show__list--item.p-3> drama Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 23. 12. 2026 |
-                                20.00 | https://www.sng-mb.si/event/lav-iz-in-di-er/
-<div class=datetime> 23. 12. 2026 |
-                                20.00 | 
+<div class=swiper-slide> drama Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 6. 1. 2027 |
+                                10.00 | https://www.sng-mb.si/event/lav-iz-in-di-er/
+<a class=show__list--item.p-3> drama Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 6. 1. 2027 |
+                                10.00 | https://www.sng-mb.si/event/lav-iz-in-di-er/
+<div class=datetime> 6. 1. 2027 |
+                                10.00 | 
 <div class=swiper-slide> opera Johann Strauss ml. Netopir 30. 12. 2026 |
                                 19.30 | https://www.sng-mb.si/event/netopir-3/
 <a class=show__list--item.p-3> opera Johann Strauss ml. Netopir 30. 12. 2026 |
                                 19.30 | https://www.sng-mb.si/event/netopir-3/
 <div class=datetime> 30. 12. 2026 |
                                 19.30 | 
-<div class=d-flex.date-container> 23 Dec Sre Matevž Biber, Nejc Ropret in Matija Stipanič Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 20.00 Mali oder | https://www.sng-mb.si/event/lav-iz-in-di-er/
-<div class=content__programs--date> 23 Dec Sre | 
 <div class=d-flex.date-container> 24 Dec Čet Odpade Cvetka Sokolov, Maja Borin Cvetka Sokolov, Maja Borin Kot noč in dan 10.00 Komorni oder Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 10.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/kot-noc-in-dan/
 <div class=content__programs--date> 24 Dec Čet | 
 <div class=d-flex.date-container> 26 Dec Sob Cvetka Sokolov, Maja Borin Cvetka Sokolov, Maja Borin Kot noč in dan 10.00 Komorni oder Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 10.30 Dvorana Frana Žižka | https://www.sng-mb.si/event/kot-noc-in-dan/
 <div class=content__programs--date> 26 Dec Sob | 
-<div class=d-flex.date-container> 23 Dec Sre Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
-<div class=content__programs--date> 23 Dec Sre | 
+<div class=d-flex.date-container> 29 Dec Tor Matthieu Delaporte, Alexandre de La Patellière Matthieu Delaporte, Alexandre de La Patellière Kakšno ime pa je to?! 20.00 Mali oder | https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
+<div class=content__programs--date> 29 Dec Tor | 
 <div class=d-flex.date-container> 26 Dec Sob Hrestač 11.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 26 Dec Sob | 
 <div class=d-flex.date-container> 30 Dec Sre Johann Strauss ml. Johann Strauss ml. Netopir 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/netopir-3/
 <div class=content__programs--date> 30 Dec Sre | 
 <div class=d-flex.date-container> 31 Dec Čet Johann Strauss ml. Johann Strauss ml. Netopir 17.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/netopir-3/
 <div class=content__programs--date> 31 Dec Čet | 
-<div class=d-flex.date-container> 07 Jan Čet Sergej Prokofjev Sergej Prokofjev Peter in volk 10.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/peter-in-volk/
+<div class=d-flex.date-container> 07 Jan Čet Sergej Prokofjev Sergej Prokofjev Peter in volk 10.00 Dvorana Ondine Otta Klasinc Sergej Prokofjev Sergej Prokofjev Peter in volk 11.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/peter-in-volk/
 <div class=content__programs--date> 07 Jan Čet | 
-<div class=d-flex.date-container> 23 Dec Sre Matevž Biber, Nejc Ropret in Matija Stipanič Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 20.00 Mali oder | https://www.sng-mb.si/event/lav-iz-in-di-er/
-<div class=content__programs--date> 23 Dec Sre | 
 <div class=d-flex.date-container> 24 Dec Čet Odpade Cvetka Sokolov, Maja Borin Cvetka Sokolov, Maja Borin Kot noč in dan 10.00 Komorni oder Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 10.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/kot-noc-in-dan/
 <div class=content__programs--date> 24 Dec Čet | 
 <div class=d-flex.date-container> 26 Dec Sob Cvetka Sokolov, Maja Borin Cvetka Sokolov, Maja Borin Kot noč in dan 10.00 Komorni oder Andrej Rozman Roza Andrej Rozman Roza Janko in Metka 10.30 Dvorana Frana Žižka | https://www.sng-mb.si/event/kot-noc-in-dan/
 <div class=content__programs--date> 26 Dec Sob | 
-<div class=d-flex.date-container> 23 Dec Sre Hrestač 18.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
-<div class=content__programs--date> 23 Dec Sre | 
+<div class=d-flex.date-container> 29 Dec Tor Matthieu Delaporte, Alexandre de La Patellière Matthieu Delaporte, Alexandre de La Patellière Kakšno ime pa je to?! 20.00 Mali oder | https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
+<div class=content__programs--date> 29 Dec Tor | 
 <div class=d-flex.date-container> 26 Dec Sob Hrestač 11.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/hrestac/
 <div class=content__programs--date> 26 Dec Sob | 
 <div class=d-flex.date-container> 30 Dec Sre Johann Strauss ml. Johann Strauss ml. Netopir 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/netopir-3/
 <div class=content__programs--date> 30 Dec Sre | 
 <div class=d-flex.date-container> 31 Dec Čet Johann Strauss ml. Johann Strauss ml. Netopir 17.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/netopir-3/
 <div class=content__programs--date> 31 Dec Čet | 
-<div class=d-flex.date-container> 07 Jan Čet Sergej Prokofjev Sergej Prokofjev Peter in volk 10.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/peter-in-volk/
+<div class=d-flex.date-container> 07 Jan Čet Sergej Prokofjev Sergej Prokofjev Peter in volk 10.00 Dvorana Ondine Otta Klasinc Sergej Prokofjev Sergej Prokofjev Peter in volk 11.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/peter-in-volk/
 <div class=content__programs--date> 07 Jan Čet | 
 <div class=swiper-slide.hover-zoom> Božično-novoletni koncert Simfoničnega orkestra in Zbora Opere SNG Maribor Objavljeno 17. 12. 2026 | https://www.sng-mb.si/2026/12/17/[…]/
 <a class=news-item.d-flex.flex-column> Božično-novoletni koncert Simfoničnega orkestra in Zbora Opere SNG Maribor Objavljeno 17. 12. 2026 | https://www.sng-mb.si/2026/12/17/[…]/
@@ -72,4 +68,8 @@ jsonld types:
 <a class=news-item.d-flex.flex-column> Izjava solidarnosti z Narodno opero v Kijevu Objavljeno 3. 12. 2026 | https://www.sng-mb.si/2026/12/03/[…]/
 <div class=news-content> Izjava solidarnosti z Narodno opero v Kijevu Objavljeno 3. 12. 2026 | 
 <div class=news-date> Objavljeno 3. 12. 2026 | 
-poveznice (12): https://www.sng-mb.si/2026/12/17/[…]/ https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/janko-in-metka/ https://www.sng-mb.si/event/kot-noc-in-dan/ https://www.sng-mb.si/event/lav-iz-in-di-er/ https://www.sng-mb.si/event/netopir-3/ https://www.sng-mb.si/event/peter-in-volk/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl
+<div class=swiper-slide.hover-zoom> Vlado Novak prejel nagrado za najboljšega igralca v stranski vlogi Objavljeno 30. 11. 2026 | https://www.sng-mb.si/2026/11/30/[…]/
+<a class=news-item.d-flex.flex-column> Vlado Novak prejel nagrado za najboljšega igralca v stranski vlogi Objavljeno 30. 11. 2026 | https://www.sng-mb.si/2026/11/30/[…]/
+<div class=news-content> Vlado Novak prejel nagrado za najboljšega igralca v stranski vlogi Objavljeno 30. 11. 2026 | 
+<div class=news-date> Objavljeno 30. 11. 2026 | 
+poveznice (13): https://www.sng-mb.si/2026/12/17/[…]/ https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/janko-in-metka/ https://www.sng-mb.si/event/kaksno-ime-pa-je-to/ https://www.sng-mb.si/event/kot-noc-in-dan/ https://www.sng-mb.si/event/lav-iz-in-di-er/ https://www.sng-mb.si/event/netopir-3/ https://www.sng-mb.si/event/peter-in-volk/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl

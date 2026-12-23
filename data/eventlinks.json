@@ -2067,6 +2067,14 @@
    "instagram": "https://www.instagram.com/yemhr/"
   }
  },
+ "https://core-event.co/events/goro-drito-ispod-aac3/": {
+  "checked": "2026-12-23",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/yemhr/"
+  }
+ },
  "https://core-event.co/events/grad-peter-north-pole-klub-palach-7013/": {
   "checked": "2026-11-16",
   "clean": {},
@@ -12128,6 +12136,11 @@
  },
  "https://www.stadthalle.com/de/events/alle-events/51668/The-Rock-Symphony-Orchestra": {
   "checked": "2026-12-21",
+  "clean": {},
+  "links": {}
+ },
+ "https://www.stadthalle.com/de/events/alle-events/51671/Dr-Michael-Tsokos-30": {
+  "checked": "2026-12-23",
   "clean": {},
   "links": {}
  },

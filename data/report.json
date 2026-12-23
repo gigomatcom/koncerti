@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-23T12:21:58+00:00",
+ "run_at": "2026-12-23T21:56:54+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -37,11 +37,11 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 117
+   "count": 120
   },
   "coreevent": {
    "ok": true,
-   "count": 108
+   "count": 109
   },
   "hnk-opera": {
    "ok": true,
@@ -72,7 +72,7 @@
   },
   "wi-stadthalle": {
    "ok": true,
-   "count": 142
+   "count": 143
   },
   "wi-wuk": {
    "ok": true,
@@ -104,7 +104,7 @@
   },
   "lj-cd": {
    "ok": true,
-   "count": 49
+   "count": 50
   },
   "hangtime": {
    "ok": true,
@@ -141,7 +141,7 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 12,
+   "count": 13,
    "note": "samo proba"
   },
   "mb-mkc": {

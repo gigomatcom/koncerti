@@ -93,6 +93,11 @@
   "query": "20 GODINA SINGRLICA u Vintageu",
   "v": 2
  },
+ "2026 trapped district": {
+  "checked": "2026-12-23",
+  "query": "2026 Trapped | District",
+  "v": 2
+ },
  "21 bozicni koncert": {
   "checked": "2026-11-20",
   "query": "21. Božični koncert",
@@ -1361,6 +1366,11 @@
   "mbid": "78c4ec0d-d132-46b3-a76a-36fcb64e2bd9",
   "name": "Bad Ida",
   "query": "Bad Ida",
+  "v": 2
+ },
+ "badnjak": {
+  "checked": "2026-12-23",
+  "query": "Badnjak",
   "v": 2
  },
  "badnjak uz hitove novih fosila": {
@@ -3780,6 +3790,11 @@
   "query": "Dr. Michael Tsokos",
   "v": 2
  },
+ "dr michael tsokos 3 0": {
+  "checked": "2026-12-23",
+  "query": "Dr. Michael Tsokos 3.0",
+  "v": 2
+ },
  "dr michael tsokos heute": {
   "checked": "2026-11-23",
   "query": "Dr. Michael Tsokos Heute",
@@ -5342,6 +5357,11 @@
  "goran karan 30 za 30": {
   "checked": "2026-12-03",
   "query": "Goran Karan 30 za 30",
+  "v": 2
+ },
+ "goro": {
+  "checked": "2026-12-23",
+  "query": "Goro",
   "v": 2
  },
  "gospel christmas": {
@@ -13432,6 +13452,16 @@
   "mbid": "7a42f70d-7c01-46d2-bd88-738967a631f0",
   "name": "Soen",
   "query": "Soen",
+  "v": 2
+ },
+ "soft riot": {
+  "checked": "2026-12-23",
+  "country": "CA",
+  "genre": "",
+  "links": {},
+  "mbid": "7fa348d0-d99c-4d3e-a13a-d8771526730d",
+  "name": "Soft Riot",
+  "query": "Soft Riot",
   "v": 2
  },
  "softcult": {
