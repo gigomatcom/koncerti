@@ -1,38 +1,5 @@
 [
  {
-  "date": "2026-12-23",
-  "time": "10:00",
-  "title": "Zagrebačka Filharmonija Minimini Ciklus: Božić Kod Zimogroznih",
-  "venue": "lisM",
-  "genre": "djeca",
-  "price": "10 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/zagrebacka-filharmonija-br-minimini-ciklus-br-bo-9/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
-  "date": "2026-12-23",
-  "time": "17:00",
-  "title": "Kako Je Vilenjak Spasio Božić",
-  "venue": "lisM",
-  "genre": "djeca",
-  "price": "rasprodano",
-  "url": "https://www.lisinski.hr/hr/dogadanja/kako-je-vilenjak-spasio-bozic-19/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
-  "date": "2026-12-23",
-  "time": "20:00",
-  "title": "Josipa Lisac u Lisinskom",
-  "venue": "lisV",
-  "genre": "",
-  "price": "rasprodano",
-  "url": "https://www.lisinski.hr/hr/dogadanja/josipa-lisac-br-u-lisinskom-2/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
   "date": "2026-12-29",
   "time": "12:00",
   "title": "Dan Dvorane 2026. Otvorena Vrata Mic-a 55 Godina u Službi Glazbe",
@@ -60,19 +27,8 @@
   "title": "Filharmonijski Bal Dawid Runtz, Dirigent",
   "venue": "lisV",
   "genre": "klasika",
-  "price": "30–50 €",
+  "price": "rasprodano",
   "url": "https://www.lisinski.hr/hr/dogadanja/filharmonijski-bal-br-dawid-runtz-dirigent/",
-  "city": "zagreb",
-  "source": "lisinski"
- },
- {
-  "date": "2026-12-31",
-  "time": "23:59",
-  "title": "Premium Božićni Paket: Švedski Komorni Orkestar, Marko Tolja, Labuđe Jezero",
-  "venue": "lisV",
-  "genre": "klasika",
-  "price": "85–114 €",
-  "url": "https://www.lisinski.hr/hr/dogadanja/premium-bozicni-paket-br-svedski-komorni-orkestar-/",
   "city": "zagreb",
   "source": "lisinski"
  },
@@ -84,6 +40,17 @@
   "genre": "djeca",
   "price": "18 €",
   "url": "https://www.lisinski.hr/hr/dogadanja/djecji-bozicni-paket-br-zalutali-u-bajci-br-cudnov/",
+  "city": "zagreb",
+  "source": "lisinski"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "23:59",
+  "title": "Premium Božićni Paket: Švedski Komorni Orkestar, Marko Tolja, Labuđe Jezero",
+  "venue": "lisV",
+  "genre": "klasika",
+  "price": "85–114 €",
+  "url": "https://www.lisinski.hr/hr/dogadanja/premium-bozicni-paket-br-svedski-komorni-orkestar-/",
   "city": "zagreb",
   "source": "lisinski"
  },

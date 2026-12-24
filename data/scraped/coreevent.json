@@ -1,41 +1,5 @@
 [
  {
-  "date": "2026-12-23",
-  "time": "",
-  "title": "Indira Forza",
-  "venue": "arena",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/indira-forza-arena-zagreb-30-godina-karijere-0dbe/",
-  "city": "zagreb",
-  "venue_name": "Arena Zagreb",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-23",
-  "time": "20:00",
-  "title": "FIT - Božićni koncert",
-  "venue": "ri-pogon",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/fit-bozicni-koncert-2c09/",
-  "city": "rijeka",
-  "venue_name": "Pogon",
-  "source": "coreevent"
- },
- {
-  "date": "2026-12-23",
-  "time": "",
-  "title": "Winterfest 2026 Velesajam",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/winterfest-2026-velesajam-53df/",
-  "city": "zagreb",
-  "venue_name": "Velesajam - paviljon 9",
-  "source": "coreevent"
- },
- {
   "date": "2026-12-24",
   "time": "",
   "title": "MAD XMAS – Maila x MAD DJs",

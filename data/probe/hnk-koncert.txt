@@ -1,6 +1,6 @@
 title: HNK - Koncert
 jsonld types: 
-bez prepoznatih datuma; html bytes=431569
+bez prepoznatih datuma; html bytes=431670
 api/json hints: /hr/raspored/, /hr/raspored/?predstava=NORMA, /hr/raspored/?predstava=aida-nova, /hr/raspored/?predstava=cabaret, /hr/raspored/?predstava=godine, /hr/raspored/?predstava=gospoda-glembajevi, /hr/raspored/?predstava=idealan-muž, /hr/raspored/?predstava=iza-kulisa, /hr/raspored/?predstava=kazimirs-colours-rossini-cards, /hr/raspored/?predstava=maria-stuart, /hr/raspored/?predstava=[…], /hr/raspored/?predstava=nikola-šubić-zrinjski, /hr/raspored/?predstava=orašarr2025, /hr/raspored/?predstava=osam-sati-ne-čini-dan, /hr/raspored/?predstava=raseljene
 <select class=third.filter-select> Sve kategorije Opera Drama Balet Koncert Ostalo ZAGREBAČKI OPERNI FESTIVAL HNK2 HNK2EU
 <div class=item.keep-img-ratio> Ned 14 Koncert Cjelovečernji koncert povodom 130. obljetnice HKPD-a Bosiljak Evo mene, srce moje Glavna pozornica HNK 18:00 Glavna pozornica HNK Kupi 

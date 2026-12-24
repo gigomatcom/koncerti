@@ -1,17 +1,18 @@
 {
- "run_at": "2026-12-23T21:56:54+00:00",
+ "run_at": "2026-12-24T12:31:49+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
-   "count": 132
+   "count": 129
   },
   "tvornica": {
    "ok": true,
    "count": 32
   },
   "mocvara": {
-   "ok": true,
-   "count": 18
+   "ok": false,
+   "count": 0,
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
   },
   "dvaosam": {
    "ok": true,
@@ -27,8 +28,9 @@
    "count": 2
   },
   "vintage": {
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "count": 0,
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
   },
   "pogon": {
    "ok": true,
@@ -37,15 +39,15 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 120
+   "count": 118
   },
   "coreevent": {
    "ok": true,
-   "count": 109
+   "count": 106
   },
   "hnk-opera": {
    "ok": true,
-   "count": 47
+   "count": 46
   },
   "hnk-koncert": {
    "ok": true,
@@ -80,11 +82,11 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 172
+   "count": 171
   },
   "bp-akvarium": {
    "ok": true,
-   "count": 56
+   "count": 55
   },
   "bp-budapestpark": {
    "ok": true,
@@ -108,11 +110,12 @@
   },
   "hangtime": {
    "ok": true,
-   "count": 14
+   "count": 0,
+   "note": "trenutno nema koncerata"
   },
   "laa": {
    "ok": true,
-   "count": 19
+   "count": 18
   },
   "lauba": {
    "ok": true,
@@ -131,7 +134,7 @@
   },
   "mb-narodnidom": {
    "ok": true,
-   "count": 19,
+   "count": 0,
    "note": "samo proba"
   },
   "mb-stuk": {
@@ -141,21 +144,22 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 13,
+   "count": 11,
    "note": "samo proba"
   },
   "mb-mkc": {
    "ok": true,
-   "count": 13,
+   "count": 14,
    "note": "samo proba"
   },
   "pu-tz": {
    "ok": true,
-   "count": 41
+   "count": 0,
+   "note": "trenutno nema koncerata"
   },
   "pu-ink": {
    "ok": true,
-   "count": 4,
+   "count": 0,
    "note": "samo proba"
   },
   "kinosiska": {
@@ -163,8 +167,9 @@
    "count": 1
   },
   "orto": {
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "count": 0,
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
   }
  }
 }

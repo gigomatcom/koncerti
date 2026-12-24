@@ -1,21 +1,26 @@
 title: Glasba | Cankarjev dom
 jsonld types: 
-<div class=carouselSingle> Za mlade in šole Abonma Ivan 9. jan. 17:00 Andrej Rozman Roza in Janez Dovč: Urška in povodni mož (celotna zgodba) Družinski muzikal Preberi več | /kultura/za-mlade-in-sole/[…]
-<div class=single--wrapper> Za mlade in šole Abonma Ivan 9. jan. 17:00 Andrej Rozman Roza in Janez Dovč: Urška in povodni mož (celotna zgodba) Družinski muzikal Preberi več | /kultura/za-mlade-in-sole/[…]
-<div class=hero--content> Za mlade in šole Abonma Ivan 9. jan. 17:00 Andrej Rozman Roza in Janez Dovč: Urška in povodni mož (celotna zgodba) Družinski muzikal Preberi več | /kultura/za-mlade-in-sole
-<div class=content--wrapper> Za mlade in šole Abonma Ivan 9. jan. 17:00 Andrej Rozman Roza in Janez Dovč: Urška in povodni mož (celotna zgodba) Družinski muzikal Preberi več | /kultura/za-mlade-in-sole
-<div class=hero--date> 9. jan. 17:00 | 
-<div class=hero--date> 30. dec. 18:00 | 
-<div class=carouselSingle> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba/[…]
-<div class=single--wrapper> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba/[…]
-<div class=hero--content> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba
-<div class=content--wrapper> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba
-<div class=hero--date> 1. jan. 18:00 | 
 <div class=carouselSingle> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
 <div class=single--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
 <div class=hero--content> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
 <div class=content--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
 <div class=hero--date> 29. dec. 18:00 | 
+<div class=hero--date> 30. dec. 18:00 | 
+<div class=carouselSingle> Glasba 30. jan. 19:00 Laibach: VOLKSWAGNER RE-VISITED Simfonični orkester RTV Slovenija Dirigent in skladatelj: Izidor Leitinger Preberi več | /kultura/glasba/laibach-volkswagner-re-visited
+<div class=single--wrapper> Glasba 30. jan. 19:00 Laibach: VOLKSWAGNER RE-VISITED Simfonični orkester RTV Slovenija Dirigent in skladatelj: Izidor Leitinger Preberi več | /kultura/glasba/laibach-volkswagner-re-visited
+<div class=hero--content> Glasba 30. jan. 19:00 Laibach: VOLKSWAGNER RE-VISITED Simfonični orkester RTV Slovenija Dirigent in skladatelj: Izidor Leitinger Preberi več | /kultura/glasba
+<div class=content--wrapper> Glasba 30. jan. 19:00 Laibach: VOLKSWAGNER RE-VISITED Simfonični orkester RTV Slovenija Dirigent in skladatelj: Izidor Leitinger Preberi več | /kultura/glasba
+<div class=hero--date> 30. jan. 19:00 | 
+<div class=carouselSingle> Glasba 15. mar. 19:30 Jeff Mills: Tomorrow Comes the Harvest Pionir detroitskega techna v Gallusovi dvorani Preberi več | /kultura/glasba/[…]
+<div class=single--wrapper> Glasba 15. mar. 19:30 Jeff Mills: Tomorrow Comes the Harvest Pionir detroitskega techna v Gallusovi dvorani Preberi več | /kultura/glasba/[…]
+<div class=hero--content> Glasba 15. mar. 19:30 Jeff Mills: Tomorrow Comes the Harvest Pionir detroitskega techna v Gallusovi dvorani Preberi več | /kultura/glasba
+<div class=content--wrapper> Glasba 15. mar. 19:30 Jeff Mills: Tomorrow Comes the Harvest Pionir detroitskega techna v Gallusovi dvorani Preberi več | /kultura/glasba
+<div class=hero--date> 15. mar. 19:30 | 
+<div class=carouselSingle> Gledališče in ples Veličastni 21. jan. 18:00 Richard Wagner: Tannhäuser Dirigent: Simon Krečič Režiser: Frank Van Laecke Preberi več | /kultura/gledalisce-in-ples/richard-wagner-tannhauser
+<div class=single--wrapper> Gledališče in ples Veličastni 21. jan. 18:00 Richard Wagner: Tannhäuser Dirigent: Simon Krečič Režiser: Frank Van Laecke Preberi več | /kultura/gledalisce-in-ples/richard-wagner-tannhauser
+<div class=hero--content> Gledališče in ples Veličastni 21. jan. 18:00 Richard Wagner: Tannhäuser Dirigent: Simon Krečič Režiser: Frank Van Laecke Preberi več | /kultura/gledalisce-in-ples
+<div class=content--wrapper> Gledališče in ples Veličastni 21. jan. 18:00 Richard Wagner: Tannhäuser Dirigent: Simon Krečič Režiser: Frank Van Laecke Preberi več | /kultura/gledalisce-in-ples
+<div class=hero--date> 21. jan. 18:00 | 
 <div class=singleThumb> Prireditev drugega organizatorja 25. dec., Helena Blagne, ekskluzivni božični koncert | /kultura/[…]/[…]
 <div class=singleThumb--wrapper> Prireditev drugega organizatorja 25. dec., Helena Blagne, ekskluzivni božični koncert | /kultura/[…]/[…]
 <div class=content> 25. dec., Helena Blagne, ekskluzivni božični koncert | /kultura/[…]/[…]
@@ -85,15 +90,4 @@ jsonld types:
 <div class=content> 30. dec., 
 31. dec., 
 31. dec., HNK Ivana pl. Zajca Rijeka Sergej Prokofjev – Leo Mujić: Pepelka | /kultura/gledalisce-in-ples/[…]
-<div class=content--wrapper> 30. dec., 
-31. dec., 
-31. dec., HNK Ivana pl. Zajca Rijeka Sergej Prokofjev – Leo Mujić: Pepelka | /kultura/gledalisce-in-ples/[…]
-<div class=meta> 30. dec., 
-31. dec., 
-31. dec., | 
-<div class=date> 30. dec., 
-31. dec., 
-31. dec., | 
-<div class=singleThumb> Zbirka 31. dec., Silvestrske prireditve | /silvestrske-prireditve
-<div class=singleThumb--wrapper> Zbirka 31. dec., Silvestrske prireditve | /silvestrske-prireditve
 poveznice (6): /[…] /kultura/glasba/[…] /kultura/glasba/kromatika-6-dogadin-in-christ /kultura/glasba/[…] /kultura/[…]/[…] /kultura/[…]/[…]

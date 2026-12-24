@@ -1,41 +1,5 @@
 [
  {
-  "date": "2026-12-23",
-  "time": "21:00",
-  "title": "20 GODINA SINGRLICA u Vintageu",
-  "venue": "vintage",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/20-godina-singrlica-u-vintageu-36832",
-  "city": "zagreb",
-  "venue_name": "Vintage Industrial Bar",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-23",
-  "time": "23:00",
-  "title": "Teodora Džehverović",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/teodora-dzehverovic-club-roko-36663",
-  "city": "zagreb",
-  "venue_name": "Club Roko",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-23",
-  "time": "23:00",
-  "title": "Balkan Bunker",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/balkan-bunker-out-bunker-ilica-16-36728",
-  "city": "zagreb",
-  "venue_name": "Out Bunker",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-24",
   "time": "10:00",
   "title": "Badnjak uz hitove Novih Fosila - 10 godina tradicije",
@@ -813,6 +777,18 @@
   "url": "https://www.entrio.hr/event/bob-marley-82nd-birthday-party-brain-holidays-36314",
   "city": "zagreb",
   "venue_name": "Klub Boogaloo",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-02-06",
+  "time": "22:00",
+  "title": "KAO RANI MRAZ- Đorđe Balašević tribute",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/kao-rani-mraz-djordje-balasevic-tribute-porat-37190",
+  "city": "split",
+  "venue_name": "Porat Club Split",
   "source": "ulaznice"
  },
  {

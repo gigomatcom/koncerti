@@ -1,5 +1,13 @@
 title: MKC Maribor
 jsonld types: WebSite, Organization, LocalBusiness
+<div class=summary-item.positioned.summary-item-record-type-text> December 24, 2026 MKC Maribor vošči srečno in srčno 2027 December 24, 2026 Voščilo Mladinskega kulturnega centra Maribor. Read more → December 24, 2026 | /aktualno/2026/12/24/[…]
+<div class=summary-content.sqs-gallery-meta-container> December 24, 2026 MKC Maribor vošči srečno in srčno 2027 December 24, 2026 Voščilo Mladinskega kulturnega centra Maribor. Read more → December 24, 2026 | /aktualno/2026/12/24/[…]
+<div class=summary-metadata-container.[…]> December 24, 2026 | 
+<div class=summary-metadata.summary-metadata--primary> December 24, 2026 | 
+<div class=summary-metadata-container.[…]> December 24, 2026 | 
+<div class=summary-metadata.summary-metadata--primary> December 24, 2026 | 
+<div class=summary-metadata-container.[…]> December 24, 2026 | 
+<div class=summary-metadata.summary-metadata--primary> December 24, 2026 | 
 <div class=summary-metadata-container.[…]> December 21, 2026 | 
 <div class=summary-metadata.summary-metadata--primary> December 21, 2026 | 
 <div class=summary-metadata-container.[…]> December 21, 2026 | 
@@ -52,12 +60,4 @@ jsonld types: WebSite, Organization, LocalBusiness
 <div class=summary-metadata-container.[…]> December 2, 2026 | 
 <div class=summary-metadata.summary-metadata--primary> December 2, 2026 | 
 <div class=summary-metadata-container.[…]> December 2, 2026 | 
-<div class=summary-metadata.summary-metadata--primary> December 2, 2026 | 
-<div class=summary-metadata-container.[…]> December 2, 2026 | 
-<div class=summary-metadata.summary-metadata--primary> December 2, 2026 | 
-<div class=summary-metadata-container.[…]> November 30, 2026 | 
-<div class=summary-metadata.summary-metadata--primary> November 30, 2026 | 
-<div class=summary-metadata-container.[…]> November 30, 2026 | 
-<div class=summary-metadata.summary-metadata--primary> November 30, 2026 | 
-<div class=summary-metadata-container.[…]> November 30, 2026 | 
 poveznice (1): /program-integracije
