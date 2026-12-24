@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-23",
-  "time": "20:00",
-  "title": "Napuštena kuća",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6b21b9d15c77453a329e8998/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-30",
   "time": "21:00",
   "title": "Cinkuši",
@@ -73,6 +62,17 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6b1144f0aa37cb2e972551f8/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "21:00",
+  "title": "AK-47, Loš Primjer, Ponor, Kriva Istina, FNC Diverzant",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b2d6cb6953e640170f3f522/",
   "city": "zagreb",
   "source": "mocvara"
  },

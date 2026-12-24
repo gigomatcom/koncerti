@@ -1,5 +1,9 @@
-title: One moment, please...
-jsonld types: 
-bez prepoznatih datuma; html bytes=11949
-api/json hints: 
-poveznice (0): 
+title: Istarsko narodno kazalište Gradsko kazalište Pula
+jsonld types: WebPage, ReadAction, BreadcrumbList, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
+<div class=performance-grid-item.anim-up> VESELA SRIJEDA 13. siječnja 2027. 20:00 h Paolo Genovese POTPUNI STRANCI Više o predstavi | https://www.ink.hr/repertoire/potpuni-stranci/
+<div class=performance-item-schedule> 13. siječnja 2027. 20:00 h | 
+<div class=performance-grid-item.anim-up> 15. siječnja 2027. 20:00 h Kai Hensel KLAMMOV RAT Više o predstavi | https://www.ink.hr/repertoire/klammov-rat/
+<div class=performance-item-schedule> 15. siječnja 2027. 20:00 h | 
+<div class=performance-grid-item.anim-up> 18. siječnja 2027. 20:00 h Ana Tonković i Daria Lorenci Flatz JA, GLUMICA! Više o predstavi | https://www.ink.hr/repertoire/ja-glumica/
+<div class=performance-item-schedule> 18. siječnja 2027. 20:00 h | 
+poveznice (1): https://www.ink.hr/[…]/

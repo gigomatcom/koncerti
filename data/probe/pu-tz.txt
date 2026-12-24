@@ -1,5 +1,65 @@
-title: One moment, please...
-jsonld types: 
-bez prepoznatih datuma; html bytes=11971
-api/json hints: 
-poveznice (0): 
+title: Arhiva Concerts - Tourism Office Pula
+jsonld types: CollectionPage, ImageObject, BreadcrumbList, ListItem, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
+bez prepoznatih datuma; html bytes=191867
+api/json hints: //fonts.googleapis.com
+<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula 29/11/2026 - 06/01/2027 Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
+<article class=list-article.post-9371.pula-events> Advent in Pula 29/11/2026 - 06/01/2027 Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
+<div class=carousel-caption> Advent in Pula 29/11/2026 - 06/01/2027
+<div class=thumbcaption> Advent in Pula 29/11/2026 - 06/01/2027
+<div class=color-caption> Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula Big Band Tržnica, 24/12/2026 Big Band Event type Concerts Location Tržnica Date 24/12/2026 Time 11:00 Full info
+<article class=list-article.post-9371.pula-events> Advent in Pula Big Band Tržnica, 24/12/2026 Big Band Event type Concerts Location Tržnica Date 24/12/2026 Time 11:00 Full info
+<div class=carousel-caption> Advent in Pula Big Band Tržnica, 24/12/2026
+<div class=thumbcaption> Advent in Pula Big Band Tržnica, 24/12/2026
+<div class=color-caption> Big Band Event type Concerts Location Tržnica Date 24/12/2026 Time 11:00 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula Filip Boškin Dj Set Kaštel, 24/12/2026 Filip Boškin Dj Set Event type Concerts Location Kaštel Date 24/12/2026 Time 22:00 Full info
+<article class=list-article.post-9371.pula-events> Advent in Pula Filip Boškin Dj Set Kaštel, 24/12/2026 Filip Boškin Dj Set Event type Concerts Location Kaštel Date 24/12/2026 Time 22:00 Full info
+<div class=carousel-caption> Advent in Pula Filip Boškin Dj Set Kaštel, 24/12/2026
+<div class=thumbcaption> Advent in Pula Filip Boškin Dj Set Kaštel, 24/12/2026
+<div class=color-caption> Filip Boškin Dj Set Event type Concerts Location Kaštel Date 24/12/2026 Time 22:00 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula MusiCity acoustic duo Forum, 24/12/2026 MusiCity acoustic duo Event type Concerts Location Forum Date 24/12/2026 Time 11:00 Full info
+<article class=list-article.post-9371.pula-events> Advent in Pula MusiCity acoustic duo Forum, 24/12/2026 MusiCity acoustic duo Event type Concerts Location Forum Date 24/12/2026 Time 11:00 Full info
+<div class=carousel-caption> Advent in Pula MusiCity acoustic duo Forum, 24/12/2026
+<div class=thumbcaption> Advent in Pula MusiCity acoustic duo Forum, 24/12/2026
+<div class=color-caption> MusiCity acoustic duo Event type Concerts Location Forum Date 24/12/2026 Time 11:00 Full info
+<div class=carousel-caption> Advent u Puli LUTKE NA KONCU tribute bend KUD Idijota ispred Arene, 24/12/2026
+<div class=thumbcaption> Advent u Puli LUTKE NA KONCU tribute bend KUD Idijota ispred Arene, 24/12/2026
+<div class=color-caption> LUTKE NA KONCU tribute bend KUD Idijota Event type Concerts Location ispred Arene Date 24/12/2026 Time 20:30 Full info
+<div class=carousel-caption> Advent in Pula Funky Town & Ivana Kindl ispred Arene, 25/12/2026
+<div class=thumbcaption> Advent in Pula Funky Town & Ivana Kindl ispred Arene, 25/12/2026
+<div class=color-caption> Funky Town & Ivana Kindl Event type Concerts Location ispred Arene Date 25/12/2026 Time 20:30 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula Fresh New Guy i Welldone Kaštel, 25/12/2026 Fresh New Guy i Welldone Event type Concerts Location Kaštel Date 25/12/2026 Time 22:00 Ful
+<article class=list-article.post-9371.pula-events> Advent in Pula Fresh New Guy i Welldone Kaštel, 25/12/2026 Fresh New Guy i Welldone Event type Concerts Location Kaštel Date 25/12/2026 Time 22:00 Ful
+<div class=carousel-caption> Advent in Pula Fresh New Guy i Welldone Kaštel, 25/12/2026
+<div class=thumbcaption> Advent in Pula Fresh New Guy i Welldone Kaštel, 25/12/2026
+<div class=color-caption> Fresh New Guy i Welldone Event type Concerts Location Kaštel Date 25/12/2026 Time 22:00 Full info
+<div class=carousel-caption> Advent in Pula Gitarijada Presents: All Starz – Messerschmitt i Baltazar ispred Arene, 26/12/2026
+<div class=thumbcaption> Advent in Pula Gitarijada Presents: All Starz – Messerschmitt i Baltazar ispred Arene, 26/12/2026
+<div class=color-caption> Gitarijada Presents: All Starz – Messerschmitt i Baltazar Event type Concerts Location ispred Arene Date 26/12/2026 Time 20:30 Full info
+<div class=carousel-caption> Advent in Pula Gitarijada Presents: Rock On Stage ispred Arene, 29/12/2026
+<div class=thumbcaption> Advent in Pula Gitarijada Presents: Rock On Stage ispred Arene, 29/12/2026
+<div class=color-caption> Gitarijada Presents: Rock On Stage Event type Concerts Location ispred Arene Date 29/12/2026 Time 20:30 Full info
+<div class=carousel-caption> Advent in Pula Cumbia finest selection with Vedran Štimac Kaštel, 29/12/2026
+<div class=thumbcaption> Advent in Pula Cumbia finest selection with Vedran Štimac Kaštel, 29/12/2026
+<div class=color-caption> Cumbia finest selection with Vedran Štimac Event type Concerts Location Kaštel Date 29/12/2026 Time 19:00 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula Atomsko sklonište ispred Arene, 30/12/2026 Atomsko sklonište Event type Concerts Location ispred Arene Date 30/12/2026 Time 20:30 Full 
+<article class=list-article.post-9371.pula-events> Advent in Pula Atomsko sklonište ispred Arene, 30/12/2026 Atomsko sklonište Event type Concerts Location ispred Arene Date 30/12/2026 Time 20:30 Full 
+<div class=carousel-caption> Advent in Pula Atomsko sklonište ispred Arene, 30/12/2026
+<div class=thumbcaption> Advent in Pula Atomsko sklonište ispred Arene, 30/12/2026
+<div class=color-caption> Atomsko sklonište Event type Concerts Location ispred Arene Date 30/12/2026 Time 20:30 Full info
+<div class=carousel-caption> Advent in Pula ATJE AUDIO Records with Sven Nalis and Andrea Ljekaj Kaštel, 30/12/2026
+<div class=thumbcaption> Advent in Pula ATJE AUDIO Records with Sven Nalis and Andrea Ljekaj Kaštel, 30/12/2026
+<div class=color-caption> ATJE AUDIO Records with Sven Nalis and Andrea Ljekaj Event type Concerts Location Kaštel Date 30/12/2026 Time 22:00 Full info
+<div class=carousel-caption> Advent u Puli New Year’s Eve Celebration: Bajaga & Instruktori Forum, 31/12/2026
+<div class=thumbcaption> Advent u Puli New Year’s Eve Celebration: Bajaga & Instruktori Forum, 31/12/2026
+<div class=color-caption> New Year’s Eve Celebration: Bajaga & Instruktori Event type Concerts Location Forum Date 31/12/2026 Full info
+<div class=carousel-caption> Advent u Puli New Year’s Eve at Noon: Gustafi ispred Arene, 31/12/2026
+<div class=thumbcaption> Advent u Puli New Year’s Eve at Noon: Gustafi ispred Arene, 31/12/2026
+<div class=color-caption> New Year’s Eve at Noon: Gustafi Event type Concerts Location ispred Arene Date 31/12/2026 Full info
+<div class=carousel-caption> Advent in Pula Vesna Nežić-Ružić i Anelidi Tržnica, 31/12/2026
+<div class=thumbcaption> Advent in Pula Vesna Nežić-Ružić i Anelidi Tržnica, 31/12/2026
+<div class=color-caption> Vesna Nežić-Ružić i Anelidi Event type Concerts Location Tržnica Date 31/12/2026 Time 10:30 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula DJ Plexy Forum, 31/12/2026 DJ Plexy Event type Concerts Location Forum Date 31/12/2026 Time 22:00 Full info
+<article class=list-article.post-9371.pula-events> Advent in Pula DJ Plexy Forum, 31/12/2026 DJ Plexy Event type Concerts Location Forum Date 31/12/2026 Time 22:00 Full info
+<div class=carousel-caption> Advent in Pula DJ Plexy Forum, 31/12/2026
+poveznice (47): https://pulainfo.hr/de/events-type/konzerte/ https://pulainfo.hr/events-type/concerts/ https://pulainfo.hr/events-type/other-events/ https://pulainfo.hr/events-type/theatre/ https://pulainfo.hr/events/ https://pulainfo.hr/hr/events-type/koncerti/ https://pulainfo.hr/it/events-type/concerti/ https://pulainfo.hr/pula-events/advent-in-pula/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/atomsko-skloniste/ https://pulainfo.hr/pula-events/axiom/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/big-band-2/ https://pulainfo.hr/pula-events/big-time-rush/ https://pulainfo.hr/pula-events/billy-idol/ https://pulainfo.hr/pula-events/bsh-amphitheatre-pula-2027/ https://pulainfo.hr/pula-events/cherry-bombz/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/deep-purple/ https://pulainfo.hr/pula-events/dj-livak-i-dj-coil/ https://pulainfo.hr/pula-events/dj-pez/ https://pulainfo.hr/pula-events/dj-plexy/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/figlio-di-bruno-atomico/ https://pulainfo.hr/pula-events/filip-boskin-dj-set/

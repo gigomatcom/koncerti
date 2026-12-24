@@ -1,23 +1,12 @@
 [
  {
-  "date": "2027-01-30",
-  "time": "19:00",
-  "title": "Laibach: Volkswagner Re-visited",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/laibach-volkswagner-re-visited",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
-  "date": "2027-03-15",
+  "date": "2027-01-05",
   "time": "19:30",
-  "title": "Jeff Mills: Tomorrow Comes the Harvest",
+  "title": "Lolita & Jure Pukl",
   "venue": "lj-cankarjev",
   "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
+  "url": "https://www.cd-cc.si/kultura/glasba/lolita-jure-pukl",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -40,17 +29,6 @@
   "genre": "klasika",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
-  "date": "2027-01-05",
-  "time": "",
-  "title": "Lolita & Jure Pukl",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/lolita-jure-pukl",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -117,6 +95,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/andrej-sifrer-pol-stoletja-pisanja-in-petja",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-01-30",
+  "time": "",
+  "title": "Laibach: Volkswagner Re-visited",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/laibach-volkswagner-re-visited",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -319,6 +308,17 @@
   "source": "lj-cd"
  },
  {
+  "date": "2027-03-15",
+  "time": "",
+  "title": "Jeff Mills: Tomorrow Comes the Harvest",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
   "date": "2027-03-16",
   "time": "",
   "title": "Komorni orkester iz Stuttgarta",
@@ -348,6 +348,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/sms-5-dan-v-gorah",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-03-26",
+  "time": "",
+  "title": "Jure Ivanušič: Njegovemu Veličanstvu Človeku",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/jure-ivanusic-njegovemu-velicanstvu-cloveku",
   "city": "ljubljana",
   "source": "lj-cd"
  },

@@ -480,6 +480,11 @@
   "query": "Ajs Nigrutin",
   "v": 2
  },
+ "ak 47": {
+  "checked": "2026-12-24",
+  "query": "AK-47",
+  "v": 2
+ },
  "akademija ribnjak": {
   "checked": "2026-11-08",
   "query": "AKADEMIJA RIBNJAK"
@@ -6972,6 +6977,11 @@
   "checked": "2026-11-08",
   "query": "Jura Stublić"
  },
+ "jure ivanusic": {
+  "checked": "2026-12-24",
+  "query": "Jure Ivanušič",
+  "v": 2
+ },
  "jusuke savai": {
   "checked": "2026-11-28",
   "query": "Jusuke Savai",
@@ -13304,6 +13314,18 @@
  "skolski sat s ladom": {
   "checked": "2026-11-08",
   "query": "Školski Sat s Ladom"
+ },
+ "skotni vrag": {
+  "checked": "2026-12-24",
+  "country": "",
+  "genre": "",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/147422792"
+  },
+  "mbid": "7380e79e-6d0c-4ad9-9c72-1bc3adf29579",
+  "name": "Skotni Vrag",
+  "query": "Skotni Vrag",
+  "v": 2
  },
  "skywalkeri": {
   "checked": "2026-12-17",

@@ -4128,6 +4128,21 @@
    "youtube": "https://www.youtube.com/@KRANKVESTER"
   }
  },
+ "https://hangtimeagency.com/hr/event/lordi-eurovizijski-pobjednici-premijerno-u-hrvatskoj/": {
+  "checked": "2026-12-24",
+  "clean": {
+   "facebook": "https://www.facebook.com/LordiOfficial",
+   "instagram": "https://www.instagram.com/lordiofficial/",
+   "spotify": "https://open.spotify.com/artist/14SgKNlOCKAI0PfRD1HnWh",
+   "youtube": "https://www.youtube.com/channel/UCn5gK-xJtOxYHzubFazyCKQ"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/LordiOfficial",
+   "instagram": "https://www.instagram.com/lordiofficial/",
+   "spotify": "https://open.spotify.com/artist/14SgKNlOCKAI0PfRD1HnWh",
+   "youtube": "https://www.youtube.com/channel/UCn5gK-xJtOxYHzubFazyCKQ"
+  }
+ },
  "https://hangtimeagency.com/hr/event/moonspell-se-vraca-u-zagreb-kao-headliner-uz-iotunn-i-todomal/": {
   "checked": "2026-11-11",
   "clean": {
@@ -5020,6 +5035,15 @@
    "facebook": "https://www.facebook.com/zbigniewchojnackisolo",
    "instagram": "https://www.instagram.com/zbigniewchojnacki_solo/",
    "spotify": "https://open.spotify.com/artist/7azz5QWJIiOL0ORdZ3UouN",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b2d6cb6953e640170f3f522/": {
+  "checked": "2026-12-24",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
@@ -7007,6 +7031,15 @@
  },
  "https://www.cd-cc.si/kultura/glasba/josipa-lisac": {
   "checked": "2026-11-10",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/cankarjev.dom.cd/",
+   "instagram": "https://www.instagram.com/cankarjevdom/",
+   "youtube": "https://www.youtube.com/user/Cankarjevdom"
+  }
+ },
+ "https://www.cd-cc.si/kultura/glasba/jure-ivanusic-njegovemu-velicanstvu-cloveku": {
+  "checked": "2026-12-24",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/cankarjev.dom.cd/",

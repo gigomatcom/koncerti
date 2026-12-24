@@ -1,18 +1,6 @@
 [
  {
   "date": "2026-12-24",
-  "time": "10:00",
-  "title": "Badnjak uz hitove Novih Fosila - 10 godina tradicije",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/badnjak-uz-hitove-novih-fosila-10-godina-tradicije-36064",
-  "city": "zagreb",
-  "venue_name": "Gradska Kavana",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-24",
   "time": "22:00",
   "title": "Badnjak",
   "venue": "",
@@ -1113,6 +1101,18 @@
   "url": "https://www.entrio.hr/event/ministry-of-sound-classical-36158",
   "city": "zagreb",
   "venue_name": "Arena Zagreb",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-03-19",
+  "time": "21:15",
+  "title": "Skotni Vrag x Šarena Pojava",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/skotni-vrag-x-sarena-pojava-37201",
+  "city": "zagreb",
+  "venue_name": "Klub Močvara",
   "source": "ulaznice"
  },
  {
