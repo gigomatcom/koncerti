@@ -12,7 +12,7 @@ jsonld types:
 <div class=flag> ned 27 dec 2026 17:00 | 
 <div class=event-row> ned 27 dec 2026 19:00 Priporočamo Ana Mrzla Mariborska: Rokovnjači Ulično gledališče Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/ana-mrzla-mariborska-rokovnjaci/
 <div class=flag> ned 27 dec 2026 19:00 | 
-<div class=event-row> pon 28 dec 2026 19:00 Priporočamo Delo osvobaja! … mar res? Predstava e-nakup Preberite več | https://nd-mb.si/dogodek/delo-osvobaja-mar-res/
+<div class=event-row> pon 28 dec 2026 19:00 Razprodano Delo osvobaja! … mar res? Predstava e-nakup Preberite več | https://nd-mb.si/dogodek/delo-osvobaja-mar-res/
 <div class=flag> pon 28 dec 2026 19:00 | 
 <div class=event-row> tor 5 jan 2027 10:00 tor 5 jan 2027 11:00 tor 19 jan 2027 10:00 tor 26 jan 2027 10:00 Čarobne sence in lutkovna rokodelnica Kulturni dnevnik Za šole - Za šole e-nakup Preberite več | https://nd-mb.si/dogodek/[…]/
 <div class=flag> tor 5 jan 2027 10:00 | 
