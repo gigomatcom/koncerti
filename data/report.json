@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-26T11:43:08+00:00",
+ "run_at": "2026-12-26T20:56:09+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "coreevent": {
    "ok": true,
-   "count": 105
+   "count": 106
   },
   "hnk-opera": {
    "ok": true,
@@ -80,7 +80,7 @@
   },
   "wi-porgy": {
    "ok": true,
-   "count": 171
+   "count": 172
   },
   "bp-akvarium": {
    "ok": true,
@@ -104,7 +104,7 @@
   },
   "lj-cd": {
    "ok": true,
-   "count": 50
+   "count": 51
   },
   "hangtime": {
    "ok": true,
@@ -151,7 +151,7 @@
   },
   "pu-tz": {
    "ok": true,
-   "count": 33
+   "count": 36
   },
   "pu-ink": {
    "ok": true,

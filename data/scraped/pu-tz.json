@@ -12,6 +12,30 @@
   "source": "pu-tz"
  },
  {
+  "date": "2026-12-26",
+  "time": "21:00",
+  "title": "Rock’n Pula – DJ Zlajo",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Trikotaža Factory Pub",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "22:00",
+  "title": "Vakum Records, Forbidden Dance Records i Cosada Records",
+  "venue": "pu-kastel",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Kaštel",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
   "date": "2026-12-29",
   "time": "20:30",
   "title": "Rock On Stage",
@@ -363,6 +387,18 @@
   "date": "2027-07-30",
   "time": "18:00",
   "title": "BSH Amphitheatre Pula 2027.",
+  "venue": "pu-arena",
+  "genre": "",
+  "price": "",
+  "url": "https://pulainfo.hr/events-type/concerts/",
+  "venue_name": "Arena",
+  "city": "pula",
+  "source": "pu-tz"
+ },
+ {
+  "date": "2027-07-30",
+  "time": "20:00",
+  "title": "Carl Cox",
   "venue": "pu-arena",
   "genre": "",
   "price": "",

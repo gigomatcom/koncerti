@@ -1,12 +1,23 @@
 [
  {
-  "date": "2027-01-05",
-  "time": "19:30",
-  "title": "Lolita & Jure Pukl",
+  "date": "2027-01-01",
+  "time": "18:00",
+  "title": "Novoletni koncert Orkestra Slovenske filharmonije",
+  "venue": "lj-cankarjev",
+  "genre": "klasika",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-01-30",
+  "time": "19:00",
+  "title": "Laibach: Volkswagner Re-visited",
   "venue": "lj-cankarjev",
   "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/lolita-jure-pukl",
+  "url": "https://www.cd-cc.si/kultura/glasba/laibach-volkswagner-re-visited",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -22,13 +33,13 @@
   "source": "lj-cd"
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-05",
   "time": "",
-  "title": "Novoletni koncert Orkestra Slovenske filharmonije",
+  "title": "Lolita & Jure Pukl",
   "venue": "lj-cankarjev",
-  "genre": "klasika",
+  "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0",
+  "url": "https://www.cd-cc.si/kultura/glasba/lolita-jure-pukl",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -99,17 +110,6 @@
   "source": "lj-cd"
  },
  {
-  "date": "2027-01-30",
-  "time": "",
-  "title": "Laibach: Volkswagner Re-visited",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/laibach-volkswagner-re-visited",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
   "date": "2027-02-02",
   "time": "",
   "title": "Mihael Hrustelj in Bowrain",
@@ -139,6 +139,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/kromatika-4-vondracek-in-kuokman",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-02-05",
+  "time": "",
+  "title": "Alexander Gadjiev, klavir",
+  "venue": "lj-cankarjev",
+  "genre": "klasika",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/alexander-gadjiev-klavir-0",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -310,22 +321,22 @@
  {
   "date": "2027-03-16",
   "time": "",
-  "title": "Lakecia Benjamin – We Dream",
+  "title": "Komorni orkester iz Stuttgarta",
   "venue": "lj-cankarjev",
   "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/lakecia-benjamin-we-dream",
+  "url": "https://www.cd-cc.si/kultura/glasba/komorni-orkester-iz-stuttgarta",
   "city": "ljubljana",
   "source": "lj-cd"
  },
  {
   "date": "2027-03-16",
   "time": "",
-  "title": "Komorni orkester iz Stuttgarta",
+  "title": "Lakecia Benjamin – We Dream",
   "venue": "lj-cankarjev",
   "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/komorni-orkester-iz-stuttgarta",
+  "url": "https://www.cd-cc.si/kultura/glasba/lakecia-benjamin-we-dream",
   "city": "ljubljana",
   "source": "lj-cd"
  },

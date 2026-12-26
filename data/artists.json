@@ -2371,6 +2371,16 @@
   "query": "CARCASS",
   "v": 2
  },
+ "carl cox": {
+  "checked": "2026-12-26",
+  "country": "",
+  "genre": "",
+  "links": {},
+  "mbid": "8f614665-3418-4ca8-aa6a-737b4636b995",
+  "name": "Carl Cox",
+  "query": "Carl Cox",
+  "v": 2
+ },
  "carla s cafe": {
   "checked": "2026-11-23",
   "query": "Carla‘s Café",
@@ -12306,6 +12316,11 @@
   "query": "Rocket Man BLACK WEEK",
   "v": 2
  },
+ "rockn pula": {
+  "checked": "2026-12-26",
+  "query": "Rock’n Pula",
+  "v": 2
+ },
  "rocknroll docek nove godine": {
   "checked": "2026-12-10",
   "query": "Rock'n'roll Doček Nove Godine",
@@ -15830,6 +15845,11 @@
   "mbid": "5258b4f8-5a55-4a77-9ea4-4782cbab9d59",
   "name": "Vad Fruttik",
   "query": "Vad Fruttik",
+  "v": 2
+ },
+ "vakum records": {
+  "checked": "2026-12-26",
+  "query": "Vakum Records",
   "v": 2
  },
  "valentinovo u lisinskom": {
