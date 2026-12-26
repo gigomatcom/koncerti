@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-25",
-  "time": "23:00",
-  "title": "Hvaljen Isus i Marijan pt. 2 w/ Felver",
-  "venue": "dvaosam",
-  "genre": "",
-  "price": "",
-  "url": "https://dvaosam.com/event-detail/6afebe1b8c62b05525ce8bf8/",
-  "city": "zagreb",
-  "source": "dvaosam"
- },
- {
   "date": "2026-12-26",
   "time": "23:00",
   "title": "Pure Electro Party",
@@ -62,6 +51,17 @@
   "genre": "",
   "price": "",
   "url": "https://dvaosam.com/event-detail/6b28fa847053a76c6a8676ae/",
+  "city": "zagreb",
+  "source": "dvaosam"
+ },
+ {
+  "date": "2027-01-16",
+  "time": "22:00",
+  "title": "Tanz Noir: Joy Division Party",
+  "venue": "dvaosam",
+  "genre": "dj",
+  "price": "",
+  "url": "https://dvaosam.com/event-detail/6b291cf6c3256823a020b1d8/",
   "city": "zagreb",
   "source": "dvaosam"
  }

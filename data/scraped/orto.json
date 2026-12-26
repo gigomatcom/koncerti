@@ -1,22 +1,11 @@
 [
  {
-  "date": "2026-12-25",
-  "time": "",
-  "title": "Res Nullius",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "",
-  "url": "https://www.orto-bar.com/dogodki/koncerti/res-nullius/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
   "date": "2026-12-26",
   "time": "",
   "title": "PSYCHO-SYS- System Of A Down Tribute Band",
   "venue": "lj-orto",
   "genre": "",
-  "price": "10–13 €",
+  "price": "13 €",
   "url": "https://www.orto-bar.com/dogodki/koncerti/psycho-sys-system-of-a-down-tribute-band-2/",
   "city": "ljubljana",
   "source": "orto"
@@ -73,6 +62,17 @@
   "genre": "",
   "price": "10–13 €",
   "url": "https://www.orto-bar.com/dogodki/koncerti/slauc-in-band-v-zivo/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2027-01-09",
+  "time": "",
+  "title": "BLISS – Muse Tribute Band",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "13–16 €",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/bliss-muse-tribute-band/",
   "city": "ljubljana",
   "source": "orto"
  }

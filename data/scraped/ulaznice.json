@@ -1,41 +1,5 @@
 [
  {
-  "date": "2026-12-25",
-  "time": "22:00",
-  "title": "TBF - Božićni koncert",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/tbf-bozicni-koncert-porat-36507",
-  "city": "split",
-  "venue_name": "Porat Club Split",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-25",
-  "time": "22:00",
-  "title": "Magazin",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/magazin-mint-club-36660",
-  "city": "zagreb",
-  "venue_name": "Club Mint",
-  "source": "ulaznice"
- },
- {
-  "date": "2026-12-25",
-  "time": "03:26",
-  "title": "Dobar Božić w/ Jamie 3:26",
-  "venue": "petikupe",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/dobar-bozic-w-jamie-326-36530",
-  "city": "zagreb",
-  "venue_name": "Peti kupe",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-26",
   "time": "20:00",
   "title": "Kafansko Veče 2026 - Zagrebački Velesajam",

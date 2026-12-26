@@ -1,27 +1,5 @@
 [
  {
-  "date": "2027-03-15",
-  "time": "19:30",
-  "title": "Jeff Mills: Tomorrow Comes the Harvest",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
-  "date": "2027-02-13",
-  "time": "20:00",
-  "title": "Izštekani freekind.",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/izstekani-freekind",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
   "date": "2027-01-05",
   "time": "19:30",
   "title": "Lolita & Jure Pukl",
@@ -33,17 +11,6 @@
   "source": "lj-cd"
  },
  {
-  "date": "2027-01-01",
-  "time": "18:00",
-  "title": "Novoletni koncert Orkestra Slovenske filharmonije",
-  "venue": "lj-cankarjev",
-  "genre": "klasika",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
   "date": "2026-12-31",
   "time": "",
   "title": "Isimangaliso",
@@ -51,6 +18,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/isimangaliso",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "",
+  "title": "Novoletni koncert Orkestra Slovenske filharmonije",
+  "venue": "lj-cankarjev",
+  "genre": "klasika",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -165,17 +143,6 @@
   "source": "lj-cd"
  },
  {
-  "date": "2027-02-05",
-  "time": "",
-  "title": "Alexander Gadjiev, klavir",
-  "venue": "lj-cankarjev",
-  "genre": "klasika",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/alexander-gadjiev-klavir-0",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
   "date": "2027-02-09",
   "time": "",
   "title": "Zvončki in trobentice",
@@ -183,6 +150,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/zvoncki-in-trobentice-5",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-02-13",
+  "time": "",
+  "title": "Izštekani freekind.",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/izstekani-freekind",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -315,6 +293,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/gulzoda-uzbekistan",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-03-15",
+  "time": "",
+  "title": "Jeff Mills: Tomorrow Comes the Harvest",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/jeff-mills-tomorrow-comes-harvest",
   "city": "ljubljana",
   "source": "lj-cd"
  },

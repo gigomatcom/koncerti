@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-25",
-  "time": "20:30",
-  "title": "Kollegium Kalksburg (A)",
-  "venue": "wi-porgybess",
-  "genre": "jazz",
-  "price": "",
-  "url": "https://www.porgy.at/events/series/79/",
-  "city": "bec",
-  "source": "wi-porgy"
- },
- {
   "date": "2026-12-26",
   "time": "20:30",
   "title": "Die Gewürztraminer & Da Gmischte Satz (A)",
@@ -1749,6 +1738,17 @@
   "source": "wi-porgy"
  },
  {
+  "date": "2027-09-14",
+  "time": "20:30",
+  "title": "Nifty's (A)",
+  "venue": "wi-porgybess",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.porgy.at/events/series/79/",
+  "city": "bec",
+  "source": "wi-porgy"
+ },
+ {
   "date": "2027-09-16",
   "time": "20:30",
   "title": "Trygve Seim Quartet (N/EST/FIN)",
@@ -1851,6 +1851,17 @@
   "date": "2027-12-04",
   "time": "20:30",
   "title": "Chuffdrone 'On' (A/CH)",
+  "venue": "wi-porgybess",
+  "genre": "jazz",
+  "price": "",
+  "url": "https://www.porgy.at/events/series/79/",
+  "city": "bec",
+  "source": "wi-porgy"
+ },
+ {
+  "date": "2027-12-26",
+  "time": "20:30",
+  "title": "Kollegium Kalksburg (A)",
   "venue": "wi-porgybess",
   "genre": "jazz",
   "price": "",

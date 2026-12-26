@@ -1,29 +1,5 @@
 [
  {
-  "date": "2026-12-25",
-  "time": "20:30",
-  "title": "Funky Town & Ivana Kindl",
-  "venue": "pu-ispredarene",
-  "genre": "",
-  "price": "",
-  "url": "https://pulainfo.hr/events-type/concerts/",
-  "venue_name": "ispred Arene",
-  "city": "pula",
-  "source": "pu-tz"
- },
- {
-  "date": "2026-12-25",
-  "time": "22:00",
-  "title": "Fresh New Guy i Welldone",
-  "venue": "pu-kastel",
-  "genre": "",
-  "price": "",
-  "url": "https://pulainfo.hr/events-type/concerts/",
-  "venue_name": "Kaštel",
-  "city": "pula",
-  "source": "pu-tz"
- },
- {
   "date": "2026-12-26",
   "time": "20:30",
   "title": "All Starz – Messerschmitt i Baltazar",
