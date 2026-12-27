@@ -3925,6 +3925,11 @@
   "checked": "2026-11-08",
   "query": "Drito Iz Boćarskog"
  },
+ "drop 5th anniversary": {
+  "checked": "2026-12-27",
+  "query": "DROP '5th Anniversary'",
+  "v": 2
+ },
  "drugi nacin": {
   "checked": "2026-11-09",
   "country": "HR",
@@ -13013,6 +13018,11 @@
   "mbid": "69fc8c8e-552c-4fac-b91b-e220fd0650fe",
   "name": "Shen Yun",
   "query": "Shen Yun",
+  "v": 2
+ },
+ "shen yun heute": {
+  "checked": "2026-12-27",
+  "query": "Shen Yun Heute",
   "v": 2
  },
  "shift happens": {

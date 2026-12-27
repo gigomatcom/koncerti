@@ -1,7 +1,7 @@
 title: Alle Events
 jsonld types: 
-<li class=event-item.tcenter.relative> Detailinfos zu Shen Yun Shen Yun 27.12.2026–30.12.2026 Halle F Tickets Nähere Infos zu Shen Yun | /de/events/alle-events/51430/Shen-Yun
-<div class=event-item-inner> Detailinfos zu Shen Yun Shen Yun 27.12.2026–30.12.2026 Halle F Tickets Nähere Infos zu Shen Yun | /de/events/alle-events/51430/Shen-Yun
+<li class=event-item.tcenter.relative> Detailinfos zu Shen Yun Heute Shen Yun 27.12.2026–30.12.2026 Halle F Tickets Nähere Infos zu Shen Yun | /de/events/alle-events/51430/Shen-Yun
+<div class=event-item-inner> Detailinfos zu Shen Yun Heute Shen Yun 27.12.2026–30.12.2026 Halle F Tickets Nähere Infos zu Shen Yun | /de/events/alle-events/51430/Shen-Yun
 <a class=text-deco-none.back-side.absolute> Shen Yun 27.12.2026–30.12.2026 Halle F Tickets | /de/events/alle-events/51430/Shen-Yun
 <li class=event-item.tcenter.relative> Detailinfos zu Gernot & Stipsits Gernot & Stipsits Mittwoch, 30.12.2026 Halle D Tickets Nähere Infos zu Gernot & Stipsits | /de/events/alle-events/51287/Gernot-amp-Stipsits
 <div class=event-item-inner> Detailinfos zu Gernot & Stipsits Gernot & Stipsits Mittwoch, 30.12.2026 Halle D Tickets Nähere Infos zu Gernot & Stipsits | /de/events/alle-events/51287/Gernot-amp-Stipsits

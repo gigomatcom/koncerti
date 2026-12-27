@@ -1,11 +1,5 @@
 title: Program dogodkov Narodni dom Maribor - Narodni dom Maribor
 jsonld types: 
-<div class=event-row> sob 26 dec 2026 11:00 Priporočamo O belem mucku, ki je bil čisto črn Predstava Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/[…]/
-<div class=flag> sob 26 dec 2026 11:00 | 
-<div class=event-row> sob 26 dec 2026 17:00 Priporočamo Prigode polžka Petra Koncert Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/prigode-polzka-petra-2/
-<div class=flag> sob 26 dec 2026 17:00 | 
-<div class=event-row> sob 26 dec 2026 19:00 Priporočamo Ana Mrzla Mariborska: Ščepec soli Ulično gledališče Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/[…]/
-<div class=flag> sob 26 dec 2026 19:00 | 
 <div class=event-row> ned 27 dec 2026 11:00 Priporočamo Kroki praznuje Predstava Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/kroki-praznuje/
 <div class=flag> ned 27 dec 2026 11:00 | 
 <div class=event-row> ned 27 dec 2026 17:00 Priporočamo Vilinski ples z Rozalijo Ples Vilinsko mesto e-nakup Preberite več | https://nd-mb.si/dogodek/vilinski-ples-z-rozalijo/
@@ -60,4 +54,10 @@ jsonld types:
 <div class=event-row> tor 26 jan 2027 19:00 Kralj ulice Komedija 18 € - 20 € e-nakup Preberite več | https://nd-mb.si/dogodek/kralj-ulice-7/
 <div class=flag> tor 26 jan 2027 19:00 | 
 <div class=event-row> čet 28 jan 2027 18:00 Prireditev drugega organizatorja Večer v živo: Tone Partljič Predavanje 10,99 € - 12,99 € e-nakup Preberite več | https://nd-mb.si/dogodek/vecer-v-zivo-tone-partljic/
+<div class=flag> čet 28 jan 2027 18:00 | 
+<div class=event-row> sob 30 jan 2027 19:00 Andrej Šifrer z gosti Koncert 25 € - 25 € e-nakup Preberite več | https://nd-mb.si/dogodek/pol-stoletja-pisanja-in-petja/
+<div class=flag> sob 30 jan 2027 19:00 | 
+<div class=event-row> sob 30 jan 2027 19:30 Angleški komorni orkester Orkestrski cikel Koncert 7 € - 29 € e-nakup Preberite več | https://nd-mb.si/dogodek/angleski-komorni-orkester/
+<div class=flag> sob 30 jan 2027 19:30 | 
+<div class=event-row> ned 31 jan 2027 17:00 PU Abonma Kekec 8 €  - 8 € Preberite več | https://nd-mb.si/dogodek/pu/
 poveznice (30): /narodni-dom-maribor/programski-sklopi/festivali/ https://nd-mb.mojekarte.si/si/[…]/vstopnice-1238108.html https://nd-mb.mojekarte.si/si/koncert-stirih/vstopnice-1239035.html https://nd-mb.si/dogodek/[…]/ https://nd-mb.si/narodni-dom-maribor/o-narodnem-domu-maribor/koncertna-poslovalnica/ https://nd-mb.si/narodni-dom-maribor/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/abomna-kekec/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/abonma-komedija/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/art-kamp/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festival-lent/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festival-maribor/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/festivali/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/jazz-v-narodnem-domu/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/komorni-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/kulturni-dnevnik/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/lastna-produkcija/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/mladinski-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/orkestrski-cikel/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/[…]/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/promenadni-koncerti/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/vetrinjski-dvor/ https://nd-mb.si/narodni-dom-maribor/programski-sklopi/vilinsko-mesto/ https://nd-mb.si/tag/komentirani-koncert/

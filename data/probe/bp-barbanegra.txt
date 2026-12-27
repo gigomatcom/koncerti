@@ -4,8 +4,8 @@ jsonld types:
 <div class=body> 27 DEC VAS Blue Stage Ős-P.BOX és Varga Miklós | Új Babylon Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
 <div class=top-row> 27 DEC VAS Blue Stage | 
 <div class=date-stamp> 27 DEC VAS | 
-<article class=event-card> 27 DEC VAS Red Stage VAD FRUTTIK Csak online Részletek | /program/vad-fruttik_20261227
-<div class=body> 27 DEC VAS Red Stage VAD FRUTTIK Csak online Részletek | /program/vad-fruttik_20261227
+<article class=event-card> 27 DEC VAS Red Stage VAD FRUTTIK Kapunyitás: 19:30 Csak online Részletek | /program/vad-fruttik_20261227
+<div class=body> 27 DEC VAS Red Stage VAD FRUTTIK Kapunyitás: 19:30 Csak online Részletek | /program/vad-fruttik_20261227
 <div class=top-row> 27 DEC VAS Red Stage | 
 <div class=date-stamp> 27 DEC VAS | 
 <article class=event-card> 28 DEC HÉT Red Stage Kowalsky meg a Vega | ROAD Kapunyitás: 18:00 Sold Out Részletek | /program/[…]
