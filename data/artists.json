@@ -11160,6 +11160,11 @@
   "query": "Our Promise",
   "v": 2
  },
+ "out of office": {
+  "checked": "2026-12-27",
+  "query": "Out of Office",
+  "v": 2
+ },
  "outlander in concert": {
   "checked": "2026-11-10",
   "query": "Outlander in Concert",
@@ -11427,6 +11432,11 @@
  "pismo moja": {
   "checked": "2026-11-08",
   "query": "Pismo Moja"
+ },
+ "pistolero label night w": {
+  "checked": "2026-12-27",
+  "query": "PISTOLERO label night w",
+  "v": 2
  },
  "pitbull": {
   "checked": "2026-11-09",
@@ -12991,6 +13001,11 @@
   "query": "Shantel Bucovina Club Soundsystem 2026",
   "v": 2
  },
+ "sharon kovacs": {
+  "checked": "2026-12-27",
+  "query": "Sharon Kovacs",
+  "v": 2
+ },
  "she loves pablo": {
   "checked": "2026-11-09",
   "country": "",
@@ -14309,6 +14324,11 @@
  "tea recital w": {
   "checked": "2026-12-03",
   "query": "Tea Recital w",
+  "v": 2
+ },
+ "teatar venera katastrofalno dobar show": {
+  "checked": "2026-12-27",
+  "query": "Teatar Venera | Katastrofalno dobar show",
   "v": 2
  },
  "techno pilates": {
