@@ -1,13 +1,5 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 27 DEC VAS Blue Stage Ős-P.BOX és Varga Miklós | Új Babylon Kapunyitás: 18:00 Lezárva Részletek | /program/[…]
-<div class=body> 27 DEC VAS Blue Stage Ős-P.BOX és Varga Miklós | Új Babylon Kapunyitás: 18:00 Lezárva Részletek | /program/[…]
-<div class=top-row> 27 DEC VAS Blue Stage | 
-<div class=date-stamp> 27 DEC VAS | 
-<article class=event-card> 27 DEC VAS Red Stage VAD FRUTTIK Kapunyitás: 19:30 Lezárva Részletek | /program/vad-fruttik_20261227
-<div class=body> 27 DEC VAS Red Stage VAD FRUTTIK Kapunyitás: 19:30 Lezárva Részletek | /program/vad-fruttik_20261227
-<div class=top-row> 27 DEC VAS Red Stage | 
-<div class=date-stamp> 27 DEC VAS | 
 <article class=event-card> 28 DEC HÉT Red Stage Kowalsky meg a Vega | ROAD Kapunyitás: 18:00 Sold Out Részletek | /program/[…]
 <div class=body> 28 DEC HÉT Red Stage Kowalsky meg a Vega | ROAD Kapunyitás: 18:00 Sold Out Részletek | /program/[…]
 <div class=top-row> 28 DEC HÉT Red Stage | 
@@ -60,4 +52,12 @@ jsonld types:
 <div class=body> 12 FEB PÉN Blue Stage Rockstars Not Dead Kapunyitás: 19:00 Elérhető Részletek | /program/rockstars-not-dead_20270212
 <div class=top-row> 12 FEB PÉN Blue Stage | 
 <div class=date-stamp> 12 FEB PÉN | 
-poveznice (64): /program/akcioegyseg-35_20270306 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20270220 /program/black-veil-brides_20270206 /program/cannibal-corpse_20270927 /program/carcass_20270313 /program/[…] /program/daughtry-static-x_20270606 /program/dragonforce_20270427 /program/[…] /program/firkin_20270319 /program/god-save-the-queen_20270619 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/[…] /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…] /program/lamb-of-god_20270131
+<article class=event-card> 13 FEB SZO Red Stage ZORALL 25 Kapunyitás: 18:00 Elérhető Részletek | /program/zorall-25_20270213
+<div class=body> 13 FEB SZO Red Stage ZORALL 25 Kapunyitás: 18:00 Elérhető Részletek | /program/zorall-25_20270213
+<div class=top-row> 13 FEB SZO Red Stage | 
+<div class=date-stamp> 13 FEB SZO | 
+<article class=event-card> 17 FEB SZER Blue Stage Charlotte Wessels & The Obsession Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
+<div class=body> 17 FEB SZER Blue Stage Charlotte Wessels & The Obsession Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
+<div class=top-row> 17 FEB SZER Blue Stage | 
+<div class=date-stamp> 17 FEB SZER | 
+poveznice (62): /program/akcioegyseg-35_20270306 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20270220 /program/black-veil-brides_20270206 /program/cannibal-corpse_20270927 /program/carcass_20270313 /program/[…] /program/daughtry-static-x_20270606 /program/dragonforce_20270427 /program/[…] /program/firkin_20270319 /program/god-save-the-queen_20270619 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/[…] /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/[…] /program/lamb-of-god_20270131

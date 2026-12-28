@@ -7611,6 +7611,11 @@
   "query": "Komorni orkester iz Stuttgarta",
   "v": 2
  },
+ "komunalni prostor": {
+  "checked": "2026-12-28",
+  "query": "Komunalni Prostor",
+  "v": 2
+ },
  "koncert": {
   "checked": "2026-11-09",
   "country": "",
@@ -13486,6 +13491,11 @@
  "sms 6": {
   "checked": "2026-11-11",
   "query": "SMS 6",
+  "v": 2
+ },
+ "snezana nesic": {
+  "checked": "2026-12-28",
+  "query": "Snežana Nešić",
   "v": 2
  },
  "snjeguljica": {

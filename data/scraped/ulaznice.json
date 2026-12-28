@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-27",
-  "time": "18:00",
-  "title": "Klub 30+ | Zabava za 30+ Generaciju - 27.12. (dodatni Termin)",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/klub-30-zabava-za-30-generaciju-2712-dodatni-termin-36762",
-  "city": "zagreb",
-  "venue_name": "OUT Prvi kat",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-28",
   "time": "18:00",
   "title": "Klub 30+ | Zabava za 30+ Generaciju - 28.12. (dodatni Termin)",
@@ -189,18 +177,6 @@
   "url": "https://www.entrio.hr/event/nye-gerd-janson-pepi-zuza-36633",
   "city": "zagreb",
   "venue_name": "Peti kupe",
-  "source": "ulaznice"
- },
- {
-  "date": "2027-01-01",
-  "time": "00:00",
-  "title": "ELVIS Big Band Experience by Troublemakers",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/elvis-big-band-experience-by-troublemakers-porat-34697",
-  "city": "split",
-  "venue_name": "Porat Club Split",
   "source": "ulaznice"
  },
  {
@@ -463,6 +439,18 @@
   "genre": "",
   "price": "",
   "url": "https://www.entrio.hr/event/karnevalska-zabava-u-exportdrvu-dalmatino-37075",
+  "city": "rijeka",
+  "venue_name": "Export drvo",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "20:00",
+  "title": "Karnevalska zabava u Exportdrvu -Jole",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/karnevalska-zabava-u-exportdrvu-jole-37230",
   "city": "rijeka",
   "venue_name": "Export drvo",
   "source": "ulaznice"
@@ -957,6 +945,18 @@
   "url": "https://www.entrio.hr/event/giuseppe-ottaviani-ruben-de-ronde-boogaloo-37015",
   "city": "zagreb",
   "venue_name": "Klub Boogaloo",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-03-13",
+  "time": "00:00",
+  "title": "ELVIS Big Band Experience by Troublemakers",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/elvis-big-band-experience-by-troublemakers-porat-34697",
+  "city": "split",
+  "venue_name": "Porat Club Split",
   "source": "ulaznice"
  },
  {

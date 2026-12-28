@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-27",
-  "time": "",
-  "title": "Shen Yun Heute",
-  "venue": "wi-stadthalle",
-  "genre": "",
-  "price": "",
-  "url": "https://www.stadthalle.com/de/events/alle-events/51430/Shen-Yun",
-  "city": "bec",
-  "source": "wi-stadthalle"
- },
- {
   "date": "2026-12-30",
   "time": "",
   "title": "Gernot & Stipsits",
@@ -354,7 +343,7 @@
  {
   "date": "2027-03-12",
   "time": "",
-  "title": "Masters of Dirt ADVENTAKTION",
+  "title": "Masters of Dirt",
   "venue": "wi-stadthalle",
   "genre": "",
   "price": "",
@@ -420,7 +409,7 @@
  {
   "date": "2027-03-20",
   "time": "",
-  "title": "World of Bricks 2027 ADVENTAKTION",
+  "title": "World of Bricks 2027",
   "venue": "wi-stadthalle",
   "genre": "",
   "price": "",
@@ -783,7 +772,7 @@
  {
   "date": "2027-05-28",
   "time": "",
-  "title": "Peter Kraus & Mike Kraus ADVENTAKTION",
+  "title": "Peter Kraus & Mike Kraus",
   "venue": "wi-stadthalle",
   "genre": "",
   "price": "",
@@ -1047,7 +1036,7 @@
  {
   "date": "2027-10-15",
   "time": "",
-  "title": "Die Mönche des Shaolin Kung Fu ADVENTAKTION",
+  "title": "Die Mönche des Shaolin Kung Fu",
   "venue": "wi-stadthalle",
   "genre": "",
   "price": "",
