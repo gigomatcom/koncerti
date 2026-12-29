@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-29T13:35:25+00:00",
+ "run_at": "2026-12-29T22:43:36+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -10,8 +10,9 @@
    "count": 32
   },
   "mocvara": {
-   "ok": true,
-   "count": 18
+   "ok": false,
+   "count": 0,
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
   },
   "dvaosam": {
    "ok": true,
@@ -27,17 +28,18 @@
    "count": 5
   },
   "vintage": {
-   "ok": true,
-   "count": 3
-  },
-  "pogon": {
    "ok": false,
    "count": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.pogon.hr', port=443): Read timed out. (read timeout=25)"
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
+  },
+  "pogon": {
+   "ok": true,
+   "count": 0,
+   "note": "trenutno nema koncerata"
   },
   "ulaznice": {
    "ok": true,
-   "count": 110
+   "count": 113
   },
   "coreevent": {
    "ok": true,
@@ -71,8 +73,9 @@
    "note": "samo proba"
   },
   "wi-stadthalle": {
-   "ok": true,
-   "count": 142
+   "ok": false,
+   "count": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.stadthalle.com', port=443): Max retries exceeded with url: /de/schauen/events (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.stadthalle.com', port=443) at 0x7f5800795ee0>, 'Connection to www.stadthalle.com timed out. (connect timeout=25)'))"
   },
   "wi-wuk": {
    "ok": true,
@@ -96,7 +99,7 @@
   },
   "bp-a38": {
    "ok": true,
-   "count": 34
+   "count": 35
   },
   "lj-festival": {
    "ok": true,
@@ -104,11 +107,12 @@
   },
   "lj-cd": {
    "ok": true,
-   "count": 51
+   "count": 52
   },
   "hangtime": {
    "ok": true,
-   "count": 15
+   "count": 0,
+   "note": "trenutno nema koncerata"
   },
   "laa": {
    "ok": true,
@@ -131,7 +135,7 @@
   },
   "mb-narodnidom": {
    "ok": true,
-   "count": 21,
+   "count": 0,
    "note": "samo proba"
   },
   "mb-stuk": {
@@ -151,11 +155,12 @@
   },
   "pu-tz": {
    "ok": true,
-   "count": 33
+   "count": 0,
+   "note": "trenutno nema koncerata"
   },
   "pu-ink": {
    "ok": true,
-   "count": 4,
+   "count": 0,
    "note": "samo proba"
   },
   "kinosiska": {
@@ -163,8 +168,9 @@
    "count": 1
   },
   "orto": {
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "count": 0,
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
   }
  }
 }

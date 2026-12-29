@@ -1,7 +1,7 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 29 DEC KEDD Red Stage MOBILMÁNIA - Vikidál Gyulával | Bajnok 75 Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
-<div class=body> 29 DEC KEDD Red Stage MOBILMÁNIA - Vikidál Gyulával | Bajnok 75 Kapunyitás: 18:00 Elérhető Részletek | /program/[…]
+<article class=event-card> 29 DEC KEDD Red Stage MOBILMÁNIA - Vikidál Gyulával | Bajnok 75 Kapunyitás: 18:00 Lezárva Részletek | /program/[…]
+<div class=body> 29 DEC KEDD Red Stage MOBILMÁNIA - Vikidál Gyulával | Bajnok 75 Kapunyitás: 18:00 Lezárva Részletek | /program/[…]
 <div class=top-row> 29 DEC KEDD Red Stage | 
 <div class=date-stamp> 29 DEC KEDD | 
 <article class=event-card> 30 DEC SZER Red Stage POKOLGÉP Lemezbemutató és MetalKarácsony Kapunyitás: 18:00 Elérhető Részletek | /program/pokolgep_20261230

@@ -5297,6 +5297,11 @@
   "query": "Gipsy Tonic",
   "v": 2
  },
+ "girly pop": {
+  "checked": "2026-12-29",
+  "query": "Girly Pop",
+  "v": 2
+ },
  "giuliano": {
   "checked": "2026-11-11",
   "country": "HR",
@@ -7865,6 +7870,11 @@
  "krekman": {
   "checked": "2026-11-28",
   "query": "Krekman",
+  "v": 2
+ },
+ "kreso bengalka u vintageu": {
+  "checked": "2026-12-29",
+  "query": "KREŠO BENGALKA u Vintageu",
   "v": 2
  },
  "kries": {
@@ -14833,6 +14843,11 @@
   "mbid": "8d5586b4-74f2-4297-a298-f6fe02986523",
   "name": "The Last Internationale",
   "query": "The Last Internationale",
+  "v": 2
+ },
+ "the last supper": {
+  "checked": "2026-12-29",
+  "query": "The Last Supper",
   "v": 2
  },
  "the magic of hans zimmer": {

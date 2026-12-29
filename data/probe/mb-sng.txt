@@ -21,8 +21,6 @@ jsonld types:
                                 19.30 | https://www.sng-mb.si/event/netopir-3/
 <div class=datetime> 30. 12. 2026 |
                                 19.30 | 
-<div class=d-flex.date-container> 29 Dec Tor Matthieu Delaporte, Alexandre de La Patellière Matthieu Delaporte, Alexandre de La Patellière Kakšno ime pa je to?! 20.00 Mali oder | https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
-<div class=content__programs--date> 29 Dec Tor | 
 <div class=d-flex.date-container> 30 Dec Sre Matthieu Delaporte, Alexandre de La Patellière Matthieu Delaporte, Alexandre de La Patellière Kakšno ime pa je to?! 20.00 Mali oder | https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
 <div class=content__programs--date> 30 Dec Sre | 
 <div class=d-flex.date-container> 31 Dec Čet Nina Ramšak Marković in Milan Ramšak Marković Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 18.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/uberkrajina/
@@ -31,6 +29,8 @@ jsonld types:
 <div class=content__programs--date> 04 Jan Pon | 
 <div class=d-flex.date-container> 05 Jan Tor Ida Mlakar, Maja Borin Ida Mlakar, Maja Borin Kako sta Bibi in Gusti sipala srečo 10.00 Komorni oder | https://www.sng-mb.si/event/[…]/
 <div class=content__programs--date> 05 Jan Tor | 
+<div class=d-flex.date-container> 06 Jan Sre Matevž Biber, Nejc Ropret in Matija Stipanič Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 10.00 ZKTŠ Murska Sobota | https://www.sng-mb.si/event/lav-iz-in-di-er/
+<div class=content__programs--date> 06 Jan Sre | 
 <div class=d-flex.date-container> 30 Dec Sre Johann Strauss ml. Johann Strauss ml. Netopir 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/netopir-3/
 <div class=content__programs--date> 30 Dec Sre | 
 <div class=d-flex.date-container> 31 Dec Čet Johann Strauss ml. Johann Strauss ml. Netopir 17.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/netopir-3/
@@ -39,8 +39,6 @@ jsonld types:
 <div class=content__programs--date> 07 Jan Čet | 
 <div class=d-flex.date-container> 08 Jan Pet Sergej Prokofjev Sergej Prokofjev Peter in volk 10.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/peter-in-volk/
 <div class=content__programs--date> 08 Jan Pet | 
-<div class=d-flex.date-container> 29 Dec Tor Matthieu Delaporte, Alexandre de La Patellière Matthieu Delaporte, Alexandre de La Patellière Kakšno ime pa je to?! 20.00 Mali oder | https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
-<div class=content__programs--date> 29 Dec Tor | 
 <div class=d-flex.date-container> 30 Dec Sre Matthieu Delaporte, Alexandre de La Patellière Matthieu Delaporte, Alexandre de La Patellière Kakšno ime pa je to?! 20.00 Mali oder | https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
 <div class=content__programs--date> 30 Dec Sre | 
 <div class=d-flex.date-container> 31 Dec Čet Nina Ramšak Marković in Milan Ramšak Marković Nina Ramšak Marković in Milan Ramšak Marković Überkrajina 18.00 Dvorana Frana Žižka | https://www.sng-mb.si/event/uberkrajina/
@@ -49,6 +47,8 @@ jsonld types:
 <div class=content__programs--date> 04 Jan Pon | 
 <div class=d-flex.date-container> 05 Jan Tor Ida Mlakar, Maja Borin Ida Mlakar, Maja Borin Kako sta Bibi in Gusti sipala srečo 10.00 Komorni oder | https://www.sng-mb.si/event/[…]/
 <div class=content__programs--date> 05 Jan Tor | 
+<div class=d-flex.date-container> 06 Jan Sre Matevž Biber, Nejc Ropret in Matija Stipanič Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 10.00 ZKTŠ Murska Sobota | https://www.sng-mb.si/event/lav-iz-in-di-er/
+<div class=content__programs--date> 06 Jan Sre | 
 <div class=d-flex.date-container> 30 Dec Sre Johann Strauss ml. Johann Strauss ml. Netopir 19.30 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/netopir-3/
 <div class=content__programs--date> 30 Dec Sre | 
 <div class=d-flex.date-container> 31 Dec Čet Johann Strauss ml. Johann Strauss ml. Netopir 17.00 Dvorana Ondine Otta Klasinc | https://www.sng-mb.si/event/netopir-3/
