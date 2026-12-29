@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-28",
-  "time": "19:30",
-  "title": "Šišmiš",
-  "venue": "hnk",
-  "genre": "opera",
-  "price": "",
-  "url": "https://www.hnk.hr/hr/opera/predstave/šišmiš/#28.12.19.30",
-  "city": "zagreb",
-  "source": "hnk-opera"
- },
- {
   "date": "2026-12-31",
   "time": "18:00",
   "title": "Šišmiš",
@@ -79,7 +68,7 @@
  {
   "date": "2027-01-17",
   "time": "11:00",
-  "title": "Klasika Nedjeljom 3",
+  "title": "Klasika nedjeljom 3",
   "venue": "hnk",
   "genre": "opera",
   "price": "",
@@ -189,7 +178,7 @@
  {
   "date": "2027-02-21",
   "time": "11:00",
-  "title": "Klasika Nedjeljom 4",
+  "title": "Klasika nedjeljom 4",
   "venue": "hnk",
   "genre": "opera",
   "price": "",
