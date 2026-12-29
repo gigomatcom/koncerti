@@ -1418,6 +1418,15 @@
    "youtube": "https://www.youtube.com/channel/UC7C1zwKSsOf1ESEnDWaVpyw"
   }
  },
+ "https://attack.hr/hr/alt-hub-start": {
+  "checked": "2026-12-29",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akc.attack",
+   "instagram": "https://www.instagram.com/akc.attack",
+   "youtube": "https://www.youtube.com/channel/UCd7ThrEyJ29upsyJ_LYTszQ"
+  }
+ },
  "https://attack.hr/hr/alternativna-elektronika-dj-ghepard-tuna-display-priroda-i-drustvo": {
   "checked": "2026-12-08",
   "clean": {},
@@ -1447,6 +1456,15 @@
  },
  "https://attack.hr/hr/dan-zajednice": {
   "checked": "2026-11-26",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/akc.attack",
+   "instagram": "https://www.instagram.com/akc.attack",
+   "youtube": "https://www.youtube.com/channel/UCd7ThrEyJ29upsyJ_LYTszQ"
+  }
+ },
+ "https://attack.hr/hr/nye-dub-session": {
+  "checked": "2026-12-29",
   "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/akc.attack",

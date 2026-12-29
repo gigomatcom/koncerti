@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-31",
+  "time": "",
+  "title": "NYE Dub Session",
+  "venue": "medika",
+  "genre": "",
+  "price": "",
+  "url": "https://attack.hr/hr/nye-dub-session",
+  "city": "zagreb",
+  "source": "attack"
+ },
+ {
   "date": "2027-01-14",
   "time": "",
   "title": "Veliki odmor | Otvoreni poziv srednjoškolskim bendvima i izvođačima/cama za nastup na festivalu Veliki odmor 2027.",
@@ -18,6 +29,17 @@
   "genre": "",
   "price": "",
   "url": "https://attack.hr/hr/teatar-venera-katastrofalno-dobar-show-pierrot-2-go",
+  "city": "zagreb",
+  "source": "attack"
+ },
+ {
+  "date": "2027-01-20",
+  "time": "",
+  "title": "Alt Hub Start",
+  "venue": "medika",
+  "genre": "",
+  "price": "",
+  "url": "https://attack.hr/hr/alt-hub-start",
   "city": "zagreb",
   "source": "attack"
  },
