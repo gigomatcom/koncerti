@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-29",
-  "time": "",
-  "title": "Orto Razpaljotka",
-  "venue": "lj-orto",
-  "genre": "",
-  "price": "20 €",
-  "url": "https://www.orto-bar.com/dogodki/dj/orto-razpaljotka/",
-  "city": "ljubljana",
-  "source": "orto"
- },
- {
   "date": "2027-01-02",
   "time": "",
   "title": "GREEN IDIOT- Green Day Tribute Band",
@@ -73,6 +62,17 @@
   "genre": "",
   "price": "10–12 €",
   "url": "https://www.orto-bar.com/dogodki/koncerti/horizontal-zebra-2brothers-the-others/",
+  "city": "ljubljana",
+  "source": "orto"
+ },
+ {
+  "date": "2027-01-14",
+  "time": "",
+  "title": "Xtz,pop Kovina",
+  "venue": "lj-orto",
+  "genre": "",
+  "price": "12–15 €",
+  "url": "https://www.orto-bar.com/dogodki/koncerti/xtzpop-kovina/",
   "city": "ljubljana",
   "source": "orto"
  }

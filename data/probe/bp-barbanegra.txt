@@ -1,9 +1,5 @@
 title: Barba Negra
 jsonld types: 
-<article class=event-card> 29 DEC KEDD Red Stage MOBILMÁNIA - Vikidál Gyulával | Bajnok 75 Kapunyitás: 18:00 Lezárva Részletek | /program/[…]
-<div class=body> 29 DEC KEDD Red Stage MOBILMÁNIA - Vikidál Gyulával | Bajnok 75 Kapunyitás: 18:00 Lezárva Részletek | /program/[…]
-<div class=top-row> 29 DEC KEDD Red Stage | 
-<div class=date-stamp> 29 DEC KEDD | 
 <article class=event-card> 30 DEC SZER Red Stage POKOLGÉP Lemezbemutató és MetalKarácsony Kapunyitás: 18:00 Elérhető Részletek | /program/pokolgep_20261230
 <div class=body> 30 DEC SZER Red Stage POKOLGÉP Lemezbemutató és MetalKarácsony Kapunyitás: 18:00 Elérhető Részletek | /program/pokolgep_20261230
 <div class=top-row> 30 DEC SZER Red Stage | 
@@ -60,4 +56,8 @@ jsonld types:
 <div class=body> 19 FEB PÉN Blue Stage METAL FARSANG - AKELA | MOBY DICK Kapunyitás: 18:30 Elérhető Részletek | /program/metal-farsang_20270219
 <div class=top-row> 19 FEB PÉN Blue Stage | 
 <div class=date-stamp> 19 FEB PÉN | 
-poveznice (61): /program/akcioegyseg-35_20270306 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20270220 /program/black-veil-brides_20270206 /program/cannibal-corpse_20270927 /program/carcass_20270313 /program/[…] /program/daughtry-static-x_20270606 /program/dragonforce_20270427 /program/[…] /program/firkin_20270319 /program/god-save-the-queen_20270619 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/[…] /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/lamb-of-god_20270131 /program/leander-kills_20270611
+<article class=event-card> 20 FEB SZO Blue Stage Z!ENEMi 10 Kapunyitás: 18:30 Elérhető Részletek | /program/zenemi-10_20270220
+<div class=body> 20 FEB SZO Blue Stage Z!ENEMi 10 Kapunyitás: 18:30 Elérhető Részletek | /program/zenemi-10_20270220
+<div class=top-row> 20 FEB SZO Blue Stage | 
+<div class=date-stamp> 20 FEB SZO | 
+poveznice (60): /program/akcioegyseg-35_20270306 /program/amorphis_20270127 /program/anthrax_20270404 /program/bikini_20270220 /program/black-veil-brides_20270206 /program/cannibal-corpse_20270927 /program/carcass_20270313 /program/[…] /program/daughtry-static-x_20270606 /program/dragonforce_20270427 /program/[…] /program/firkin_20270319 /program/god-save-the-queen_20270619 /program/hauber-x-bonanza_20270410 /program/hollywood-undead_20270203 /program/[…] /program/hooligans_20270319 /program/imminence_20270125 /program/iron-maidnem_20270130 /program/ismeros-arcok_20270123 /program/kalap-jakab-60_20270620 /program/kanonenfieber_20271211 /program/karnivool_20270907 /program/lamb-of-god_20270131 /program/leander-kills_20270611

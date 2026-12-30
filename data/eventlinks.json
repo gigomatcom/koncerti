@@ -8830,6 +8830,15 @@
    "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
   }
  },
+ "https://www.lisinski.hr/hr/dogadanja/chris-hadfield-br-exploring-the-new-space-age/": {
+  "checked": "2026-12-30",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/www.lisinski.hr",
+   "instagram": "https://instagram.com/vatroslavlisinski",
+   "youtube": "https://www.youtube.com/channel/UCHKYTT4qLI4zdegYDTI8CHA"
+  }
+ },
  "https://www.lisinski.hr/hr/dogadanja/ciklus-glazbene-staze-br-weber-200-duo-trio-kvarte/": {
   "checked": "2026-11-09",
   "clean": {},
@@ -11072,6 +11081,17 @@
   "links": {
    "facebook": "https://www.facebook.com/noplacelikeorto",
    "instagram": "https://www.instagram.com/orto_bar_slovenija/"
+  }
+ },
+ "https://www.orto-bar.com/dogodki/koncerti/xtzpop-kovina/": {
+  "checked": "2026-12-30",
+  "clean": {
+   "youtube": "https://www.youtube.com/@XTZrocks"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/noplacelikeorto",
+   "instagram": "https://www.instagram.com/orto_bar_slovenija/",
+   "youtube": "https://www.youtube.com/@XTZrocks"
   }
  },
  "https://www.porgy.at/events/12911/": {

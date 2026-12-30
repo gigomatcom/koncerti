@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-29",
-  "time": "23:00",
-  "title": "Dirty December",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/dirty-december-out-bunker-ilica-16-36741",
-  "city": "zagreb",
-  "venue_name": "Out Bunker",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-30",
   "time": "23:00",
   "title": "The Last Supper",
@@ -345,6 +333,18 @@
   "url": "https://www.entrio.hr/event/dance-hard-with-dj-kneza-36833",
   "city": "zagreb",
   "venue_name": "Vintage Industrial Bar",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-01-16",
+  "time": "16:01",
+  "title": "Second Wind",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/second-wind-out-prvi-kat-1601-37277",
+  "city": "zagreb",
+  "venue_name": "OUT Prvi kat",
   "source": "ulaznice"
  },
  {

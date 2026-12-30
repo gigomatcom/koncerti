@@ -480,6 +480,11 @@
   "query": "Ajs Nigrutin",
   "v": 2
  },
+ "ajs nigrutin i timbe": {
+  "checked": "2026-12-30",
+  "query": "Ajs Nigrutin i Timbe",
+  "v": 2
+ },
  "ak 47": {
   "checked": "2026-12-24",
   "query": "AK-47",
@@ -2657,6 +2662,11 @@
  "chris gall prepared": {
   "checked": "2026-11-10",
   "query": "Chris Gall 'Prepared'",
+  "v": 2
+ },
+ "chris hadfield": {
+  "checked": "2026-12-30",
+  "query": "Chris Hadfield",
   "v": 2
  },
  "christian reiner funf": {
@@ -12940,6 +12950,11 @@
   "query": "Seb Lowe",
   "v": 2
  },
+ "second wind": {
+  "checked": "2026-12-30",
+  "query": "Second Wind",
+  "v": 2
+ },
  "secret market": {
   "checked": "2026-11-10",
   "query": "Secret Market",
@@ -16499,6 +16514,19 @@
   "mbid": "83a45847-0c18-4794-964a-500e49df7aac",
   "name": "Xavier Naidoo",
   "query": "Xavier Naidoo",
+  "v": 2
+ },
+ "xtz": {
+  "checked": "2026-12-30",
+  "country": "KZ",
+  "genre": "pop",
+  "links": {
+   "instagram": "https://www.instagram.com/real.xtz/",
+   "spotify": "https://open.spotify.com/artist/3kjhVn76S2jwpavnDI8evx"
+  },
+  "mbid": "bfb0e501-f763-4328-b53e-e1b37a46d413",
+  "name": "XTZ",
+  "query": "Xtz",
   "v": 2
  },
  "xx radio string quartet echoes": {
