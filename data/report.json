@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-30T12:52:57+00:00",
+ "run_at": "2026-12-30T22:46:58+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -37,15 +37,15 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 113
+   "count": 114
   },
   "coreevent": {
    "ok": true,
-   "count": 100
+   "count": 101
   },
   "hnk-opera": {
    "ok": true,
-   "count": 43
+   "count": 58
   },
   "hnk-koncert": {
    "ok": true,
@@ -72,7 +72,7 @@
   },
   "wi-stadthalle": {
    "ok": true,
-   "count": 142
+   "count": 141
   },
   "wi-wuk": {
    "ok": true,
@@ -96,7 +96,7 @@
   },
   "bp-a38": {
    "ok": true,
-   "count": 34
+   "count": 36
   },
   "lj-festival": {
    "ok": true,
@@ -141,7 +141,7 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 13,
+   "count": 12,
    "note": "samo proba"
   },
   "mb-mkc": {

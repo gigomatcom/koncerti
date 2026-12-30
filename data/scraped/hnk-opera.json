@@ -308,6 +308,61 @@
   "source": "hnk-opera"
  },
  {
+  "date": "2027-04-17",
+  "time": "18:00",
+  "title": "Seviljski brijač",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/opera/predstave/seviljski-brijač/#17.04.18.00",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-19",
+  "time": "19:30",
+  "title": "Seviljski brijač",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/opera/predstave/seviljski-brijač/#19.04.19.30",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-22",
+  "time": "19:30",
+  "title": "Seviljski brijač",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/opera/predstave/seviljski-brijač/#22.04.19.30",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-24",
+  "time": "18:00",
+  "title": "Seviljski brijač",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/opera/predstave/seviljski-brijač/#24.04.18.00",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-25",
+  "time": "11:00",
+  "title": "Klasika nedjeljom 6",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/opera/predstave/klasika-nedjeljom-6/#25.04.11.00",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
   "date": "2026-12-30",
   "time": "19:30",
   "title": "Orašar",
@@ -425,6 +480,116 @@
   "genre": "opera",
   "price": "",
   "url": "https://www.hnk.hr/hr/balet/predstave/trnoružica/#24.02.19.30",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-09",
+  "time": "19:30",
+  "title": "Bajadera",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/balet/predstave/bajadera-makarova/#09.04.19.30",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-10",
+  "time": "18:00",
+  "title": "Bajadera",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/balet/predstave/bajadera-makarova/#10.04.18.00",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-12",
+  "time": "19:30",
+  "title": "Bajadera",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/balet/predstave/bajadera-makarova/#12.04.19.30",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-13",
+  "time": "19:30",
+  "title": "Bajadera",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/balet/predstave/bajadera-makarova/#13.04.19.30",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-14",
+  "time": "19:30",
+  "title": "Bajadera",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/balet/predstave/bajadera-makarova/#14.04.19.30",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-20",
+  "time": "19:30",
+  "title": "Bajadera",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/balet/predstave/bajadera-makarova/#20.04.19.30",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-21",
+  "time": "19:30",
+  "title": "Bajadera",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/balet/predstave/bajadera-makarova/#21.04.19.30",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-23",
+  "time": "19:30",
+  "title": "Bajadera",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/balet/predstave/bajadera-makarova/#23.04.19.30",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-29",
+  "time": "19:30",
+  "title": "L’Arlésienne / Carmen",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/balet/predstave/carmen-arležanka/#29.04.19.30",
+  "city": "zagreb",
+  "source": "hnk-opera"
+ },
+ {
+  "date": "2027-04-30",
+  "time": "19:30",
+  "title": "L’Arlésienne / Carmen",
+  "venue": "hnk",
+  "genre": "opera",
+  "price": "",
+  "url": "https://www.hnk.hr/hr/balet/predstave/carmen-arležanka/#30.04.19.30",
   "city": "zagreb",
   "source": "hnk-opera"
  },

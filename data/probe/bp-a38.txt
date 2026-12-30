@@ -1,5 +1,6 @@
 title: Events - A38 Ship
 jsonld types: 
+<div class=flex.flex-col.md:flex-row> Wednesday Dec 30. 23:30 · Concert hall A38 Pre-New Year's Eve 2026 I Good Old Days X I Ludmilla (Extended set), Ninjabreakz DJs, Ster Only classic breakbeat and drum and bass all night long! Buy ticke | https://www.a38.hu/en/program/ludmilla-32281
 <div class=md:min-w-40> Wednesday Dec 30. | 
 <div class=md:min-w-40> Thursday Dec 31. | 
 <div class=md:min-w-40> Thursday Jan 14. | 
@@ -51,13 +52,12 @@ jsonld types:
 <div class=flex.flex-col.md:flex-row> Friday Jul 30. 19:00 · Concert hall Prong (US) Supporting act Normál jegy 12 420 HUF Buy tickets | https://www.a38.hu/en/program/prong-us
 <div class=md:min-w-40> Friday Jul 30. | 
 <div class=md:min-w-40> Friday Sep 17. | 
-<li class=glide__slide> Kiscsillag 2026 Dec 27. | https://www.a38.hu/en/picture-gallery/kiscsillag-12-27
-<a class=hover-zoom-container.block.cursor-pointer> Kiscsillag 2026 Dec 27. | https://www.a38.hu/en/picture-gallery/kiscsillag-12-27
-<div class=bg-red-2/50.flex.flex-col> Kiscsillag 2026 Dec 27. | 
-<div class=card-content.text-left> Kiscsillag 2026 Dec 27. | 
-<li class=glide__slide> Budapest Bár Karácsony 2026 Dec 20. | https://www.a38.hu/en/picture-gallery/budapest-bar-karacsony
-<a class=hover-zoom-container.block.cursor-pointer> Budapest Bár Karácsony 2026 Dec 20. | https://www.a38.hu/en/picture-gallery/budapest-bar-karacsony
-<div class=bg-blue-4/50.flex.flex-col> Budapest Bár Karácsony 2026 Dec 20. | 
-<div class=card-content.text-left> Budapest Bár Karácsony 2026 Dec 20. | 
-<li class=glide__slide> The Tiger Lillies (UK) 2026 Dec 14. | https://www.a38.hu/en/picture-gallery/tiger-lillies-uk
-poveznice (109): https://ec.europa.eu/programmes/creative-europe/ https://www.a38.hu/en/event-organizing https://www.a38.hu/en/ical/programs https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/program/[…] https://www.a38.hu/en/program/[…]?#!checkout https://www.a38.hu/en/program/agriculture-us https://www.a38.hu/en/program/agriculture-us?#!checkout https://www.a38.hu/en/program/allah-las-us-32318 https://www.a38.hu/en/program/allah-las-us-32318?#!checkout https://www.a38.hu/en/program/anima-sound-system-32105 https://www.a38.hu/en/program/[…] https://www.a38.hu/en/program/[…]?#!checkout https://www.a38.hu/en/program/bed-by-10pm-uk https://www.a38.hu/en/program/bed-by-10pm-uk?#!checkout https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385 https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385?#!checkout https://www.a38.hu/en/program/cry-free-hu-32127 https://www.a38.hu/en/program/cry-free-hu-32127?#!checkout https://www.a38.hu/en/program/deluxe-fr-32756 https://www.a38.hu/en/program/deluxe-fr-32756?#!checkout https://www.a38.hu/en/program/dressed-like-boys-be https://www.a38.hu/en/program/dressed-like-boys-be?#!checkout https://www.a38.hu/en/program/duckshell-hu-32597
+<li class=glide__slide> Anima Sound System: 30 éves a ... 2026 Dec 30. | https://www.a38.hu/en/picture-gallery/[…]
+<a class=hover-zoom-container.block.cursor-pointer> Anima Sound System: 30 éves a ... 2026 Dec 30. | https://www.a38.hu/en/picture-gallery/[…]
+<div class=bg-red-2/50.flex.flex-col> Anima Sound System: 30 éves a ... 2026 Dec 30. | 
+<div class=card-content.text-left> Anima Sound System: 30 éves a ... 2026 Dec 30. | 
+<li class=glide__slide> Péterfy Bori & Love Band: Bori... 2026 Dec 29. | https://www.a38.hu/en/picture-gallery/[…]
+<a class=hover-zoom-container.block.cursor-pointer> Péterfy Bori & Love Band: Bori... 2026 Dec 29. | https://www.a38.hu/en/picture-gallery/[…]
+<div class=bg-blue-4/50.flex.flex-col> Péterfy Bori & Love Band: Bori... 2026 Dec 29. | 
+<div class=card-content.text-left> Péterfy Bori & Love Band: Bori... 2026 Dec 29. | 
+poveznice (108): https://ec.europa.eu/programmes/creative-europe/ https://www.a38.hu/en/event-organizing https://www.a38.hu/en/ical/programs https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/picture-gallery/[…] https://www.a38.hu/en/program/[…] https://www.a38.hu/en/program/[…]?#!checkout https://www.a38.hu/en/program/agriculture-us https://www.a38.hu/en/program/agriculture-us?#!checkout https://www.a38.hu/en/program/allah-las-us-32318 https://www.a38.hu/en/program/allah-las-us-32318?#!checkout https://www.a38.hu/en/program/[…] https://www.a38.hu/en/program/[…]?#!checkout https://www.a38.hu/en/program/bed-by-10pm-uk https://www.a38.hu/en/program/bed-by-10pm-uk?#!checkout https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385 https://www.a38.hu/en/program/carbon-based-lifeforms-se-32385?#!checkout https://www.a38.hu/en/program/cry-free-hu-32127 https://www.a38.hu/en/program/cry-free-hu-32127?#!checkout https://www.a38.hu/en/program/deluxe-fr-32756 https://www.a38.hu/en/program/deluxe-fr-32756?#!checkout https://www.a38.hu/en/program/dressed-like-boys-be https://www.a38.hu/en/program/dressed-like-boys-be?#!checkout https://www.a38.hu/en/program/duckshell-hu-32597 https://www.a38.hu/en/program/duckshell-hu-32597?#!checkout

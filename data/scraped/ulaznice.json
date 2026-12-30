@@ -756,6 +756,18 @@
   "source": "ulaznice"
  },
  {
+  "date": "2027-02-18",
+  "time": "21:00",
+  "title": "For Amy – koncert Ane Uršule Najev posvećen Amy Winehouse",
+  "venue": "petikupe",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/for-amy-koncert-ane-ursule-najev-posvecen-amy-winehouse-37278",
+  "city": "zagreb",
+  "venue_name": "Peti kupe",
+  "source": "ulaznice"
+ },
+ {
   "date": "2027-02-19",
   "time": "21:15",
   "title": "Dino Dvornik Tribute Band u Vintageu",
@@ -1310,11 +1322,11 @@
  {
   "date": "2027-07-30",
   "time": "18:00",
-  "title": "BSH Amphitheatre Pula 2027",
+  "title": "BSH Amphitheatre Pula 2027: CARL COX",
   "venue": "pu-arena",
   "genre": "",
   "price": "",
-  "url": "https://www.entrio.hr/event/bsh-amphitheatre-pula-2027-36354",
+  "url": "https://www.entrio.hr/event/bsh-amphitheatre-pula-2027-carl-cox-36354",
   "city": "pula",
   "venue_name": "Arena Pula",
   "source": "ulaznice"

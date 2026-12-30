@@ -265,6 +265,11 @@
   "query": "A Várhegyutca bemutatja",
   "v": 2
  },
+ "a38 pre new years eve 2026 i good old days": {
+  "checked": "2026-12-30",
+  "query": "A38 Pre-New Year's Eve 2026 I Good Old Days",
+  "v": 2
+ },
  "a38 telekom magenta moments": {
   "checked": "2026-11-26",
   "query": "A38 × Telekom Magenta Moments",
@@ -1411,6 +1416,11 @@
  "bailar gasolina": {
   "checked": "2026-11-08",
   "query": "Bailar Gasolina"
+ },
+ "bajadera": {
+  "checked": "2026-12-30",
+  "query": "Bajadera",
+  "v": 2
  },
  "bajaga": {
   "checked": "2026-11-11",
@@ -4919,6 +4929,11 @@
   "checked": "2026-11-08",
   "query": "Fontaines D.C. u Zagrebu!"
  },
+ "for amy": {
+  "checked": "2026-12-30",
+  "query": "For Amy",
+  "v": 2
+ },
  "forq": {
   "checked": "2026-11-10",
   "country": "",
@@ -5143,6 +5158,11 @@
   "mbid": "03ebaa38-5d45-4347-93a5-1b31e9e7a44c",
   "name": "Gautier Capuçon",
   "query": "Gautier Capuçon",
+  "v": 2
+ },
+ "gazda paja": {
+  "checked": "2026-12-30",
+  "query": "Gazda Paja",
   "v": 2
  },
  "gdje je nestalo moje dijete dopunska nastava za roditelje adolescenata": {
@@ -7534,6 +7554,11 @@
   "query": "Klasika Nedjeljom 5",
   "v": 2
  },
+ "klasika nedjeljom 6": {
+  "checked": "2026-12-30",
+  "query": "Klasika nedjeljom 6",
+  "v": 2
+ },
  "klavier": {
   "checked": "2026-11-09",
   "country": "",
@@ -8179,6 +8204,11 @@
  "lara mitrakovic": {
   "checked": "2026-11-27",
   "query": "Lara Mitraković",
+  "v": 2
+ },
+ "larlesienne": {
+  "checked": "2026-12-30",
+  "query": "L’Arlésienne",
   "v": 2
  },
  "laszlo des free sounds quartet": {
@@ -11116,6 +11146,11 @@
   "query": "Opća Opasnost",
   "v": 2
  },
+ "open bar": {
+  "checked": "2026-12-30",
+  "query": "Open Bar",
+  "v": 2
+ },
  "or bareket quartet": {
   "checked": "2026-11-11",
   "query": "Or Bareket Quartet",
@@ -13029,6 +13064,11 @@
  "seun kuti": {
   "checked": "2026-11-13",
   "query": "Seun Kuti",
+  "v": 2
+ },
+ "seviljski brijac": {
+  "checked": "2026-12-30",
+  "query": "Seviljski brijač",
   "v": 2
  },
  "shake it off": {
