@@ -1,60 +1,20 @@
 title: Glasba | Cankarjev dom
 jsonld types: 
-<div class=carouselSingle> Za mlade in šole Abonma Ivan 9. jan. 17:00 Andrej Rozman Roza in Janez Dovč: Urška in povodni mož, celotna zgodba Družinski muzikal Preberi več | /kultura/za-mlade-in-sole/[…]
-<div class=single--wrapper> Za mlade in šole Abonma Ivan 9. jan. 17:00 Andrej Rozman Roza in Janez Dovč: Urška in povodni mož, celotna zgodba Družinski muzikal Preberi več | /kultura/za-mlade-in-sole/[…]
-<div class=hero--content> Za mlade in šole Abonma Ivan 9. jan. 17:00 Andrej Rozman Roza in Janez Dovč: Urška in povodni mož, celotna zgodba Družinski muzikal Preberi več | /kultura/za-mlade-in-sole
-<div class=content--wrapper> Za mlade in šole Abonma Ivan 9. jan. 17:00 Andrej Rozman Roza in Janez Dovč: Urška in povodni mož, celotna zgodba Družinski muzikal Preberi več | /kultura/za-mlade-in-sole
-<div class=hero--date> 9. jan. 17:00 | 
+<div class=carouselSingle> Glasba Cankarjevi torki 5. jan. 19:30 Lolita & Jure Pukl Preberi več | /kultura/glasba/lolita-jure-pukl
+<div class=single--wrapper> Glasba Cankarjevi torki 5. jan. 19:30 Lolita & Jure Pukl Preberi več | /kultura/glasba/lolita-jure-pukl
+<div class=hero--content> Glasba Cankarjevi torki 5. jan. 19:30 Lolita & Jure Pukl Preberi več | /kultura/glasba
+<div class=content--wrapper> Glasba Cankarjevi torki 5. jan. 19:30 Lolita & Jure Pukl Preberi več | /kultura/glasba
+<div class=hero--date> 5. jan. 19:30 | 
 <div class=carouselSingle> Glasba Srebrni abonma 5. feb. 19:30 Alexander Gadjiev, klavir Preberi več | /kultura/glasba/alexander-gadjiev-klavir-0
 <div class=single--wrapper> Glasba Srebrni abonma 5. feb. 19:30 Alexander Gadjiev, klavir Preberi več | /kultura/glasba/alexander-gadjiev-klavir-0
 <div class=hero--content> Glasba Srebrni abonma 5. feb. 19:30 Alexander Gadjiev, klavir Preberi več | /kultura/glasba
 <div class=content--wrapper> Glasba Srebrni abonma 5. feb. 19:30 Alexander Gadjiev, klavir Preberi več | /kultura/glasba
 <div class=hero--date> 5. feb. 19:30 | 
-<div class=carouselSingle> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
-<div class=single--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]/ajeet-ponovno-v-sloveniji
-<div class=hero--content> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
-<div class=content--wrapper> Prireditev drugega organizatorja 25. maj 19:30 Ajeet ponovno v Sloveniji Prireja: Društvo Nova Preberi več | /kultura/[…]
-<div class=hero--date> 25. maj 19:30 | 
-<div class=carouselSingle> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
-<div class=single--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples/klasicni-artac-0
-<div class=hero--content> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
-<div class=content--wrapper> Gledališče in ples Praznični december 29. dec. 18:00 Klasični Artač Koncert, inovativno zlitje klasične glasbe in humorja Preberi več | /kultura/gledalisce-in-ples
-<div class=hero--date> 29. dec. 18:00 | 
-<div class=carouselSingle> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba/[…]
-<div class=single--wrapper> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba/[…]
-<div class=hero--content> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba
-<div class=content--wrapper> Glasba Praznični december 1. jan. 18:00 Novoletni koncert Orkestra Slovenske filharmonije Francoski šarm, madžarska strast Dirigentka: Lucie Leguay Preberi več | /kultura/glasba
-<div class=hero--date> 1. jan. 18:00 | 
-<div class=singleThumb> Zbirka 31. dec., Silvestrske prireditve | /silvestrske-prireditve
-<div class=singleThumb--wrapper> Zbirka 31. dec., Silvestrske prireditve | /silvestrske-prireditve
-<div class=content> 31. dec., Silvestrske prireditve | /silvestrske-prireditve
-<div class=content--wrapper> 31. dec., Silvestrske prireditve | /silvestrske-prireditve
-<div class=meta> 31. dec., | 
-<div class=date> 31. dec., | 
-<div class=singleThumb> 31. dec., HNK Ivana pl. Zajca Rijeka Sergej Prokofjev – Leo Mujić: Pepelka | /kultura/gledalisce-in-ples/[…]
-<div class=singleThumb--wrapper> 31. dec., HNK Ivana pl. Zajca Rijeka Sergej Prokofjev – Leo Mujić: Pepelka | /kultura/gledalisce-in-ples/[…]
-<div class=content> 31. dec., HNK Ivana pl. Zajca Rijeka Sergej Prokofjev – Leo Mujić: Pepelka | /kultura/gledalisce-in-ples/[…]
-<div class=content--wrapper> 31. dec., HNK Ivana pl. Zajca Rijeka Sergej Prokofjev – Leo Mujić: Pepelka | /kultura/gledalisce-in-ples/[…]
-<div class=meta> 31. dec., | 
-<div class=date> 31. dec., | 
-<div class=singleThumb> 29. dec., 
-31. dec., Klasični Artač | /kultura/gledalisce-in-ples/klasicni-artac-0
-<div class=singleThumb--wrapper> 29. dec., 
-31. dec., Klasični Artač | /kultura/gledalisce-in-ples/klasicni-artac-0
-<div class=content> 29. dec., 
-31. dec., Klasični Artač | /kultura/gledalisce-in-ples/klasicni-artac-0
-<div class=content--wrapper> 29. dec., 
-31. dec., Klasični Artač | /kultura/gledalisce-in-ples/klasicni-artac-0
-<div class=meta> 29. dec., 
-31. dec., | 
-<div class=date> 29. dec., 
-31. dec., | 
-<div class=singleThumb> 31. dec., Isimangaliso | /kultura/glasba/isimangaliso
-<div class=singleThumb--wrapper> 31. dec., Isimangaliso | /kultura/glasba/isimangaliso
-<div class=content> 31. dec., Isimangaliso | /kultura/glasba/isimangaliso
-<div class=content--wrapper> 31. dec., Isimangaliso | /kultura/glasba/isimangaliso
-<div class=meta> 31. dec., | 
-<div class=date> 31. dec., | 
+<div class=carouselSingle> Glasba 30. jan. 19:00 Laibach: VOLKSWAGNER RE-VISITED Simfonični orkester RTV Slovenija Dirigent in skladatelj: Izidor Leitinger Preberi več | /kultura/glasba/laibach-volkswagner-re-visited
+<div class=single--wrapper> Glasba 30. jan. 19:00 Laibach: VOLKSWAGNER RE-VISITED Simfonični orkester RTV Slovenija Dirigent in skladatelj: Izidor Leitinger Preberi več | /kultura/glasba/laibach-volkswagner-re-visited
+<div class=hero--content> Glasba 30. jan. 19:00 Laibach: VOLKSWAGNER RE-VISITED Simfonični orkester RTV Slovenija Dirigent in skladatelj: Izidor Leitinger Preberi več | /kultura/glasba
+<div class=content--wrapper> Glasba 30. jan. 19:00 Laibach: VOLKSWAGNER RE-VISITED Simfonični orkester RTV Slovenija Dirigent in skladatelj: Izidor Leitinger Preberi več | /kultura/glasba
+<div class=hero--date> 30. jan. 19:00 | 
 <div class=singleThumb> 1. jan., Novoletni koncert Orkestra Slovenske filharmonije | /kultura/glasba/[…]
 <div class=singleThumb--wrapper> 1. jan., Novoletni koncert Orkestra Slovenske filharmonije | /kultura/glasba/[…]
 <div class=content> 1. jan., Novoletni koncert Orkestra Slovenske filharmonije | /kultura/glasba/[…]
@@ -66,4 +26,59 @@ jsonld types:
 <div class=content> 5. jan., Lolita & Jure Pukl | /kultura/glasba/lolita-jure-pukl
 <div class=content--wrapper> 5. jan., Lolita & Jure Pukl | /kultura/glasba/lolita-jure-pukl
 <div class=meta> 5. jan., | 
+<div class=date> 5. jan., | 
+<div class=singleThumb> 9. jan., 
+10. jan., 
+10. jan., 
+21. feb., Andrej Rozman Roza in Janez Dovč: Urška in povodni mož, celotna zgodba | /kultura/za-mlade-in-sole/[…]
+<div class=singleThumb--wrapper> 9. jan., 
+10. jan., 
+10. jan., 
+21. feb., Andrej Rozman Roza in Janez Dovč: Urška in povodni mož, celotna zgodba | /kultura/za-mlade-in-sole/[…]
+<div class=content> 9. jan., 
+10. jan., 
+10. jan., 
+21. feb., Andrej Rozman Roza in Janez Dovč: Urška in povodni mož, celotna zgodba | /kultura/za-mlade-in-sole/[…]
+<div class=content--wrapper> 9. jan., 
+10. jan., 
+10. jan., 
+21. feb., Andrej Rozman Roza in Janez Dovč: Urška in povodni mož, celotna zgodba | /kultura/za-mlade-in-sole/[…]
+<div class=meta> 9. jan., 
+10. jan., 
+10. jan., 
+21. feb., | 
+<div class=date> 9. jan., 
+10. jan., 
+10. jan., 
+21. feb., | 
+<div class=singleThumb> 12. jan., Kassa Overall | /kultura/glasba/kassa-overall
+<div class=singleThumb--wrapper> 12. jan., Kassa Overall | /kultura/glasba/kassa-overall
+<div class=content> 12. jan., Kassa Overall | /kultura/glasba/kassa-overall
+<div class=content--wrapper> 12. jan., Kassa Overall | /kultura/glasba/kassa-overall
+<div class=meta> 12. jan., | 
+<div class=date> 12. jan., | 
+<div class=singleThumb> 13. jan., Brina Podgajski Kampuš, viola & Trobilni kvintet FiveBrass | /kultura/glasba/[…]
+<div class=singleThumb--wrapper> 13. jan., Brina Podgajski Kampuš, viola & Trobilni kvintet FiveBrass | /kultura/glasba/[…]
+<div class=content> 13. jan., Brina Podgajski Kampuš, viola & Trobilni kvintet FiveBrass | /kultura/glasba/[…]
+<div class=content--wrapper> 13. jan., Brina Podgajski Kampuš, viola & Trobilni kvintet FiveBrass | /kultura/glasba/[…]
+<div class=meta> 13. jan., | 
+<div class=date> 13. jan., | 
+<div class=singleThumb> 15. jan., Ensemble Chakâm (Iran, Francija, Grčija) | /kultura/glasba/[…]
+<div class=singleThumb--wrapper> 15. jan., Ensemble Chakâm (Iran, Francija, Grčija) | /kultura/glasba/[…]
+<div class=content> 15. jan., Ensemble Chakâm (Iran, Francija, Grčija) | /kultura/glasba/[…]
+<div class=content--wrapper> 15. jan., Ensemble Chakâm (Iran, Francija, Grčija) | /kultura/glasba/[…]
+<div class=meta> 15. jan., | 
+<div class=date> 15. jan., | 
+<div class=singleThumb> 19. jan., Zajtrk – Sol in zemlja | /kultura/glasba/zajtrk-sol-in-zemlja
+<div class=singleThumb--wrapper> 19. jan., Zajtrk – Sol in zemlja | /kultura/glasba/zajtrk-sol-in-zemlja
+<div class=content> 19. jan., Zajtrk – Sol in zemlja | /kultura/glasba/zajtrk-sol-in-zemlja
+<div class=content--wrapper> 19. jan., Zajtrk – Sol in zemlja | /kultura/glasba/zajtrk-sol-in-zemlja
+<div class=meta> 19. jan., | 
+<div class=date> 19. jan., | 
+<div class=singleThumb> 21. jan., 
+23. jan., Richard Wagner: Tannhäuser | /kultura/gledalisce-in-ples/richard-wagner-tannhauser
+<div class=singleThumb--wrapper> 21. jan., 
+23. jan., Richard Wagner: Tannhäuser | /kultura/gledalisce-in-ples/richard-wagner-tannhauser
+<div class=content> 21. jan., 
+23. jan., Richard Wagner: Tannhäuser | /kultura/gledalisce-in-ples/richard-wagner-tannhauser
 poveznice (4): /[…] /kultura/glasba/[…] /kultura/glasba/kromatika-6-dogadin-in-christ /kultura/glasba/[…]

@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-31T13:10:14+00:00",
+ "run_at": "2026-12-31T22:40:45+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "tvornica": {
    "ok": true,
-   "count": 32
+   "count": 31
   },
   "mocvara": {
    "ok": true,
@@ -37,7 +37,7 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 116
+   "count": 115
   },
   "coreevent": {
    "ok": true,
@@ -96,7 +96,7 @@
   },
   "bp-a38": {
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "lj-festival": {
    "ok": true,
@@ -104,7 +104,7 @@
   },
   "lj-cd": {
    "ok": true,
-   "count": 52
+   "count": 51
   },
   "hangtime": {
    "ok": true,
@@ -141,12 +141,12 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 12,
+   "count": 8,
    "note": "samo proba"
   },
   "mb-mkc": {
    "ok": true,
-   "count": 12,
+   "count": 13,
    "note": "samo proba"
   },
   "pu-tz": {

@@ -4256,6 +4256,11 @@
   "query": "Elmarad!",
   "v": 2
  },
+ "elmarad bolhicirmi": {
+  "checked": "2026-12-31",
+  "query": "Elmarad! Bolhicirmi",
+  "v": 2
+ },
  "elmarad szkym es palmyy albumbemutato": {
   "checked": "2026-11-24",
   "query": "ELMARAD! Szkym és Palmyy albumbemutato???",
@@ -14606,6 +14611,11 @@
  "the best of ennio morricone black week": {
   "checked": "2026-11-19",
   "query": "The Best of Ennio Morricone BLACK WEEK",
+  "v": 2
+ },
+ "the big fat queer pop new years eve": {
+  "checked": "2026-12-31",
+  "query": "The Big Fat Queer Pop New Year's Eve",
   "v": 2
  },
  "the black wizards": {
