@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-30",
-  "time": "21:00",
-  "title": "Cinkuši",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6b17deec7c647bf90bf64a4a/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
   "date": "2026-12-31",
   "time": "22:00",
   "title": "Močvarna Nova godina – Štala by Mario Kovač",
@@ -44,6 +33,28 @@
   "source": "mocvara"
  },
  {
+  "date": "2027-01-16",
+  "time": "22:00",
+  "title": "Dirty Dancing – 80’s party",
+  "venue": "mocvara",
+  "genre": "dj",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b363209256b02254ddb7f50/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2027-01-19",
+  "time": "21:00",
+  "title": "Mučin, Koridor",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b34f86c7036e7fac810f027/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
   "date": "2027-01-20",
   "time": "21:00",
   "title": "Power Chords, Christopher Robin Cox",
@@ -62,6 +73,17 @@
   "genre": "",
   "price": "",
   "url": "https://mochvara.hr/event-detail/6b1144f0aa37cb2e972551f8/",
+  "city": "zagreb",
+  "source": "mocvara"
+ },
+ {
+  "date": "2027-01-22",
+  "time": "22:00",
+  "title": "Back to nulte",
+  "venue": "mocvara",
+  "genre": "",
+  "price": "",
+  "url": "https://mochvara.hr/event-detail/6b36310e256b02254ddb087b/",
   "city": "zagreb",
   "source": "mocvara"
  },
@@ -99,35 +121,13 @@
   "source": "mocvara"
  },
  {
-  "date": "2027-02-04",
-  "time": "21:00",
-  "title": "Holy Motors, Antarktik",
+  "date": "2027-01-30",
+  "time": "22:00",
+  "title": "Emo party",
   "venue": "mocvara",
-  "genre": "",
+  "genre": "dj",
   "price": "",
-  "url": "https://mochvara.hr/event-detail/6b1697311a2f8a83068b299b/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
-  "date": "2027-02-08",
-  "time": "21:00",
-  "title": "Dope Purple",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6aec950062511be235b171fe/",
-  "city": "zagreb",
-  "source": "mocvara"
- },
- {
-  "date": "2027-02-11",
-  "time": "21:00",
-  "title": "Soft Riot, Iv/An",
-  "venue": "mocvara",
-  "genre": "",
-  "price": "",
-  "url": "https://mochvara.hr/event-detail/6b2908227053a76c6aa251c5/",
+  "url": "https://mochvara.hr/event-detail/6b363389256b02254ddc46ea/",
   "city": "zagreb",
   "source": "mocvara"
  },

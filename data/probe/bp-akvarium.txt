@@ -1,13 +1,5 @@
 title: Programok • Akvárium
 jsonld types: CollectionPage, BreadcrumbList, ListItem, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
-<a class=grid-item.m-card.december> Dec. 30. szerda EDM 2010 × AVICII FOREVER PARTY // PRE-NEW YEAR PARTY! | https://akvariumklub.hu/programok/[…]/
-<div class=m-card__date.override-bg.override-color> Dec. 30. szerda | 
-<a class=grid-item.m-card.december> Dec. 30. szerda Spencer Hill Magic Band – (Előszilveszteri buli) | https://akvariumklub.hu/programok/[…]/
-<div class=m-card__date.override-bg.override-color> Dec. 30. szerda | 
-<a class=grid-item.m-card.december> Dec. 30. szerda Wellwex pres. UDG Pre N.Y.E. 2027 AKVA WAVES | https://akvariumklub.hu/programok/wellwex-pres-udg-pre-n-y-e-2027/
-<div class=m-card__date.override-bg.override-color> Dec. 30. szerda | 
-<a class=grid-item.m-card.december> Dec. 30. szerda Dilinyó Előszilveszter – BORGORE (IL), GATTER YANKEE | https://akvariumklub.hu/programok/[…]/
-<div class=m-card__date.override-bg.override-color> Dec. 30. szerda | 
 <a class=grid-item.m-card.december> Dec. 31. csütörtök PomPom NYE ’26 – Family Rave | https://akvariumklub.hu/programok/pompom-nye-26-family-rave/
 <div class=m-card__date.override-bg.override-color> Dec. 31. csütörtök | 
 <a class=grid-item.m-card.december> Dec. 31. csütörtök LUNAR MIDNIGHT – AKVÁRIUM NYE 2026 | https://akvariumklub.hu/programok/[…]/
@@ -60,4 +52,12 @@ jsonld types: CollectionPage, BreadcrumbList, ListItem, ListItem, WebSite, Searc
 <div class=m-card__date.override-bg.override-color> 2027. Jan. 30. szombat | 
 <a class=grid-item.m-card.januar> 2027. Jan. 30. szombat BM Music School – Mélyvíz | https://akvariumklub.hu/programok/bm-music-school-melyviz/
 <div class=m-card__date.override-bg.override-color> 2027. Jan. 30. szombat | 
-poveznice (76): https://akvariumklub.hu/en/events/ https://akvariumklub.hu/programok/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/ana-moura/ https://akvariumklub.hu/programok/balkan-vip/ https://akvariumklub.hu/programok/beartooth/ https://akvariumklub.hu/programok/bladerunnaz-pres-mozey/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/bm-music-school-melyviz/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/cloud-9-15-szulinap/ https://akvariumklub.hu/programok/corneus-eskuvo-gyalon/ https://akvariumklub.hu/programok/csinszka/ https://akvariumklub.hu/programok/dead-poet-society/ https://akvariumklub.hu/programok/deep-forest/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/dirty-honey-budapest-2027/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/eagle-eye-cherry-budapest-2026/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/elektroakusztikus-hangutazas-4/
+<a class=grid-item.m-card.januar> 2027. Jan. 30. szombat Bladerunnaz pres. Mozey AKVA WAVES | https://akvariumklub.hu/programok/bladerunnaz-pres-mozey/
+<div class=m-card__date.override-bg.override-color> 2027. Jan. 30. szombat | 
+<a class=grid-item.m-card.marcius> 2027. Márc. 04. csütörtök Deep Forest | https://akvariumklub.hu/programok/deep-forest/
+<div class=m-card__date.override-bg.override-color> 2027. Márc. 04. csütörtök | 
+<a class=grid-item.m-card.marcius> 2027. Márc. 05. péntek Mayberian Sanskülotts | https://akvariumklub.hu/programok/mayberian-sanskulotts/
+<div class=m-card__date.override-bg.override-color> 2027. Márc. 05. péntek | 
+<a class=grid-item.m-card.marcius> 2027. Márc. 06. szombat Csinszka | https://akvariumklub.hu/programok/csinszka/
+<div class=m-card__date.override-bg.override-color> 2027. Márc. 06. szombat | 
+poveznice (71): https://akvariumklub.hu/en/events/ https://akvariumklub.hu/programok/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/ana-moura/ https://akvariumklub.hu/programok/balkan-vip/ https://akvariumklub.hu/programok/beartooth/ https://akvariumklub.hu/programok/bladerunnaz-pres-mozey/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/bm-music-school-melyviz/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/cloud-9-15-szulinap/ https://akvariumklub.hu/programok/corneus-eskuvo-gyalon/ https://akvariumklub.hu/programok/csinszka/ https://akvariumklub.hu/programok/dead-poet-society/ https://akvariumklub.hu/programok/deep-forest/ https://akvariumklub.hu/programok/dirty-honey-budapest-2027/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/eagle-eye-cherry-budapest-2026/ https://akvariumklub.hu/programok/elektroakusztikus-hangutazas-4/ https://akvariumklub.hu/programok/[…]/ https://akvariumklub.hu/programok/es-megfottek-a-vizilovak-111/

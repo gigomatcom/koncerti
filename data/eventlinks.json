@@ -5138,6 +5138,46 @@
    "youtube": "http://www.youtube.com/user/klubmochvara"
   }
  },
+ "https://mochvara.hr/event-detail/6b34f86c7036e7fac810f027/": {
+  "checked": "2026-12-31",
+  "clean": {
+   "bandcamp": "https://doomtownrecords.bandcamp.com/album/kroz-pukotine",
+   "instagram": "https://www.instagram.com/muchin_coldoi"
+  },
+  "links": {
+   "bandcamp": "https://doomtownrecords.bandcamp.com/album/kroz-pukotine",
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/muchin_coldoi",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b36310e256b02254ddb087b/": {
+  "checked": "2026-12-31",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b363209256b02254ddb7f50/": {
+  "checked": "2026-12-31",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
+ "https://mochvara.hr/event-detail/6b363389256b02254ddc46ea/": {
+  "checked": "2026-12-31",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/mochvara",
+   "instagram": "https://www.instagram.com/mochvara/",
+   "youtube": "http://www.youtube.com/user/klubmochvara"
+  }
+ },
  "https://pulainfo.hr/events-type/concerts/": {
   "checked": "2026-11-11",
   "clean": {

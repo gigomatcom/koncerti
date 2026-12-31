@@ -1,6 +1,6 @@
 title: HNK - Opera
 jsonld types: 
-bez prepoznatih datuma; html bytes=460978
+bez prepoznatih datuma; html bytes=460826
 api/json hints: /hr/raspored/, /hr/raspored/?predstava=NORMA, /hr/raspored/?predstava=aida-nova, /hr/raspored/?predstava=bajadera-makarova, /hr/raspored/?predstava=cabaret, /hr/raspored/?predstava=carmen-arležanka, /hr/raspored/?predstava=ciganin-ali-najljepši, /hr/raspored/?predstava=godine, /hr/raspored/?predstava=gospoda-glembajevi, /hr/raspored/?predstava=idealan-muž, /hr/raspored/?predstava=iza-kulisa, /hr/raspored/?predstava=kazimirs-colours-rossini-cards, /hr/raspored/?predstava=kralj-gordogan, /hr/raspored/?predstava=maria-stuart, /hr/raspored/?predstava=[…]
 <select class=third.filter-select> Sve kategorije Opera Drama Balet Koncert Ostalo ZAGREBAČKI OPERNI FESTIVAL HNK2 HNK2EU
 <div class=item.keep-img-ratio> Čet 31 Opera Johann Strauss ml. Šišmiš Glavna pozornica HNK 18:00 Glavna pozornica HNK Ulaznice u slobodnoj prodaji Rasprodano

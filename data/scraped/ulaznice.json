@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-30",
-  "time": "23:00",
-  "title": "The Last Supper",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://www.entrio.hr/event/the-last-supper-out-bunker-ilica-16-36742",
-  "city": "zagreb",
-  "venue_name": "Out Bunker",
-  "source": "ulaznice"
- },
- {
   "date": "2026-12-31",
   "time": "10:30",
   "title": "Panic Room Croatia - New Years Matinee",
@@ -177,6 +165,18 @@
   "url": "https://www.entrio.hr/event/sandra-afrika-mint-club-37116",
   "city": "zagreb",
   "venue_name": "Club Mint",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-01-02",
+  "time": "23:00",
+  "title": "Relapse | District",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/relapse-district-out-bunker-ilica-16-37314",
+  "city": "zagreb",
+  "venue_name": "Out Bunker",
   "source": "ulaznice"
  },
  {
@@ -661,6 +661,18 @@
  },
  {
   "date": "2027-02-05",
+  "time": "20:00",
+  "title": "Karnevalska zabava u Exportdrvu - Maja Šuput & Grooversi",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/karnevalska-zabava-u-exportdrvu-maja-suput-grooversi-37316",
+  "city": "rijeka",
+  "venue_name": "Export drvo",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-02-05",
   "time": "21:00",
   "title": "Kuzma&Shaka Zulu",
   "venue": "boogaloo",
@@ -1053,6 +1065,18 @@
   "url": "https://www.entrio.hr/event/skotni-vrag-x-sarena-pojava-37201",
   "city": "zagreb",
   "venue_name": "Klub Močvara",
+  "source": "ulaznice"
+ },
+ {
+  "date": "2027-03-20",
+  "time": "22:00",
+  "title": "Matko i Brane",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://www.entrio.hr/event/matko-i-brane-porat-37310",
+  "city": "split",
+  "venue_name": "Porat Club Split",
   "source": "ulaznice"
  },
  {
