@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-12-31",
-  "time": "",
-  "title": "PomPom NYE ’26 – Family Rave",
-  "venue": "bp-akvariumklub",
-  "genre": "dj",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/pompom-nye-26-family-rave/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
-  "date": "2026-12-31",
-  "time": "",
-  "title": "Lunar Midnight – Akvárium NYE 2026",
-  "venue": "bp-akvariumklub",
-  "genre": "",
-  "price": "",
-  "url": "https://akvariumklub.hu/programok/lunar-midnight-akvarium-nye-2026/",
-  "city": "budimpesta",
-  "source": "bp-akvarium"
- },
- {
   "date": "2027-01-08",
   "time": "",
   "title": "Melody Maker & Luxfunk® Presents: Funk Fusion Live",
@@ -447,6 +425,17 @@
   "genre": "",
   "price": "",
   "url": "https://akvariumklub.hu/programok/mass-of-the-fermenting-dregs-iwaou-the-tour/",
+  "city": "budimpesta",
+  "source": "bp-akvarium"
+ },
+ {
+  "date": "2027-11-18",
+  "time": "",
+  "title": "Ana Moura",
+  "venue": "bp-akvariumklub",
+  "genre": "",
+  "price": "",
+  "url": "https://akvariumklub.hu/programok/ana-moura/",
   "city": "budimpesta",
   "source": "bp-akvarium"
  }

@@ -1,12 +1,100 @@
 [
  {
-  "date": "2026-12-31",
+  "date": "2027-01-08",
   "time": "23:00",
-  "title": "The Hive Special",
+  "title": "High Voltage Fairies in the Pit",
   "venue": "wi-flex",
   "genre": "",
   "price": "",
-  "url": "https://flex.at/event/the-hive-special/",
+  "url": "https://flex.at/event/high-voltage-fairies-in-the-pit-2/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2027-01-09",
+  "time": "22:00",
+  "title": "303 Presents Let It Roll Winter Warm Up 2027",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/303-presents-let-it-roll-winter-warm-up-2027/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2027-01-16",
+  "time": "19:00",
+  "title": "Kyle Alessandro",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/kyle-alessandro/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "19:00",
+  "title": "Tankcsapda",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/tankcsapda/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "23:00",
+  "title": "Switch",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/switch-3/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2027-01-26",
+  "time": "19:00",
+  "title": "Takida",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/takida/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2027-01-29",
+  "time": "19:00",
+  "title": "The Black Dahlia Murder",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/the-black-dahlia-murder/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2027-01-30",
+  "time": "19:00",
+  "title": "Delinquent Habits",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/8255/",
+  "city": "bec",
+  "source": "wi-flex"
+ },
+ {
+  "date": "2027-01-30",
+  "time": "23:00",
+  "title": "Drum & Bassick Pres. Tantrum Desire (UK) + Ekko & Sidetrack (au)",
+  "venue": "wi-flex",
+  "genre": "",
+  "price": "",
+  "url": "https://flex.at/event/drum-bassick-pres-tantrum-desire-uk-ekko-sidetrack-au/",
   "city": "bec",
   "source": "wi-flex"
  }

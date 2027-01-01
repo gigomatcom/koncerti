@@ -142,6 +142,11 @@
   "query": "30 let Foltin",
   "v": 2
  },
+ "303 presents let it roll winter warm up 2027": {
+  "checked": "2027-01-01",
+  "query": "303 Presents Let It Roll Winter Warm Up 2027",
+  "v": 2
+ },
  "3sestre 2026": {
   "checked": "2026-11-09",
   "query": "3Sestre 2026",
@@ -2223,6 +2228,11 @@
   "query": "Budapest Bár Christmas",
   "v": 2
  },
+ "budapest bar karacsony": {
+  "checked": "2027-01-01",
+  "query": "Budapest Bár Karácsony",
+  "v": 2
+ },
  "budapest open mic 2026 donto": {
   "checked": "2026-11-25",
   "query": "Budapest Open Mic 2026 Döntő",
@@ -3383,6 +3393,22 @@
   "query": "Deep Purple",
   "v": 2
  },
+ "delinquent habits": {
+  "checked": "2027-01-01",
+  "country": "US",
+  "genre": "hiphop",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/2537",
+   "facebook": "https://www.facebook.com/thedelinquenthabits",
+   "instagram": "https://www.instagram.com/delinquenthabits_official/",
+   "spotify": "https://open.spotify.com/artist/0Ph64AJnzKQwXj4y7bWi2U",
+   "web": "http://www.thedelinquenthabits.com"
+  },
+  "mbid": "3391c453-9ff3-4b80-b756-f4cb2f2edbb8",
+  "name": "Delinquent Habits",
+  "query": "Delinquent Habits",
+  "v": 2
+ },
  "deluxe": {
   "checked": "2026-11-10",
   "query": "Deluxe",
@@ -3973,6 +3999,11 @@
  "drugi plan": {
   "checked": "2026-11-08",
   "query": "Drugi Plan"
+ },
+ "drum": {
+  "checked": "2027-01-01",
+  "query": "Drum",
+  "v": 2
  },
  "dubioza kolektiv": {
   "checked": "2026-12-16",
@@ -7734,6 +7765,11 @@
   "query": "Kontra K",
   "v": 2
  },
+ "konyha bucsukoncert": {
+  "checked": "2027-01-01",
+  "query": "Konyha búcsúkoncert",
+  "v": 2
+ },
  "konyha farewell concert": {
   "checked": "2026-11-10",
   "query": "Konyha Farewell Concert",
@@ -8055,6 +8091,11 @@
   "mbid": "03c75313-ca7f-4980-b69d-ce7253610455",
   "name": "Kwamé",
   "query": "Kwame",
+  "v": 2
+ },
+ "kyle alessandro": {
+  "checked": "2027-01-01",
+  "query": "Kyle Alessandro",
   "v": 2
  },
  "kytes": {
@@ -14324,6 +14365,21 @@
   "query": "Takeshi's Cashew",
   "v": 2
  },
+ "takida": {
+  "checked": "2027-01-01",
+  "country": "SE",
+  "genre": "alt",
+  "links": {
+   "deezer": "https://www.deezer.com/artist/78856",
+   "spotify": "https://open.spotify.com/artist/3E33tPtYu9wX1t1cp8ELAW",
+   "web": "http://www.takidamusic.com/",
+   "youtube": "https://www.youtube.com/channel/UCAWKfkUNTyQMKIcHD37prkg"
+  },
+  "mbid": "2bc20c29-8c70-49e1-a92a-0738cda521a9",
+  "name": "tAKiDA",
+  "query": "Takida",
+  "v": 2
+ },
  "taking the trash out": {
   "checked": "2026-11-18",
   "query": "Taking The Trash Out",
@@ -14616,6 +14672,11 @@
  "the big fat queer pop new years eve": {
   "checked": "2026-12-31",
   "query": "The Big Fat Queer Pop New Year's Eve",
+  "v": 2
+ },
+ "the black dahlia murder": {
+  "checked": "2027-01-01",
+  "query": "The Black Dahlia Murder",
   "v": 2
  },
  "the black wizards": {

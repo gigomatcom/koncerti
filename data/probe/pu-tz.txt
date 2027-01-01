@@ -1,37 +1,12 @@
 title: Arhiva Concerts - Tourism Office Pula
 jsonld types: CollectionPage, ImageObject, BreadcrumbList, ListItem, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
-bez prepoznatih datuma; html bytes=165916
+bez prepoznatih datuma; html bytes=147989
 api/json hints: //fonts.googleapis.com
 <div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula 29/11/2026 - 06/01/2027 Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
 <article class=list-article.post-9371.pula-events> Advent in Pula 29/11/2026 - 06/01/2027 Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
 <div class=carousel-caption> Advent in Pula 29/11/2026 - 06/01/2027
 <div class=thumbcaption> Advent in Pula 29/11/2026 - 06/01/2027
 <div class=color-caption> Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
-<div class=carousel-caption> Advent u Puli New Year’s Eve Celebration: Bajaga & Instruktori Forum, 31/12/2026
-<div class=thumbcaption> Advent u Puli New Year’s Eve Celebration: Bajaga & Instruktori Forum, 31/12/2026
-<div class=color-caption> New Year’s Eve Celebration: Bajaga & Instruktori Event type Concerts Location Forum Date 31/12/2026 Full info
-<div class=carousel-caption> Advent u Puli New Year’s Eve at Noon: Gustafi ispred Arene, 31/12/2026
-<div class=thumbcaption> Advent u Puli New Year’s Eve at Noon: Gustafi ispred Arene, 31/12/2026
-<div class=color-caption> New Year’s Eve at Noon: Gustafi Event type Concerts Location ispred Arene Date 31/12/2026 Full info
-<div class=carousel-caption> Advent in Pula Vesna Nežić-Ružić i Anelidi Tržnica, 31/12/2026
-<div class=thumbcaption> Advent in Pula Vesna Nežić-Ružić i Anelidi Tržnica, 31/12/2026
-<div class=color-caption> Vesna Nežić-Ružić i Anelidi Event type Concerts Location Tržnica Date 31/12/2026 Time 10:30 Full info
-<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula DJ Plexy Forum, 31/12/2026 DJ Plexy Event type Concerts Location Forum Date 31/12/2026 Time 22:00 Full info
-<article class=list-article.post-9371.pula-events> Advent in Pula DJ Plexy Forum, 31/12/2026 DJ Plexy Event type Concerts Location Forum Date 31/12/2026 Time 22:00 Full info
-<div class=carousel-caption> Advent in Pula DJ Plexy Forum, 31/12/2026
-<div class=thumbcaption> Advent in Pula DJ Plexy Forum, 31/12/2026
-<div class=color-caption> DJ Plexy Event type Concerts Location Forum Date 31/12/2026 Time 22:00 Full info
-<div class=carousel-caption> Advent in Pula New Year’s celebration at noon w/ DJ Jericho 100 and Damian Kaštel, 31/12/2026
-<div class=thumbcaption> Advent in Pula New Year’s celebration at noon w/ DJ Jericho 100 and Damian Kaštel, 31/12/2026
-<div class=color-caption> New Year’s celebration at noon w/ DJ Jericho 100 and Damian Event type Concerts Location Kaštel Date 31/12/2026 Time 10:00 Full info
-<div class=carousel-caption> Advent in Pula Beats & Treats w/ Prti Bee Gee LIVE (Serbia), support 207 i Kool S Kaštel, 31/12/2026
-<div class=thumbcaption> Advent in Pula Beats & Treats w/ Prti Bee Gee LIVE (Serbia), support 207 i Kool S Kaštel, 31/12/2026
-<div class=color-caption> Beats & Treats w/ Prti Bee Gee LIVE (Serbia), support 207 i Kool S Event type Concerts Location Kaštel Date 31/12/2026 Time 22:00 Full info
-<div class=col-sm-6.col-lg-4.col-xl-3> Cherry Bombz Rock Bar Mimoza, 31/12/2026 Cherry Bombz Event type Concerts Location Rock Bar Mimoza Date 31/12/2026 Time 12:00 Full info
-<article class=list-article.post-9371.pula-events> Cherry Bombz Rock Bar Mimoza, 31/12/2026 Cherry Bombz Event type Concerts Location Rock Bar Mimoza Date 31/12/2026 Time 12:00 Full info
-<div class=carousel-caption> Cherry Bombz Rock Bar Mimoza, 31/12/2026
-<div class=thumbcaption> Cherry Bombz Rock Bar Mimoza, 31/12/2026
-<div class=color-caption> Cherry Bombz Event type Concerts Location Rock Bar Mimoza Date 31/12/2026 Time 12:00 Full info
 <div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula Night Express Forum, 01/01/2027 Night Express Event type Concerts Location Forum Date 01/01/2027 Time 01:00-04:00 Full info
 <article class=list-article.post-9371.pula-events> Advent in Pula Night Express Forum, 01/01/2027 Night Express Event type Concerts Location Forum Date 01/01/2027 Time 01:00-04:00 Full info
 <div class=carousel-caption> Advent in Pula Night Express Forum, 01/01/2027
@@ -62,4 +37,29 @@ api/json hints: //fonts.googleapis.com
 <div class=color-caption> Veja Event type Concerts Location In front of the Arena Date 05/01/2027 Time 20:30 Full info
 <div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula DJ Pez Kaštel, 07/01/2027 DJ Pez Event type Concerts Location Kaštel Date 07/01/2027 Time 20:00 Full info
 <article class=list-article.post-9371.pula-events> Advent in Pula DJ Pez Kaštel, 07/01/2027 DJ Pez Event type Concerts Location Kaštel Date 07/01/2027 Time 20:00 Full info
-poveznice (37): https://pulainfo.hr/de/events-type/konzerte/ https://pulainfo.hr/events-type/concerts/ https://pulainfo.hr/events-type/other-events/ https://pulainfo.hr/events-type/theatre/ https://pulainfo.hr/events/ https://pulainfo.hr/hr/events-type/koncerti/ https://pulainfo.hr/it/events-type/concerti/ https://pulainfo.hr/pula-events/advent-in-pula/ https://pulainfo.hr/pula-events/axiom/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/big-time-rush/ https://pulainfo.hr/pula-events/billy-idol/ https://pulainfo.hr/pula-events/bsh-amphitheatre-pula-2027/ https://pulainfo.hr/pula-events/carl-cox/ https://pulainfo.hr/pula-events/cherry-bombz/ https://pulainfo.hr/pula-events/deep-purple/ https://pulainfo.hr/pula-events/dj-livak-i-dj-coil/ https://pulainfo.hr/pula-events/dj-pez/ https://pulainfo.hr/pula-events/dj-plexy/ https://pulainfo.hr/pula-events/[…]/ https://pulainfo.hr/pula-events/figlio-di-bruno-atomico/ https://pulainfo.hr/pula-events/griff-zucchero-celebration-band/ https://pulainfo.hr/pula-events/iggy-pop/ https://pulainfo.hr/pula-events/jala-brat-i-buba-corell/ https://pulainfo.hr/pula-events/lost-frequencies/
+<div class=carousel-caption> Advent in Pula DJ Pez Kaštel, 07/01/2027
+<div class=thumbcaption> Advent in Pula DJ Pez Kaštel, 07/01/2027
+<div class=color-caption> DJ Pez Event type Concerts Location Kaštel Date 07/01/2027 Time 20:00 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula DJ Livak i DJ Coil Kaštel, 08/01/2027 DJ Livak i DJ Coil Event type Concerts Location Kaštel Date 08/01/2027 Time 22:00 Full info
+<article class=list-article.post-9371.pula-events> Advent in Pula DJ Livak i DJ Coil Kaštel, 08/01/2027 DJ Livak i DJ Coil Event type Concerts Location Kaštel Date 08/01/2027 Time 22:00 Full info
+<div class=carousel-caption> Advent in Pula DJ Livak i DJ Coil Kaštel, 08/01/2027
+<div class=thumbcaption> Advent in Pula DJ Livak i DJ Coil Kaštel, 08/01/2027
+<div class=color-caption> DJ Livak i DJ Coil Event type Concerts Location Kaštel Date 08/01/2027 Time 22:00 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula PulaP Reggae Station Kaštel, 09/01/2027 PulaP Reggae Station Event type Concerts Location Kaštel Date 09/01/2027 Time 22:00 Full info
+<article class=list-article.post-9371.pula-events> Advent in Pula PulaP Reggae Station Kaštel, 09/01/2027 PulaP Reggae Station Event type Concerts Location Kaštel Date 09/01/2027 Time 22:00 Full info
+<div class=carousel-caption> Advent in Pula PulaP Reggae Station Kaštel, 09/01/2027
+<div class=thumbcaption> Advent in Pula PulaP Reggae Station Kaštel, 09/01/2027
+<div class=color-caption> PulaP Reggae Station Event type Concerts Location Kaštel Date 09/01/2027 Time 22:00 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Axiom Circolo, 16/01/2027 Axiom Event type Concerts Location Circolo Date 16/01/2027 Time 20:00 Full info
+<article class=list-article.post-9371.pula-events> Axiom Circolo, 16/01/2027 Axiom Event type Concerts Location Circolo Date 16/01/2027 Time 20:00 Full info
+<div class=carousel-caption> Axiom Circolo, 16/01/2027
+<div class=thumbcaption> Axiom Circolo, 16/01/2027
+<div class=color-caption> Axiom Event type Concerts Location Circolo Date 16/01/2027 Time 20:00 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Deep Purple Arena, 05/06/2027 Deep Purple Event type Concerts Location Arena Date 05/06/2027 Time 20:00 Full info
+<article class=list-article.post-9371.pula-events> Deep Purple Arena, 05/06/2027 Deep Purple Event type Concerts Location Arena Date 05/06/2027 Time 20:00 Full info
+<div class=carousel-caption> Deep Purple Arena, 05/06/2027
+<div class=thumbcaption> Deep Purple Arena, 05/06/2027
+<div class=color-caption> Deep Purple Event type Concerts Location Arena Date 05/06/2027 Time 20:00 Full info
+<div class=col-sm-6.col-lg-4.col-xl-3> Rod Stewart Arena, 22/06/2027 Rod Stewart Event type Concerts Location Arena Date 22/06/2027 Time 21:00 Full info
+<article class=list-article.post-9371.pula-events> Rod Stewart Arena, 22/06/2027 Rod Stewart Event type Concerts Location Arena Date 22/06/2027 Time 21:00 Full info
+poveznice (31): https://pulainfo.hr/de/events-type/konzerte/ https://pulainfo.hr/events-type/concerts/ https://pulainfo.hr/events-type/other-events/ https://pulainfo.hr/events-type/theatre/ https://pulainfo.hr/events/ https://pulainfo.hr/hr/events-type/koncerti/ https://pulainfo.hr/it/events-type/concerti/ https://pulainfo.hr/pula-events/advent-in-pula/ https://pulainfo.hr/pula-events/axiom/ https://pulainfo.hr/pula-events/big-time-rush/ https://pulainfo.hr/pula-events/billy-idol/ https://pulainfo.hr/pula-events/bsh-amphitheatre-pula-2027/ https://pulainfo.hr/pula-events/carl-cox/ https://pulainfo.hr/pula-events/deep-purple/ https://pulainfo.hr/pula-events/dj-livak-i-dj-coil/ https://pulainfo.hr/pula-events/dj-pez/ https://pulainfo.hr/pula-events/figlio-di-bruno-atomico/ https://pulainfo.hr/pula-events/griff-zucchero-celebration-band/ https://pulainfo.hr/pula-events/iggy-pop/ https://pulainfo.hr/pula-events/jala-brat-i-buba-corell/ https://pulainfo.hr/pula-events/k-pop-festival/ https://pulainfo.hr/pula-events/lost-frequencies/ https://pulainfo.hr/pula-events/night-express-2/ https://pulainfo.hr/pula-events/pulap-reggae-station/ https://pulainfo.hr/pula-events/queens-of-the-stone-age/

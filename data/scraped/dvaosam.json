@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-31",
-  "time": "21:00",
-  "title": "New Year's Party 2027",
-  "venue": "dvaosam",
-  "genre": "dj",
-  "price": "",
-  "url": "https://dvaosam.com/event-detail/6b0565ff30308cf868aded2a/",
-  "city": "zagreb",
-  "source": "dvaosam"
- },
- {
   "date": "2027-01-08",
   "time": "23:00",
   "title": "Danse Macabre w/ Boris Harfman - Hari, Kalle",
@@ -62,6 +51,17 @@
   "genre": "",
   "price": "",
   "url": "https://dvaosam.com/event-detail/6b322b9ac52bd40e9d33df96/",
+  "city": "zagreb",
+  "source": "dvaosam"
+ },
+ {
+  "date": "2027-01-30",
+  "time": "22:00",
+  "title": "DROP '5th Anniversary' x Domi's 30th B-Day w/ Bass Fighters & Sora",
+  "venue": "dvaosam",
+  "genre": "",
+  "price": "",
+  "url": "https://dvaosam.com/event-detail/6b2a38ebf86374b40e6fa411/",
   "city": "zagreb",
   "source": "dvaosam"
  }

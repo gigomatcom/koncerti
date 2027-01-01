@@ -1,16 +1,5 @@
 [
  {
-  "date": "2026-12-31",
-  "time": "22:30",
-  "title": "The Big Fat Queer Pop New Year's Eve",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/program/garcons-hu-31389",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
   "date": "2027-01-14",
   "time": "19:30",
   "title": "Zuboly - Tenge-Rész, guest: Danny & Bela (US/HU)",
@@ -370,6 +359,149 @@
   "genre": "",
   "price": "",
   "url": "https://www.a38.hu/en/program/fanna-fi-allah",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-12-30",
+  "time": "",
+  "title": "Galleries",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/anima-sound-system-30-eves-hungarian-astronaut",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-12-30",
+  "time": "",
+  "title": "Anima Sound System: 30 éves a ...",
+  "venue": "bp-a38shipa38",
+  "genre": "dj",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/anima-sound-system-30-eves-hungarian-astronaut",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-12-29",
+  "time": "",
+  "title": "Péterfy Bori & Love Band: Bori...",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/peterfy-bori-love-band-bori-lemez-vegigjatszo-ujratoltve-5-bori-x",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-12-27",
+  "time": "",
+  "title": "Kiscsillag",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/kiscsillag-12-27",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-12-20",
+  "time": "",
+  "title": "Budapest Bár Karácsony",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/budapest-bar-karacsony",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-12-14",
+  "time": "",
+  "title": "The Tiger Lillies (UK)",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/tiger-lillies-uk",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-12-12",
+  "time": "",
+  "title": "Lucy Dreams (AT), Larsovitch (...",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/lucy-dreams-larsovitch-fr-olgha-itpl",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-12-04",
+  "time": "",
+  "title": "Kolibri, vendég: Héra Barnabás",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/kolibri-vendeg-hera-barnabas",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-11-26",
+  "time": "",
+  "title": "Ági 70 - Életműkoncert korszak...",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/agi-70-eletmukoncert-korszakos-vendegekkel",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-11-21",
+  "time": "",
+  "title": "Lenkke_",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/lenkke_",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-11-17",
+  "time": "",
+  "title": "Psychedelic Porn Crumpets (AU)",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/psychedelic-porn-crumpets-au",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-11-13",
+  "time": "",
+  "title": "Next Level pres.: Modestep Liv...",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/next-level-pres-modestep-live-eu-tour-uk",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-11-13",
+  "time": "",
+  "title": "Konyha búcsúkoncert - a Konyha...",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/konyha-bucsukoncert-konyha-bezar",
   "city": "budimpesta",
   "source": "bp-a38"
  }

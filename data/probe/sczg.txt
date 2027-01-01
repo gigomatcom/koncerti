@@ -9,6 +9,6 @@ api/json hints:
 <div class=text-sm> Otvoreni smo svaki dan od 7:30 - 15:30
 <div class=items-center.hidden.md:flex> + 385 1 4593 621
 <a class=underline.text-sm> + 385 1 4593 621
-<footer class=flex.py-6.max-w-6xl> Studentski centar u Zagrebu Sva prava zadržana 2026 Izradio Refresh.hr
-<p class=mt-1> Sva prava zadržana 2026
+<footer class=flex.py-6.max-w-6xl> Studentski centar u Zagrebu Sva prava zadržana 2027 Izradio Refresh.hr
+<p class=mt-1> Sva prava zadržana 2027
 poveznice (5): /eventi /eventi/catering /eventi/dvorane /eventi/kontakt /eventi/promotivne-usluge

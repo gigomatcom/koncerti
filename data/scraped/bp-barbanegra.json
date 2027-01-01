@@ -405,5 +405,27 @@
   "url": "https://www.barbanegra.hu/program/lordi_20271015",
   "city": "budimpesta",
   "source": "bp-barbanegra"
+ },
+ {
+  "date": "2027-11-07",
+  "time": "18:00",
+  "title": "Overkill",
+  "venue": "bp-barbanegra",
+  "genre": "",
+  "price": "",
+  "url": "https://www.barbanegra.hu/program/overkill_20271107",
+  "city": "budimpesta",
+  "source": "bp-barbanegra"
+ },
+ {
+  "date": "2027-12-11",
+  "time": "18:00",
+  "title": "Kanonenfieber - Kriegstage 2027",
+  "venue": "bp-barbanegra",
+  "genre": "",
+  "price": "",
+  "url": "https://www.barbanegra.hu/program/kanonenfieber_20271211",
+  "city": "budimpesta",
+  "source": "bp-barbanegra"
  }
 ]

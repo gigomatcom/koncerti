@@ -26,14 +26,14 @@ Gosposvetska cesta 83, Maribor
 Gosposvetska cesta 83, Maribor
 <h4 class=themecolor> Zavod ŠTUK,
 Gosposvetska cesta 83, Maribor
-<div class=footer_copy> © 2026 | Zavod ŠTUK |
+<div class=footer_copy> © 2027 | Zavod ŠTUK |
 Stran izdelala Agencija PRO-SPECT
-<div class=container> © 2026 | Zavod ŠTUK |
+<div class=container> © 2027 | Zavod ŠTUK |
 Stran izdelala Agencija PRO-SPECT
-<div class=column.one.mobile-one> © 2026 | Zavod ŠTUK |
+<div class=column.one.mobile-one> © 2027 | Zavod ŠTUK |
 Stran izdelala Agencija PRO-SPECT
-<div class=mcb-column-inner> © 2026 | Zavod ŠTUK |
+<div class=mcb-column-inner> © 2027 | Zavod ŠTUK |
 Stran izdelala Agencija PRO-SPECT
-<div class=copyright> © 2026 | Zavod ŠTUK |
+<div class=copyright> © 2027 | Zavod ŠTUK |
 Stran izdelala Agencija PRO-SPECT
 poveznice (0): 
