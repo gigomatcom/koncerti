@@ -1,12 +1,33 @@
 title: SNG – Slovensko narodno gledališče
 jsonld types: 
-<div class=show> drama Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 6. 1. 2027 | 10.00 | https://www.sng-mb.si/event/lav-iz-in-di-er/
-<div class=swiper-slide> drama Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 6. 1. 2027 |
-                                10.00 | https://www.sng-mb.si/event/lav-iz-in-di-er/
-<a class=show__list--item.p-3> drama Matevž Biber, Nejc Ropret in Matija Stipanič »Lav iz in di er« 6. 1. 2027 |
-                                10.00 | https://www.sng-mb.si/event/lav-iz-in-di-er/
-<div class=datetime> 6. 1. 2027 |
+<div class=show.active> opera Sergej Prokofjev Peter in volk 7. 1. 2027 | 10.00 | https://www.sng-mb.si/event/peter-in-volk/
+<div class=show> balet Avtorski projekt Edwarda Cluga in skupine Katalena Kekec 16. 1. 2027 | 18.00 | https://www.sng-mb.si/event/kekec/
+<div class=show> drama Anton Pavlovič Čehov Galeb 15. 1. 2027 | 20.00 | https://www.sng-mb.si/event/galeb/
+<div class=show> opera Wolfgang Amadeus Mozart Don Giovanni 5. 2. 2027 | 19.30 | https://www.sng-mb.si/event/don-giovanni/
+<div class=swiper-slide.active> opera Sergej Prokofjev Peter in volk 7. 1. 2027 |
+                                10.00 | https://www.sng-mb.si/event/peter-in-volk/
+<a class=show__list--item.p-3> opera Sergej Prokofjev Peter in volk 7. 1. 2027 |
+                                10.00 | https://www.sng-mb.si/event/peter-in-volk/
+<div class=datetime> 7. 1. 2027 |
                                 10.00 | 
+<div class=swiper-slide> balet Avtorski projekt Edwarda Cluga in skupine Katalena Kekec 16. 1. 2027 |
+                                18.00 | https://www.sng-mb.si/event/kekec/
+<a class=show__list--item.p-3> balet Avtorski projekt Edwarda Cluga in skupine Katalena Kekec 16. 1. 2027 |
+                                18.00 | https://www.sng-mb.si/event/kekec/
+<div class=datetime> 16. 1. 2027 |
+                                18.00 | 
+<div class=swiper-slide> drama Anton Pavlovič Čehov Galeb 15. 1. 2027 |
+                                20.00 | https://www.sng-mb.si/event/galeb/
+<a class=show__list--item.p-3> drama Anton Pavlovič Čehov Galeb 15. 1. 2027 |
+                                20.00 | https://www.sng-mb.si/event/galeb/
+<div class=datetime> 15. 1. 2027 |
+                                20.00 | 
+<div class=swiper-slide> opera Wolfgang Amadeus Mozart Don Giovanni 5. 2. 2027 |
+                                19.30 | https://www.sng-mb.si/event/don-giovanni/
+<a class=show__list--item.p-3> opera Wolfgang Amadeus Mozart Don Giovanni 5. 2. 2027 |
+                                19.30 | https://www.sng-mb.si/event/don-giovanni/
+<div class=datetime> 5. 2. 2027 |
+                                19.30 | 
 <div class=d-flex.date-container> 04 Jan Pon Ida Mlakar, Maja Borin Ida Mlakar, Maja Borin Kako sta Bibi in Gusti sipala srečo 10.00 Komorni oder | https://www.sng-mb.si/event/[…]/
 <div class=content__programs--date> 04 Jan Pon | 
 <div class=d-flex.date-container> 05 Jan Tor Ida Mlakar, Maja Borin Ida Mlakar, Maja Borin Kako sta Bibi in Gusti sipala srečo 10.00 Komorni oder | https://www.sng-mb.si/event/[…]/
@@ -51,16 +72,4 @@ jsonld types:
 <div class=news-date> Objavljeno 27. 11. 2026 | 
 <div class=swiper-slide.hover-zoom> Ta veseli dan kulture – brezplačno vodstvo po gledališču Objavljeno 26. 11. 2026 | https://www.sng-mb.si/2026/11/26/[…]/
 <a class=news-item.d-flex.flex-column> Ta veseli dan kulture – brezplačno vodstvo po gledališču Objavljeno 26. 11. 2026 | https://www.sng-mb.si/2026/11/26/[…]/
-<div class=news-content> Ta veseli dan kulture – brezplačno vodstvo po gledališču Objavljeno 26. 11. 2026 | 
-<div class=news-date> Objavljeno 26. 11. 2026 | 
-<div class=swiper-slide.hover-zoom> Premiera Straussovega Netopirja Objavljeno 25. 11. 2026 | https://www.sng-mb.si/2026/11/25/premiera-straussovega-netopirja/
-<a class=news-item.d-flex.flex-column> Premiera Straussovega Netopirja Objavljeno 25. 11. 2026 | https://www.sng-mb.si/2026/11/25/premiera-straussovega-netopirja/
-<div class=news-content> Premiera Straussovega Netopirja Objavljeno 25. 11. 2026 | 
-<div class=news-date> Objavljeno 25. 11. 2026 | 
-<div class=swiper-slide.hover-zoom> Refleksije strun - skladateljski večer Vaska Atanasovskega Objavljeno 24. 11. 2026 | https://www.sng-mb.si/2026/11/24/[…]/
-<a class=news-item.d-flex.flex-column> Refleksije strun - skladateljski večer Vaska Atanasovskega Objavljeno 24. 11. 2026 | https://www.sng-mb.si/2026/11/24/[…]/
-<div class=news-content> Refleksije strun - skladateljski večer Vaska Atanasovskega Objavljeno 24. 11. 2026 | 
-<div class=news-date> Objavljeno 24. 11. 2026 | 
-<div class=swiper-slide.hover-zoom> Premiera Überkrajina v režiji Nine Ramšak Marković Objavljeno 18. 11. 2026 | https://www.sng-mb.si/2026/11/18/[…]/
-<a class=news-item.d-flex.flex-column> Premiera Überkrajina v režiji Nine Ramšak Marković Objavljeno 18. 11. 2026 | https://www.sng-mb.si/2026/11/18/[…]/
-poveznice (11): https://www.sng-mb.si/2026/12/17/[…]/ https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/hrestac/ https://www.sng-mb.si/event/[…]/ https://www.sng-mb.si/event/lav-iz-in-di-er/ https://www.sng-mb.si/event/netopir-3/ https://www.sng-mb.si/event/peter-in-volk/ https://www.sng-mb.si/event/uberkrajina/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl
+poveznice (11): https://www.sng-mb.si/2026/12/17/[…]/ https://www.sng-mb.si/drama-program/?lang=sl https://www.sng-mb.si/event/don-giovanni/ https://www.sng-mb.si/event/galeb/ https://www.sng-mb.si/event/[…]/ https://www.sng-mb.si/event/kekec/ https://www.sng-mb.si/event/lav-iz-in-di-er/ https://www.sng-mb.si/event/peter-in-volk/ https://www.sng-mb.si/opera-program/?lang=sl https://www.sng-mb.si/program/?lang=sl https://www.sng-mb.si/prvi-prizor-program/?lang=sl

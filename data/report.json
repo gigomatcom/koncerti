@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-01T13:42:31+00:00",
+ "run_at": "2027-01-01T22:46:08+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -41,7 +41,7 @@
   },
   "coreevent": {
    "ok": true,
-   "count": 101
+   "count": 97
   },
   "hnk-opera": {
    "ok": true,
@@ -72,7 +72,7 @@
   },
   "wi-stadthalle": {
    "ok": true,
-   "count": 141
+   "count": 140
   },
   "wi-wuk": {
    "ok": true,
@@ -84,7 +84,7 @@
   },
   "bp-akvarium": {
    "ok": true,
-   "count": 40
+   "count": 41
   },
   "bp-budapestpark": {
    "ok": true,
@@ -104,7 +104,7 @@
   },
   "lj-cd": {
    "ok": true,
-   "count": 51
+   "count": 50
   },
   "hangtime": {
    "ok": true,
@@ -141,7 +141,7 @@
   },
   "mb-sng": {
    "ok": true,
-   "count": 8,
+   "count": 10,
    "note": "samo proba"
   },
   "mb-mkc": {

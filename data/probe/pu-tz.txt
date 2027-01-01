@@ -1,6 +1,6 @@
 title: Arhiva Concerts - Tourism Office Pula
 jsonld types: CollectionPage, ImageObject, BreadcrumbList, ListItem, ListItem, WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization, ImageObject
-bez prepoznatih datuma; html bytes=147989
+bez prepoznatih datuma; html bytes=147997
 api/json hints: //fonts.googleapis.com
 <div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula 29/11/2026 - 06/01/2027 Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
 <article class=list-article.post-9371.pula-events> Advent in Pula 29/11/2026 - 06/01/2027 Advent in Pula Event type ConcertsOther events Date 29/11/2026 - 06/01/2027 Full info
@@ -22,9 +22,9 @@ api/json hints: //fonts.googleapis.com
 <div class=carousel-caption> Advent in Pula Figlio di Bruno Atomico Kaštel, 01/01/2027
 <div class=thumbcaption> Advent in Pula Figlio di Bruno Atomico Kaštel, 01/01/2027
 <div class=color-caption> Figlio di Bruno Atomico Event type Concerts Location Kaštel Date 01/01/2027 Time 20:00 Full info
-<div class=carousel-caption> Advent in Pula Griff & Zucchero Celebration Band In front of the Arena, 02/01/2027
-<div class=thumbcaption> Advent in Pula Griff & Zucchero Celebration Band In front of the Arena, 02/01/2027
-<div class=color-caption> Griff & Zucchero Celebration Band Event type Concerts Location In front of the Arena Date 02/01/2027 Time 20:30 Full info
+<div class=carousel-caption> Advent in Pula Griff & Zucchero Celebration Band In front of the Arena, 03/01/2027
+<div class=thumbcaption> Advent in Pula Griff & Zucchero Celebration Band In front of the Arena, 03/01/2027
+<div class=color-caption> Griff & Zucchero Celebration Band Event type Concerts Location In front of the Arena Date 03/01/2027 Time 20:30 Full info
 <div class=col-sm-6.col-lg-4.col-xl-3> Advent in Pula Tricky D Kaštel, 03/01/2027 Tricky D Event type Concerts Location Kaštel Date 03/01/2027 Time 20:00 Full info
 <article class=list-article.post-9371.pula-events> Advent in Pula Tricky D Kaštel, 03/01/2027 Tricky D Event type Concerts Location Kaštel Date 03/01/2027 Time 20:00 Full info
 <div class=carousel-caption> Advent in Pula Tricky D Kaštel, 03/01/2027

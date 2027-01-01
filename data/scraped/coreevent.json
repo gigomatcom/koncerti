@@ -12,90 +12,6 @@
   "source": "coreevent"
  },
  {
-  "date": "2027-12-31",
-  "time": "",
-  "title": "Doček 2027. Godine",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/docek-2027-godine-oiv-toranj-sljeme-d6a7/",
-  "city": "zagreb",
-  "venue_name": "OIV toranj Sljeme",
-  "source": "coreevent"
- },
- {
-  "date": "2027-12-31",
-  "time": "",
-  "title": "Queer New Year",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/nova-godina-jadran-film-1c53/",
-  "city": "zagreb",
-  "venue_name": "Jadran Film",
-  "source": "coreevent"
- },
- {
-  "date": "2027-12-31",
-  "time": "",
-  "title": "Di Ćeš za Novu?",
-  "venue": "tvornica",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/di-ces-za-novu-u-tvornici-kulture-3572/",
-  "city": "zagreb",
-  "venue_name": "TVORNICA KULTURE",
-  "source": "coreevent"
- },
- {
-  "date": "2027-12-31",
-  "time": "",
-  "title": "RETRO NOVA GODINA by Slušaonica Tilčika",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/retro-nova-godina-by-slusaonica-tilcika-f5cd/",
-  "city": "zagreb",
-  "venue_name": "Grof Melin",
-  "source": "coreevent"
- },
- {
-  "date": "2027-12-31",
-  "time": "",
-  "title": "SLICK partijaNYE u Liftu 31.12.2026.",
-  "venue": "liftclub",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/slick-partija-nye-36a3/",
-  "city": "zagreb",
-  "venue_name": "Lift club",
-  "source": "coreevent"
- },
- {
-  "date": "2027-12-31",
-  "time": "",
-  "title": "Timeless 2027 NYE W/ Valentino Kanzyani",
-  "venue": "ri-crkva",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/timeless-2027-nye-w-valentino-kanzyani-c86d/",
-  "city": "rijeka",
-  "venue_name": "klub Crkva",
-  "source": "coreevent"
- },
- {
-  "date": "2027-12-31",
-  "time": "",
-  "title": "Soma New Year's Wake",
-  "venue": "",
-  "genre": "",
-  "price": "",
-  "url": "https://core-event.co/events/soma-new-years-wake-d845/",
-  "city": "zagreb",
-  "venue_name": "SUPER SUPER",
-  "source": "coreevent"
- },
- {
   "date": "2027-01-08",
   "time": "20:00",
   "title": "SWINGERS present ELVIS!",
@@ -1209,6 +1125,42 @@
   "url": "https://core-event.co/events/scouting-for-girls-u-tvornici-kulture-e78f/",
   "city": "zagreb",
   "venue_name": "TVORNICA KULTURE",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-12-31",
+  "time": "",
+  "title": "Timeless 2027 NYE W/ Valentino Kanzyani",
+  "venue": "ri-crkva",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/timeless-2027-nye-w-valentino-kanzyani-c86d/",
+  "city": "rijeka",
+  "venue_name": "klub Crkva",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-12-31",
+  "time": "",
+  "title": "Queer New Year",
+  "venue": "",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/nova-godina-jadran-film-1c53/",
+  "city": "zagreb",
+  "venue_name": "Jadran Film",
+  "source": "coreevent"
+ },
+ {
+  "date": "2027-12-31",
+  "time": "",
+  "title": "SLICK partijaNYE u Liftu 31.12.2026.",
+  "venue": "liftclub",
+  "genre": "",
+  "price": "",
+  "url": "https://core-event.co/events/slick-partija-nye-36a3/",
+  "city": "zagreb",
+  "venue_name": "Lift club",
   "source": "coreevent"
  }
 ]

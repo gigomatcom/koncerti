@@ -1,16 +1,5 @@
 [
  {
-  "date": "2027-02-13",
-  "time": "20:00",
-  "title": "Izštekani freekind.",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/izstekani-freekind",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
   "date": "2027-01-05",
   "time": "19:30",
   "title": "Lolita & Jure Pukl",
@@ -29,28 +18,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/laibach-volkswagner-re-visited",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
-  "date": "2027-02-05",
-  "time": "19:30",
-  "title": "Alexander Gadjiev, klavir",
-  "venue": "lj-cankarjev",
-  "genre": "klasika",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/alexander-gadjiev-klavir-0",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
-  "date": "2027-01-01",
-  "time": "",
-  "title": "Novoletni koncert Orkestra Slovenske filharmonije",
-  "venue": "lj-cankarjev",
-  "genre": "klasika",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/novoletni-koncert-orkestra-slovenske-filharmonije-0",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -154,6 +121,17 @@
   "source": "lj-cd"
  },
  {
+  "date": "2027-02-05",
+  "time": "",
+  "title": "Alexander Gadjiev, klavir",
+  "venue": "lj-cankarjev",
+  "genre": "klasika",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/alexander-gadjiev-klavir-0",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
   "date": "2027-02-09",
   "time": "",
   "title": "Zvončki in trobentice",
@@ -161,6 +139,17 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/zvoncki-in-trobentice-5",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
+  "date": "2027-02-13",
+  "time": "",
+  "title": "Izštekani freekind.",
+  "venue": "lj-cankarjev",
+  "genre": "",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/izstekani-freekind",
   "city": "ljubljana",
   "source": "lj-cd"
  },
