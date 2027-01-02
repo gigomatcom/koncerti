@@ -363,13 +363,24 @@
   "source": "bp-a38"
  },
  {
-  "date": "2027-12-30",
+  "date": "2027-12-31",
   "time": "",
   "title": "Galleries",
   "venue": "bp-a38shipa38",
   "genre": "",
   "price": "",
-  "url": "https://www.a38.hu/en/picture-gallery/anima-sound-system-30-eves-hungarian-astronaut",
+  "url": "https://www.a38.hu/en/picture-gallery/szabo-balazs-bandaja-newyear",
+  "city": "budimpesta",
+  "source": "bp-a38"
+ },
+ {
+  "date": "2027-12-31",
+  "time": "",
+  "title": "Szabó Balázs Bandája",
+  "venue": "bp-a38shipa38",
+  "genre": "",
+  "price": "",
+  "url": "https://www.a38.hu/en/picture-gallery/szabo-balazs-bandaja-newyear",
   "city": "budimpesta",
   "source": "bp-a38"
  },
@@ -491,17 +502,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.a38.hu/en/picture-gallery/next-level-pres-modestep-live-eu-tour-uk",
-  "city": "budimpesta",
-  "source": "bp-a38"
- },
- {
-  "date": "2027-11-13",
-  "time": "",
-  "title": "Konyha búcsúkoncert - a Konyha...",
-  "venue": "bp-a38shipa38",
-  "genre": "",
-  "price": "",
-  "url": "https://www.a38.hu/en/picture-gallery/konyha-bucsukoncert-konyha-bezar",
   "city": "budimpesta",
   "source": "bp-a38"
  }

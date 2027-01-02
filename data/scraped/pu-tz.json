@@ -1,41 +1,5 @@
 [
  {
-  "date": "2027-01-01",
-  "time": "01:00",
-  "title": "Night Express",
-  "venue": "pu-forum",
-  "genre": "",
-  "price": "",
-  "url": "https://pulainfo.hr/events-type/concerts/",
-  "venue_name": "Forum",
-  "city": "pula",
-  "source": "pu-tz"
- },
- {
-  "date": "2027-01-01",
-  "time": "20:30",
-  "title": "Tacoor",
-  "venue": "pu-ispredarene",
-  "genre": "",
-  "price": "",
-  "url": "https://pulainfo.hr/events-type/concerts/",
-  "venue_name": "In front of the Arena",
-  "city": "pula",
-  "source": "pu-tz"
- },
- {
-  "date": "2027-01-01",
-  "time": "20:00",
-  "title": "Figlio di Bruno Atomico",
-  "venue": "pu-kastel",
-  "genre": "",
-  "price": "",
-  "url": "https://pulainfo.hr/events-type/concerts/",
-  "venue_name": "Kaštel",
-  "city": "pula",
-  "source": "pu-tz"
- },
- {
   "date": "2027-01-03",
   "time": "20:30",
   "title": "Griff & Zucchero Celebration Band",

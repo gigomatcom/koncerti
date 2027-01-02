@@ -14324,6 +14324,20 @@
   "query": "Synesthetic4",
   "v": 2
  },
+ "szabo balazs bandaja": {
+  "checked": "2027-01-02",
+  "country": "",
+  "genre": "",
+  "links": {
+   "facebook": "https://www.facebook.com/szabobalazsbandaja",
+   "web": "http://www.szabobalazsband.hu/",
+   "youtube": "https://www.youtube.com/channel/UCvpgOXkpcDeUGZPYN1J7k3Q"
+  },
+  "mbid": "a2c95df2-ad8e-4a77-a0bc-37d9c509556d",
+  "name": "Szabó Balázs Bandája",
+  "query": "Szabó Balázs Bandája",
+  "v": 2
+ },
  "szebenyi daniel": {
   "checked": "2026-12-01",
   "query": "Szebényi Dániel",
@@ -15083,6 +15097,11 @@
  "the music of star wars black week": {
   "checked": "2026-11-19",
   "query": "The Music of Star Wars BLACK WEEK",
+  "v": 2
+ },
+ "the music of star wars heute": {
+  "checked": "2027-01-02",
+  "query": "The Music of Star Wars Heute",
   "v": 2
  },
  "the neighbourhood": {
