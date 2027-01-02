@@ -1,8 +1,8 @@
 title: Alle Events
 jsonld types: 
-<li class=event-item.tcenter.relative> Detailinfos zu The Music of Star Wars Heute The Music of Star Wars Samstag, 02.01.2027 Halle F Tickets Nähere Infos zu The Music of Star Wars | /de/events/alle-events/51452/The-Music-of-Star-Wars
-<div class=event-item-inner> Detailinfos zu The Music of Star Wars Heute The Music of Star Wars Samstag, 02.01.2027 Halle F Tickets Nähere Infos zu The Music of Star Wars | /de/events/alle-events/51452/The-Music-of-Star-Wars
-<a class=text-deco-none.back-side.absolute> The Music of Star Wars Samstag, 02.01.2027 Halle F Tickets | /de/events/alle-events/51452/The-Music-of-Star-Wars
+<li class=event-item.tcenter.relative> Detailinfos zu The Music of Star Wars The Music of Star Wars Samstag, 02.01.2027 Halle F Nähere Infos zu The Music of Star Wars | /de/events/alle-events/51452/The-Music-of-Star-Wars
+<div class=event-item-inner> Detailinfos zu The Music of Star Wars The Music of Star Wars Samstag, 02.01.2027 Halle F Nähere Infos zu The Music of Star Wars | /de/events/alle-events/51452/The-Music-of-Star-Wars
+<a class=text-deco-none.back-side.absolute> The Music of Star Wars Samstag, 02.01.2027 Halle F | /de/events/alle-events/51452/The-Music-of-Star-Wars
 <li class=event-item.tcenter.relative> Detailinfos zu VIRSKY – Das Märchen von den 12 Monaten VIRSKY – Das Märchen von den 12 Monaten Dienstag, 05.01.2027 Halle F Tickets Nähere Infos zu VIRSKY – Das Märchen von den 12 Monaten | /de/events/alle-events/51516/[…]
 <div class=event-item-inner> Detailinfos zu VIRSKY – Das Märchen von den 12 Monaten VIRSKY – Das Märchen von den 12 Monaten Dienstag, 05.01.2027 Halle F Tickets Nähere Infos zu VIRSKY – Das Märchen von den 12 Monaten | /de/events/alle-events/51516/[…]
 <a class=text-deco-none.back-side.absolute> VIRSKY – Das Märchen von den 12 Monaten Dienstag, 05.01.2027 Halle F Tickets | /de/events/alle-events/51516/[…]

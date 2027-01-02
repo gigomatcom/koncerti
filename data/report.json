@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-02T12:17:30+00:00",
+ "run_at": "2027-01-02T21:40:05+00:00",
  "sources": {
   "lisinski": {
    "ok": true,
@@ -10,8 +10,9 @@
    "count": 31
   },
   "mocvara": {
-   "ok": true,
-   "count": 18
+   "ok": false,
+   "count": 0,
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
   },
   "dvaosam": {
    "ok": true,
@@ -27,8 +28,9 @@
    "count": 4
   },
   "vintage": {
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "count": 0,
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
   },
   "pogon": {
    "ok": true,
@@ -37,7 +39,7 @@
   },
   "ulaznice": {
    "ok": true,
-   "count": 103
+   "count": 104
   },
   "coreevent": {
    "ok": true,
@@ -108,7 +110,8 @@
   },
   "hangtime": {
    "ok": true,
-   "count": 15
+   "count": 0,
+   "note": "trenutno nema koncerata"
   },
   "laa": {
    "ok": true,
@@ -131,7 +134,7 @@
   },
   "mb-narodnidom": {
    "ok": true,
-   "count": 21,
+   "count": 0,
    "note": "samo proba"
   },
   "mb-stuk": {
@@ -151,11 +154,12 @@
   },
   "pu-tz": {
    "ok": true,
-   "count": 20
+   "count": 0,
+   "note": "trenutno nema koncerata"
   },
   "pu-ink": {
    "ok": true,
-   "count": 4,
+   "count": 0,
    "note": "samo proba"
   },
   "kinosiska": {
@@ -163,8 +167,9 @@
    "count": 1
   },
   "orto": {
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "count": 0,
+   "error": "nijedan događaj nije prepoznat (promijenio se HTML?)"
   }
  }
 }

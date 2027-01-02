@@ -4481,6 +4481,25 @@
   "query": "Ero s onoga svijeta",
   "v": 2
  },
+ "eros ramazzotti": {
+  "checked": "2027-01-02",
+  "country": "IT",
+  "genre": "pop",
+  "links": {
+   "bandcamp": "https://erosramazzottibrand.bandcamp.com/",
+   "deezer": "https://www.deezer.com/artist/412286152",
+   "facebook": "https://www.facebook.com/ramazzotti.eros.official",
+   "instagram": "https://www.instagram.com/ramazzotti_eros/",
+   "soundcloud": "https://soundcloud.com/eros-ramazzotti-official",
+   "spotify": "https://open.spotify.com/artist/61J0BktHv7PuP3tjTPYXSX",
+   "web": "http://www.ramazzotti.com/",
+   "youtube": "https://www.youtube.com/channel/UC-6TzsYLnG8R-K-r-rVaaeA"
+  },
+  "mbid": "3ab7295a-54ac-40e8-b1b2-3d110a143550",
+  "name": "Eros Ramazzotti",
+  "query": "Eros Ramazzotti",
+  "v": 2
+ },
  "eros ramazzotti neuer termin": {
   "checked": "2026-11-11",
   "query": "Eros Ramazzotti Neuer Termin",
@@ -8661,6 +8680,16 @@
   "query": "Liz Rosa",
   "v": 2
  },
+ "ljetno kino": {
+  "checked": "2027-01-02",
+  "country": "HR",
+  "genre": "",
+  "links": {},
+  "mbid": "7a031712-4447-4013-b018-9225bc47b92c",
+  "name": "Ljetno kino",
+  "query": "Ljetno Kino",
+  "v": 2
+ },
  "loboda": {
   "checked": "2026-12-03",
   "country": "UA",
@@ -10532,6 +10561,11 @@
   "mbid": "ef2c6587-db95-4b6b-bea0-e0521c82ff13",
   "name": "Nataša Bekvalac",
   "query": "Nataša Bekvalac",
+  "v": 2
+ },
+ "natrag u disco 2027 season opening": {
+  "checked": "2027-01-02",
+  "query": "Natrag u Disco ─ 2027 Season Opening",
   "v": 2
  },
  "nehany nap": {

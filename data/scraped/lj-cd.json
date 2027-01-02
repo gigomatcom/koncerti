@@ -1,12 +1,12 @@
 [
  {
-  "date": "2027-02-05",
-  "time": "19:30",
-  "title": "Alexander Gadjiev, klavir",
+  "date": "2027-02-13",
+  "time": "20:00",
+  "title": "Izštekani freekind.",
   "venue": "lj-cankarjev",
-  "genre": "klasika",
+  "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/alexander-gadjiev-klavir-0",
+  "url": "https://www.cd-cc.si/kultura/glasba/izstekani-freekind",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -132,6 +132,17 @@
   "source": "lj-cd"
  },
  {
+  "date": "2027-02-05",
+  "time": "",
+  "title": "Alexander Gadjiev, klavir",
+  "venue": "lj-cankarjev",
+  "genre": "klasika",
+  "price": "",
+  "url": "https://www.cd-cc.si/kultura/glasba/alexander-gadjiev-klavir-0",
+  "city": "ljubljana",
+  "source": "lj-cd"
+ },
+ {
   "date": "2027-02-09",
   "time": "",
   "title": "Zvončki in trobentice",
@@ -139,17 +150,6 @@
   "genre": "",
   "price": "",
   "url": "https://www.cd-cc.si/kultura/glasba/zvoncki-in-trobentice-5",
-  "city": "ljubljana",
-  "source": "lj-cd"
- },
- {
-  "date": "2027-02-13",
-  "time": "",
-  "title": "Izštekani freekind.",
-  "venue": "lj-cankarjev",
-  "genre": "",
-  "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/izstekani-freekind",
   "city": "ljubljana",
   "source": "lj-cd"
  },
@@ -299,22 +299,22 @@
  {
   "date": "2027-03-16",
   "time": "",
-  "title": "Komorni orkester iz Stuttgarta",
+  "title": "Lakecia Benjamin – We Dream",
   "venue": "lj-cankarjev",
   "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/komorni-orkester-iz-stuttgarta",
+  "url": "https://www.cd-cc.si/kultura/glasba/lakecia-benjamin-we-dream",
   "city": "ljubljana",
   "source": "lj-cd"
  },
  {
   "date": "2027-03-16",
   "time": "",
-  "title": "Lakecia Benjamin – We Dream",
+  "title": "Komorni orkester iz Stuttgarta",
   "venue": "lj-cankarjev",
   "genre": "",
   "price": "",
-  "url": "https://www.cd-cc.si/kultura/glasba/lakecia-benjamin-we-dream",
+  "url": "https://www.cd-cc.si/kultura/glasba/komorni-orkester-iz-stuttgarta",
   "city": "ljubljana",
   "source": "lj-cd"
  },

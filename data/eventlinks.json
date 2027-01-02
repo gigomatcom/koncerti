@@ -2517,6 +2517,14 @@
    "instagram": "https://www.instagram.com/yemhr/"
   }
  },
+ "https://core-event.co/events/ljetno-kino-0ab0/": {
+  "checked": "2027-01-02",
+  "clean": {},
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/sax_klub_hrvatskih_glazbenika/"
+  }
+ },
  "https://core-event.co/events/los-caballeros-mariachi-ae1a/": {
   "checked": "2026-11-18",
   "clean": {
@@ -2707,6 +2715,16 @@
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/no.jazz.festival/"
+  }
+ },
+ "https://core-event.co/events/natrag-u-disco-2027-season-opening-c8b1/": {
+  "checked": "2027-01-02",
+  "clean": {
+   "instagram": "https://www.instagram.com/natrag.u.disco/"
+  },
+  "links": {
+   "facebook": "https://www.facebook.com/share.php",
+   "instagram": "https://www.instagram.com/natrag.u.disco/"
   }
  },
  "https://core-event.co/events/nero-kane-u-rijeci-dbca/": {
@@ -2968,9 +2986,7 @@
  },
  "https://core-event.co/events/podocnjaci-0b88/": {
   "checked": "2026-11-26",
-  "clean": {
-   "instagram": "https://www.instagram.com/sax_klub_hrvatskih_glazbenika/"
-  },
+  "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/sax_klub_hrvatskih_glazbenika/"
@@ -3565,9 +3581,7 @@
  },
  "https://core-event.co/events/when-tomorrow-comes-1df5/": {
   "checked": "2026-11-09",
-  "clean": {
-   "instagram": "https://www.instagram.com/sax_klub_hrvatskih_glazbenika/"
-  },
+  "clean": {},
   "links": {
    "facebook": "https://www.facebook.com/share.php",
    "instagram": "https://www.instagram.com/sax_klub_hrvatskih_glazbenika/"
